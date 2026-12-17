@@ -28,7 +28,8 @@ quadrant walk `ζ` (every distance statement names the carrier `V := HalfPlane �
 * `QbCreated ζ v`: the vertex id `v` is a vertex of some stage.  Vertices of the right boundary
   (`eastVtx`), the left boundary (`leftBdyVtx`) and the leftmost paths (`leftVtxHalf`) are created.
 * `qb_admissible`: for any family `u` of created vertices, `qbSeq ζ` (the cut vertices) is an
-  admissible sequence (Definition 1.5 (1)) for every index set `K`.
+  admissible sequence in the sense of the pinned draft for every index set `K`. See `QBusFin`
+  for the positive finite distances in [arXiv v1, Definition 1.5(1)](https://arxiv.org/pdf/2612.18914v1#page=7).
 * `qb_xdp_add`: additivity of both extremal distances through a cut vertex.
 -/
 
@@ -181,8 +182,8 @@ theorem qb_path_visits (hg : QbGood ζ) {j : ℕ} {x y : HalfPlane ζ}
     qbCutVtx ζ j ∈ r.vertices :=
   cut_property hg.1 (qb_quadA hg j) (qb_quadB hg j) hx hy r
 
-/-- **Admissible sequence of cut vertices (Definition 1.5 (1))**: for every family `u` of created
-vertices and every index set `K`, the cut vertices `qbSeq ζ` form an admissible sequence. -/
+/-- **Admissible sequence of cut vertices.** The cut vertices `qbSeq ζ` are distinct and,
+for each `k ∈ K`, eventually reachable from the created vertex `u k`. -/
 theorem qb_admissible (hg : QbGood ζ) {K : Set ℤ} {u : ℤ → HalfPlane ζ}
     (hu : ∀ k ∈ K, QbCreated ζ (hpNat (u k))) : Admissible K u (qbSeq ζ) := by
   refine ⟨qbSeq_injective hg, fun k hk => ?_⟩

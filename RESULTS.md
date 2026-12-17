@@ -109,7 +109,30 @@ The frozen definitions live in `BipolarBusemann/Frozen/<Group>/`; counts are sea
 | `Busemann` | 6 | `Admissible`, `IsBusemann`, `BusemannExists`, `BusemannAlong` (Def 1.5, deterministic) |
 | `Diffusive` | 7 | `sigmaL`, `sigmaR`, `rho`, `diffusiveWalk`, `conditionedLimitPath` (Lemma 3.11 limit space) |
 
+### Correspondence with [arXiv:2612.18914v1](https://arxiv.org/abs/2612.18914v1)
+
+**[Definition 1.5](https://arxiv.org/pdf/2612.18914v1#page=7).** Both versions require distinct vertices `w_j`.
+For each fixed `k`, [`Admissible`](BipolarBusemann/Frozen/Busemann/Admissible.lean) requires that `w_j` eventually
+be reachable from `u_k`. The arXiv version requires `0 < XDP(u_k, w_j) < ∞` eventually, which implies reachability.
+The converse holds once a Lean Busemann function exists. Taking `k′ = k` in
+[`IsBusemann`](BipolarBusemann/Frozen/Busemann/IsBusemann.lean) gives eventual finiteness for every admissible
+sequence. Since `w_j = u_k` for at most one `j`, the distance is eventually positive.
+Thus the two definitions test the same sequences almost surely in Theorem 1.6 and Proposition 1.8,
+including for the uniqueness claim.
+
+* [Proposition 1.8(ii)](https://arxiv.org/pdf/2612.18914v1#page=9) now states equality in distribution of the
+  increments, as in `prop_1_8_ii`.
+* [Lemma 2.19](https://arxiv.org/pdf/2612.18914v1#page=23) explicitly assumes `C_{ℓ,r} > 0`, the hypothesis
+  `hC` in both Lean statements. [Lemma 3.11](https://arxiv.org/pdf/2612.18914v1#page=30) explicitly includes
+  (1.3), encoded by `Weights.nonDiag`.
+* In [Lemma 3.14](https://arxiv.org/pdf/2612.18914v1#page=32), the first-bead law and its proof are now
+  (3.10)–(3.13), formerly (3.11)–(3.14). In (3.11) the restarted walk stays at or above its initial height,
+  as in [`listCyl_inter_quadB`](BipolarBusemann/Internal/Quadrant/BeadLaw.lean).
+
 ## 4. Errata and author rulings (`ERRATA.md`)
+
+The four source corrections E-cand-1 through E-cand-4 below refer to the November draft.
+ArXiv v1 incorporates all four on pp. 38, 20, 18 and 42, respectively.
 
 * **R0-R3** (standing instructions; Lemma 3.11 formalized in full; exclusions: Remarks 2.4, 2.12, 3.4, 4.0, A.2, footnotes and
   §1 heuristics out of scope; work from the PDF and `paper.txt`). **R4** (surface), **R5**, **R6** as in §2.

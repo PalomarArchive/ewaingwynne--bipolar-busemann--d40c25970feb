@@ -14,7 +14,8 @@ For a word `u` whose first coordinate stays non-negative, the quadrant law of th
 intersected with `B_{|u|} = {L̂(j) ≥ L̂(|u|) for all j ≥ |u|}` is the free-walk weight `∏ ν(u_i)`: the
 two `U` factors cancel, `P̂[cyl u] = ν(u) U(L(u))/U(0)` by (3.4) and
 `P̂_{L(u)}[L̂ ≥ L̂(|u|) forever] = U(0)/U(L(u))` by Lemma 3.10, with `U(0) = 1`
-(`paper.txt:L1932-2025`, (3.12)-(3.14)).
+(`paper.txt:L1932-2025`, draft (3.12)–(3.14)). See
+[arXiv:2612.18914v1, (3.11)–(3.13)](https://arxiv.org/pdf/2612.18914v1#page=33).
 -/
 
 @[expose] public section
@@ -65,7 +66,8 @@ theorem Lsum_listSeq (u : List Step) {j : ℕ} (hj : j ≤ u.length) :
 theorem ZwalkN_fst_eq_Lsum (j : ℕ) (ζ : ℕ → Step) : (ZwalkN ζ j).1 = Lsum Lstep j ζ :=
   (Lsum_Lstep j ζ).symm
 
-/-- On the cylinder of `u` (ending at height `y`), `B_n` is the shifted event `{L̂ ≥ 0 forever}`. -/
+/-- On the cylinder of `u` ending at height `y`, `B_n` means the restarted walk stays at or
+above its initial height `y`, as in arXiv v1 (3.11). Its increments have nonnegative partial sums. -/
 theorem listCyl_inter_quadB (u : List Step) (y : ℕ) (hy : (y : ℤ) = (partSum u u.length).1) :
     cyl u.length (listSeq u) ∩ quadB u.length =
       cyl u.length (listSeq u) ∩ shiftN u.length ⁻¹'
@@ -94,8 +96,8 @@ theorem listCyl_inter_quadB (u : List Step) (y : ℕ) (hy : (y : ℤ) = (partSum
     simp only [Nat.cast_zero, sub_zero] at this
     omega
 
-/-- **Probability identity of Lemma 3.14** (3.12)-(3.14): for a word `u` with `L ≥ 0` along it,
-`P̂[cyl u ∩ B_{|u|}] = ∏ ν(u_i)`. -/
+/-- **Probability identity of Lemma 3.14** (arXiv v1 (3.11)–(3.13)).
+For a word `u` with `L ≥ 0` along it, `P̂[cyl u ∩ B_{|u|}] = ∏ ν(u_i)`. -/
 theorem quadrantLaw_cyl_inter_quadB (W : Weights) {μ : Measure (ℕ → Step)}
     (hμ : IsQuadrantLaw W 0 μ) (u : List Step) (hok : ∀ j ≤ u.length, 0 ≤ (partSum u j).1) :
     μ ({ζ : ℕ → Step | ∀ i (h : i < u.length), ζ i = u[i]} ∩ quadB u.length) =

@@ -18,6 +18,12 @@ In the quiver `HalfPlane ζ` of a quadrant map with infinitely many cut times (`
   and `qb_exists_admissible_isBusemann` packages this with the existence of an admissible sequence, so
   that `IsBusemann` is not vacuous (ERRATA F2);
 * `qb_isBusemann_unique`: given one admissible sequence, the Busemann function is unique.
+
+[Definition 1.5(1) in arXiv v1](https://arxiv.org/pdf/2612.18914v1#page=7) requires
+`0 < XDP(u_k, w_j) < ∞` eventually for each `k`. Given `hU : IsBusemann X K h0 u U` and
+`hw : Admissible K u w`, the case `hU.2 w hw k k` gives eventual finiteness via `X.fin?`.
+Injectivity of `w` rules out `w j = u k` for all but at most one `j`, so the distance is
+eventually positive. Conversely, positive finite distance implies reachability.
 -/
 
 @[expose] public section
