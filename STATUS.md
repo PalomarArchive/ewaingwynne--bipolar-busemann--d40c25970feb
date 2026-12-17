@@ -8,6 +8,19 @@ UNREGISTERED_SORRIES: 0
 DRAFT_IMPORT_VIOLATIONS: 0
 SEALED_THIS_TURN: 0
 
+## 2026-12-17 — Lean formalization of [arXiv:2612.18914v1](https://arxiv.org/abs/2612.18914v1)
+
+- [`ArxivV1.lean`](BipolarBusemann/ArxivV1.lean) (`d82f9f5`) formalizes the revised Definition 1.5.
+  For both longest and shortest directed paths, `ArxivV1.of_ae_existsAlong` shows that existence and
+  uniqueness in Theorem 1.6 and Proposition 1.8 hold with v1’s requirement that distances be eventually
+  positive and finite. The same Busemann functions satisfy the increment and independence results.
+- [README.md](README.md) identifies arXiv v1 as the target. [RESULTS.md](RESULTS.md) links all 35 sealed
+  theorem statements to the paper and Lean source. The proof comments for Lemma 3.14 cite v1’s equation numbers.
+  The frozen declarations and the November draft used for the original audits remain unchanged.
+- `lake build BipolarBusemann.ArxivV1` passed. All three new theorems use only `propext`,
+  `Classical.choice` and `Quot.sound`. The quick checks passed across 1,437 modules with local Windows
+  path normalization. The last full rebuild remains the 2026-12-04 run tagged `verified-full-build`.
+
 ## Done
 - 2026-11-26: source pinned (PDF, transcript; secondary BG25 v2, KMSW19 v2, GHS20); private repo
   created; PLAN.md; M0 API surveys `review/M0-survey-maps.md`, `review/M0-survey-walks.md` (Sonnet,
