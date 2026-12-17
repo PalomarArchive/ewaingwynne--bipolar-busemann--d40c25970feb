@@ -1,9 +1,13 @@
-# RESULTS — paper → Lean
+# Lean formalization of arXiv:2612.18914v1
 
-Borga–Gwynne–Wang, *Busemann functions for directed distances in bipolar-oriented planar maps*
-([arXiv:2612.18914](https://arxiv.org/abs/2612.18914)). The formalization uses the 24 November 2026 draft (source pin:
-`source/SHA256SUMS`, `paper.txt` sha256 `fbd40995…26e0`; result numbers follow the compiled PDF `source/busemann.pdf`;
-locators `paper.txt:Lx-Ly`). Lean 4 `v4.36.0-rc2`, Mathlib `9d581dff` (`lake-manifest.json`), dependency DLQG1
+The target is the 11 December 2026 arXiv version of Borga–Gwynne–Wang,
+[*Busemann functions for directed distances in bipolar-oriented planar maps*](https://arxiv.org/abs/2612.18914v1).
+The table links to the arXiv statements and their Lean proofs. The audit line numbers refer to
+`source/paper.txt` from the 24 November draft (`source/SHA256SUMS`, SHA-256 `fbd40995…26e0`).
+[The proof for Definition 1.5](BipolarBusemann/ArxivV1.lean) connects the original statements to the
+positive finite distance condition in v1.
+
+Lean 4 `v4.36.0-rc2`, Mathlib `9d581dff` (`lake-manifest.json`), dependency DLQG1
 (`jacopoborga/DLQG1-bipolar-triangulations-Lean` @ `5c4602b`, Apache-2.0, Lake dependency `DirectedDistances`, consumed
 read-only by import over a narrow import set). Secondary sources used for proofs: [BG25] v2 (arXiv 2510.26123), [KMSW19] v2
 (arXiv 1511.04068, proof of Thm 2.5), [GHS20] (arXiv 1711.00723).
@@ -21,43 +25,43 @@ at most 3 lines / 240 bytes). The manifest id has the form `thm.<file>.v<n>`; `v
 successor (corrected locator, or a closure re-hash) and `v3` the R6 successor (see §2). Where two anchors share a seal
 commit or an audit file, the cells repeat. "Seal" is the commit that sealed the anchor (`STATUS.md`, `SEALED_THEOREMS`).
 
-| Paper result | Lean anchor | Source locator | Status | Audit file |
+| arXiv v1 result | Lean anchor | Audit lines | Status | Audit file |
 |---|---|---|---|---|
-| Thm 1.6 (the boundary vertices `x_k`, `k ∈ ℤ`, exist and the Busemann function along them exists; measurable version) | `BipolarBusemann.thm_1_6` | L379-382 | PROVED (seal 196a8ad) | `review/audits/AU-T16-thm16.md` |
-| Thm 1.7 (i) independence of the increments of `X` | `BipolarBusemann.thm_1_7_i` | L399-415 | PROVED (seal 49fa98f) | `review/audits/AU-L47.md` |
-| Thm 1.7 (ii) stationarity (identical laws of increments for `k ≥ 1`, and for `k ≤ 0`) | `BipolarBusemann.thm_1_7_ii` | L399-415 | PROVED (seal 49fa98f) | `review/audits/AU-L47.md` |
-| Thm 1.7 (iii) `X(k) − X(k−1) ≤ −1` (LDP), `≥ −1` (SDP) | `BipolarBusemann.thm_1_7_iii` | L399-415 | PROVED (seal 1acb7ac) | `review/audits/AU-T17-thm17-iii-iv.md` |
-| Thm 1.7 (iv) the support of the law of `X(1)` is not a singleton | `BipolarBusemann.thm_1_7_iv` | L399-415 | PROVED (seal 1acb7ac) | `review/audits/AU-T17-thm17-iii-iv.md` |
-| Prop 1.8, existence for `{y_k}` (leftmost path `β_0^V`; Busemann function `Y` exists, measurable version) | `BipolarBusemann.prop_1_8_exists_y` | L445-452 | PROVED (seal 07f0618) | `review/audits/AU-P18a-prop18-y.md` |
-| Prop 1.8 (i) independence of the increments of `Y` | `BipolarBusemann.prop_1_8_i` | L445-452 | PROVED (seal a74c00d) | `review/audits/AU-L47.md` |
-| Prop 1.8 (ii) stationarity of the increments of `Y` | `BipolarBusemann.prop_1_8_ii` | L452 | PROVED (seal a74c00d) | `review/audits/AU-L47.md` |
-| Prop 1.8 (iii) `Y(k) − Y(k−1) ≤ −1` (LDP), `≥ −1` (SDP) | `BipolarBusemann.prop_1_8_iii` (`.v2`) | L456-457 | PROVED (seal 6b34b4e) | `review/audits/AU-P18a-prop18-y.md` |
-| Prop 1.8 (iv) the support of the law of `Y(1)` is not a singleton | `BipolarBusemann.prop_1_8_iv` (`.v2`) | L480 | PROVED (seal 6b34b4e) | `review/audits/AU-P18a-prop18-y.md` |
-| Prop 1.8 (v) `Y` is independent of `X|[0,∞)` | `BipolarBusemann.prop_1_8_v` (`.v2`) | L482 | PROVED (seal 62d6ce5) | `review/audits/AU-LAST.md` |
-| Prop 1.8, existence for `{z_k}` (`β_{-1}^V`; Busemann function `Y_{-1}` exists) | `BipolarBusemann.prop_1_8_exists_z` | L484-486 | PROVED (seal d295207) | `review/audits/AU-P18b-prop18-z.md` |
-| Prop 1.8, last claim `Y_{-1} =ᵈ Y` | `BipolarBusemann.prop_1_8_law_z` | L484-486 | PROVED (seal d295207) | `review/audits/AU-P18b-prop18-z.md` |
-| Thm 2.5 (KMSW bijection: cone walks ↔ maps `M_{n,ℓ,r}`) | `BipolarBusemann.thm_2_5` | L702-708 | PROVED (seal 737854f) | `review/audits/AU-K-thm25.md` |
-| Cor 2.6 (law of the KMSW image of a cone walk is `lawMn`; `C_{n,ℓ,r} = P[E]/c^{n−1}`) | `BipolarBusemann.cor_2_6` | L719-735 | PROVED (seal a88016a) | `review/audits/AU-K8-cor26-lemma218.md` |
-| Prop 2.11, first statement (`P[E(n_k,ℓ,r)] ≥ c₁ exp(−c₂ n_k^α)`; E-cand-2) | `BipolarBusemann.prop_2_11_exists` | L918-926 | PROVED (seal 6d78a27) | `review/audits/AU-LA-prop211.md` |
-| Prop 2.11, second statement (Benjamini–Schramm convergence to the law of `(M_{−∞,∞}, λ_0)`) | `BipolarBusemann.prop_2_11_limit` (`.v2`) | L925-933 | PROVED (seal 6bc8a8b) | `review/audits/AU-LB-prop211-limit.md` |
-| Prop 2.11, third statement (infinite, locally planar, acyclic, no source, no sink) | `BipolarBusemann.prop_2_11_limit_properties` | L927-929 | PROVED (seal 68a5fa9) | `review/audits/AU-LC-prop211-properties.md` |
-| Lemma 2.13, first part (boundaries `∂M_{n,j}`, `∂M_{−j,n}` increase to `β_n^L`, `β_n^R`) | `BipolarBusemann.lemma_2_13_boundaries` | L970-978 | PROVED (seal 4074145) | `review/audits/AU-IN-lemma213b.md` |
-| Lemma 2.13, second part (`M_{n,∞}`, `M_{−∞,n}` are submaps left/right of the path) | `BipolarBusemann.lemma_2_13_submap` | L979-985 | PROVED (seal d2b39b5) | `review/audits/AU-IN2-lemma213s.md` |
-| Lemma 2.14 (reflection maps the `Ω`-law of `M_{−∞,∞}` to the `Ω*`-law) | `BipolarBusemann.lemma_2_14` | L1068-1070 | PROVED (seal 77af79d) | `review/audits/AU-LR-lemma214.md` |
-| Lemma 2.15, rightmost case (rightmost paths from any two vertices merge) | `BipolarBusemann.lemma_2_15_right` | L1114-1118 | PROVED (seal 7bdc875) | `review/audits/AU-IN7-lemma215r.md` |
-| Lemma 2.15, leftmost case | `BipolarBusemann.lemma_2_15_left` | L1114-1118 | PROVED (seal 556a063) | `review/audits/AU-IN8-lemma215l.md` |
-| Lemma 2.18 (law (2.16) of the KMSW image `M(r)`; `C_r ∈ (0,1)`) | `BipolarBusemann.lemma_2_18` (`.v2`) | L1211-1236 | PROVED (seal a88016a) | `review/audits/AU-K8-cor26-lemma218.md` |
-| Lemma 2.19, leftmost case (`M^L`, `M^R` conditionally independent given `|P|`) | `BipolarBusemann.lemma_2_19_leftmost` | L1272-1285 | PROVED (seal 1412040) | `review/audits/AU-CG-lemma219.md` |
-| Lemma 2.19, rightmost case | `BipolarBusemann.lemma_2_19_rightmost` (`.v2`) | L1272-1279 | PROVED (seal 1412040) | `review/audits/AU-CG-lemma219.md` |
-| Def 3.1 / (3.3)-(3.4) (non-vacuity: the law `P̂_{(x,y)}` of the conditioned walk exists and is unique) | `BipolarBusemann.exists_unique_quadrantLaw` | L1427-1446 | PROVED (seal b0f4ef4) | `review/audits/AU-W1-quadrant-law.md` |
-| Prop 3.3 (infinitely many cut vertices of the quadrant map) | `BipolarBusemann.prop_3_3` | L1559-1562 | PROVED (seal 17c8dea) | `review/audits/AU-Q-prop33.md` |
-| Lemma 3.6 (unique leftmost / rightmost XDP geodesic to ∞ in the quadrant map) | `BipolarBusemann.lemma_3_6` (`.v3`) | L1599-1603 | PROVED (seal 8f41ab4) | `review/audits/AU-G4-lemma36.md` |
-| Prop 3.7 (the sides `M̂^L`, `M̂^R` of the quadrant map are independent) | `BipolarBusemann.prop_3_7` (`.v3`) | L1610-1620 | PROVED (seal ff2cc12) | `review/audits/AU-G6-prop37.md` |
-| Lemma 3.11 (invariance principle: Bessel limit of the conditioned walk) | `BipolarBusemann.lemma_3_11` | L1812-1820 | PROVED (seal 2b20155) | `review/audits/AU-IP-lemma311.md` |
-| Lemma 3.14 (law of the first bead of the quadrant map) | `BipolarBusemann.lemma_3_14` | L1932-1938 | PROVED (seal d88b3d2) | `review/audits/AU-B-lemma314.md` |
-| Prop 4.1 (`M̂_{n,∞}` and `M̂'_{n,∞}` independent; `M̂_{n,∞}` has the quadrant law) | `BipolarBusemann.prop_4_1` | L2172-2176 | PROVED (seal 89670d1) | `review/audits/AU-P41-prop41.md` |
-| Lemma 4.7 (slices `G^q_k` independent; i.i.d. for `k ≥ 1` and for `k ≤ 0`) | `BipolarBusemann.lemma_4_7` (`.v3`) | L2495-2497 | PROVED (seal edc3cad) | `review/audits/AU-L47.md` |
-| Lemma 4.12 (slices `G^q_k`, `H^q_k`, `k ≥ 1`, are i.i.d., and the two families are independent) | `BipolarBusemann.lemma_4_12` (`.v3`) | L2686-2688 | PROVED (seal 62d6ce5) | `review/audits/AU-LAST.md` |
+| [Thm 1.6](https://arxiv.org/pdf/2612.18914v1#page=7) (the boundary vertices `x_k`, `k ∈ ℤ`, exist and the Busemann function along them exists; measurable version) | [`BipolarBusemann.thm_1_6`](BipolarBusemann/Frozen/Anchors/thm_1_6.lean#L42) | L379-382 | PROVED (seal 196a8ad) | `review/audits/AU-T16-thm16.md` |
+| [Thm 1.7](https://arxiv.org/pdf/2612.18914v1#page=8) (i) independence of the increments of `X` | [`BipolarBusemann.thm_1_7_i`](BipolarBusemann/Frozen/Anchors/thm_1_7_i.lean#L38) | L399-415 | PROVED (seal 49fa98f) | `review/audits/AU-L47.md` |
+| [Thm 1.7](https://arxiv.org/pdf/2612.18914v1#page=8) (ii) stationarity (identical laws of increments for `k ≥ 1`, and for `k ≤ 0`) | [`BipolarBusemann.thm_1_7_ii`](BipolarBusemann/Frozen/Anchors/thm_1_7_ii.lean#L38) | L399-415 | PROVED (seal 49fa98f) | `review/audits/AU-L47.md` |
+| [Thm 1.7](https://arxiv.org/pdf/2612.18914v1#page=8) (iii) `X(k) − X(k−1) ≤ −1` (LDP), `≥ −1` (SDP) | [`BipolarBusemann.thm_1_7_iii`](BipolarBusemann/Frozen/Anchors/thm_1_7_iii.lean#L38) | L399-415 | PROVED (seal 1acb7ac) | `review/audits/AU-T17-thm17-iii-iv.md` |
+| [Thm 1.7](https://arxiv.org/pdf/2612.18914v1#page=8) (iv) the support of the law of `X(1)` is not a singleton | [`BipolarBusemann.thm_1_7_iv`](BipolarBusemann/Frozen/Anchors/thm_1_7_iv.lean#L37) | L399-415 | PROVED (seal 1acb7ac) | `review/audits/AU-T17-thm17-iii-iv.md` |
+| [Prop 1.8](https://arxiv.org/pdf/2612.18914v1#page=9), existence for `{y_k}` (leftmost path `β_0^V`; Busemann function `Y` exists, measurable version) | [`BipolarBusemann.prop_1_8_exists_y`](BipolarBusemann/Frozen/Anchors/prop_1_8_exists_y.lean#L41) | L445-452 | PROVED (seal 07f0618) | `review/audits/AU-P18a-prop18-y.md` |
+| [Prop 1.8](https://arxiv.org/pdf/2612.18914v1#page=9) (i) independence of the increments of `Y` | [`BipolarBusemann.prop_1_8_i`](BipolarBusemann/Frozen/Anchors/prop_1_8_i.lean#L38) | L445-452 | PROVED (seal a74c00d) | `review/audits/AU-L47.md` |
+| [Prop 1.8](https://arxiv.org/pdf/2612.18914v1#page=9) (ii) stationarity of the increments of `Y` | [`BipolarBusemann.prop_1_8_ii`](BipolarBusemann/Frozen/Anchors/prop_1_8_ii.lean#L38) | L452 | PROVED (seal a74c00d) | `review/audits/AU-L47.md` |
+| [Prop 1.8](https://arxiv.org/pdf/2612.18914v1#page=9) (iii) `Y(k) − Y(k−1) ≤ −1` (LDP), `≥ −1` (SDP) | [`BipolarBusemann.prop_1_8_iii`](BipolarBusemann/Frozen/Anchors/prop_1_8_iii.lean#L38) (`.v2`) | L456-457 | PROVED (seal 6b34b4e) | `review/audits/AU-P18a-prop18-y.md` |
+| [Prop 1.8](https://arxiv.org/pdf/2612.18914v1#page=9) (iv) the support of the law of `Y(1)` is not a singleton | [`BipolarBusemann.prop_1_8_iv`](BipolarBusemann/Frozen/Anchors/prop_1_8_iv.lean#L37) (`.v2`) | L480 | PROVED (seal 6b34b4e) | `review/audits/AU-P18a-prop18-y.md` |
+| [Prop 1.8](https://arxiv.org/pdf/2612.18914v1#page=9) (v) `Y` is independent of `X|[0,∞)` | [`BipolarBusemann.prop_1_8_v`](BipolarBusemann/Frozen/Anchors/prop_1_8_v.lean#L40) (`.v2`) | L482 | PROVED (seal 62d6ce5) | `review/audits/AU-LAST.md` |
+| [Prop 1.8](https://arxiv.org/pdf/2612.18914v1#page=9), existence for `{z_k}` (`β_{-1}^V`; Busemann function `Y_{-1}` exists) | [`BipolarBusemann.prop_1_8_exists_z`](BipolarBusemann/Frozen/Anchors/prop_1_8_exists_z.lean#L41) | L484-486 | PROVED (seal d295207) | `review/audits/AU-P18b-prop18-z.md` |
+| [Prop 1.8](https://arxiv.org/pdf/2612.18914v1#page=9), last claim `Y_{-1} =ᵈ Y` | [`BipolarBusemann.prop_1_8_law_z`](BipolarBusemann/Frozen/Anchors/prop_1_8_law_z.lean#L39) | L484-486 | PROVED (seal d295207) | `review/audits/AU-P18b-prop18-z.md` |
+| [Thm 2.5](https://arxiv.org/pdf/2612.18914v1#page=13) (KMSW bijection: cone walks ↔ maps `M_{n,ℓ,r}`) | [`BipolarBusemann.thm_2_5`](BipolarBusemann/Frozen/Anchors/thm_2_5.lean#L37) | L702-708 | PROVED (seal 737854f) | `review/audits/AU-K-thm25.md` |
+| [Cor 2.6](https://arxiv.org/pdf/2612.18914v1#page=14) (law of the KMSW image of a cone walk is `lawMn`; `C_{n,ℓ,r} = P[E]/c^{n−1}`) | [`BipolarBusemann.cor_2_6`](BipolarBusemann/Frozen/Anchors/cor_2_6.lean#L44) | L719-735 | PROVED (seal a88016a) | `review/audits/AU-K8-cor26-lemma218.md` |
+| [Prop 2.11](https://arxiv.org/pdf/2612.18914v1#page=17), first statement (`P[E(n_k,ℓ,r)] ≥ c₁ exp(−c₂ n_k^α)`; E-cand-2) | [`BipolarBusemann.prop_2_11_exists`](BipolarBusemann/Frozen/Anchors/prop_2_11_exists.lean#L37) | L918-926 | PROVED (seal 6d78a27) | `review/audits/AU-LA-prop211.md` |
+| [Prop 2.11](https://arxiv.org/pdf/2612.18914v1#page=17), second statement (Benjamini–Schramm convergence to the law of `(M_{−∞,∞}, λ_0)`) | [`BipolarBusemann.prop_2_11_limit`](BipolarBusemann/Frozen/Anchors/prop_2_11_limit.lean#L45) (`.v2`) | L925-933 | PROVED (seal 6bc8a8b) | `review/audits/AU-LB-prop211-limit.md` |
+| [Prop 2.11](https://arxiv.org/pdf/2612.18914v1#page=17), third statement (infinite, locally planar, acyclic, no source, no sink) | [`BipolarBusemann.prop_2_11_limit_properties`](BipolarBusemann/Frozen/Anchors/prop_2_11_limit_properties.lean#L42) | L927-929 | PROVED (seal 68a5fa9) | `review/audits/AU-LC-prop211-properties.md` |
+| [Lemma 2.13](https://arxiv.org/pdf/2612.18914v1#page=18), first part (boundaries `∂M_{n,j}`, `∂M_{−j,n}` increase to `β_n^L`, `β_n^R`) | [`BipolarBusemann.lemma_2_13_boundaries`](BipolarBusemann/Frozen/Anchors/lemma_2_13_boundaries.lean#L54) | L970-978 | PROVED (seal 4074145) | `review/audits/AU-IN-lemma213b.md` |
+| [Lemma 2.13](https://arxiv.org/pdf/2612.18914v1#page=18), second part (`M_{n,∞}`, `M_{−∞,n}` are submaps left/right of the path) | [`BipolarBusemann.lemma_2_13_submap`](BipolarBusemann/Frozen/Anchors/lemma_2_13_submap.lean#L46) | L979-985 | PROVED (seal d2b39b5) | `review/audits/AU-IN2-lemma213s.md` |
+| [Lemma 2.14](https://arxiv.org/pdf/2612.18914v1#page=20) (reflection maps the `Ω`-law of `M_{−∞,∞}` to the `Ω*`-law) | [`BipolarBusemann.lemma_2_14`](BipolarBusemann/Frozen/Anchors/lemma_2_14.lean#L37) | L1068-1070 | PROVED (seal 77af79d) | `review/audits/AU-LR-lemma214.md` |
+| [Lemma 2.15](https://arxiv.org/pdf/2612.18914v1#page=20), rightmost case (rightmost paths from any two vertices merge) | [`BipolarBusemann.lemma_2_15_right`](BipolarBusemann/Frozen/Anchors/lemma_2_15_right.lean#L36) | L1114-1118 | PROVED (seal 7bdc875) | `review/audits/AU-IN7-lemma215r.md` |
+| [Lemma 2.15](https://arxiv.org/pdf/2612.18914v1#page=20), leftmost case | [`BipolarBusemann.lemma_2_15_left`](BipolarBusemann/Frozen/Anchors/lemma_2_15_left.lean#L34) | L1114-1118 | PROVED (seal 556a063) | `review/audits/AU-IN8-lemma215l.md` |
+| [Lemma 2.18](https://arxiv.org/pdf/2612.18914v1#page=22) (law (2.16) of the KMSW image `M(r)`; `C_r ∈ (0,1)`) | [`BipolarBusemann.lemma_2_18`](BipolarBusemann/Frozen/Anchors/lemma_2_18.lean#L43) (`.v2`) | L1211-1236 | PROVED (seal a88016a) | `review/audits/AU-K8-cor26-lemma218.md` |
+| [Lemma 2.19](https://arxiv.org/pdf/2612.18914v1#page=23), leftmost case (`M^L`, `M^R` conditionally independent given `|P|`) | [`BipolarBusemann.lemma_2_19_leftmost`](BipolarBusemann/Frozen/Anchors/lemma_2_19_leftmost.lean#L44) | L1272-1285 | PROVED (seal 1412040) | `review/audits/AU-CG-lemma219.md` |
+| [Lemma 2.19](https://arxiv.org/pdf/2612.18914v1#page=23), rightmost case | [`BipolarBusemann.lemma_2_19_rightmost`](BipolarBusemann/Frozen/Anchors/lemma_2_19_rightmost.lean#L40) (`.v2`) | L1272-1279 | PROVED (seal 1412040) | `review/audits/AU-CG-lemma219.md` |
+| [Def 3.1](https://arxiv.org/pdf/2612.18914v1#page=26) / (3.3)-(3.4) (non-vacuity: the law `P̂_{(x,y)}` of the conditioned walk exists and is unique) | [`BipolarBusemann.exists_unique_quadrantLaw`](BipolarBusemann/Frozen/Anchors/exists_unique_quadrantLaw.lean#L35) | L1427-1446 | PROVED (seal b0f4ef4) | `review/audits/AU-W1-quadrant-law.md` |
+| [Prop 3.3](https://arxiv.org/pdf/2612.18914v1#page=27) (infinitely many cut vertices of the quadrant map) | [`BipolarBusemann.prop_3_3`](BipolarBusemann/Frozen/Anchors/prop_3_3.lean#L35) | L1559-1562 | PROVED (seal 17c8dea) | `review/audits/AU-Q-prop33.md` |
+| [Lemma 3.6](https://arxiv.org/pdf/2612.18914v1#page=28) (unique leftmost / rightmost XDP geodesic to ∞ in the quadrant map) | [`BipolarBusemann.lemma_3_6`](BipolarBusemann/Frozen/Anchors/lemma_3_6.lean#L38) (`.v3`) | L1599-1603 | PROVED (seal 8f41ab4) | `review/audits/AU-G4-lemma36.md` |
+| [Prop 3.7](https://arxiv.org/pdf/2612.18914v1#page=28) (the sides `M̂^L`, `M̂^R` of the quadrant map are independent) | [`BipolarBusemann.prop_3_7`](BipolarBusemann/Frozen/Anchors/prop_3_7.lean#L41) (`.v3`) | L1610-1620 | PROVED (seal ff2cc12) | `review/audits/AU-G6-prop37.md` |
+| [Lemma 3.11](https://arxiv.org/pdf/2612.18914v1#page=30) (invariance principle: Bessel limit of the conditioned walk) | [`BipolarBusemann.lemma_3_11`](BipolarBusemann/Frozen/Anchors/lemma_3_11.lean#L44) | L1812-1820 | PROVED (seal 2b20155) | `review/audits/AU-IP-lemma311.md` |
+| [Lemma 3.14](https://arxiv.org/pdf/2612.18914v1#page=32) (law of the first bead of the quadrant map) | [`BipolarBusemann.lemma_3_14`](BipolarBusemann/Frozen/Anchors/lemma_3_14.lean#L48) | L1932-1938 | PROVED (seal d88b3d2) | `review/audits/AU-B-lemma314.md` |
+| [Prop 4.1](https://arxiv.org/pdf/2612.18914v1#page=36) (`M̂_{n,∞}` and `M̂'_{n,∞}` independent; `M̂_{n,∞}` has the quadrant law) | [`BipolarBusemann.prop_4_1`](BipolarBusemann/Frozen/Anchors/prop_4_1.lean#L45) | L2172-2176 | PROVED (seal 89670d1) | `review/audits/AU-P41-prop41.md` |
+| [Lemma 4.7](https://arxiv.org/pdf/2612.18914v1#page=40) (slices `G^q_k` independent; i.i.d. for `k ≥ 1` and for `k ≤ 0`) | [`BipolarBusemann.lemma_4_7`](BipolarBusemann/Frozen/Anchors/lemma_4_7.lean#L40) (`.v3`) | L2495-2497 | PROVED (seal edc3cad) | `review/audits/AU-L47.md` |
+| [Lemma 4.12](https://arxiv.org/pdf/2612.18914v1#page=43) (slices `G^q_k`, `H^q_k`, `k ≥ 1`, are i.i.d., and the two families are independent) | [`BipolarBusemann.lemma_4_12`](BipolarBusemann/Frozen/Anchors/lemma_4_12.lean#L40) (`.v3`) | L2686-2688 | PROVED (seal 62d6ce5) | `review/audits/AU-LAST.md` |
 
 Count: 35 theorem anchors (manifest `kind = theorem`), all SEALED; 269 frozen definitions, all SEALED. Several paper results are split into
 several anchors (Thm 1.7 into 4, Prop 1.8 into 8, Prop 2.11 into 3, Lemma 2.13 into 2, Lemma 2.15 into 2, Lemma 2.19 into 2).
@@ -119,6 +123,35 @@ The converse holds once a Lean Busemann function exists. Taking `k′ = k` in
 sequence. Since `w_j = u_k` for at most one `j`, the distance is eventually positive.
 Thus the two definitions test the same sequences almost surely in Theorem 1.6 and Proposition 1.8,
 including for the uniqueness claim.
+
+The Lean proof [`ArxivV1.of_ae_existsAlong`](BipolarBusemann/ArxivV1.lean) gives both the arXiv existence
+statement and the equivalence of the two predicates for **every** candidate function on a common
+event of probability one. Apply it to the first conjunct of the corresponding existence theorem.
+
+| Vertices | Lean expression in the `BipolarBusemann` namespace |
+|---|---|
+| Boundary vertices `x_k` | `ArxivV1.of_ae_existsAlong (thm_1_6 W xdp).1` |
+| Leftmost path `y_k` | `ArxivV1.of_ae_existsAlong (prop_1_8_exists_y W xdp).1` |
+| Leftmost path `z_k` | `ArxivV1.of_ae_existsAlong (prop_1_8_exists_z W xdp).1` |
+
+The first conclusion includes a sequence satisfying Definition 1.5(1) and a unique normalized function
+satisfying (1.12). The second lets the same measurable versions be used in Theorem 1.7 and Proposition 1.8.
+
+For example, the following Lean code gives Theorem 1.6 with the arXiv definition.
+
+```lean
+import BipolarBusemann.ArxivV1
+import BipolarBusemann.Frozen.Anchors.thm_1_6
+
+open BipolarBusemann MeasureTheory
+
+example (W : Weights) (xdp : XDPKind) :
+    ∀ᵐ ξ ∂W.lawZ, ArxivV1.BusemannExistsAlong xdp Set.univ (Set.mem_univ 0)
+      (shiftSeq ξ 0) (xk (shiftSeq ξ 0)) :=
+  (ArxivV1.of_ae_existsAlong (thm_1_6 W xdp).1).1
+```
+
+### Other points of correspondence
 
 * [Proposition 1.8(ii)](https://arxiv.org/pdf/2612.18914v1#page=9) now states equality in distribution of the
   increments, as in `prop_1_8_ii`.
@@ -198,6 +231,7 @@ project; no external axioms or citations in the Lean code (R0: no `sorry` in the
 ```bash
 export PATH="$HOME/.elan/bin:$HOME/.local/bin:$PATH"
 lake exe cache get                      # Mathlib cache
+lake build BipolarBusemann.ArxivV1      # Definition 1.5 and the transfer to the arXiv statement
 CHECK_TRACKED=1 tools/check.sh          # gate: tracked build, module headers, ABI hashes, externals, quiver scan, forbidden constructs
 python3 -I tools/check_results.py       # every fully qualified `BipolarBusemann.…` name in this file exists, standard axioms only
 python3 -I tools/leanprobe.py axioms MODULE DECL   # axioms of one anchor
