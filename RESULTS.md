@@ -1,6 +1,7 @@
 # RESULTS — paper → Lean
 
-Borga–Gwynne–Wang, *Busemann functions for directed distances in bipolar-oriented planar maps* (source pin:
+Borga–Gwynne–Wang, *Busemann functions for directed distances in bipolar-oriented planar maps*
+([arXiv:2612.18914](https://arxiv.org/abs/2612.18914)). The formalization uses the 24 November 2026 draft (source pin:
 `source/SHA256SUMS`, `paper.txt` sha256 `fbd40995…26e0`; result numbers follow the compiled PDF `source/busemann.pdf`;
 locators `paper.txt:Lx-Ly`). Lean 4 `v4.36.0-rc2`, Mathlib `9d581dff` (`lake-manifest.json`), dependency DLQG1
 (`jacopoborga/DLQG1-bipolar-triangulations-Lean` @ `5c4602b`, Apache-2.0, Lake dependency `DirectedDistances`, consumed

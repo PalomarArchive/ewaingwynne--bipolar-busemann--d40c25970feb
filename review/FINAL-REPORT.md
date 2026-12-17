@@ -2,6 +2,9 @@
 
 Date: 2026-12-04. Repository: `ewaingwynne/bipolar-busemann` (private). Summary table: `RESULTS.md`.
 
+The paper is available as [arXiv:2612.18914](https://arxiv.org/abs/2612.18914). The result numbers and errata in this report
+refer to the [24 November 2026 draft](../source/busemann.pdf).
+
 ## Outcome
 
 * **All 35 theorem anchors are sealed and proved.** The anchors are:

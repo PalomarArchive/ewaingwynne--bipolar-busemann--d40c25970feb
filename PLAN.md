@@ -25,6 +25,7 @@ standing assumptions (1.3)–(1.5) on the weights Ω, the stated premises, and a
 
 No TeX source of the paper was supplied (**Q3**). The transcript garbles formulas, so the PDF is
 authoritative and every frozen statement is checked against it.
+The authors later posted the paper as [arXiv:2612.18914](https://arxiv.org/abs/2612.18914).
 
 **Erratum candidates noticed while planning** (to be confirmed by the M1 audit):
 - The paper mixes [BG25] versions. "[BG25, Definition 3.8]" and "[BG25, Lemma 3.10]" (Remark 2.12)

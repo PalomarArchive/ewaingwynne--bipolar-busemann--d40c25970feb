@@ -232,6 +232,9 @@ author may veto retroactively (they are listed in the M1-M2 packet).
 
 ## Source errata (candidates; confirmed or withdrawn by the M1 source audit)
 
+These findings refer to the [24 November 2026 draft](source/busemann.pdf). The corresponding passages may differ in
+[arXiv:2612.18914](https://arxiv.org/abs/2612.18914).
+
 - **E-cand-1 (CONFIRMED S4)** paper.txt:L2317: "[BG25, Lemma 3.8]" is v1 numbering; in the pinned v2 it is
   [BG25, Lemma 3.10] (the paper elsewhere uses v2 numbering, e.g. Remark 2.12, "[BG25, Definition 3.8]").
 - **E-cand-2 (CONFIRMED S2-T1)** paper.txt:L1076: `c1 exp(−c2 n_k^{−α})` should read `c1 exp(−c2 n_k^{α})` (cf. Prop 2.11).
