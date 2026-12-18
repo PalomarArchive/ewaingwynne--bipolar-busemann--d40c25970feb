@@ -2,15 +2,21 @@ version: v0.4
 project:
   name: Busemann functions for directed distances in bipolar-oriented planar maps
   description: >-
-    For the infinite bipolar-oriented half-plane map obtained by sewing a random walk,
-    the formalization treats both longest and shortest directed paths. Under the paper's
-    weight and moment conditions it proves almost sure existence and uniqueness of
-    normalized Busemann functions on the boundary and along two leftmost paths,
-    with measurable versions. It establishes independent increments, identical increment
-    laws within each index range, one-sided bounds at positive indices, nondegeneracy,
-    independence of the first path
-    process from the nonnegative boundary process, and equality in law of the two
-    path processes.
+    A Busemann function records the eventual difference in distances from two
+    starting vertices to a common target tending to infinity. In Lean 4, we
+    construct a random bipolar-oriented half-plane map from a random walk and
+    study both longest and shortest directed paths. Under the paper's weight
+    and moment assumptions, we prove almost sure existence and uniqueness of
+    normalized Busemann functions on the boundary and along the leftmost
+    directed paths from boundary vertices 0 and −1. We also construct
+    measurable versions. All boundary increments are independent, with a common
+    law on each side of the root. The two path processes have the same law,
+    and each has independent, identically distributed increments. The process
+    along the path from vertex 0 is independent of the boundary process at
+    nonnegative indices. At positive indices, the increments have nondegenerate
+    laws and are almost surely at most −1 for longest paths and at least −1
+    for shortest paths. The 13 Lean statements formalize
+    Theorems 1.6 and 1.7 and Proposition 1.8 of arXiv:2612.18914v1.
   authors: [Jacopo Borga, Ewain Gwynne, Yuanzheng Wang]
   responsible_maintainers: [Jacopo Borga, Ewain Gwynne, Yuanzheng Wang]
   license: MIT
