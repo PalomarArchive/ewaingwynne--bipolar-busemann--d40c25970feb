@@ -6,15 +6,6 @@ public import BipolarBusemann.Internal.Section4.Lemma43WestMain
 public import BipolarBusemann.Internal.Section4.Thm17iLengths
 public import BipolarBusemann.Internal.LocalLimit.MeasBall
 
-/-!
-# `BallDet`, clause 3: the gluing determination statement `h3` (packet BALLDET-F)
-
-* `Glue3Good left X ξ`: the almost sure regularity used for clause 3; `glue3_ae`: it holds almost surely.
-* `glue3_det`: **the hypothesis `h3` of `ballDet_of_glue`**, with `G = Glue3Good left X` and
-  `R = r + |UR(M_{0,|l|})| + 2`: for `k, k' ≤ 0` with the same past `l`, the radius-`R` ball of the right side of
-  `P̂` in `M(Ẑ)` determines the radius-`r` ball of `Old ∪ ι '' (right side of P̂)` in `M_{0,∞}`.
--/
-
 @[expose] public section
 
 noncomputable section

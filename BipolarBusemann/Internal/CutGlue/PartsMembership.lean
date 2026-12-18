@@ -6,16 +6,6 @@ public import BipolarBusemann.Internal.CutGlue.LeftmostExists
 public import BipolarBusemann.Internal.CutGlue.PartsIso
 public import BipolarBusemann.Internal.CutGlue.IsoGeodesic
 
-/-!
-# The classes `ML` and `MR`, and the cut pieces of the leftmost geodesic (packet CG6, part 8)
-
-* `IsMLRep X M`: the right boundary of `M` (the reversed darts of `lrDarts`) is its unique XDP
-  geodesic.  `IsMRRep X M`: the left boundary (`ulDarts`) is an XDP geodesic.
-* `cutLeft_isML`, `cutRight_isMR`: for the leftmost geodesic `P` of a bipolar `M`, the left piece
-  (restriction to `SideDarts M P true`) satisfies `IsMLRep` and the right piece `IsMRRep`.
-* `isMLRep_of_diso`, `isMRRep_of_diso`: invariance under `DIso`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -145,7 +135,6 @@ theorem nonempty_of_mark (h : CutSetup M P side s t) {e : Fin N → Fin N}
   obtain ⟨d', -⟩ := hmark p hp
   exact ⟨d'⟩
 
-
 theorem cutLeft_isML (hB : IsBipolar M) (hL : IsLeftmostGeodesic M X P)
     (hR : IsRestriction M M' ι) (hr : Set.range ι = SideDarts M P true)
     (hmark : ∀ d ∈ P, ∃ d', ι d' = M.edgeInv d ∧ M'.IsOuter d') : IsMLRep X M' := by
@@ -227,7 +216,6 @@ theorem cutRight_isMR (hB : IsBipolar M) (hL : IsLeftmostGeodesic M X P)
     refine ⟨hspec.1.noMissing d, (hR.2.2.2 d).mpr (hC.tail_of_mem h1), hout.mpr (Or.inr h1)⟩
 
 end Membership
-
 
 end CutGlue
 

@@ -6,13 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37SideLink
 
-/-!
-# Prop 3.7, geometry, step 13: the edge set of `M̂^side_s` on a bead (packet G5b; S37.6)
-
-`dsl_dict`: for a dart `d'` of the side piece `Ml` of a bead, the edge `eid K (ι d')` lies in `DsetZ ζ side p s`
-iff `d' ∈ dslF Ml side s`, given the boundary link of the `s`-th boundary vertex.
--/
-
 @[expose] public section
 
 noncomputable section

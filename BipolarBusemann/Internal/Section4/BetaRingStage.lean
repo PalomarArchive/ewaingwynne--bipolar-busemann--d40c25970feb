@@ -10,20 +10,6 @@ public import BipolarBusemann.Internal.Infinite.LocalInt
 public import BipolarBusemann.Internal.Infinite.OrbitVtx
 public import BipolarBusemann.Internal.Infinite.PlaneConst
 
-/-!
-# The rotation system at a vertex of `M_{-∞,∞}` (packet B2, S41.2)
-
-For a vertex `v = [(j, σ)]` of the whole-plane map, `ring_exists` produces the counterclockwise
-successor relation `N` on the darts `(t, b)` at `v` (`b = false`: the tail dart of `λ_t`, `b = true`:
-the head dart), read in an interior stage `m_{a₀, a₀+k₀}`:
-
-* `N d d'` implies that `d'` is the dart following `d` around `v` and that the face on the left of `d`
-  is the face on the right of `d'` (`dartLeftFace`, `dartRightFace`);
-* any two darts at `v` are joined by a chain of `N`;
-* every dart at `v` has an `N`-successor;
-* an outgoing dart followed by an incoming dart is the leftmost outgoing dart.
--/
-
 @[expose] public section
 
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
@@ -49,7 +35,6 @@ theorem faceIdOfDart_phiInv {s : KState} (hs : Good s) (hsh : FacesShape s) {d p
   have hpl : p ∈ c := List.mem_of_mem_drop (List.mem_of_mem_head? hcp)
   rw [hcc] at hpl
   rw [KState.faceIdOfDart_eq hs hsh hrl hl hdl, KState.faceIdOfDart_eq hs hsh hrl hl hpl]
-
 
 theorem leftOut_eq_of_corner (ζ : ℕ → Step) {k : ℕ} {vid : ℕ} (hv : IntV (stageN ζ k) vid)
     {D : ℕ} (hD : D < 2 * (stageN ζ k).E.length) (hDv : (stageN ζ k).vt D = vid)
@@ -143,7 +128,6 @@ theorem leftOut_eq_of_corner (ζ : ℕ → Step) {k : ℕ} {vid : ℕ} (hv : Int
   unfold KState.leftOut
   rw [hfil']
 
-
 /-- Every dart of the plane at the vertex `[(j, σ)]` is a dart of the stage `m_{a₀, a₀+k₀}` at the
 interior vertex, as the dart of `λ_{a₀+i}`. -/
 theorem plane_dart_stage {ξ : ℤ → Step} {a₀ : ℤ} {k₀ : ℕ} {j : ℤ} {σ : Bool}
@@ -203,7 +187,6 @@ theorem plane_dart_stage {ξ : ℤ → Step} {a₀ : ℤ} {k₀ : ℕ} {j : ℤ}
   rw [← hDeq]
   change (stageN (shiftSeq ξ a₀) k₀).vt D = _
   rw [hDv, hvt]
-
 
 end BipolarBusemann
 

@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Transport.RuleBI
 
-/-!
-# The east-block invariant along the stages (packet LL-T1)
-
-Stage invariants (`LR` starts with the initial edge, the initial edge is present, the edges of `UR` lie on the
-left boundary of recorded faces) and the creation of `BI` at an east step.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

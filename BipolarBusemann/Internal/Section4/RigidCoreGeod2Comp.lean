@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreGeod2Sec
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 3, part 6: the transported competitor
-
-`compSeq f P P' i i'`: the sequence of edges of the second walk made of the images under `f` of the first `i`
-edges of `P`, followed by `P'` from its index `i'` on.
-
-`competitor_dirSeq`: for a `RestrSpec f` between stage restrictions, geodesics `P ⊆ D` from `x` and `P'` from
-`x'`, a dart `w0` at `x` with image at `x'`, and `f (2 * P i) = 2 * P' i'`: the darts `2 * P s`, `s < i`, and
-their reverses lie in the reach, their images are forward darts of active edges, and `compSeq` is a directed
-sequence of active edges of the second walk from `x'`.
--/
-
 @[expose] public section
 
 noncomputable section

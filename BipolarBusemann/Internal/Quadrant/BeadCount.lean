@@ -9,14 +9,6 @@ public import BipolarBusemann.Internal.KMSW.FaceFields
 public import BipolarBusemann.Internal.KMSW.InvEast
 public import BipolarBusemann.Internal.KMSW.Props
 
-/-!
-# Lemma 3.14, step S314.3: `T = #E(d)` (packet G7)
-
-The stage `m_{0,k}` has exactly `k + 1` present edges (every step makes exactly one new edge present).
-At a cut time `n = m + 1` (`A_n`, `L̂ ≥ 0`) all edges of the stage `m` are present, so the bead
-`M̂_{0,n-1}` has `n` edges: `#E(d) = T` (Lemma 2.7 (1)).
--/
-
 @[expose] public section
 
 noncomputable section

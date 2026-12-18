@@ -6,18 +6,6 @@ public import BipolarBusemann.Internal.Section4.ZhatLawRec
 public import BipolarBusemann.Internal.Section4.Lemma413Beta
 public import BipolarBusemann.Internal.Section4.Lemma413UL
 
-/-!
-# `prop_1_8_iv`: the first edge of `β_0` as a hat edge (packet B12b), part 1
-
-For `ζ` with `L`, `R` unbounded below and `T = N^L_0 - 1`:
-
-* `p18b_zhat_prefix`: `Ẑ` and `ζ` agree on `[0, T)`, so `ZwalkN (Ẑ ζ) T = ZwalkN ζ T`;
-* `p18b_time_ge`: if the walk `Ẑ ζ` has first coordinate `0` at time `b` and every excursion walk is nonnegative, then
-  `b ≤ T` (the first excursion of `Ẑ` is long enough to contain the first `b` steps);
-* `p18b_bedge_zero`: if the first edge of the upper-left boundary of the stage of `Ẑ ζ` at time `T` is `λ̂_g` with
-  `g ≤ T`, then the first edge of `β_0` is `λ_{jdict ζ g}` (canonical BR2 dictionary).
--/
-
 @[expose] public section
 
 noncomputable section

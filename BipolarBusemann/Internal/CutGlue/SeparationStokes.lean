@@ -4,21 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Frozen.Maps.IsBipolar
 public import BipolarBusemann.Internal.Maps.FaceShape
 
-/-!
-# A potential and a discrete Stokes lemma for acyclic maps (packet CG2, part 1)
-
-For an acyclic finite directed map `M` there is an integer potential `h` on the vertices that
-strictly increases along every present oriented edge (`exists_potential`).  With the dart difference
-`pdiff h y = h (head y) - h (tail y)` we prove a discrete Stokes lemma
-(`stokes_tail`): for every integer function `A` on darts that is invariant under the face
-permutation, `∑_{y forward} pdiff h y * (A y - A (edgeInv y)) = 0`.  It replaces the sector
-analysis of the DLQG1 path-cut separation: the sign of the colouring on a path and the
-connectedness of the sides (`LConn`) are both consequences of it.
-
-We also record the telescoping sums of `pdiff` along a chain of darts, and the closure lemma
-for sets of darts stable under the face permutation and the edge involution on a connected map.
--/
-
 @[expose] public section
 
 noncomputable section

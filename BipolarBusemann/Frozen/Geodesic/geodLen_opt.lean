@@ -29,9 +29,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The length `|P| = XDP_M(x, y)` of the XDP geodesics from the source to the sink, as a function of the
-class `c`: `some h` when `h` is the unique length of an XDP geodesic of a representative of `c`, and
-`none` otherwise (never, for bipolar maps; Lemma 2.19, `paper.txt:L1276-1279`). -/
 def geodLen? (X : XDPKind) {n ℓ r : ℕ} (c : Mnlr n ℓ r) : Option ℕ := by
   classical
   exact if h : ∃! m : ℕ, ∃ M : Rep n ℓ r, Quotient.mk (isoSetoid n ℓ r) M = c ∧

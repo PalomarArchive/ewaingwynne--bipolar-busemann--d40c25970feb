@@ -8,17 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37SideUniq
 public import BipolarBusemann.Internal.CutGlue.PiecesMain
 public import BipolarBusemann.Internal.CutGlue.Pieces
 
-/-!
-# Prop 3.7, geometry, step 11: the external face of a side piece (packet G5b; S37.6)
-
-For a bipolar map `M` with a source-sink path `g` and a restriction `Ml` (`Mr`) of `M` to the closed left
-(right) side of `g` with the reversed (resp. direct) darts of `g` external:
-* the external darts of the piece are the left (right) boundary darts of `M`, and the reversed (direct)
-  darts of `g`;
-* the boundary darts of `M` lie in the piece;
-* a vertex of the piece is a source iff its image in `M` is a source.
--/
-
 @[expose] public section
 
 noncomputable section

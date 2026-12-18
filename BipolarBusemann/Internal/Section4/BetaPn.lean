@@ -6,14 +6,6 @@ public import BipolarBusemann.Internal.Boundary.RightOut
 public import BipolarBusemann.Frozen.Infinite.betaR
 public import BipolarBusemann.Frozen.Infinite.pathTimes
 
-/-!
-# `β_n^R` as a path, and the bi-infinite path `β_n^L ∪ {λ_n} ∪ β_n^R` (packet B2, S41.2)
-
-`rightOutPlane_vtx`, `betaR_succ'` and `pathTimes_next`: the head of every edge of the path
-`pathTimes ξ n` is the tail of another edge of `pathTimes ξ n` (so a vertex of the path with an
-incoming path edge has an outgoing path edge).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

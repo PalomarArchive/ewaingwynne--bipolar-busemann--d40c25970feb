@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma45SkelIndep
 
-/-!
-# Lemma 4.5, assembly (packet B9a)
-
-* `lemma45_of_glue`: **conditional helper** (not the statement `lemma45`).  The conclusion of Lemma 4.5 for a
-  fixed `k`, from the three source facts of its proof: the right side at `τ_k` is the right side of the
-  quadrant (`ae_qSide_right_eq_hat`), the glue functions `Γ₁, Γ₂, Γ₃` of `qSide_functions`, and the almost sure
-  definedness of the two sides.
--/
-
 @[expose] public section
 
 noncomputable section

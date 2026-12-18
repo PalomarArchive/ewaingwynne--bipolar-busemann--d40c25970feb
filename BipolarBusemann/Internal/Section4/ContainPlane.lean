@@ -4,22 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.ContainRing
 public import BipolarBusemann.Internal.Section4.Lemma42Edge
 
-/-!
-# Directed paths from `λ_n^-` do not use edges of `M_{-∞,n-1}` (packet B6a, plane level)
-
-The geometric core of BG25 Lemma 5.2.  Let `P = pathTimes ξ n = β_n^L ∪ {λ_n} ∪ β_n^R` be the bi-infinite
-simple path separating the past faces (right of `P`, `j ≤ n`) from the future faces (left of `P`, `j > n`).
-
-`hat_no_past_out`: if `w` is reachable from `λ_n^-` and is a vertex of `M̂_{n,∞}` (an endpoint of an edge of
-`M_{n,∞}`), then no edge `λ_s` with `s < n` leaves `w`, unless `w = λ_n^-`.
-
-1. `exists_ring_dart`: a vertex with a past edge and a future edge lies on `P` (`ring_const`).
-2. A vertex of `β_n^L` reachable from `λ_n^-` is `λ_n^-` (Lemma 4.2).
-3. A vertex of `{λ_n} ∪ β_n^R` has its rightmost outgoing edge on `P`; going around the vertex from an
-   incoming dart (`ring_exists_R`) every outgoing dart other than the rightmost one has its right face
-   on the left of `P`, so a past outgoing edge cannot exist (`past_out_rightmost`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -5,21 +5,6 @@ public import BipolarBusemann.Internal.Section4.BdLeakQuad
 public import BipolarBusemann.Internal.Section4.CompareMain
 public import BipolarBusemann.Internal.KMSW.Cor26Census
 
-/-!
-# No leak (packet BD-G2), part 3: the region of `M_{0,∞}` does not leave `M̂_{n,∞}`
-
-Setting of `CompareBase`: `ẑ = Zhat (shiftSeq ξ n)`, `ζ₀ = shiftSeq ξ 0`, `ι = hatEdgeId ξ n`.
-
-* `bdLeak_face_image` (**FI**): if the image `ι f̂` of a face of `M(ẑ)` is on the side `s` of an edge `e'` of
-  `M_{0,∞}`, then `e' = ι ê` for an edge `ê` of `M(ẑ)` with `f̂` on its side `s`.  (The recorded faces of both
-  maps have the same numbers of left and right edges, and `faceSide_hat_to_half0` maps one into the other.)
-* `bdLeak_faces_image`: every face of the region of `M_{0,∞}` between `ι q` and the image of the barrier is the
-  image of a face of the region of `M(ẑ)` between `q` and the barrier (induction on the dual chain, with
-  **CL-seed** and **CL** of part 2).
-* `noLeak_hat_of_barrier`: the no-leak statement `hNL` of `isQMost_half_to_hat_of_noLeak`, conditional on the
-  barrier equality (G1) and for a good quadrant walk `ẑ` (`BeadGood`).
--/
-
 @[expose] public section
 
 noncomputable section

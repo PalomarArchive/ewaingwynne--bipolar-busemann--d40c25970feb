@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Section4.Prop18YVtx
 public import BipolarBusemann.Frozen.Busemann.BusemannAlong
 public import BipolarBusemann.Frozen.Busemann.BusemannExistsAlong
 
-/-!
-# Proposition 1.8, existence along `y_k` (packet B12a), part 3: assembly
-
-Almost surely, with `ζ = shiftSeq ξ 0` and `u k = y_{k.toNat}`: the vertices `y_k` exist (Lemma 4.13 Property 2),
-lie in `M̂_{0,∞}` (Lemma 4.2 containment), a Busemann function exists and is unique (`busemannExists_of_hatVtx`,
-QB1 transported by BR2+), the right boundary `eastVtx` is an admissible sequence (non-vacuity, F2), and the
-explicit measurable functional `busLimY` is the Busemann function.
--/
-
 @[expose] public section
 
 noncomputable section

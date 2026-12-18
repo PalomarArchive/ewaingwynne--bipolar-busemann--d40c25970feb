@@ -8,17 +8,6 @@ public import BipolarBusemann.Internal.Section4.SliceMeasPath
 public import BipolarBusemann.Internal.Section4.SliceFactorFinal
 public import BipolarBusemann.Internal.Section4.LocFinOut
 
-/-!
-# Lemma 4.5, the standard hypotheses of `lemma45_of_determined`, discharged (packet G, assembly)
-
-* `ae_qGeod_isSome_lawZ`: almost surely the q-most geodesic from every `x_k` exists.
-* `qGeodMeasAE_lawZ`: `QGeodMeasAE W.lawZ X left k`.
-* `aemeasurable_qSide_lawZ`: both sides of `P^q_{x_k}` are a.e. measurable.
-* `hdet_of_ballDet_noPrime`: `hdet_of_ballDet` without the unused hypothesis `hsome'`.
-* `lemma45_of_ballDet_only`: **conditional helper** (not the statement `lemma45`).  Lemma 4.5 from `BallDet`
-  alone; every other hypothesis (standard Borel, a.e. measurability, definedness) is discharged.
--/
-
 @[expose] public section
 
 noncomputable section

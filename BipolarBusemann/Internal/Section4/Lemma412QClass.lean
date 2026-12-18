@@ -7,22 +7,6 @@ public import BipolarBusemann.Internal.Section4.SliceClassKSub
 public import BipolarBusemann.Internal.Section4.SliceClassRestr
 public import BipolarBusemann.Internal.Section4.SliceRestrBasic
 
-/-!
-# `HQuadCompare` (packet T6bF-2), part 1: slice classes of `M_{0,∞}` and of the quadrant map `M̂_{0,∞}`
-
-Deterministic class comparison.  For a walk `ζ` with `L`, `R` unbounded below and a good quadrant walk
-`Ẑ = Zhat ζ`, and a set `D̂` of active edges of `M(Ẑ)`, the class of the finite stage restrictions
-(`MapWM.ofRel` of the eventual `KSubDM`s) of `M(ζ)` to the canonical image `canonEdges ζ D̂` equals the class
-of the stage restrictions of `M(Ẑ)` to `D̂`, rooted at corresponding darts:
-
-* `ksubDM_transfer_sub`: a `KSubDM` of the quadrant stage transfers along a `StageMatch` (cut times of `Ẑ`);
-* `ksubDM_bound`: if `KSubDM`s to `D` exist at all late stages, `D` is contained in one stage (a counting
-  argument), so it is finite;
-* `ofRel_ksubDM_hat_canon`: the class equality.  A witness at one late cut time persists (`ksub_persist`) because
-  the flags of the finite set `D` are eventually constant; the quadrant side has no missing edge at a cut time, so
-  the restriction exists (`stageRestr_ksub`) and is unique up to `DIso` (`ksubDM_diso`).
--/
-
 @[expose] public section
 
 noncomputable section

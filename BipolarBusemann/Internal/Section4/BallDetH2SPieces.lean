@@ -4,20 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH2SChainStage
 public import BipolarBusemann.Internal.Section4.BallDetGlueH3
 
-/-!
-# `h2`: pieces for the pair construction (packet H2-rest, round 2)
-
-* `exists_restrPartIso_uniform`: equal classes of two restrictions give `RestrPartIso` of every radius between all
-  late stages, with thresholds independent of the pair of stages.
-* `sideReachId_root'`, `RestrPartIso.reach`: the root is in the radius-`0` reach; a partial isomorphism of radius `R`
-  carries the radius-`j` reach, `j ≤ R`, to the radius-`j` reach.
-* `shared_index_of_reach`: a chain edge in the radius-`j` reach of a restriction has bounded index
-  (`beta_index_bound`).
-* `betaE_leftA`, `betaFlags_subset`: the edges of `β_n` are in the closed left side of `q`.
-* `hatMap'_eq_betaE`: gap 1 in the form used here: `hatMap' ζ' = ballOfSub ζ₀ (PrimeEdges ξ n) (betaFlags ξ n)
-  (betaE ξ n 0)`.
--/
-
 @[expose] public section
 
 noncomputable section

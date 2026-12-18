@@ -7,19 +7,6 @@ public import BipolarBusemann.Internal.Infinite.OrbitVtx
 public import BipolarBusemann.Frozen.Local.IsBallAtSub
 public import BipolarBusemann.Frozen.KMSW.KSub
 
-/-!
-# The flagged rotation system of a stage, and `IsBallAtSub` for the whole map (packet LL-B2)
-
-* `kRF s hs r0`: the rooted flagged rotation system of a reachable state `s` on the darts
-  `Fin (2 * |E|)`, rooted at the dart `r0` (rotation `kmapCM.rot`, flags from the edge records);
-* `kRF_ksub`, `ksub_iso`: it is a `KSub s univ ∅ r0` witness, and every `KSub s univ ∅ r0` witness is
-  isomorphic to it, hence `isBallAtSub_univ_iff`:
-  `IsBallAtSub r s univ ∅ r0 c ↔ ∃ h, ballCls (kRF s hs ⟨r0, h⟩) r = c`;
-* `ballCls_kRF_eq_of_loc`: the ball from interior lemma for stages: if all darts of `Reach r` of
-  `kRF s` are at vertices off the outer cycle of `s`, and `s` embeds locally into `S`, the balls of
-  `kRF s` and `kRF S` agree.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section
@@ -215,7 +202,6 @@ theorem ballCls_kRF_eq_of_loc {s S : KState} (hs : Good s) (hS : Good S) {π ψ 
       decide (d.1 % 2 = 0 ∧ (s.edge (d.1 / 2)).missing = false)
     rw [pD_mod, hdiv d, hm, hm']
   · exact Fin.ext hroot.symm
-
 
 /-- The dart map of a local embedding. -/
 def locDart {s S : KState} {π ψ : ℕ → ℕ} (h : Loc s S π ψ) (d : Fin (2 * s.E.length)) :

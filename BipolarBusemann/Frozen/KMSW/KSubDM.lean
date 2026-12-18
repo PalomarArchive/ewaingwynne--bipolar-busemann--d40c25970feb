@@ -26,10 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The finite directed map with missing edges `M` is the restriction of the map of the state `s` to the edges
-with ids in `D` (as `KSub`), with `Xm` flagged as missing, and with the marked dart `M.outer` the dart `o` of
-`s`: the external face of `M` is the face of the restriction containing `o`.  Source: `paper.txt:L547-556,
-L847-876`. -/
 structure KSubDM {N : ℕ} (s : KState) (D Xm : Set ℕ) (o : ℕ) (M : DirectedMapWithMissing (Fin N)) where
   e : Fin N ≃ {d : ℕ // d < 2 * s.E.length ∧ d / 2 ∈ D}
   edgeInv : ∀ x, (e (M.edgeInv x)).1 = (e x).1 ^^^ 1

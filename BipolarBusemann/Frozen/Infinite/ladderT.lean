@@ -26,9 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The strict descending ladder times `T_k`, `k ≥ 0`, of the first coordinate `L` of `ζ` ((3.1), `paper.txt:L1401-1407`):
-`T_0 = 0`, `T_{k+1} = min {j > T_k : L(j) < -H_k}`; `none` when a time is infinite (the paper shows that
-almost surely all `T_k` are finite). -/
 def ladderT (ζ : ℕ → Step) : ℕ → Option ℕ
   | 0 => some 0
   | k + 1 => (ladderT ζ k).bind (descTime ζ)

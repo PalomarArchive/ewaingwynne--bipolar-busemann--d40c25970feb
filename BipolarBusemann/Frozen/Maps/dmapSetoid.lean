@@ -24,9 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The isomorphism relation of finite directed maps with missing edges, on all maps
-`DirectedMapWithMissing (Fin N)` (`N` arbitrary), as a setoid; `iseqv` is proved (identity,
-inverse, composition of `DIso`).  Source: `paper.txt:L82, L102-110, L547-556`. -/
 def dmapSetoid : Setoid (Σ N : ℕ, DirectedMapWithMissing (Fin N)) where
   r M M' := Nonempty (DIso M.2 M'.2)
   iseqv :=

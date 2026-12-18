@@ -27,8 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The id of the rightmost outgoing edge at the vertex id `v` of the stage map (`paper.txt:L316-333`);
-`none` unless exactly one outgoing dart satisfies `isRightOut`. -/
 def KState.rightOut (s : KState) (v : ℕ) : Option ℕ :=
   match (s.outDarts v).filter s.isRightOut with | [d] => some (d / 2) | _ => none
 

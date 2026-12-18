@@ -6,14 +6,6 @@ public import BipolarBusemann.Internal.Section4.BdDictZ
 public import BipolarBusemann.Internal.Section4.CompareAe
 public import BipolarBusemann.Internal.Section4.ZhatLawMain
 
-/-!
-# `Y_{-1} =ᵈ Y` (packet BD-CORE, LB assembly)
-
-Almost surely a Busemann function of `M_{0,∞}` along `y_k` (resp. `z_k`) is the quadrant functional `Φ`
-evaluated at `Zhat (shiftSeq ξ 0)` (resp. `Zhat (shiftSeq ξ τ_{-1})`); these two quadrant maps have the same law
-(`law_hat_tau`).
--/
-
 @[expose] public section
 
 noncomputable section

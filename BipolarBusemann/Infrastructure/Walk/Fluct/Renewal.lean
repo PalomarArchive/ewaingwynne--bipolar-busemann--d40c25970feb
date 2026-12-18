@@ -74,7 +74,6 @@ theorem measure_ladderHeight_le_zero [SkipFreeStepLaw p] {k x : ℕ} (h : x < k)
   have : (x : ℤ) < k := by exact_mod_cast h
   exact ⟨k, by omega⟩
 
-
 theorem depsBelow_ladderHeight_one_eq (j : ℤ) (m : ℕ) :
     DepsBelow m ({ω : ℕ → ℤ | ladderHeight 1 ω = j} ∩ {ω | negTime ω = m}) := by
   have one : ∀ ω ω' : ℕ → ℤ, (∀ i < m, ω i = ω' i) →
@@ -111,7 +110,6 @@ theorem ae_ladderHeight_succ_decomp [SkipFreeStepLaw p] (k : ℕ) :
   have := ladderHeight_add (j := k) h1 hk
   rw [add_comm 1 k] at this
   exact this
-
 
 theorem measure_ladderHeight_succ [SkipFreeStepLaw p] (k n : ℕ) :
     iidLaw p {ω | ladderHeight (k + 1) ω = n} =
@@ -154,7 +152,6 @@ theorem ladderProb_succ [SkipFreeStepLaw p] (k n : ℕ) :
   · intro j _
     exact ENNReal.mul_ne_top (measure_ne_top _ _) (measure_ne_top _ _)
 
-
 /-- `u(n) = ∑_k P[H_k = n]`, the renewal mass at `n`. -/
 def renewalMass (p : Measure ℤ) (n : ℕ) : ℝ := ∑' k : ℕ, ladderProb p k n
 
@@ -192,7 +189,6 @@ theorem renewalData_ladder [SkipFreeStepLaw p] : RenewalData (ladderLaw p) (rene
   u_nonneg := renewalMass_nonneg
   u_zero := renewalMass_zero
   u_succ := fun _ hn => renewalMass_succ hn
-
 
 /-- The renewal function `U(x) = ∑_{k ≥ 0} P[H_k ≤ x]` of the ladder heights, real valued.
 The series has finitely many nonzero terms (`H_k ≥ k`), see `renewalU_eq_sum`. -/
@@ -243,7 +239,6 @@ theorem renewalU_eq_renewalPartial [SkipFreeStepLaw p] (x : ℕ) :
   rw [Summable.tsum_finsetSum]
   intro n _
   exact summable_ladderProb n
-
 
 section Main
 
@@ -322,6 +317,5 @@ theorem tendsto_renewalU_div_atTop :
   simpa only [renewalU_eq_renewalPartial] using this
 
 end Main
-
 
 end BipolarBusemann.Infrastructure.Walk.Fluct

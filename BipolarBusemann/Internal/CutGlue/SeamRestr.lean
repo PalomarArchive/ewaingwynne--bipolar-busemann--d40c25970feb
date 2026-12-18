@@ -6,15 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamFirst
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 9): rotation cycles and the embeddings
-
-Consequences of the first-return theorems: two darts of `A` are in the same rotation cycle of `A` iff
-their images are in the same rotation cycle of the glue (`sameCycle_iA_iff`), and the same for `B`.
-Every dart of the glue comes from `A` or `B`, and a rotation cycle of the glue meeting both sides
-contains a dart `iA (aL k)`, `k ≤ h` (`cross`).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -24,8 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The increment `(L, R) ∈ ℤ²` of a step: `east ↦ (1, -1)`, `face x y ↦ (-x, y)`
-(`paper.txt:L233-234`, `paper.txt:L533`). -/
 def Step.vec : Step → ℤ × ℤ
   | .east => (1, -1)
   | .face x y => (-(x : ℤ), (y : ℤ))

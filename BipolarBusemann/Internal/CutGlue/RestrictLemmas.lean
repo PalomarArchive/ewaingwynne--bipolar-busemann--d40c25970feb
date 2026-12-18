@@ -5,18 +5,6 @@ public import DirectedDistances.PlanarMap.CombinatorialMap
 public import BipolarBusemann.Frozen.Geodesic.IsRestriction
 public import BipolarBusemann.Internal.CutGlue.RestrictFirstReturn
 
-/-!
-# Basic consequences of `IsRestriction` (packet CG4, part 3)
-
-For `IsRestriction M M' ι`:
-
-* `restr_sameCycle_iff`: darts of `M'` are in one rotation cycle iff their images are in one
-  rotation cycle of `M` (the vertices of `M'` are the vertices of `M` meeting the range);
-* `restr_faceSucc`: if `φ (ι d)` lies in the range, then `ι (φ' d) = φ (ι d)`, so the face cycles of
-  `M` that lie in the range are face cycles of `M'`;
-* a generic count of cycles of a permutation restricted to an invariant set (`ncard_cyc_eq`).
--/
-
 @[expose] public section
 
 noncomputable section
@@ -110,7 +98,6 @@ theorem restr_faceSucc (h : IsRestriction M M' ι) (d : Fin N')
   rw [h2, he]
 
 end Restriction
-
 
 section CycleCount
 

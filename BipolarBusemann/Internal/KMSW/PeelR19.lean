@@ -3,10 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR18
 
-/-!
-# The face case: the sink of the peeled map (packet K5c, part 19)
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

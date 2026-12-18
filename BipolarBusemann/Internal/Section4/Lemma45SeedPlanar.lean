@@ -5,20 +5,6 @@ public import BipolarBusemann.Internal.Section4.BdLeakQuad
 public import BipolarBusemann.Internal.Quadrant.Prop37SideAnc
 public import BipolarBusemann.Internal.Section4.PlaneRotHat
 
-/-!
-# Lemma 4.5, the planar fact (P) of the side identification (packet B9A-REST, (S))
-
-`rightFace_not_left_boundary`: in a good quadrant map `M(ζ)` (`BeadGood ζ`), let `q` be an infinite geodesic
-from the source `0`.  An edge off `q` with a right face of `q` on its right has a (non-external) face on its
-left: a right face of `q` does not touch the left boundary of the quadrant from the right.
-
-Proof: at a cut stage `m` containing the edge, the old edges of `q` form a simple source-sink dart path `g`
-of the bead (`path_bridge` from the source, so no extension is needed); the right faces of `q` on the bead
-are the right faces of `g` (`mem_between_iff` with an empty barrier, `regionFacesC_nil`), and a forward dart off
-`g` whose right face is a right face of `g` does not have the external face on its left (`bdLeak_outer_right`,
-the side colouring).
--/
-
 @[expose] public section
 
 noncomputable section

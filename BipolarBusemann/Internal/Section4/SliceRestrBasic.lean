@@ -6,20 +6,6 @@ public import BipolarBusemann.Internal.Section4.GeoMeasRegionRightIn
 public import BipolarBusemann.Internal.Section4.Lemma43WestMain
 public import BipolarBusemann.Internal.Transport.MirrorVtx
 
-/-!
-# Slice structure (packet SS): clauses (a) and (b) of `SliceRestrData`
-
-* `theta_fst_pos_west`: for `k ≤ 0` the first coalescence number `θ_k^-` is positive.  Otherwise the geodesic from
-  `x_k` passes through `x_{k-1} = λ_T^-`, `T = T_{1-k}`; an edge entering the tail of `λ_T` is older than `λ_T`
-  (`glue_head_tail_lt`, through the half-plane/plane dictionary), but `x_{k-1}` is not a vertex of any stage
-  before `T` (`xk_neg_first`).
-* `ae_root_mem_sliceDSet`: `1 ≤ θ.1` and `p 0 ∈ sliceDSet` for all `k ∈ ℤ` (with `theta_fst_pos_east`).
-* `flag_stable`, `flags_stable_of_finite`: the missing flags of a finite set of edges are constant after some
-  stage (a present edge stays present).
-* `ae_sliceRestr_stage`: the edge set of the slice is finite (`ae_slice_region_finite`), contains the root edge,
-  and lies in a stage after which its flags are constant.
--/
-
 @[expose] public section
 
 noncomputable section

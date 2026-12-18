@@ -3,10 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR15
 
-/-!
-# The face case: connectivity and planarity (packet K5c, part 16)
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 
@@ -114,8 +110,6 @@ theorem planar_kept (hOK : (facePlan M l U fwd bwd.length).OK M) : (Plan.keptCM 
   exact ⟨hh.isConnected_kept hOK, le_antisymm hle (hh.eulerChar_ge hOK)⟩
 
 end FaceHyp
-
-
 
 end QMap
 

@@ -5,14 +5,6 @@ public import BipolarBusemann.Internal.Section4.ContainTau
 public import BipolarBusemann.Internal.Section4.ZhatLawMain
 public import BipolarBusemann.Frozen.Anchors.lemma_3_6
 
-/-!
-# Comparison of `M_{0,∞}` and `M̂_{n,∞}` (packet C3a), part 5: the quadrant side, almost surely
-
-The sealed `lemma_3_6` applied to the quadrant walk `Ẑ` of `M_{n,∞}`, at `n = 0` and at the random times
-`n = τ_k` (law `law_hat_tau`, `zl_br1_isQuadrantLaw`).  The transfer from the law of `Ẑ ∘ shift` back to the walk
-`ξ` needs `AEMeasurable`; it follows from the fact that the pushforward measure is a probability measure.
--/
-
 @[expose] public section
 
 noncomputable section

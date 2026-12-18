@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceRestrCond
 
-/-!
-# Slice structure (packet SS), round 3: the separating colouring, uniformly over the region
-
-`slice_stage_outer_all` is `slice_stage_outer` (`SliceRegionFinOuter`) with one colouring `h` for all the faces
-of the region at once: the region is finite (`slice_region_finite`), so the seeds and chains of all its faces are
-seen in one late stage.  (The proof is that of `slice_stage_outer`; only the choice of the stage changes.)
--/
-
 @[expose] public section
 
 noncomputable section
@@ -277,7 +269,6 @@ theorem slice_stage_outer_all {X : XDPKind} {ζ : ℕ → Step} (hR : ∀ c : �
     · change gp (2 * p (θ.1 + j) + 1) + gq (2 * p (θ.1 + j) + 1) + gp (2 * p 0) + gq (2 * q 0) = 0
       rw [a1.2, a2.2]
       linear_combination (gp (2 * p 0) + gq (2 * q 0) + 1) * h2
-
 
 end BipolarBusemann.Internal.Section4
 

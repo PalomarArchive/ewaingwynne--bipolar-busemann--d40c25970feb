@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceTransportUniv
 
-/-!
-# Slice transport (packet TR2), part 1: dart-level facts of a restricted partial isomorphism
-
-For a radius-`R` `RestrPartIso f` between two stage restrictions, read on dart ids:
-
-* `restrPartIso_map_xor`: `f` commutes with the reversal of a dart in the reach `R`;
-* `restrPartIso_inj_keep`: `f` is injective on the darts `d` such that `d` or `d ^^^ 1` lies in the reach `R`
-  (`KeepId`).
--/
-
 @[expose] public section
 
 noncomputable section

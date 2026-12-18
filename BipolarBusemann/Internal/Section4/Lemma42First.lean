@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma42Angle
 
-/-!
-# Lemma 4.2, first claim (packet B2b)
-
-Every vertex of `M̂_{n,∞}` is reachable from `λ_n^-` inside `M̂_{n,∞}` (`lemma42_first`).  Proof by
-strong induction on the time `m` of the edge `λ_m` with tail `x`: the leftmost incoming edge `a` at `x`
-(the first edge of `β_m^L`) has time in `[n, m)` (`betaL_segment`; otherwise `x` lies on `β_n^L`, which is
-excluded by the angle lemma) and has a face on the right of `β_n^L ∪ β_n` (`ring_const`: all faces around
-`x` are on the right, since `x` is off the path and has one such face), hence belongs to `M̂_{n,∞}`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

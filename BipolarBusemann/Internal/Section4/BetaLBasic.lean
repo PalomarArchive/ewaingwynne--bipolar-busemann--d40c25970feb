@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.BetaLMain
 
-/-!
-# Lemma 4.2 helpers (packet B2-pre): determinism of the leftmost paths `β^L`
-
-`betaL_succ` (R-L1) and `betaL_tail_eq` (R-L2): the continuation of `β_n^L` after an edge depends
-only on that edge ("uniqueness of the leftmost directed path").
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

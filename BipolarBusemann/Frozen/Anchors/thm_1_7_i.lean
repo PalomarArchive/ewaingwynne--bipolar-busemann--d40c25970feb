@@ -1,7 +1,7 @@
 /-
 Busemann functions for directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
--- FROZEN_ANCHOR_PREFIX_BEGIN
+
 module
 
 public import Mathlib
@@ -33,20 +33,15 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- Theorem 1.7(i) (`paper.txt:L399-415`; AUTO-5): for every measurable `X` that is almost surely the Busemann function of
-`M_{0,∞}` along `{x_k}_{k ∈ ℤ}`, the increments `X(k) - X(k-1)`, `k ∈ ℤ`, are independent. -/
 theorem thm_1_7_i (W : Weights) (xdp : XDPKind) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measurable X)
     (hB : ∀ᵐ ξ ∂W.lawZ, BusemannAlong xdp Set.univ (Set.mem_univ 0) (shiftSeq ξ 0) (xk (shiftSeq ξ 0))
       (fun k => X ξ k.1)) :
     iIndepFun (fun (k : ℤ) (ξ : ℤ → Step) => X ξ k - X ξ (k - 1)) W.lawZ :=
--- FROZEN_ANCHOR_PROOF_BEGIN
+
   by exact BipolarBusemann.Internal.thm_1_7_i W xdp X hX hB
--- FROZEN_ANCHOR_PROOF_END
--- FROZEN_ANCHOR_SUFFIX_BEGIN
 
 end BipolarBusemann
 
 end
 
 end
--- FROZEN_ANCHOR_SUFFIX_END

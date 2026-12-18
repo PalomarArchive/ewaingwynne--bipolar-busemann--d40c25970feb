@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.FinGeodFamily
 public import BipolarBusemann.Internal.CutGlue.SeamGeodSeam
 
-/-!
-# Directed paths from a vertex `x`, extended by a path from the source (packet G3, part 2)
-
-For a bipolar map `M`, a vertex `x` and a directed path `Lx` from the source `s` to `x`, the family
-`ExtFam Lx F` of paths `Lx ++ g`, `g ∈ F`, is a `SpliceFamily` when `F` is either the set of all
-directed paths from `x` to the sink (`PathsTo`) or the set of XDP geodesics from `x` to the sink
-(`GeodTo`).  This is the "extension trick" of the design note: the forced prefix `Lx` makes the
-source-sink machinery of `CutGlue` applicable to paths starting at `x`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -7,20 +7,6 @@ public import BipolarBusemann.Internal.LocalLimit.Reflect
 public import BipolarBusemann.Internal.Mirror.Local
 public import BipolarBusemann.Frozen.Walk.Weights_dual
 
-/-!
-# The reflection coupling `Ψ` (packet LL-T3, COUP)
-
-`Psi ξ := Phi (mirror (ballOfPlane ξ 0))` reads the walk of the mirror image of the plane map of `ξ`.
-
-* `coup_law`: `(W.lawZ).map Psi = W.dual.lawZ`;
-* `coup_iso`: almost surely, the plane map of `Psi ξ` is the mirror image of the plane map of `ξ`;
-* `aemeasurable_Psi`: `Psi` is almost everywhere measurable.
-
-The proof is Lemma 2.14 (`Internal.LocalLimit.Reflect.lemma_2_14`, the sealed `lemma_2_14`) together with walk
-recovery (`ae_phi_ballOfPlane`) for the dual weights: the set `G = {m | PhiT m recovers m}` is measurable
-(`measurableSet_G`) and has full measure for the dual plane law.
--/
-
 @[expose] public section
 
 noncomputable section

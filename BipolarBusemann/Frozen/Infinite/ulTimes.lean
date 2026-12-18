@@ -27,9 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The upper-left boundary `∂^L M_{a,a+k}` (of the finite map built from `Z|[a,a+k]`) as a set of times of edges
-`λ_t` (all its edges are non-missing edges `λ_t`, `a ≤ t ≤ a + k`).  The offset `k` replaces the end time (no truncation).
-Source: `paper.txt:L970-985`. -/
 def ulTimes (ξ : ℤ → Step) (a : ℤ) (k : ℕ) : Set ℤ :=
   {t | ∃ e ∈ (stage ξ a k).UL, planeEdgeTime ξ a k e = some t}
 

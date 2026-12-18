@@ -3,21 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH1CWalk
 
-/-!
-# `h1`: clause 1 (left side, `k ≥ 0`) of Lemma 4.5, pointwise (packet H1B-F)
-
-* `H1Good left X ξ`: the almost sure regularity used for clause 1 (`h1good_ae`): `H2Good` for `ξ` and for all its
-  two-sided shifts, and the identity `SideEdgesHalf = OldEdges ∪ PrimeEdges ∪ ι '' …` of clause 1.
-* `H1Walk left X ξ m q`: the pointwise data of one walk at an east time `n = m + 1 = τ_k`, `k ≥ 1`
-  (`h1walk_of_good`; non-vacuity: `h1walk_nonvacuous`).
-* `h1_of_good`: **the hypothesis `h1` of `lemma45_of_glue_h1`**, for the event `H1Good left X`.
-
-Decomposition (see `BallDetH1CWalk`): for `n = τ_k = m + 1`, `k ≥ 1`, the restriction of `M_{0,∞}` to
-`OldEdges ∪ PrimeEdges ∪ ι '' (left side of q)` is the old map `T⁻ = stageN ζ₀ m` (which does not contain the
-boundary edge `λ_n`) glued along `T⁻.UL` to the piece `PrimeEdges ∪ ι '' (left side of q)`; the piece is the
-restriction of `M_{n,∞}` given by clause 2 for the shifted walk.  For `n = 0` (`k = 0`) clause 1 is clause 2.
--/
-
 @[expose] public section
 
 noncomputable section

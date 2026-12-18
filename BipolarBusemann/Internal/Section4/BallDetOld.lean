@@ -7,24 +7,6 @@ public import BipolarBusemann.Internal.Section4.HatPrimePlane
 public import BipolarBusemann.Internal.Section4.HatPrimeStubS1
 public import BipolarBusemann.Internal.Section4.Lemma43EastMain
 
-/-!
-# `BallDet`, step 1: clause 1 of the set identifications, almost surely (packet BALLDET-F)
-
-Setting of `CompareBase`: `ζ' = shiftSeq ξ n`, `ẑ = Zhat ζ'`, `ζ₀ = shiftSeq ξ 0`, `ι = hatEdgeId ξ n`, `n = τ_k = η_k`, `k ≥ 0`
-(an east time: the active edge `λ_n` is on the lower-right boundary and has no face on its right).
-
-* `faceSide_true_eta`: at an east time `η_k` the active edge has no face on its right.
-* `oldFace_mem_leftFaces` (`hOldL` of `sideEdges_left_old_prime_hat_of`): at an east time every old face is a left
-  face of `ι ∘ q`.  Induction along the left faces of the edges `λ_{t+1}`: the left face of `λ_{t+1}` is an older
-  face, or it is created after time `n`; then `λ_{t+1}` straddles `n`, is an edge of `β_n^L`, and its left face is a
-  face of `M̂'_{n,∞}`.
-* `oldNew_prime_or_hat` (`hOldNew`): a new left face of `ι ∘ q` across an edge off `ι ∘ q` from an old face is a face
-  of `M̂'_{n,∞}`; the other possibility (the image of a face of `M(ẑ)`, necessarily a right face of `q`) is excluded
-  by the Jordan fact J1.
-* `ae_sideEdges_left_old_prime_hat`: **clause 1 almost surely**: for `k ≥ 0` and `n = τ_k` the closed left side of
-  `ι ∘ P̂` in `M_{0,∞}` is `OldEdges ∪ PrimeEdges ∪ ι '' (closed left side of P̂ in M(Ẑ))`.
--/
-
 @[expose] public section
 
 noncomputable section

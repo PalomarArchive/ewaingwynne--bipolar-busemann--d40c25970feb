@@ -1,3 +1,4 @@
+/- The lemma seam_reach_lifts is adapted from PlanarPathGlueBasePackage.lean in DLQG1 (5c4602b, Apache-2.0). Its visibility was changed. See ATTRIBUTION.md. -/
 /-
 Busemann functions for directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
@@ -5,19 +6,6 @@ module
 
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamVertex
-
-/-!
-# The glue of two maps along a seam (packet CG7, part 12): acyclicity
-
-The glue of two acyclic maps along a seam is acyclic.  A directed cycle of the glue would split along
-the seam vertices into directed paths of `A` and of `B` between seam vertices; since the seam is a
-directed path in both, the seam indices strictly increase along every such piece, which is impossible
-around a cycle.
-
-The abstract lemma `seam_reach_lifts` is ported from DLQG1 (`PlanarPathGlueBasePackage`, Apache-2.0,
-`jacopoborga/DLQG1-bipolar-triangulations-Lean` @ `5c4602b`), generalized verbatim (it only concerns
-relations).
--/
 
 @[expose] public section
 

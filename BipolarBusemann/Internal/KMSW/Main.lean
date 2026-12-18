@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.NoDefault
 
-/-!
-# KMSW procedure: packet K0, citable statements
-
-* `KState.wf_step_of_inv`, `KState.wf_runSteps`, `wf_stage` : invariant I1 (`wf` along runs);
-* `lemma_2_7_lengths` : Lemma 2.7 (1);  `lemma_2_7_mono` : Lemma 2.7 (2);
-* `lemma_2_7_sources`, `lemma_2_7_sinks` : Lemma 2.7 (4) at list level;
-* `lemma_2_8` : Lemma 2.8 (for the stage `m_{s,t}` of the procedure of `Z|[s,t]`).
-
-Lemma 2.7 (3) is out of scope (design Q-B).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

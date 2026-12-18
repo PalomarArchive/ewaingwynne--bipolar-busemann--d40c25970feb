@@ -26,7 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The `t`-th western boundary vertex exists and has an outgoing edge in `M_{0,∞}` (`paper.txt:L372-381`). -/
 def WestOut (ζ : ℕ → Step) (t : ℕ) : Prop := ∃ v, westVtx ζ t = some v ∧ HasOut ζ v
 
 end BipolarBusemann

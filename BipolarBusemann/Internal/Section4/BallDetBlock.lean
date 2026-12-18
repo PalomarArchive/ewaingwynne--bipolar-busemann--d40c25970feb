@@ -4,24 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidHdetStructFinal
 public import BipolarBusemann.Internal.Section4.RigidTkNext
 
-/-!
-# `BallDet`, G2 at stage level: first returns along the block of an old dart (packet BALLDET-F)
-
-For `T = stageN ζ n`, `S = stageN ζ (n + j)` and an old dart `d` with block `B` (`IsBlock T S d B`: the new-only
-darts that the rotation of `S` inserts between `d` and its old successor `y₀ = T.leftNb d`), the rotation orbit of
-`S` from `d` is `d, B[0], …, B[|B|-1], y₀`.  Hence, for every edge set `E`, the first return of the rotation of `S`
-to the darts of `E` (`StageNext S E`) is read along this list:
-
-* `stageNext_of_orbit`: the general statement along a rotation orbit;
-* `IsBlock.next_first`, `IsBlock.next_old`: from the old dart `d`: the first `E`-dart of the block, or the old
-  successor if the block has no `E`-dart;
-* `IsBlock.next_in`, `IsBlock.next_exit`: from a dart of the block: the next `E`-dart of the block, or the old
-  successor.
-
-These are the rotation clauses (`hnext` of `restrPartIso_of_dartMap`) of the restriction of `S` to
-`E = Old ∪ New'` at an attaching corner: old darts, then the first-return block of the piece.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

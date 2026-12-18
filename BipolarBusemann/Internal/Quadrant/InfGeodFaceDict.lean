@@ -7,14 +7,6 @@ public import BipolarBusemann.Internal.Quadrant.BeadFaceSet
 public import BipolarBusemann.Internal.KMSW.GlueIso
 public import BipolarBusemann.Internal.CutGlue.LConnFaces
 
-/-!
-# Face dictionary between a bead map and the stage (packet G4b, part 2)
-
-For a map `M` that is `KIso` to the stage `m`, `fid K d` is the id (`faceIdOfDart`) of the face to the left of
-the dart `d`.  `fid_none_iff`: it is `none` exactly for outer darts; `fid_eq_of_sameCycle` and
-`sameCycle_of_fid`: two internal darts have the same id exactly when they lie on the same face of `M`.
--/
-
 @[expose] public section
 
 noncomputable section

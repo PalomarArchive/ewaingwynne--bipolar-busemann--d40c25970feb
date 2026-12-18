@@ -6,15 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37Pin
 
-/-!
-# Prop 3.7, the ball readings of the finite sides are eventually correct (packet G6b; G3, G4)
-
-* `ksubdm_to_ksub`: a `KSubDM` restriction rooted (as a rotation system) at a dart is a `KSub` witness;
-* `ofRel_some`: unfolding of `MapWM.ofRel`;
-* `read_correct_eventually`: for every radius `r` there is `s0` such that for `s ≥ s0` every defined
-  reading `gRead side r (sideMapZ side q X s ζ)` is the radius-`r` ball class of `qSideMap`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -1,7 +1,7 @@
 /-
 Busemann functions for directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
--- FROZEN_ANCHOR_PREFIX_BEGIN
+
 module
 
 public import Mathlib
@@ -33,21 +33,16 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- Proposition 1.8(iii) (`paper.txt:L456-457`; AUTO-5): almost surely, for all `k ≥ 1`: in the LDP case
-`Y(k) - Y(k-1) ≤ -1`, in the SDP case `Y(k) - Y(k-1) ≥ -1`. -/
 theorem prop_1_8_iii (W : Weights) (xdp : XDPKind) (Y : (ℤ → Step) → ℕ → ℤ) (hY : Measurable Y)
     (hB : ∀ᵐ ξ ∂W.lawZ, BusemannAlong xdp (Set.Ici 0) (Set.mem_Ici.2 le_rfl) (shiftSeq ξ 0)
       (fun k => yVtx (shiftSeq ξ 0) k.toNat) (fun k => Y ξ k.1.toNat)) :
     ∀ᵐ ξ ∂W.lawZ, ∀ k : ℕ+,
       (xdp = XDPKind.ldp → Y ξ k - Y ξ ((k : ℕ) - 1) ≤ -1) ∧ (xdp = XDPKind.sdp → -1 ≤ Y ξ k - Y ξ ((k : ℕ) - 1)) :=
--- FROZEN_ANCHOR_PROOF_BEGIN
+
   by exact BipolarBusemann.Internal.prop_1_8_iii W xdp Y hY hB
--- FROZEN_ANCHOR_PROOF_END
--- FROZEN_ANCHOR_SUFFIX_BEGIN
 
 end BipolarBusemann
 
 end
 
 end
--- FROZEN_ANCHOR_SUFFIX_END

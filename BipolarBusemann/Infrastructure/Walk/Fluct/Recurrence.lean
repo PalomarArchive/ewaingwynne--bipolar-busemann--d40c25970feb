@@ -141,7 +141,7 @@ theorem variance_coord : Var[fun ω : ℕ → ℤ => (ω 0 : ℝ); iidLaw p] = s
   rw [variance_eq_sub memLp_coord]
   have h1 := integral_coord_eq (p := p) (fun a : ℤ => (a : ℝ)) 0
   have h2 := integral_coord_eq (p := p) (fun a : ℤ => (a : ℝ) ^ 2) 0
-  simp only [Pi.pow_apply] 
+  simp only [Pi.pow_apply]
   rw [h2, h1, h.integral_id]
   simp [stepVar]
 

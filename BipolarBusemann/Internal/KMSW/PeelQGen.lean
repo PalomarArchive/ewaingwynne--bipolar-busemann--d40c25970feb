@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelQBasic
 
-/-!
-# Generic facts on `Plan.mkMap` (packet K5b, part 2)
-
-`mkMap_isStd`: the peeled map is a standard marked map as soon as the new `UL'` is a nonempty list of surviving
-darts.  `mkMap_iso_of_rem_nil`: if no dart is deleted and `psi = φ`, the peeled map is isomorphic to the marked
-map on the same completed map `M.B` with the new data.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

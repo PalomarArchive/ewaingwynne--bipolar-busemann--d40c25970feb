@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.SelRKeep
 
-/-!
-# Lemma 2.13, boundaries: the right selector (KR) along a run (packet IN3)
-
-If an edge `e` of `UR (stageN ζ N)` is activated at the index `k` (that is `lamId ζ k = e`), then in
-every stage `m ≥ k` the rightmost outgoing edge at the tail of `e` is `e`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

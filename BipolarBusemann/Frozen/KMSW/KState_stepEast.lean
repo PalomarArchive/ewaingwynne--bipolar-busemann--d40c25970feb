@@ -27,10 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- Step `(1, -1)` of Definition 2.3 (1) (`paper.txt:L617-660`): in case (a) (`UR` non-empty) the
-missing edge of `UR` immediately east of the active edge becomes non-missing and active; in case (b)
-a new active edge hangs off the head of the active edge (a new vertex), and is appended to `UL` and
-`LR`. -/
 def KState.stepEast (s : KState) : KState :=
   match s.UR with
   | e :: UR' =>

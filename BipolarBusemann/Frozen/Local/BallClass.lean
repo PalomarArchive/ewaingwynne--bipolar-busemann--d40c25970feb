@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The isomorphism classes of finite rooted flagged rotation systems ("ball classes"): the values of the
-balls of the local topology.  Source: `paper.txt:L927` ([BG25, Def. 3.8]). -/
 def BallClass : Type := Quotient rfSetoid
 
 end BipolarBusemann

@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.BetaRMain
 
-/-!
-# Lemma 2.13, boundaries: first-hitting characterisation of `UR` and `LR` (packet IN4, (R3))
-
-* `ur_hit`: an edge at depth `p` of `UR (stageN ζ N)` that is activated at the index `k` has
-  `R(k) - R(N) = -(p+1)` and `R(m) - R(N) ≥ -p` for `N ≤ m < k`.
-* `lr_hit`: the `i`-th edge of `LR (stage ξ n j)` is `λ_T` with `T` the first time with `R = -i`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

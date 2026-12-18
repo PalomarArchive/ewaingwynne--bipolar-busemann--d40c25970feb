@@ -27,8 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The non-external faces strictly on the left of the path `P`: those reachable by dual adjacency
-(`FaceAdj`) from a face on the left of a dart of `P` (the face of the forward dart).  Source: `paper.txt:L1274-1279`. -/
 def LeftFaces {N : ℕ} (M : DirectedMapWithMissing (Fin N)) (P : List (Fin N)) : Set (MapFace M) :=
   {q | ¬ IsOuterFace M q ∧ ∃ d ∈ P, Relation.ReflTransGen (FaceAdj M P) (faceOf M d) q}
 

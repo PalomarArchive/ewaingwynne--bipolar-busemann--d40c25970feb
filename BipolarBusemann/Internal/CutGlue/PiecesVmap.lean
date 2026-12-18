@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.PiecesOuter
 public import BipolarBusemann.Internal.CutGlue.PiecesVertices
 
-/-!
-# Vertices, sources and sinks of the cut pieces (packet CG5, part 6)
-
-`vmap` embeds the vertices of a restriction `M'` into the vertices of `M`; directed steps of `M'`
-map to directed steps of `M`.  Hence `M'` is acyclic.  Every vertex of the closed side `c` other
-than the source (resp. sink) of `M` has an incoming (resp. outgoing) dart of `M'`: for vertices on
-`P` this is a dart of `P`, for the other vertices all darts have the same colour so the incoming
-dart of `M` already lies in the side.
--/
-
 @[expose] public section
 
 noncomputable section

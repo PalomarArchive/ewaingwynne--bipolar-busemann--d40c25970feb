@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.HatPrimeStubS1
 public import BipolarBusemann.Frozen.Anchors.lemma_2_13_boundaries
 
-/-!
-# `bh_hatMap'`, stubs, part 3: a long upper-left list prevents new stubs (packet BH4)
-
-* `ul_len_bound`: along a run, the upper-left list shrinks by at most the `x` of each face step.
-* `stub_pres`: if the upper-left list of the plane stage after `δ` steps is longer than the total `x` of the
-  first `k0` face steps of `M_{n,∞}`, then the plane stage creates no lower-left stub at the steps `δ + t`,
-  `t < k0`, and a lower-left stub of `M_{n,∞}` created before `k0` is sent to a present edge.
-* `ae_ul_long`: almost surely the upper-left list of `stage ξ a (n - a)` is arbitrarily long for `a ≪ 0`.
--/
-
 @[expose] public section
 
 noncomputable section

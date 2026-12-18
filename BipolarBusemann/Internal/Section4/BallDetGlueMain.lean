@@ -5,20 +5,6 @@ public import BipolarBusemann.Internal.Section4.BallDetGlueStage
 public import BipolarBusemann.Internal.Section4.BallDetGlueSpec
 public import BipolarBusemann.Internal.Section4.Prop41LawBall
 
-/-!
-# `BallDet`, G4: the partial isomorphism of the glued restrictions (packet BALLDET-F)
-
-* `GlueNext T S D`: the first-return rules of `S` to `Old ∪ D` (`stage_next_old/top/new`), as a package for an
-  abstract pair of states; `glueNext_stage` is the instance `T = stageN ζ n`, `S = stageN ζ (n + j)`.
-* `restrPartIso_glue`: **the corner-by-corner assembly.**  Let `S`, `S'` be two later stages of the same old stage
-  `T`, with pieces `D`, `D'` and a radius-`R` partial isomorphism `f₂` of the restrictions to `D`, `D'`.  Assume
-  that the old edges of the pieces are a common set `Sh` (shared edges), that `f₂` fixes the shared darts, which lie
-  within distance `M` of the root in the piece, that every top dart of `T` has a shared dart at its vertex, that
-  the flags of the old edges agree in `S` and `S'`, and that the new darts of the piece near the root are present.
-  Then `f = id` on the old darts and `f₂` on the new darts is a partial isomorphism of radius `r`,
-  `r + M + 1 ≤ R`, of the restrictions to `Old ∪ D` and `Old ∪ D'`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

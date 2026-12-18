@@ -25,9 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The class type `M_{n,ℓ,r}` of Definition 1.3: bipolar-oriented planar maps with `n` edges, `ℓ`
-left and `r` right boundary edges, up to isomorphism (`paper.txt:L183-185`).  All elements are rigid
-(S1-P3), so this is the set of maps of the paper. -/
 def Mnlr (n ℓ r : ℕ) : Type := Quotient (isoSetoid n ℓ r)
 
 end BipolarBusemann

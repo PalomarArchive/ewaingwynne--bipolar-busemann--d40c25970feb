@@ -3,10 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Infinite.EmbDef
 
-/-!
-# Stage embedding across starts: the east step preserves `Emb` (packet LL-B1)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

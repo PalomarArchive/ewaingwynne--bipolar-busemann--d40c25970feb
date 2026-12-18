@@ -4,10 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Boundary.SelLInit
 public import BipolarBusemann.Internal.Boundary.BetaRBase
 
-/-!
-# Lemma 2.13, boundaries: the left selector (KL) along a run (packet IN3)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

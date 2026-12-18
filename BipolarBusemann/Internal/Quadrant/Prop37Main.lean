@@ -9,19 +9,6 @@ public import BipolarBusemann.Frozen.Quadrant.IsQuadrantLaw
 public import BipolarBusemann.Frozen.Quadrant.qSideMap
 public import BipolarBusemann.Frozen.Local.instMeasurableSpaceOptionLocalMap
 
-/-!
-# Prop 3.7, assembly (packet G6; S37.8, conditional form)
-
-* `indepFun_of_ae_preimage`: if every measurable event of `f` (of `g`) is a.e. equal to an event of `Y`
-  (of `Y'`) and `Y ⟂ Y'`, then `f ⟂ g`.
-* `prop_3_7_of_identification`: **conditional helper** (not the frozen statement).  The frozen
-  conclusion of `prop_3_7` follows from the independence of the finite-side sequences
-  (`indepFun_sideSeq`) once the two geometric facts of S37.8 are available:
-  (a) almost surely both `qSideMap` are `some`, and
-  (b) `σ(qSideMap side) ⊂ σ(M^{side}_s : s)` modulo null sets.
-  Facts (a), (b) are hypotheses of this helper only; they are proved in `Prop37Lambda2.lean` (`ae_qSideMap_isSome`, `ae_hid`).
--/
-
 @[expose] public section
 
 noncomputable section

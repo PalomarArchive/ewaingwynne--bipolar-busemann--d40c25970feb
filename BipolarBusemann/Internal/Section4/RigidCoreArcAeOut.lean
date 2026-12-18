@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreArcAeVerts
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 2, part 4: the clause `out` of `ArcR`, `ArcL`
-
-* `sideHasOut_hasOut`: a vertex of a stage carrying a present forward dart has `HasOut`;
-* `sideHasOut_of_fwd`: a present forward dart of `D` at the vertex of a dart `c` gives `SideHasOut s D c`;
-* `arcR_out`: the first dart of the arc of a late frame is the only one whose start carries a present forward
-  dart of the side (the first edge of `q`);
-* `arcL_out`: the last dart of the arc is the only one whose end carries one (the first edge of `p`).
--/
-
 @[expose] public section
 
 noncomputable section

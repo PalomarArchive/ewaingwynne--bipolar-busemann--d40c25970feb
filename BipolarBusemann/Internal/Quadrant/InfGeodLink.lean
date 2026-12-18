@@ -6,16 +6,6 @@ public import BipolarBusemann.Internal.Infinite.StageSel
 public import BipolarBusemann.Frozen.Infinite.rightPathHalf
 public import BipolarBusemann.Frozen.Infinite.leftPathHalf
 
-/-!
-# From the local selector rule to the barrier link (packet G4c, part 6)
-
-For a selector `sel : ℕ → Option ℕ` (the rightmost or leftmost outgoing edge of the half-plane map) with
-iterated path `path`, a directed dart path `R` of a bead from `xv` to the sink whose darts are selected,
-`sel (vid (tail r)) = some (eid r)`, has the property that the old edges (`< m + 1`) of the
-iterated path from `vid xv` are exactly the edges of `R` (`path_old_iff`).  The edges of the iterated
-path after the sink are never old, by the cut property.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.KMap
 public import BipolarBusemann.Internal.KMSW.QExtraFace
 
-/-!
-# Acyclicity of the completed graph of a reachable state (packet K4a)
-
-`PRall s` is the relation "there is an edge, present or missing, from the vertex id `a` to the vertex id `b`".
-For a reachable state it has no directed cycle: along every edge the class
-`0` (on the lower-left chain `ssV`), `1` (elsewhere), `2` (on the upper-right chain `urV`) is monotone;
-a cycle stays in one class, and in each class the edges are the `LL` chain, the present edges, or the `UR`
-chain respectively, which are acyclic.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -9,20 +9,6 @@ public import BipolarBusemann.Internal.Section4.Prop18BBridge
 public import BipolarBusemann.Internal.Section4.Thm17Main
 public import BipolarBusemann.Internal.Section4.CompareStart
 
-/-!
-# `prop_1_8_iv`: the support of the law of `Y(1)` is not a singleton (packet B12b)
-
-With `ζ̂ = Zhat (shiftSeq ξ 0)` and `y_1` the head of the first edge of `β_0`, which is `λ_{jdict g}` for the first
-upper-left edge `λ̂_g` of the stage of `Ẑ` at the end of the first excursion (`p18b_bedge_zero`):
-
-* on `{ζ̂ ∈ cyl [east] ∩ B_1}`, `g = 0`, `y_1 = x_1`, and `Y(1) = -1`;
-* on `{ζ̂ ∈ cyl u_{a,b} ∩ B_{a+b}}`, `g = b` (the first excursion contains the first bead, `p18b_time_ge`), `y_1` is the
-  first interior vertex of the left boundary of the face `(a, b)`, `XDP(y_1, z) = a - 1` and `Y(1) = a - 1 - XDP(0, z)`,
-  which is `≤ a - 1 - b` for LDP and `≥ a - 1 - b` for SDP.
-
-Taking `a < b` (LDP) resp. `a > b` (SDP), (1.3), (1.4), gives a second value different from `-1`.
--/
-
 @[expose] public section
 
 noncomputable section

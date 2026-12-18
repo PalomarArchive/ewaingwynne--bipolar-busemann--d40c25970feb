@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.GeoMeasSameFirst
 
-/-!
-# One-step rotation agreement (packet G-ST, part 1)
-
-For a reachable state `s`, one step `s.step t` leaves the rotation `leftNb` of every old dart unchanged,
-except at the *corner darts* `outStep s t`: for the east step in case (b) the single dart `qHead s`; for a
-face step the two darts `cHead s x` (first consumed `UL` dart) and `qHead s` (first dart after the active dart on
-the outer cycle); for the east step in case (a) there is none.  This is the `H1` clause that
-`firstRet_stepEast/Face` use internally, exported with the explicit exceptional set.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

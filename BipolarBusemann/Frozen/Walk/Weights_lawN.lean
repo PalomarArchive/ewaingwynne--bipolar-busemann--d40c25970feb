@@ -27,8 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The law of the one-sided walk increments: `ζ i = Z(i+1) - Z(i)` for `i ∈ ℕ`, i.i.d. with
-distribution `ν` (`paper.txt:L711-712`, `paper.txt:L932`). -/
 def Weights.lawN (W : Weights) : Measure (ℕ → Step) := Measure.infinitePi fun _ => W.nu
 
 end BipolarBusemann

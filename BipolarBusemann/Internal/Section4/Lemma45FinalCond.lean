@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.Section4.Lemma45SeedMain
 public import BipolarBusemann.Internal.Section4.Lemma45Some
 public import BipolarBusemann.Internal.Section4.Lemma45Main
 
-/-!
-# Lemma 4.5, assembly from the glue functions alone (packet B9A-REST)
-
-* `lemma45_of_qSide_functions`: **conditional helper** (not the statement `lemma45`).  The conclusion of
-  Lemma 4.5 from the glue functions `Γ₁, Γ₂, Γ₃` of `qSide_functions` alone; the other two hypotheses of
-  `lemma45_of_glue` are discharged by `ae_qSide_right_eq_hat` and `ae_qSide_isSome`.
-* `ae_qSide_isSome_both`, `identDistrib_qSide_right`: the parts of Lemma 4.5 that do not use the glue functions:
-  both sides are almost surely defined, and for `k ≥ 0` the right side has the law of the right side at `k = 0`.
--/
-
 @[expose] public section
 
 noncomputable section

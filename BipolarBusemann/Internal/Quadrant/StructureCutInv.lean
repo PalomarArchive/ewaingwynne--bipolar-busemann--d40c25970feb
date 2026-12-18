@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.StructureInv
 
-/-!
-# Quadrant map: the invariant behind the cut property (packet G1)
-
-Let `s0` be a stage with empty upper-right boundary, `c` the terminal vertex of its active edge,
-`N = s0.nv`, and `ℓ = |s0.UL|`.  After the east step at `s0` the new edge starts at `c`.  As long as the
-upper-left boundary never gets shorter than `ℓ + 1` (that is, `L̂ ≥ ℓ`, the event `B_n`), `CutInv s0 s`
-holds for the later stage `s`:
-
-* `u1`: the edges at positions `≥ ℓ` of `UL` end in vertices `≥ N` and start at `c` or at vertices `≥ N`;
-* `u2`: all vertices of the upper-right side are `≥ N`;
-* `e1`: every edge created after `s0` starts at `c` or at a vertex `≥ N`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Quadrant

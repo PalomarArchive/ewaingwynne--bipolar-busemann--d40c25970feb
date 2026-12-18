@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma412TMirror
 
-/-!
-# `HTransportQuad` (packet T6bF-2), part T2: the class form of the mirror transport
-
-* `MirrorRestrPartIso`: the mirror analogue of `RestrPartIso` (a partial isomorphism `PartIso A.mirror A' r ι`
-  between the witnesses of two stage restrictions);
-* `ksubDM_iff_of_mirrorRestrPartIso`: for every `M`, `M` is a finite restriction of `s` to `E` (root dart `o`) iff
-  `M.mirror` is one of `s'` to `E'` (root dart `o' ^^^ 1`);
-* `ofRel_map_mirror`: `MapWM.ofRel` and `MapWM.mirror`;
-* `ofRel_ksubDM_mirror_congr`: the class of the eventual finite restrictions of `ζ'` to `E'` (root `o' ^^^ 1`) is
-  the `MapWM.mirror` of the class for `ζ`, `E` (root `o`), given late mirror `RestrPartIso`s.
--/
-
 @[expose] public section
 
 noncomputable section

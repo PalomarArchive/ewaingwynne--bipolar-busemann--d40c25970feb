@@ -7,15 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.InversePhiMain
 public import BipolarBusemann.Internal.CutGlue.Relabel
 
-/-!
-# `glue ∘ cut ≅ id` (packet CG9b)
-
-`glue_cut_diso`: a bipolar map `M` is isomorphic (`DIso`) to the glue of its two cut pieces along its
-leftmost geodesic.  The isomorphism is the dart bijection `SeamCfg.phiEquiv` composed with the
-relabelling of the glue; it commutes with `edgeInv` and with the face permutation, hence with the
-rotation, and maps the external face of the glue onto that of `M`.
--/
-
 @[expose] public section
 
 noncomputable section

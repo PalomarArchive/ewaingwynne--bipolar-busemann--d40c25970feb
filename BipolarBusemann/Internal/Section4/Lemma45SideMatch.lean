@@ -4,19 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma413Transfer
 public import BipolarBusemann.Internal.Section4.Prop41LawBall
 
-/-!
-# Lemma 4.5, restriction of a stage match to an edge subset (packet B9a)
-
-The committed `ksub_transfer` / `isBallAtSub_iff_of_match` / `ballOfSub_eq_of_match` (`Lemma413Transfer`)
-compare the restriction of a stage `s` to the edge set `D` with the whole map of the stage `sh`.  Here they are
-generalised to a sub-edge set `Dh` of `sh` (and its image `D'` in `s`), rooted at an arbitrary edge:
-
-* `rot_transfer`: a first return of the rotation of `sh` to the darts of `Dh` is a first return of the rotation
-  of `s` to the darts of `D'`;
-* `ksub_transfer_sub`: a restriction witness of `sh` to `Dh` is one of `s` to `D'`;
-* `isBallAtSub_iff_of_match_sub`, `ballOfSub_eq_of_match_sub`: equality of the ball classes and of the limits.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

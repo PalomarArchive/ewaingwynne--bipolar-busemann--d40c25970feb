@@ -6,15 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.InversePhiComm
 
-/-!
-# The face permutation of `glue ∘ cut` (packet CG9b, part 5): the corners and the main commutation
-
-The two corners of the external cycle of the glue: the last dart of `UL(M')` is followed by the first
-dart of `LR(M'')` (at the sink) and the last dart of `LR(M'')` is followed by the first dart of
-`UL(M')` (at the source).  Together with the inner and straight cases of part 4 this gives
-`phiMap_phiP`: the dart map of the glue commutes with the face permutations.
--/
-
 @[expose] public section
 
 noncomputable section

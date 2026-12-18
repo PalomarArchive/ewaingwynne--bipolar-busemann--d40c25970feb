@@ -11,15 +11,6 @@ public import BipolarBusemann.Frozen.Geodesic.IsDartPathFromTo
 public import BipolarBusemann.Frozen.Geodesic.IsSimplePath
 public import BipolarBusemann.Frozen.Geodesic.SideDarts
 
-/-!
-# `DIso` transport of faces, vertices, dart paths and the two sides of a path (packet CG0, part 1)
-
-For an isomorphism `h : DIso M M'` of finite directed maps the dart bijection `h.e` induces
-bijections of vertices and faces.  This file transports (as `↔` statements, with the path mapped
-by `List.map h.e`) the frozen predicates `IsOuterFace`, `FaceAdj`, `LeftFaces`, `RightFaces`,
-`SideDarts`, `IsSourceV`, `IsSinkV`, `IsDartPath`, `IsDartPathFromTo` and `IsSimplePath`.
--/
-
 @[expose] public section
 
 noncomputable section

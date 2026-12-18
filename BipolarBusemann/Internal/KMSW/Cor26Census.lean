@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.Cor26Faces
 public import BipolarBusemann.Internal.KMSW.Cor26Quot
 
-/-!
-# Face census, map level (packet K8, deliverable I10, second half)
-
-For a reachable state `s` whose map `kmap s h` has no missing edges, `faceCount (kmap s h) a b` equals the
-number of recorded faces of `s` of type `(a, b)`, i.e. the multiplicity of `(a, b)` in `s.faceTypes`
-(`Cor26.faceCount_kmap`).  The faces of `kmap s h` are the `phi`-cycles of `s.cycles`; the first is the
-outer one, the others are `faceCycle` of the recorded faces; the face type of a `faceCycle rl` is
-`(|rl.2|, |rl.1|)` (non-forward darts are the odd ones, the forward darts the even ones).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

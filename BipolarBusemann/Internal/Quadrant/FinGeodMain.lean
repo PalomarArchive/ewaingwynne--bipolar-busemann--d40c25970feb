@@ -3,25 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.FinGeodPaths
 
-/-!
-# Barrier-leftmost and barrier-rightmost XDP geodesics from an arbitrary vertex (packet G3, part 3)
-
-Let `M` be a bipolar map with source `s` and sink `t`, `x` a vertex and `Lx` a directed path from
-`s` to `x` (it exists: `exists_extension`).  For a directed dart path `g` from `x` to `t` the
-extended path `Lx ++ g` is a simple source-sink path of `M`, so its closed sides
-`SideDarts M (Lx ++ g) c` make sense.
-
-* `IsLeftmostDirected`, `IsRightmostDirected`: extreme directed paths from `x` (the barrier of
-  Definition 3.5): all directed paths from `x` lie in the closed right (resp. left) side.
-* `IsBarrierLeftmost`, `IsBarrierRightmost`: an XDP geodesic from `x` to the sink such that every
-  XDP geodesic from `x` lies in the region between it and the barrier.
-* `exists_unique_barrierLeftmost`, `exists_unique_barrierRightmost`: existence and uniqueness.
-
-The extension `Lx` is the extension trick: the paths `Lx ++ g` form a splice family
-(`spliceFamily_ext`), so the lexicographic-minimum argument of the leftmost geodesic of a bipolar
-map applies verbatim.
--/
-
 @[expose] public section
 
 noncomputable section

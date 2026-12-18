@@ -7,15 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamGeodDist
 public import BipolarBusemann.Internal.CutGlue.SideSets
 
-/-!
-# The side colouring of the seam (packet CG8, part 4)
-
-The darts of the glue coming from `A` (including the forward seam darts) are coloured `true`, those
-coming from `B` (including the backward seam darts) `false`.  This is a side colouring of the seam
-in the sense of `IsSideColouring` (`SeamCfg.isSideColouring_seamG`); consequently the closed sides
-of the seam are `{d | side d = c ∨ side (α d) = c}`.
--/
-
 @[expose] public section
 
 noncomputable section

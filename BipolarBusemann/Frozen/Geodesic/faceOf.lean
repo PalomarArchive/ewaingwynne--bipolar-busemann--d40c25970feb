@@ -24,7 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The face on the left of the dart `d`.  Source: `paper.txt:L176-181, L1274-1279`. -/
 def faceOf {N : ℕ} (M : DirectedMapWithMissing (Fin N)) (d : Fin N) : MapFace M := Quotient.mk _ d
 
 end BipolarBusemann

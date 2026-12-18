@@ -7,15 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Frozen.Geodesic.IsRestriction
 public import BipolarBusemann.Internal.CutGlue.SeamGlue
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 21): `A` and `B` are restrictions of the glue
-
-The embeddings `iA`, `iB` of the pieces into the glue are restrictions in the sense of
-`IsRestriction`: the rotation of a piece is the first return of the rotation of the glue
-(`firstRet_A`, `firstRet_B`).  This is the interface used by the later packets (the seam is the
-leftmost geodesic of the glue, and cutting the glue along the seam returns the two pieces).
--/
-
 @[expose] public section
 
 noncomputable section

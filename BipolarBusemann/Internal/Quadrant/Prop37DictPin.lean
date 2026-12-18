@@ -6,14 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37DictRead
 
-/-!
-# Prop 3.7, the side piece of a bead is the finite side at its boundary length (packet G6b; G4)
-
-`BeadPiece.exists_pinned`: the side piece `Ml` of the bead of a cut stage `m`, with the external dart moved
-to the boundary dart of the root edge, is a bipolar map which is a `KSubDM` restriction of every stage
-`k ≥ m` to the edge set `DsetZ ζ side p (bdyLen ζ m side)`, and has `Qroot` dart of stage dart `2 * p 0`.
--/
-
 @[expose] public section
 
 noncomputable section

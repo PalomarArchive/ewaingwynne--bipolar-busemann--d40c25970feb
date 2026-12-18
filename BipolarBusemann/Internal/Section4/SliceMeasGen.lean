@@ -7,20 +7,6 @@ public import BipolarBusemann.Frozen.Maps.instMeasurableSpaceOptionMapWM
 public import BipolarBusemann.Frozen.Maps.instMeasurableSpaceMapWM
 public import BipolarBusemann.Frozen.Maps.instCountableMapWM
 
-/-!
-# C3b-factor: measurability of the stage readings on a general parameter space
-
-The packet LL-D1 lemmas (`Meas.measurable_ballOfSub`) are stated on the walk space `ℕ → Step`.  Here the
-same statements are proved for `ω ↦ ballOfSub (w ω) (D ω) (Xm ω) (ρ ω)` and for the `sliceMap`
-construction, on an arbitrary measurable space `Ω` with a measurable walk `w : Ω → ℕ → Step`, measurable
-edge-set traces `D`, `Xm` and a measurable root `ρ : Ω → ℕ` (for instance `Ω = (ℕ → Step) × (ℕ → ℕ)` with a
-path as extra coordinate).
-
-* `measurable_ballOfSub_gen`;
-* `ksubDM_congr`, `measurable_ofRel_ksubDM`: the class `MapWM.ofRel fun _ M => ∀ᶠ k, Nonempty (KSubDM …)`
-  is a measurable function of `(w, D, ρ)`.
--/
-
 @[expose] public section
 
 noncomputable section

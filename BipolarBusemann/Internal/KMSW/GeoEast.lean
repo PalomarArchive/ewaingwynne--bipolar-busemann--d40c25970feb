@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.Walk
 public import BipolarBusemann.Internal.KMSW.Reach
 
-/-!
-# KMSW procedure: the geometric invariant `Geo` (definition, initial state, `stepEast`)
-
-`Geo s` records, for a reachable state `s`: the four boundary lists are forward paths of the vertex ids
-(`UL` then `UR` from `a0` to `t2`, `LL` then `LR` from `a0` to `t2`), each recorded face is a closed
-walk, missing edges are on `UR ∪ LL`, every vertex id is used, and the Euler count.  Packet K1/K3.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

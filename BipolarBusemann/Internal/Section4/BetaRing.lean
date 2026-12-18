@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BetaRingStage
 
-/-!
-# The rotation system at a vertex of `M_{-∞,∞}` (packet B2, S41.2)
-
-For a vertex `v = [(j, σ)]` of the whole-plane map, `ring_exists` produces the counterclockwise
-successor relation `N` on the darts `(t, b)` at `v` (`b = false`: the tail dart of `λ_t`, `b = true`:
-the head dart), read in an interior stage `m_{a₀, a₀+k₀}`:
-
-* `N d d'` implies that `d'` is the dart following `d` around `v` and that the face on the left of `d`
-  is the face on the right of `d'` (`dartLeftFace`, `dartRightFace`);
-* any two darts at `v` are joined by a chain of `N`;
-* every dart at `v` has an `N`-successor;
-* an outgoing dart followed by an incoming dart is the leftmost outgoing dart.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

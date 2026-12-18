@@ -9,14 +9,6 @@ public import BipolarBusemann.Frozen.Infinite.lamId
 public import BipolarBusemann.Frozen.Infinite.endId
 public import BipolarBusemann.Frozen.Infinite.shiftSeq
 
-/-!
-# Stage embedding across starts: the embedding of whole runs (packet LL-B1)
-
-`Emb.step` combines the east and face steps.  `Emb.run` runs the same steps from the initial state and
-from an arbitrary reachable state `T`: the stage of start `a` embeds into the stage of start `a' ≤ a`,
-sending the active edge `λ_t` to the active edge `λ_t` of the earlier start.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

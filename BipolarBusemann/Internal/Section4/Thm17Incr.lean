@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Thm17Edge
 public import BipolarBusemann.Frozen.Busemann.BusemannAlong
 
-/-!
-# `thm_1_7_iii`: the bounds on the increments (packet III, S17.0 and S17.4)
-
-Almost surely, for every function `U` with the Busemann property along `{x_k}` (`BusemannAlong`), the increment
-`U(k) - U(k-1)`, `k ≥ 1`, is the eventual difference `XDP(x_k, w_j) - XDP(x_{k-1}, w_j)` along the admissible sequence
-`w = eastVtx` (`ae_east_admissible`), and the edge `x_{k-1} → x_k` (`t17_hom`) gives `≤ -1` in the LDP case and `≥ -1` in
-the SDP case.  No uniqueness argument and no `busLim` are needed.
--/
-
 @[expose] public section
 
 noncomputable section

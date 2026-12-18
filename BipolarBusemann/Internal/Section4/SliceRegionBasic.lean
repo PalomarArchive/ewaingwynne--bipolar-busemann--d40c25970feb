@@ -8,20 +8,6 @@ public import BipolarBusemann.Internal.Section4.Lemma43Final
 public import BipolarBusemann.Internal.Section4.Lemma413Side
 public import BipolarBusemann.Internal.Section4.Thm17Quad
 
-/-!
-# Slice structure (packet SS), the elementary facts: S0, V1, O1
-
-* `faceSide_edges_finite` (**S0**): a face of `M_{0,∞}` has finitely many boundary edges (they are the edges of
-  the face recorded by one face step); `sliceDSet_finite`: the edge set of a slice with a finite region is finite.
-* `ae_segments_vertex_disjoint` (**V1**): the segments of `P_{x_{k-1}}`, `P_{x_k}` before the coalescence share no
-  vertex except the coalescence vertex (`ae_qgeod_merge` and the minimality of `θ`).
-* `sliceBdy_edge`, `ae_boundary_edge` (**O1**): for `k ≥ 1` the edge `λ_{η_{k-1}}` goes from `x_{k-1}` to `x_k` and
-  has the external face of `M_{0,∞}` on its right (it is created by an east step, and an edge with a face on its
-  right is created by the face step of that face).
-* `theta_fst_pos_east`, `ae_root_mem_sliceDSet_east`: for `k ≥ 1` the first coalescence number `θ_k^-` is positive
-  (acyclicity with the boundary edge), so the root edge `p 0` is an edge of the slice.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelQGen
 
-/-!
-# Edge deletion for `Plan.mkMap`: rotation orbits (packet K5c, part 1)
-
-Generic facts on the peeled map `Plan.mkMap h` of a well-formed plan.  The plan is *junction-regular*
-(`Plan.Junc`): the new face permutation `psi` agrees with `φ` on every surviving dart except at finitely
-many *junctions* `e`, where `psi e = φ x` and `φ e = α x` for a deleted dart `x`.  Under `Junc` the new
-rotation of a surviving dart `d` is `rot d` if that dart survives and `rot (rot d)` otherwise (the dart
-`rot d` being deleted).  Hence the vertices of the peeled map are the rotation orbits of `M` that contain a
-surviving dart (`sameCycle_keptRot_iff`).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

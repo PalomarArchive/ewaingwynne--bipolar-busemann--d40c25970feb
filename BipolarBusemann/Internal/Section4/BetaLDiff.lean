@@ -4,13 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BetaLShift
 public import BipolarBusemann.Internal.Section4.BetaLBasic
 
-/-!
-# Lemma 4.2 helpers (packet B2-pre): finite symmetric difference of `β_n^L` and `β_m^L`
-
-Mirror of `rightTimes_finite_diff` (IN7): for `n ≤ m`, `β_m^L(k) ∈ β_n^L` for `k > m - n` and
-`β_n^L(k) ∈ β_m^L` for `k > ulW ξ n m`; hence the two differences are finite (`betaL_symmDiff_finite`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -14,15 +14,6 @@ public import BipolarBusemann.Frozen.Geodesic.faceOf
 public import BipolarBusemann.Frozen.Geodesic.IsLeftmostGeodesic
 public import BipolarBusemann.Frozen.Geodesic.IsRightmostGeodesic
 
-/-!
-# The mirror swaps the sides of a path (packet CG12, part 2)
-
-`sideDarts_mirror`: `SideDarts M.mirror P b = SideDarts M P (!b)`, because the faces of the mirror are
-the images of the faces of `M` under `faceEquiv` (a face through `d` in the mirror is the image of the
-face through `edgeInv d`), which exchanges the faces left and right of `P`.  Consequently
-`IsRightmostGeodesic M.mirror X P ↔ IsLeftmostGeodesic M X P` and conversely.
--/
-
 @[expose] public section
 
 noncomputable section

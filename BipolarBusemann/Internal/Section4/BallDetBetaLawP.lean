@@ -4,22 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetBetaLaw
 public import BipolarBusemann.Internal.Section4.RigidHdetStructShared
 
-/-!
-# `BallDet`, G3: the rotation law at the darts of the geodesic (packet BALLDET-F, round 3)
-
-Setting of `BallDetBetaLaw`.
-
-* `hat_of_LR_prime`: an edge of the lower-right boundary of a stage that borders a face of `M̂'` is the image of an
-  edge of `M(ẑ)` (it is the old active edge, or it is created by an east step with empty upper-right list of the
-  shifted walk, an `S_1` edge).
-* `beta_law_inA_fwdP`: `LinA` at a forward dart of `ι ∘ q` that is not shared.
-* `beta_law_inA_revP`: `LinA` at a reverse dart of `ι ∘ q`: the sector on the right of the geodesic contains no
-  dart of `C` (backwards along the rotation from the first dart of `C`: its right face is recorded and is a left face
-  of `ι ∘ q`, so the previous dart is again a dart of `C ∪ A`; at the reverse dart of the geodesic the right face of
-  an edge of the geodesic would be a left face, contradicting J1).
-* `beta_law_inA_all`: **`LinA`** for every dart of `A` at a frozen vertex.
--/
-
 @[expose] public section
 
 noncomputable section

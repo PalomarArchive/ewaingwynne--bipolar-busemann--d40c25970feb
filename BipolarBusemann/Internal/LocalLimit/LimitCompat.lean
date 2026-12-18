@@ -17,17 +17,6 @@ public import BipolarBusemann.Frozen.Local.Weights_IsPlaneLaw
 public import DirectedDistances.Probability.BSLocalCriterionSubspace
 public import DirectedDistances.Probability.BSLocalCylinderMeasurable
 
-/-!
-# Compatibility of balls, existence and uniqueness of the plane law (packet LL-B5, deliverable 1)
-
-* `ballCls_ball_succ`: the radius-`r` ball of the radius-`(r+1)` stub ball is the radius-`r` ball;
-* `localMap_ball_compat` (`hcompat`): `x.ball (r+1) = y.ball (r+1) → x.ball r = y.ball r`;
-* `exists_isPlaneLaw`: the unconditional existence of the law of the whole-plane map
-  (`exists_isPlaneLaw_of_compat` with `hcompat` discharged);
-* `isPlaneLaw_unique`: two finite measures satisfying `W.IsPlaneLaw` coincide (the cylinders form
-  a π-system generating the Borel σ-algebra).
--/
-
 @[expose] public section
 
 noncomputable section

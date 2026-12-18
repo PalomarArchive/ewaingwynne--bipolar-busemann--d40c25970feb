@@ -5,18 +5,6 @@ public import BipolarBusemann.Internal.Section4.Thm16Core
 public import BipolarBusemann.Frozen.Busemann.BusemannAlong
 public import BipolarBusemann.Frozen.Busemann.BusemannExistsAlong
 
-/-!
-# `thm_1_6`: assembly (packet B7, S16.4-S16.7)
-
-Almost surely, with `ζ = shiftSeq ξ 0` and `u k = x_k`:
-
-* `ae_isBusemann_exists`: `IsBusemann` has a solution (S16.3, `ae_busemann_const`; non-vacuous because the admissible
-  sequence `eastVtx` exists, S16.5, `ae_east_admissible`);
-* `ae_busemannExistsAlong`: conjunct 1 (S16.6);
-* `ae_busemannAlong_busLim`: conjunct 2 (S16.7): the explicit measurable functional `busLim` of QB2 is the Busemann function
-  (`busAlong_eq_of_isBusemann`: uniqueness given the admissible sequence `eastVtx`).
--/
-
 @[expose] public section
 
 noncomputable section

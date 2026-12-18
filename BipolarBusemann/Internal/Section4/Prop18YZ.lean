@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Prop18YMain
 
-/-!
-# Proposition 1.8, existence along `z_k` (packet B12a), part 4: conditional on the existence of the `z_k`
-
-`ae_prop18_z_of_exists` is a CONDITIONAL helper (distinct name; not the anchor provider).  Its hypothesis
-`hz` is the single missing planar input: almost surely every vertex `z_k` of the leftmost path `β_{-1}^V` of
-`M_{0,∞}` from `x_{-1}` exists (that `leftOutHalf (shiftSeq ξ 0)` stabilises along it).  Under `hz`, almost
-surely the `z_k` are vertices of `M̂_{τ_{-1},∞}` (Lemma 4.2 containment, `hatVtx_zVtx`), tails of active edges,
-a Busemann function exists and is unique (QB1 transported by BR2+), `eastVtx` is admissible, and `busLimZ` is the
-Busemann function.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -9,19 +9,6 @@ public import BipolarBusemann.Internal.KMSW.KMapPlanar
 public import BipolarBusemann.Internal.LocalLimit.BallExhaust
 public import BipolarBusemann.Internal.LocalLimit.PropsBall
 
-/-!
-# The whole-plane map is infinite and locally planar (packet LL-Q1, part 1)
-
-On `VertexExh ξ` the plane map exists and its radius-`r` ball is the window ball `BFun K r ξ`, the ball class
-of the finite stage `m_{-K,K}` rooted at `λ_0`, on the event `G_{K,r}` where all vertices within distance `r`
-of the root are off the outer cycle of the stage.
-
-* *locally planar*: the stage is planar (`kmap_isPlanar`) and the ball of a planar finite map is planar
-  (`PropsBall.repOf_planar`);
-* *infinite*: on `G_{K,r}` the outer dart is not within distance `r` of the root, so the ball has more than
-  `r` darts (`PropsBall.card_keep`).
--/
-
 @[expose] public section
 
 noncomputable section

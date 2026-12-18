@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The darts kept in the radius-`r` stub ball: all darts at vertices within distance `r` of the root, and the far
-ends (stubs) of their edges.  Source: `paper.txt:L927` ([BG25, Def. 3.8]; AUTO-6). -/
 def RFMapOn.Keep {D : Type} [Fintype D] [DecidableEq D] (A : RFMapOn D) (r : ℕ) : Set D :=
   A.Reach r ∪ A.edgeInv '' A.Reach r
 

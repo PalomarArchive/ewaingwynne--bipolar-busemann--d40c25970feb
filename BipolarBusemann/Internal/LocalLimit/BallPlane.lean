@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.LocalLimit.BallWindow
 public import BipolarBusemann.Frozen.Local.ballOfPlane
 public import BipolarBusemann.Frozen.Local.LocalMap_ball
 
-/-!
-# Lemma DC (ii): the ball of the whole-plane map on `G_{K,r}` (packet LL-B2)
-
-* `gev_mono`: `G_{K,r}` is monotone in `K`, and the window ball does not change;
-* `ballOfPlane_ball_eq`: if `ballOfPlane ξ 0 = some x` and `ξ ∈ GEv K r` then
-  `x.ball r = BFun K r ξ` (no almost-sure qualifier);
-* `ballOfPlane_eq_some_of_GEv`: if `ξ ∈ GEv (K r) r` for every `r` (for some `K r`), then
-  `ballOfPlane ξ 0 ≠ none`, and its ball of radius `r` is `BFun (K r) r ξ`.
--/
-
 @[expose] public section
 
 noncomputable section

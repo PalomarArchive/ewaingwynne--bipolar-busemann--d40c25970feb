@@ -7,17 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37Regen
 public import BipolarBusemann.Internal.Quadrant.Prop37Abs
 
-/-!
-# Prop 3.7, step 4: the conditional law of the past given `F_k` (packet G5; S37.4)
-
-For the σ-algebra `F_k = qFilt hf k` and `S` a set of words,
-`E[1_{ζ|[0,T_{m_k}) ∈ S} | F_k] = pastCond W k hf S (Ẑ(T_{m_k}), hf(past))` a.e. (`condExp_past`), where
-`pastCond` is the normalised free-walk weight of the first-passage words with fixed endpoint
-`Ẑ(T_{m_k})` and fixed value `hf` (`bg25:lem4.13`: the past is the free walk conditioned on `E(r)` and
-`L(τ_r) = l`).  No `condDistrib`: the proof is the product formula `qT_regen` plus the abstract
-fibre lemma `condExp_indicator_fiber`.
--/
-
 @[expose] public section
 
 noncomputable section

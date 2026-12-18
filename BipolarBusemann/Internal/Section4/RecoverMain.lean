@@ -6,15 +6,6 @@ public import BipolarBusemann.Internal.Section4.RecoverPhi
 public import BipolarBusemann.Internal.Quadrant.Prop37BallStab5
 public import BipolarBusemann.Frozen.Local.ballOfHalf
 
-/-!
-# Half-plane recovery (packet W1): `Φ̂ (ballOfHalf ζ) = ζ`
-
-`phiHalf_ballOfHalf`: if `BeadGood ζ` (which holds almost surely under every quadrant law started at `0`) and
-`ballOfHalf ζ = some x`, then `PhiHalf x = some ζ`.  The radius-`ρ` ball of `x` is the ball of the
-rooted flagged rotation system `halfA ζ m` of every large cut stage `m`; `CondH` is sound on these
-(`condH_sound`) and complete (`condH_complete`).
--/
-
 @[expose] public section
 
 noncomputable section

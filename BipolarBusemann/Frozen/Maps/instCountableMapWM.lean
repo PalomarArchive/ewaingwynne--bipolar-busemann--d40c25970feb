@@ -26,7 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The class type of planar acyclic maps with missing edges is countable.  Source: `paper.txt:L547-556`. -/
 instance instCountableMapWM : Countable MapWM := by
   have : ∀ N, Countable (DirectedMapWithMissing (Fin N)) := fun N => Finite.to_countable
   unfold MapWM

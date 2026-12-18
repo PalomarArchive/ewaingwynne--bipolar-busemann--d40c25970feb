@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.JordanLink
 
-/-!
-# The two sides of `β_n^L ∪ β_n` are disjoint (packet B2b, Jordan fact, part 5)
-
-Preliminaries: the cut `{j > m}` of Lemma 2.13 (`cut_straddle`), unboundedness of the times along `β_n`,
-and the alignment of the tail of `β_{t'}^L` with `β_n^L`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

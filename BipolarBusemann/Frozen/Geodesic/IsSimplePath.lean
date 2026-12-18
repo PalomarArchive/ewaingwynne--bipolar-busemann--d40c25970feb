@@ -24,7 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- A simple directed dart path: a dart path whose successive vertices are pairwise distinct.  Source: `paper.txt:L112-117, L1159-1164`. -/
 def IsSimplePath {N : ℕ} (M : DirectedMapWithMissing (Fin N)) (P : List (Fin N)) : Prop :=
   IsDartPath M P ∧
     (P.map (dartTailVertex M) ++ (P.getLast?.map (dartHeadVertex M)).toList).Nodup

@@ -6,22 +6,6 @@ public import BipolarBusemann.Internal.Section4.JordanMain
 public import BipolarBusemann.Internal.Section4.Lemma42Edge
 public import BipolarBusemann.Internal.Boundary.SubmapFaces
 
-/-!
-# `bh_hatMap'`, part 2: the left side of `β_n^L ∪ β_n` in the plane, and the edge dictionary (packet BH4)
-
-All faces of the plane lie on a side of `P' = β_n^L ∪ β_n` in the following sense, proved by the usual induction
-on the face index (`λ_{j-1}` has left face `j`, and its right face is older):
-
-* `rightFaces_ge`: every face `j ≤ n` is on the right of `P'`.  The induction goes upward; the only edge
-  straddling `n` that is not on `P'` is `λ_n`, which is an edge of `M̂_{n,∞}` (`lemma42_edges`).
-* `leftFaces_gt`: every face on the left of `P'` is created after time `n` (Jordan fact `jordan_disjoint`).
-* `leftFacesHalf_of_plane`: every plane left face of `P'` is, shifted, in `LeftFacesHalf ζ (betaEdgesHalf ζ)`.
-  The induction goes downward along the left faces of the edges `λ_{j-1}`, `j - 1 ≥ n`, which are never edges
-  of `β_n^L`, until an edge of `β_n` is met.
-* `lam_mem_side_true_iff`: the **edge dictionary** `λ_k ∈ SideEdgesHalf ζ (betaEdgesHalf ζ) true ↔
-  n + k ∈ hatEdges' ξ n`, for active edges.
--/
-
 @[expose] public section
 
 noncomputable section

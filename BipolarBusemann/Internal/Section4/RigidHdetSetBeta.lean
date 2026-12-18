@@ -6,15 +6,6 @@ public import BipolarBusemann.Internal.Section4.JordanMain
 public import BipolarBusemann.Internal.Section4.ContainPlane
 public import BipolarBusemann.Internal.Section4.RigidHdetSetHat
 
-/-!
-# `BallDet` set identifications, part 8: the two sides of `β_n` in `M_{n,∞}` are disjoint (packet BD-S)
-
-* `rightFacesHalf_to_plane`: a face of the right side of the half-plane `β_n` is a shifted face of the right side
-  of the plane path `β_n^L ∪ β_n`, created after time `n` (mirror of `leftFacesHalf_to_plane`).
-* `beta_left_right_disjoint`: `LeftFacesHalf ζ β ∩ RightFacesHalf ζ β = ∅` for `ζ = shiftSeq ξ n`
-  (with the plane Jordan fact `jordan_disjoint`).
--/
-
 @[expose] public section
 
 noncomputable section

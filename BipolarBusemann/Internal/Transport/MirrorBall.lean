@@ -7,17 +7,6 @@ public import BipolarBusemann.Frozen.Local.RFIso
 public import BipolarBusemann.Frozen.Local.RFIso_mirror
 public import BipolarBusemann.Frozen.Local.BallClass_mirror
 
-/-!
-# Mirror and balls: extracted ingredients of `ballCls_mirror` (packet LL-T4a)
-
-The proof of `ballCls_mirror` (`Internal/Mirror/Local.lean`) contains inline the facts below; here they are
-available as lemmas.
-
-* `RFMapOn.Reach_mirror`: `A.mirror.Reach s = A.Reach s`;
-* `RFMapOn.Keep_mirror`: `A.mirror.Keep r = A.Keep r`;
-* `RFMapOn.ballMirrorIso`: an isomorphism `A.mirror.ball r ≅ (A.ball r).mirror`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

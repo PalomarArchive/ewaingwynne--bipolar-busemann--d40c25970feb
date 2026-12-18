@@ -4,10 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Transport.RulePhi
 public import BipolarBusemann.Internal.Infinite.LamId
 
-/-!
-# Values of `phi` created by one KMSW step, and face cycles (packet LL-T1)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

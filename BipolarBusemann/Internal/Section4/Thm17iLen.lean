@@ -10,15 +10,6 @@ public import BipolarBusemann.Frozen.Maps.dmapSetoid
 public import BipolarBusemann.Frozen.Maps.instMeasurableSpaceOptionMapWM
 public import BipolarBusemann.Frozen.Maps.instMeasurableSpaceMapWM
 
-/-!
-# Boundary lengths of a class in `MapWM` and the slice increment (packet B10a-pre)
-
-* `mapLeftLen`, `mapRightLen`: the boundary lengths `leftLen`, `rightLen` of a class, by `Quotient.lift`
-  (they are invariant under `DIso`);
-* `sliceIncr k : Option MapWM → ℤ`: `rightLen - leftLen - [k ≥ 1]` of a slice class (`0` on `none`);
-  it is measurable for the discrete σ-algebra of `Option MapWM`.
--/
-
 @[expose] public section
 
 noncomputable section

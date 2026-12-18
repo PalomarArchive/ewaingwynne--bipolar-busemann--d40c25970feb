@@ -24,8 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The dual set of weights `Ω*` of (2.12): `ω*_{a,b} = ω_{b,a}` (`paper.txt:L1050-1059`).  The
-fields (1.3)-(1.5) for `Ω*` are proved by the reindexing `Equiv.prodComm`. -/
 def Weights.dual (W : Weights) : Weights where
   ω a b := W.ω b a
   η := W.η

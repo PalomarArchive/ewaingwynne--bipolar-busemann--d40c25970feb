@@ -8,13 +8,6 @@ public import BipolarBusemann.Internal.Boundary.BetaRMain
 public import BipolarBusemann.Internal.Boundary.BetaLFinal
 public import BipolarBusemann.Frozen.Infinite.pathTimes
 
-/-!
-# Lemma 2.13, submap: the straddle lemma (packet IN6)
-
-On `OscZ ξ`: for every `t` and `n`, `jR(t) ≤ n < jL(t)` iff `λ_t` is an edge of the path
-`β_n^L ∪ {λ_n} ∪ β_n^R` (`straddle_iff`), and `β^L` has times `< n`, `β^R` times `> n`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -6,17 +6,6 @@ public import BipolarBusemann.Internal.Transport.RulePhi
 public import BipolarBusemann.Internal.Infinite.CycMap
 public import BipolarBusemann.Internal.Infinite.OrbitVtx
 
-/-!
-# Lemma 4.13 (packet B3): corner persistence at the consumed vertices of `Z`
-
-If `g, f` are consecutive edges of the right boundary of the face `F_k` created at time `N^L_k` (in particular
-consecutive edges of `Z = ∂^L M_{N^R_k, N^L_k - 1}`), then in every later stage `m ≥ N^L_k`:
-`phi (2g) = 2f`, `leftNb (2f) = 2g + 1` (so the corner immediately to the left of the out-dart `2f` is the
-reversed in-dart of `g`), and `isLeftOut (2f)` holds (`corner_isLeftOut`).  This is the *existence* half of
-"`f` is the leftmost outgoing edge at `tail f` in `M_{0,∞}`"; uniqueness (no other out-dart at the vertex
-satisfies `isLeftOut`) is not proved here.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

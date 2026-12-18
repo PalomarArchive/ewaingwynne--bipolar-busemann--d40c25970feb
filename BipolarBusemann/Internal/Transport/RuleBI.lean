@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Transport.RuleStable
 
-/-!
-# The east-block invariant `BI` (packet LL-T1)
-
-For an edge `e = λ_n` created by an east step from `g = λ_{n-1}`, the outgoing darts at the tail of `e`
-form a block `2 f₀, …, 2 f_r` (`f₀ = e`) with `phi (2 g) = 2 f_r`, `phi (2 f_{i+1} + 1) = 2 f_i`, and
-`phi (2 e + 1)` a reverse dart.  This persists under every later step.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

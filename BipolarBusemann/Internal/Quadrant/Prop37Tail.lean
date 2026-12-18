@@ -7,20 +7,6 @@ public import Mathlib
 public import DirectedDistances.Probability.IIDHewittSavage
 public import BipolarBusemann.Internal.Quadrant.Prop37TailInv
 
-/-!
-# Prop 3.7, tail triviality, step 4: the Hewitt–Savage argument (packet G6; S37.7)
-
-`tail_trivial`: every event of `⨅ k, qFiltN μ X k` has `μ`-probability `0` or `1`
-(`bg25:lem4.15#hewitt-savage`).
-
-Proof.  Each `F'_k = F_{k+1} ∨ 𝒩` event is a.e. a set `{qPhi (k+1) ∈ H_k}`, which a.e. is `Zs⁻¹ B_k`
-for a measurable set `B_k` of segment sequences (`ae_qPhi_eq_zPsi`).  All the `B_k` agree a.e. under the
-law of `Zs`, which is the i.i.d. product law.  For a permutation `σ` of the first `N` indices,
-`σ⁻¹ B_k` and `B_k` differ only on `{zMk z (k+1) < N}`, whose probability tends to `0`
-(`m_k → ∞`).  Hence `B_0` is a.e. invariant under all finite permutations; `⋂_σ σ⁻¹ B_0` is exactly
-invariant, a.e. equal to `B_0`, and `iid_sequence_hs_zero_one` applies.
--/
-
 @[expose] public section
 
 noncomputable section

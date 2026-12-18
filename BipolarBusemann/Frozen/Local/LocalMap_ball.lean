@@ -26,7 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The radius-`r` ball class of a point of `LocalMap`.  Source: `paper.txt:L927`. -/
 def LocalMap.ball (r : ℕ) (x : LocalMap) : BallClass := x.1 r
 
 end BipolarBusemann

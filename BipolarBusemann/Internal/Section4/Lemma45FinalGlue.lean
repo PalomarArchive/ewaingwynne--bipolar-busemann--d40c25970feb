@@ -4,22 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetGlueH3Ae
 public import BipolarBusemann.Internal.Section4.Lemma45DoneMeas
 
-/-!
-# Lemma 4.5 from pointwise gluing statements for clauses 1 and 2 (packet BALLDET-F, round 3)
-
-`BallDet` asks for a radius `R` depending only on the target radius `r` (and the past list).  For clause 3 this
-holds (`glue3_det`: the interface of the old map and the piece is finite, `R = r + |UR| + 2`).  For clauses 1 and 2
-the two pieces `M̂'` and the left part of `M̂` are glued along the *infinite* path `β_n`, and a single large face of
-`M̂'` can bring a far vertex of `β_n` within bounded distance of the root, so no radius depending on `r` alone can
-work.  What `lemma45_of_determined` needs is only the pointwise determination `hdet`.
-
-* `hdet_of_glue_loc`: **conditional helper.**  The hypothesis `hdet` of `lemma45_of_determined` from the two
-  *pointwise* gluing statements `h1`, `h2` (equal pieces give equal glued restrictions `ballOfSub ζ₀ D ∅ (ι (q 0))`,
-  `D` the glued edge set of clauses 1, 2) for an almost sure event `G`; clause 3 is `glue3_det`.
-* `lemma45_of_glue_loc`: **conditional helper** (not the statement `lemma45`): the conclusion of Lemma 4.5 from
-  `h1`, `h2`.
--/
-
 @[expose] public section
 
 noncomputable section

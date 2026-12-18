@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.FinGeodBead
 public import BipolarBusemann.Internal.Quadrant.BeadRestrictStage
 
-/-!
-# The bead chain as a chain of restrictions (packet G3, part 5c)
-
-If the finite map `M` is `KIso` to a good state `S` and `M'` is a `KSubDM` of the same state for the
-edge set `D` (no extra missing edges), then the dart map `ι` of `M'` into `M` is an `IsRestriction`
-(`isRestriction_of_ksub`).  For the bead chain `B_j ⊂ B_J` of the quadrant map, `B_J` is `KIso` to the
-stage `m_J` and `B_j` is a `KSubDM` of the same stage for the edges `< m_j + 1`
-(`ksubDM_of_kiso`), so `B_j` is a restriction of `B_J`.
--/
-
 @[expose] public section
 
 noncomputable section

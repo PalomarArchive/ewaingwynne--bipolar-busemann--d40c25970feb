@@ -23,10 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `M'` is the restriction of `M` to the dart set `ι(Fin N')` (closed under `edgeInv`): `ι` commutes
-with the edge involution, preserves the flags, and the rotation of `M'` is the first return of the
-rotation of `M` to the dart set (the submap consisting of the corresponding vertices, edges and faces,
-as in the definition of `M^L`, `M^R` in Lemma 2.19, `paper.txt:L1274-1279`). -/
 def IsRestriction {N N' : ℕ} (M : DirectedMapWithMissing (Fin N)) (M' : DirectedMapWithMissing (Fin N'))
     (ι : Fin N' ↪ Fin N) : Prop :=
   (∀ d, ι (M'.edgeInv d) = M.edgeInv (ι d)) ∧

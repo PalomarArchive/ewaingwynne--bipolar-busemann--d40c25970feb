@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Infinite.CycMap
 public import BipolarBusemann.Internal.Infinite.EmbRun
 
-/-!
-# Local structure at interior vertices is preserved by an embedding (packet LL-B1)
-
-For `Emb s S π ψ`: `phi?` and `phiInv?` commute with `pD π` on every dart of `s` that is not on the outer
-cycle of `s`; darts at a vertex that is not on the outer cycle of `s` are not on the outer cycle of `S`
-after embedding, and no new darts appear at the image vertex.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

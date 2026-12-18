@@ -3,21 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.FinGeodScan
 
-/-!
-# Consistency of the greedy geodesics along a cut vertex (packet G3, part 5, step S36.7)
-
-Let `M'` be a restriction of the bipolar map `M` (the bead `B_j` inside `B_J`) with a vertex `c`
-(the image of the sink of `M'`) that every directed path of `M` from a vertex of `M'` to the sink of
-`M` passes through (`RestrictLink.cut`), such that the dart paths from a vertex of `M'` to `c` stay
-in `M'` (`RestrictLink.closed`), and such that the scan reference at the source agrees
-(`RestrictLink.corner`).  Then for every vertex `x'` of `M'`, the greedy (equivalently
-barrier-extreme) XDP geodesic `g` of `M` from `x'` to the sink of `M` has, as initial segment up to
-`c`, the greedy geodesic `g'` of `M'` from `x'` to its sink: `g = g'.map ι ++ k`
-(`greedy_consistency`, `barrierLeftmost_consistency`, `barrierRightmost_consistency`).
-
-`RestrictLink.identity` shows that the hypotheses are satisfiable (`M' = M`).
--/
-
 @[expose] public section
 
 noncomputable section
@@ -208,7 +193,6 @@ theorem restrictLink_refl (hB : IsBipolar M) : RestrictLink (isRestriction_refl 
     exact ⟨⟨by simp, by simp⟩, by simp, by simp, fun _ => rfl⟩
   closed t' ht' x' g hg d hd := ⟨d, rfl⟩
   corner s' a₀' hs' h := by rw [vmap_refl]; exact h
-
 
 end FinGeod
 

@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidHdetStructArc
 
-/-!
-# The structure theorem for the gluing `stageN ζ (n + j) = stageN ζ n ⊕ stageN (shiftN n ζ) j` (packet G-ST)
-
-`glue_struct` collects, for `T = stageN ζ n`, `S = stageN ζ (n + j)`, `s = stageN (shiftN n ζ) j`:
-
-* the embedding `EmbV s S π ψ` with `Cover T s S π` (every edge of `S` is old or an image) and the first-return clause
-  `NFR s S π`;
-* every old dart `d` has a unique block `B` of new-only darts (`IsBlock`), every block dart is an image dart, and
-  consecutive block darts are consecutive in the rotation of `s` (`block_chain`);
-* the blocks are non-empty only at top darts of `T` (outer-cycle corners), at most one per vertex.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

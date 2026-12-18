@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BdCoreSetup
 public import BipolarBusemann.Internal.Quadrant.Persist
 
-/-!
-# N1, left selector (packet BD-CORE): the half-plane leftmost out-edge is the plane one
-
-At a vertex whose image is interior in the plane stage `S`, every present out-dart `d` of the half-plane stage
-`s` is off the outer cycle of `s`, and `S.isLeftOut (pD π d) = s.isLeftOut d` (`bd_isLeftOut_pD`).  Hence the
-`s`-leftmost out-dart is the preimage of the `S`-leftmost out-dart, with no definedness hypothesis
-(`leftOut_half_plane_nodef`).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,23 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreGeod2Comp
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 3, part 7: the q-most geodesic prefix is transported
-
-`LocalRuleAt left X ζ x P K t`: the local rule of `GeodFacts` at the stage `K` and the index `t`.
-
-`prefix_core`: **the geodesic transport at one pair of stages.**  Let `f` be a `RestrPartIso` between stage
-restrictions of two walks, with inverse `g`; let `P ⊆ D`, `P' ⊆ D'` be geodesics from `x`, `x'` satisfying the
-local rule at the indices below `i`, `i'`, with `f (2 * P i) = 2 * P' i'`, and let the outer darts at `x` be
-mapped to the outer darts at `x'`.  Then `i = i'` and `f (2 * P s) = 2 * P' s` for `s < i`.
-
-Proof.  The images of the first `i` edges of `P`, followed by `P'` from `i'`, form a directed sequence from `x'`
-ending on `P'`; comparing lengths in both walks gives `i = i'` (`geod_index_bound`), and both transported
-sequences are infinite geodesics (`isInfGeodesic_splice`).  At the first index `t` where `f (2 * P t)` differs
-from `2 * P' t`, the local rule in each walk says that the competitor does not leave into the sector on the
-q-side; transporting one statement by `g`, the two contradict the cyclic dichotomy (`secD_cyc1`, `secD_cyc2`).
--/
-
 @[expose] public section
 
 noncomputable section

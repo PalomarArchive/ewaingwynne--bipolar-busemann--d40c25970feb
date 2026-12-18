@@ -27,7 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The time of the leftmost outgoing edge at the vertex `[(j, σ)]` of `M_{-∞,∞}` (`paper.txt:L316-333`). -/
 def leftOutPlane (ξ : ℤ → Step) (j : ℤ) (σ : Bool) : Option ℤ := planeLim KState.leftOut ξ j σ
 
 end BipolarBusemann

@@ -5,23 +5,6 @@ public import BipolarBusemann.Internal.Section4.CommonCutDesc
 public import BipolarBusemann.Internal.Section4.CommonCutSep
 public import BipolarBusemann.Internal.Section4.ContainPath
 
-/-!
-# Common cut vertices of the maps `M̂_{τ_l,∞}` (packet B6b; BG25 Lemma 5.3, S16.1-S16.2)
-
-All statements are in `H0 = HalfPlane (shiftSeq ξ 0)` (the quiver of `M_{0,∞}`); every distance and path statement names the
-carrier explicitly (ERRATA R6).  `x_l = λ_{τ_l}^-` is `hpOf (shiftSeq ξ 0) x` with `xk (shiftSeq ξ 0) l = some x`.
-
-* `eventually_reach_hatCut`: a vertex `y` reachable from `x_l` reaches the `j`-th cut vertex of `M̂_{τ_l,∞}` for all
-  large `j` (the bead of the cut vertex eventually contains `y`);
-* `common_cuts`: almost surely, for every `K`, there is an injective sequence `v_m` of vertices of `M_{0,∞}`, a tail of
-  the sequence of cut vertices of `M̂_{τ_{-K},∞}`, such that for every `l ∈ [-K, K]` `v_m` is reachable from `x_l` and all
-  but finitely many vertices reachable from `x_l` are separated from `x_l` by `v_m` (`FinSep`).  The proof avoids the
-  boundary-by-boundary comparison of the paper: the right boundaries of `M̂_{τ_l,∞}` and `M̂_{τ_{-K},∞}` merge
-  (`ae_common_descendant`, from `lemma_2_15_right`), so some cut vertex `u` of `M̂_{τ_l,∞}` is reachable from `x_{-K}`;
-  a far cut vertex `v` of `M̂_{τ_{-K},∞}` not on a fixed path `x_{-K} → u` then separates `x_l` from everything outside
-  the finite set `AvoidSet x_l u ∪ AvoidSet x_{-K} v` (`avoidSet_subset_union`).
--/
-
 @[expose] public section
 
 noncomputable section

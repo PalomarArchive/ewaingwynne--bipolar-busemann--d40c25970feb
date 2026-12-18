@@ -6,16 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.LocalLimit.BallExhaust
 
-/-!
-# State-level facts for the exhaustion (packet LL-B3b, second half)
-
-Facts about the runs `stageN ζ n` of the KMSW procedure used to show that a vertex of `λ_s` is interior
-at a later stage: new vertices have large ids (`ur_tail_new`, `lr_head_new`), the invariant
-`NoTailHead` (no tail of an upper-right edge is the head of a lower-right edge), the first edge `0` leaves
-the upper-left boundary after a first face step (`zero_not_mem_UL`), and the explicit new active edge
-after a face step.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -150,7 +140,6 @@ theorem lr_head_new (ζ : ℕ → Step) (T : ℕ) :
       · exact Or.inl h
       · right
         rw [(step_edge_ends _ hs _ (edge_lt_of_mem_LR he)).2]; exact h
-
 
 /-- No tail of an upper-right edge is the head of a lower-right edge. -/
 theorem noTailHead (ζ : ℕ → Step) (n : ℕ) :
@@ -302,7 +291,6 @@ theorem zero_not_mem_UL (ζ : ℕ → Step) {x y : ℕ} (h0 : ζ 0 = Step.face x
       have := stageN_E_mono ζ (Nat.zero_le n)
       omega
 
-
 /-- The vertices on the outer cycle: tails of `UL`, `UR` edges and heads of `LR`, `LL` edges. -/
 theorem intV_iff (s : KState) (v : ℕ) :
     IntV s v ↔ (∀ e ∈ s.UL, (s.edge e).tail ≠ v) ∧ (∀ e ∈ s.UR, (s.edge e).tail ≠ v) ∧
@@ -360,7 +348,6 @@ theorem intV_head_lam (ζ : ℕ → Step) {s I J : ℕ} (hsI : s ≤ I) (hIJ : I
     rw [← heq]
     obtain ⟨_, h2⟩ := hJ.src_ll e he
     exact h2
-
 
 /-- The tail of `λ_T` is the head of an earlier `λ_s` (`1 ≤ s < T`), under the following hypotheses: the
 upper-right boundary is non-empty at times `1, …, T`, the first step is a face step, and if step `T` is a

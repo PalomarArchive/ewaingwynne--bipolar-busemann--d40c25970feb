@@ -26,9 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- A cut vertex of the quadrant map built from `ζ` (Definition 3.2, `paper.txt:L1548-1552`, S3-P5): a vertex
-on both the left boundary (`leftBdyVtx`) and the right boundary (the vertices `eastVtx ζ j` of
-`{λ̂_0} ∪ β̂^R`, `λ̂_0^-` included), the boundaries being read off the eventual boundary lists. -/
 def CutVertex (ζ : ℕ → Step) (v : ℕ) : Prop :=
   (∃ i, leftBdyVtx ζ i = some v) ∧ ∃ j, eastVtx ζ j = some v
 

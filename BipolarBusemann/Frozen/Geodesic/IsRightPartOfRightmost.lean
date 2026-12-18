@@ -33,8 +33,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `x ∈ MAll` is (the class of) `M^R` for the RIGHTMOST XDP geodesic `P` of the representative `M`: as `IsRightPart` with
-`IsRightmostGeodesic` in place of `IsLeftmostGeodesic` (Lemma 2.19, `paper.txt:L1274-1285`). -/
 def IsRightPartOfRightmost (X : XDPKind) {n ℓ r : ℕ} (M : Rep n ℓ r) (x : MAll) : Prop :=
   ∃ P, IsRightmostGeodesic M.1 X P ∧
     ∃ (N' : ℕ) (M' : DirectedMapWithMissing (Fin N')) (ι : Fin N' ↪ Fin (2 * n)),

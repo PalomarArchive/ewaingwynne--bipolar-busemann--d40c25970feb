@@ -26,10 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The positions `(i, j)` of the first cut vertex `c ≠ λ̂_0^-` of the quadrant map built from `ζ`, in the order
-that respects the orientations of the boundary paths: `i ≥ 1` least such that the `i`-th vertex of the left
-boundary is a cut vertex, and `j` least such that the `j`-th vertex of the right boundary is that vertex;
-`none` if there is no cut vertex (`paper.txt:L1925-1931`). -/
 def firstCutIdx (ζ : ℕ → Step) : Option (ℕ × ℕ) := by
   classical
   exact if h : ∃ i, 1 ≤ i ∧ ∃ j v, leftBdyVtx ζ i = some v ∧ eastVtx ζ j = some v then

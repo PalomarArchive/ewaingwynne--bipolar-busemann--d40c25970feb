@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Frozen.Maps.Rep
 public import BipolarBusemann.Internal.Maps.FaceShape
 
-/-!
-# Start of the surjectivity induction for `Rep n ℓ r` (packet K2)
-
-For `M ∈ Rep n ℓ r` the external `faceSucc`-cycle is a forward run of length `ℓ` (from the source to the
-sink; the left boundary path) followed by a backward run of length `r` (from the sink back to the
-source; the reversed right boundary path); every face has a forward run of length `a ≥ 1` and a
-backward run of length `c ≥ 1` and the frozen `faceType` of its darts is `(c, a)`, i.e. (number of
-backward darts, number of forward darts).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Infinite.StepLoc
 
-/-!
-# Active edges (packet LL-B1)
-
-The active edge `λ_k` of the stage `stageN ζ k` is a new edge id or a previously missing edge, never an
-earlier active edge (`lamId` is injective), and every present edge of a stage is some `λ_i`, `i ≤ k`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

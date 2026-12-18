@@ -26,10 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The leftmost XDP geodesic from the source to the sink of `M` (Definition 2.16,
-`paper.txt:L1160-1167`; S2-P9): an XDP geodesic `P` such that every XDP geodesic lies weakly to the
-right of `P`, i.e. all its darts lie in the closed right side of `P` (the region of faces to the right
-of `P`, including `P`). -/
 def IsLeftmostGeodesic {N : ℕ} (M : DirectedMapWithMissing (Fin N)) (X : XDPKind) (P : List (Fin N)) : Prop :=
   IsXDPGeodesic M X P ∧ ∀ Q, IsXDPGeodesic M X Q → ∀ d ∈ Q, d ∈ SideDarts M P false
 

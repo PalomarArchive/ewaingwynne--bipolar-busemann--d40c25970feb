@@ -25,7 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The increment `Z(n) - Z(m) = ∑_{m < k ≤ n} ξ k` of the walk with increments `ξ` (`m ≤ n`).  Source: `paper.txt:L711-712`. -/
 def incr (ξ : ℤ → Step) (m n : ℤ) : ℤ × ℤ := ∑ k ∈ Finset.Ioc m n, (ξ k).vec
 
 end BipolarBusemann

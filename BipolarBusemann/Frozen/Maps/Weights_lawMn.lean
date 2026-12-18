@@ -29,13 +29,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The law of the random `Ω`-weighted bipolar-oriented planar map `M_n` of size `n` with left
-boundary length `ℓ` and right boundary length `r` (Definition 1.3, (1.2); `paper.txt:L183-203`): the
-class `m` has mass `C_{n,ℓ,r}⁻¹ ∏_{a,b} ω_{a,b}^{f_{a,b}(m)}`.  It is defined for every `Ω`, as a
-normalized sum of Dirac masses, with the normalization in `ℝ≥0∞`: it is a probability measure exactly
-when `0 < C_{n,ℓ,r}` (the paper's premise, footnote 4) and is the zero measure when `C_{n,ℓ,r} = 0`
-(`0⁻¹ = ⊤` acts on the zero measure).  No fallback distribution is chosen; statements about it
-carry the hypothesis `0 < W.massMn n ℓ r`. -/
 def Weights.lawMn (W : Weights) (n ℓ r : ℕ) : Measure (Mnlr n ℓ r) :=
   (W.massMn n ℓ r)⁻¹ • Measure.sum fun m => (weight W.ω m : ℝ≥0∞) • Measure.dirac m
 

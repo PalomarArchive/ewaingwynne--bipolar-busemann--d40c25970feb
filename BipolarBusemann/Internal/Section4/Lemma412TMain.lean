@@ -6,21 +6,6 @@ public import BipolarBusemann.Internal.Section4.Lemma412Main
 public import BipolarBusemann.Internal.Section4.Lemma412QMain
 public import BipolarBusemann.Internal.Section4.SliceClassCond
 
-/-!
-# `HTransportQuad` (packet T6bF-2), part T4: the split of the slice transport
-
-`HTransportQuad` (`Lemma412Main`) is the conjunction of
-
-* `HQuadMirror`: the quadrant-to-quadrant mirror transport
-  `H_k(M̂_{τ₁}(ξ)) = mirror (G^{q̄}_k(M̂_{τ̄₁}(Ψ ξ)))`;
-* `HGReindex W.dual`: the index shift `G_k(M̂_{τ̄₁}(η)) = G_{k+1}(M_{0,∞}(η))`, as an almost sure statement for
-  the walk `η` of `W.dual` (the `G`-analogue of `HQuadCompare`, with the shift `τ̄₁` and `qm_y_x_index`);
-
-`hTransportQuad_of_parts` is the (proved) combination.  `sliceMap_mirror_of_mirrorRestrPartIso` is the class
-form of the mirror transport in the exact shape consumed by `HQuadMirror` (a corollary of
-`ofRel_ksubDM_mirror_congr`).
--/
-
 @[expose] public section
 
 noncomputable section

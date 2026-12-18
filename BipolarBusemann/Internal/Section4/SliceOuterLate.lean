@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceOuterRet
 public import BipolarBusemann.Internal.Section4.SliceOuterEast
 
-/-!
-# Slice structure (packet SS), round 3: late stages carry `SliceLate`; `ae_sliceRestrData`, `ae_sliceG_isSome`
-
-* `sliceLate_eventually`: for the two geodesics from `x_{k-1}`, `x_k`, every late stage satisfies `SliceLate`
-  (this is the non-vacuity of `SliceLate` and `SliceFrame` for the real objects).
-* `ae_sliceRestrData`: the four facts of `SliceRestrData`, almost surely (interface statement).
-* `ae_sliceG_isSome`: almost surely all slices `G_k` exist (interface statement).
--/
-
 @[expose] public section
 
 noncomputable section

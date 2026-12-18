@@ -11,23 +11,6 @@ public import BipolarBusemann.Frozen.Maps.MLR
 public import BipolarBusemann.Frozen.Maps.MAll
 public import BipolarBusemann.Frozen.Maps.weight
 
-/-!
-# The class-level gluing map `Phi` (packet CG10, part 4)
-
-For `ℓ, h, r : ℕ` and `X : XDPKind`:
-
-* `MLCls X ℓ h`: the pairs `(n, c)` with `c : Mnlr n ℓ h` a class having a representative whose
-  right boundary is its unique XDP geodesic (the set `M^L_{ℓ,h}` of the paper);
-* `MRCls X h r`: the pairs `(n, c)` with `c : Mnlr n h r` a class having a representative whose left
-  boundary is an XDP geodesic;
-* `glueCls`: the glue on classes, `PhiMap X a b : MLR ℓ r` the class of the glue of `(a, b)`.
-
-Results: `PhiMap` is injective (`PhiMap_injective`), its range is the set of classes `m` with
-`geodLen? X m.2 = some h` (`PhiMap_range`), and `leftPart?`, `rightPart?`, `geodLen?` of
-`PhiMap X a b` are `a`, `b`, `h` (`leftPart?_PhiMap`, `rightPart?_PhiMap`, `geodLen?_PhiMap`).  The
-weights satisfy (2.21) (`weight_PhiMap`).
--/
-
 @[expose] public section
 
 noncomputable section

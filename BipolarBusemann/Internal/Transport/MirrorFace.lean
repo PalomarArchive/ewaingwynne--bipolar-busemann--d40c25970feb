@@ -5,18 +5,6 @@ public import BipolarBusemann.Internal.Transport.FaceCorrIso
 public import BipolarBusemann.Internal.Transport.MirrorVtx
 public import BipolarBusemann.Internal.Boundary.FaceEx
 
-/-!
-# The mirror face map (packet LL-T4e2, part 1)
-
-* `faceTimes ξ`: the times of the faces of the plane map `ξ`;
-* `MirrorFaceMap I`: a bijection `fm` between the face times of `ξ` and `η` that sends the left (right) face
-  of the edge `t` of `ξ` to the right (left) face of the edge `I.tm t` of `η`;
-* `exists_mirrorFaceMap_of_tmData`: existence, for a `MirrorPlaneIso` whose time bijection has window data
-  (`TmData`) in both directions (a bare `MirrorPlaneIso` forgets this data);
-* `exists_mirrorFaceMap`: existence of a `MirrorPlaneIso` with a `MirrorFaceMap`;
-* `ae_mirrorFaceMap`: the almost sure version for `η = Psi ξ`.
--/
-
 @[expose] public section
 
 noncomputable section

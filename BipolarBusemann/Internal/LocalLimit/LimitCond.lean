@@ -9,18 +9,6 @@ public import BipolarBusemann.Internal.LocalLimit.WindowStep
 public import BipolarBusemann.Internal.LocalLimit.ExhaustMain
 public import BipolarBusemann.Frozen.Walk.Weights_lawZ
 
-/-!
-# The finite rooted law as a uniform-edge walk law (packet LL-B5, deliverable 2, part 3)
-
-For `n = m + 1` and `ℓ, r ≥ 1`, with `E = coneEvent n ℓ r` and `P = W.lawZ`:
-
-* `lawMnRooted_eq_cond`: `lawMnRooted n ℓ r T = n⁻¹ ∑_{j ≤ m} P[ locOf (shiftSeq ξ 0) m j ∈ T | E ]`
-  for every measurable `T ⊆ LocalMap` (Theorem 2.5 and Corollary 2.6: the class of the cone walk has
-  mass `P(cyl w) / P(E)`; the edges of `M_n` are `λ_0, …, λ_m`);
-* `isProbabilityMeasure_lawMnRooted`: `lawMnRooted n ℓ r` is a probability measure as soon as
-  `P(E) > 0`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

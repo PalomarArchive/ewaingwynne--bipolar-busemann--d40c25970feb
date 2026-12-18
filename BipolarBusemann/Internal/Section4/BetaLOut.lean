@@ -9,14 +9,6 @@ public import BipolarBusemann.Internal.KMSW.QKMap
 public import BipolarBusemann.Internal.KMSW.QIsQMain
 public import BipolarBusemann.Internal.KMSW.QMap
 
-/-!
-# Lemma 4.2 helpers (packet B2-pre): existence of the leftmost out-edge at an interior vertex
-
-For an interior vertex `endId ζ t σ` of the stage `stageN ζ k`, the selector `KState.leftOut` returns an
-edge, and that edge has a time (`leftOut_exists_of_interior`).  The proof reads the vertex in the
-completed map `kmapQ`, where `FaceShape.leftmost_out_unique` applies.
--/
-
 @[expose] public section
 
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex

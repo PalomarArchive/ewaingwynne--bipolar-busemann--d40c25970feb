@@ -26,9 +26,7 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 namespace BipolarBusemann
 
 open Classical in
-/-- The finite directed map with missing edges `M` as a rooted flagged rotation system, rooted at the dart
-`d` (the tail dart of the root edge in all uses): same `edgeInv`, `rot`, flags (`decide`).  Source:
-`paper.txt:L547-556`, `paper.txt:L927`. -/
+
 def rfRootedAt {N : ℕ} (M : DirectedMapWithMissing (Fin N)) (d : Fin N) : RFMap N where
   edgeInv := M.edgeInv
   inv_invol := M.edgeInv_invol

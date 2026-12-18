@@ -4,19 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceTransportRegion
 public import BipolarBusemann.Internal.Section4.SliceRigidReduce
 
-/-!
-# Slice transport (packet TR), part 3: the good set `SliceGood3` and `hT` from the segment transport
-
-* `SliceFramesAll`, `SliceGood3`: `SliceGood2` together with the late-stage frames of every slice
-  (`ae_slice_region_colour`).
-* `ae_sliceGood3`: `SliceGood3` holds almost surely.
-* `sideTransport_of_segTransport`: the transport statement `hT` of `slices_determined_of_sideTransport`
-  (for `SliceGood3`) from the transport of the segments and of the outer arc `B` alone, using
-  `sliceDSet_transport` for the region.
-* `slices_determined_of_segTransport`: conditional helper (distinct name) for `slices_determined` in the
-  uniform form.
--/
-
 @[expose] public section
 
 noncomputable section

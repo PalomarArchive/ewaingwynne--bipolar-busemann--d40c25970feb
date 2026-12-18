@@ -26,9 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The Busemann function of the quiver along `{u_k}_{k ∈ K}` exists (Definition 1.5, `paper.txt:L356-371`,
-without the "almost surely"): an admissible sequence `w` exists and there is exactly one function `U : K → ℤ`
-with the Busemann property (the paper's `U : K → ℤ`, AUTO-5). -/
 def BusemannExists {V : Type*} [Quiver V] (X : XDPKind) (K : Set ℤ) (h0 : (0 : ℤ) ∈ K) (u : ℤ → V) : Prop :=
   (∃ w, Admissible K u w) ∧ ∃! U : K → ℤ, IsBusemann X K h0 u U
 

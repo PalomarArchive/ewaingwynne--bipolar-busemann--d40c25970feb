@@ -5,17 +5,6 @@ public import BipolarBusemann.Internal.Section4.Thm17Quad
 public import BipolarBusemann.Internal.Section4.Thm17One
 public import BipolarBusemann.Internal.Section4.Lemma413UL
 
-/-!
-# `prop_1_8_iv`: the first upper-left edge of the quadrant walk after the first bead (packet B12b), part 2
-
-For the quadrant walk `ζ'` in the cylinder of the first bead:
-
-* `p18b_head_edge`: on `{ζ' ∈ cyl [east] ∩ B_1}`, the first edge of `UL` of every stage is the root edge `λ̂_0` (id `0`);
-* `p18b_head_face`: on `{ζ' ∈ cyl u_{a,b} ∩ B_{a+b}}`, the first edge of `UL` of every stage of time `m ≥ b` is
-  `λ̂_b` (id `b`), the first edge of the left boundary of the face `(a, b)`;
-* `p18b_L_at_b`: the first coordinate of the walk at time `b` is `0`.
--/
-
 @[expose] public section
 
 noncomputable section

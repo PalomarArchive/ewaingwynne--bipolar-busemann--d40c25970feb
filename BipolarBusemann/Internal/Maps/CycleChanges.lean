@@ -2,16 +2,6 @@ module
 
 public import Mathlib
 
-/-!
-# Cyclic Boolean words along a permutation (packet K2, generic part)
-
-For a permutation `π` of a finite type and a predicate `b`, a *change* of `b` along `π` is an element `y`
-with `b y ↔ ¬ b (π y)`.  On a cycle on which `b` is not constant there is a false-to-true change and a
-true-to-false change, hence at least two changes; with exactly two changes the cycle is one `b`-run
-followed by one `¬b`-run (`Shape`).  Used for the face cycles (`π = faceSucc`, `b = tail`) and the vertex
-cycles (`π = rot⁻¹`, `b = tail`) of a bipolar map.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

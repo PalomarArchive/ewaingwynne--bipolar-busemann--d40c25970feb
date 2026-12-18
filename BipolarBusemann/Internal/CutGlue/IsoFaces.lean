@@ -8,14 +8,6 @@ public import BipolarBusemann.Internal.CutGlue.IsoBasic
 public import BipolarBusemann.Frozen.Geodesic.LeftFaces
 public import BipolarBusemann.Frozen.Geodesic.RightFaces
 
-/-!
-# `DIso` transport of faces and of the two sides of a path (packet CG0, part 2)
-
-`faceEquiv h : MapFace M ≃ MapFace M'` and the iff-statements for `IsOuterFace`, `FaceAdj`,
-`LeftFaces`, `RightFaces`, `SideDarts`, `IsDartPath`, `IsDartPathFromTo` and `IsSimplePath`,
-the path being mapped by `List.map h.e`.
--/
-
 @[expose] public section
 
 noncomputable section

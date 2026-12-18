@@ -7,16 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamGeodSide
 public import BipolarBusemann.Frozen.Geodesic.IsLeftmostGeodesic
 
-/-!
-# The seam is the leftmost geodesic of the glue (packet CG8, part 5)
-
-For `A` of class `ML` and `B` of class `MR` glued along the seam `C : SeamCfg A B`:
-
-* `SeamCfg.no_interior_dart`: a geodesic of the glue contains no dart of `A` which is not a seam
-  dart (otherwise its restriction would give a second geodesic of `A`);
-* `SeamCfg.isLeftmostGeodesic_seamG` (**CG8**): the seam is the leftmost XDP geodesic of the glue.
--/
-
 @[expose] public section
 
 noncomputable section

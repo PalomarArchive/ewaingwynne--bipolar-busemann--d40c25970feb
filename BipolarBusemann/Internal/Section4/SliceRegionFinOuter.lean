@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceRegionFinBdy
 
-/-!
-# Slice structure (packet SS), finiteness, part 3: the separating colouring on the outer cycle
-
-* `geod_stage_data`: the prefix of an infinite geodesic from `x_k` inside a late stage (exit index, vertices, the
-  exit vertex on the outer cycle).
-* `slice_stage_outer`: `slice_stage_separation` with the values on the outer cycle.  For every arc `B` of the
-  outer cycle from `x_k` to `x_{k-1}` whose darts start at `x_k` or at vertices without outgoing edge, the two
-  geodesic colourings can be taken with arcs that differ exactly by `B` (both end at the same dart of the common
-  exit vertex), so the sum `h` satisfies: `h + [· ∈ B]` is constant on the outer cycle.
--/
-
 @[expose] public section
 
 noncomputable section

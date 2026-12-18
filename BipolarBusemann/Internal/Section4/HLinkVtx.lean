@@ -9,24 +9,6 @@ public import BipolarBusemann.Internal.KMSW.InvFace
 public import BipolarBusemann.Internal.Quadrant.StructureBdy
 public import BipolarBusemann.Internal.Quadrant.Len
 
-/-!
-# `hlink`, part 1: the `S_1`-created vertices of the half-plane stage (packet HL)
-
-`S1V ζ v`: the vertex id `v` is created at an `S_1` time (`Cv ζ t v`: created by the step leading to stage `t`).
-`ColQ (S1c ζ) (S1V ζ) (stageN ζ t)` is the colour invariant of every stage `t` of `M_{n,∞}` (`ζ = shiftSeq ξ n`
-with `L`, `R` unbounded below): an edge created at an `S_1` time has both endpoints created at `S_1` times, and
-an edge created at an `S_2` time has its tail created at an `S_2` time.  It is proved by induction on the stage,
-from the block structure of the colours of the upper-left and upper-right lists (`blockH_all`, `s1_part`,
-`s2_part`).
-
-Consequences, for the active edges `λ_j`:
-
-* `s1c_of_tail` (out-closure of the `S_1` quiver): if the tail of `λ_j` is `S_1`-created, then `λ_j` is
-  `S_1`-created;
-* `s1v_of_s1c`: both endpoints of an `S_1`-created active edge are `S_1`-created vertices;
-* `s1v_root`: the root `λ_0^-` is `S_1`-created.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4
@@ -117,7 +99,6 @@ theorem colQ_stepEast_cons {S V : ℕ → Prop} {s : KState} (hw : WfP s) (hs : 
   rw [(h1 e).1, (h1 e).2]
   exact hs e he
 
-
 /-- The vertex `v` is created by the step leading to stage `t` (or is an initial vertex, `t = 0`). -/
 def Cv (ζ : ℕ → Step) (t v : ℕ) : Prop :=
   v < (stageN ζ t).nv ∧ (t = 0 ∨ (stageN ζ (t - 1)).nv ≤ v)
@@ -157,7 +138,6 @@ theorem s1c_new {ζ : ℕ → Step} {t e : ℕ} (h1 : (stageN ζ t).E.length ≤
     exact hT
   · intro hT
     exact ⟨t + 1, hT, hc⟩
-
 
 theorem fu_spec {s : KState} (hk : 0 < s.UL.length) (x : ℕ) :
     ∃ c0, s.UL[fj s x]? = some c0 ∧ c0 ∈ s.UL ∧ fu s x = (s.edge c0).tail := by
@@ -236,7 +216,6 @@ theorem face_T2_ctx {ζ : ℕ → Step} (hL : ∀ c : ℤ, ∃ n, Lw1 ζ n ≤ c
   rw [hfu]
   exact (h c0 hlt).2 hns
 
-
 theorem east_nil_T1 {ζ : ℕ → Step} (hL : ∀ c : ℤ, ∃ n, Lw1 ζ n ≤ c) (hR : ∀ c : ℤ, ∃ n, Rw2 ζ n ≤ c)
     {t : ℕ} (hz : ζ t = Step.east) (hU : (stageN ζ t).UR = []) : T1 ζ (t + 1) := by
   by_contra hT
@@ -303,7 +282,6 @@ theorem east_nil_ctx {ζ : ℕ → Step} (hL : ∀ c : ℤ, ∃ n, Lw1 ζ n ≤ 
     have hm := lam_mem_drop hL (k := k) (T := t) h1' (by omega)
     have hs1 := (s1_part (blockH_all hL hR k) (t := t) h1' (by omega)).1 _ hm
     exact ((h _ (lamId_lt ζ t)).1 hs1).2
-
 
 theorem colQ_succ {ζ : ℕ → Step} (hL : ∀ c : ℤ, ∃ n, Lw1 ζ n ≤ c) (hR : ∀ c : ℤ, ∃ n, Rw2 ζ n ≤ c)
     (t : ℕ) (h : ColQ (S1c ζ) (S1V ζ) (stageN ζ t)) :

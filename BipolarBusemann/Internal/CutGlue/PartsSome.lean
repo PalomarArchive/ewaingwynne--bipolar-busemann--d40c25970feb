@@ -7,17 +7,6 @@ public import BipolarBusemann.Frozen.Geodesic.leftPart_opt
 public import BipolarBusemann.Frozen.Geodesic.rightPart_opt
 public import BipolarBusemann.Frozen.Geodesic.geodLen_opt
 
-/-!
-# The part functions are `some` (packet CG6, part 9)
-
-For every class `c : Mnlr n ℓ r` and `X : XDPKind`:
-
-* `geodLen? X c = some h`, `leftPart? X c = some ⟨n', ℓ, h, [A]⟩` and
-  `rightPart? X c = some ⟨n'', h, r, [B]⟩`, where `A` is a representative whose right boundary is
-  its unique XDP geodesic (`IsMLRep`) and `B` one whose left boundary is an XDP geodesic
-  (`IsMRRep`) (`parts_spec`).
--/
-
 @[expose] public section
 
 noncomputable section

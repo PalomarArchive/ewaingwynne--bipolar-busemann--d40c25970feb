@@ -6,16 +6,6 @@ public import BipolarBusemann.Internal.Boundary.FaceEx
 public import BipolarBusemann.Frozen.Infinite.LeftFacesPlane
 public import BipolarBusemann.Frozen.Infinite.RightFacesPlane
 
-/-!
-# Images of the left and right face sets under the mirror face map (packet LL-T4e2, part 2)
-
-For a `MirrorFaceMap F` of `I : MirrorPlaneIso ξ η` and a set `P` of edge times:
-
-* `MirrorFaceMap.adj_iff`: `FaceAdjPlane ξ P x y ↔ FaceAdjPlane η (I.tm '' P) (F.fm y) (F.fm x)`;
-* `MirrorFaceMap.leftFaces`: `F.fm '' LeftFacesPlane ξ P = RightFacesPlane η (I.tm '' P)`;
-* `MirrorFaceMap.rightFaces`: `F.fm '' RightFacesPlane ξ P = LeftFacesPlane η (I.tm '' P)`.
--/
-
 @[expose] public section
 
 noncomputable section

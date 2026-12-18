@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.LocalLimit.BallRF
 public import BipolarBusemann.Frozen.KMSW.KSub
 public import BipolarBusemann.Frozen.Local.IsBallAtSub
 
-/-!
-# `KSub` witnesses: uniqueness and locality in the flags (packet LL-D1)
-
-* `ksubIso`: two `KSub` witnesses for the same `(s, D, Xm, r0)` are isomorphic `RFMap`s;
-* `isBallAtSub_unique`: the ball class `c` in `IsBallAtSub r s D Xm r0 c` is unique;
-* `ksubCongr`, `isBallAtSub_congr`: a witness for `(D, Xm)` is one for `(D', Xm')` if they agree on the
-  edge ids `< s.E.length`, so `IsBallAtSub` depends on `D`, `Xm` only through these finite traces.
--/
-
 @[expose] public section
 
 noncomputable section

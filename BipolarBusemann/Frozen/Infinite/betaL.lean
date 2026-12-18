@@ -12,7 +12,7 @@ public import BipolarBusemann.Frozen.Walk.Step
 public import BipolarBusemann.Frozen.Infinite.leftInPathPlane
 
 /-!
-# `betaL`: `β_n^L(k)`, `k ≥ 1`: the `k`-th edge, in the reverse direction, of the leftmost 
+# `betaL`: `β_n^L(k)`, `k ≥ 1`: the `k`-th edge, in the reverse direction, of the leftmost
 -/
 
 @[expose] public section
@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `β_n^L(k)`, `k ≥ 1`: the `k`-th edge, in the reverse direction, of the leftmost directed path in
-`M_{-∞,∞}` from `-∞` to `λ_n^-`, as a time (`paper.txt:L957-963`). -/
 def betaL (ξ : ℤ → Step) (n : ℤ) (k : ℕ+) : Option ℤ := leftInPathPlane ξ ((k : ℕ) - 1) (n, false)
 
 end BipolarBusemann

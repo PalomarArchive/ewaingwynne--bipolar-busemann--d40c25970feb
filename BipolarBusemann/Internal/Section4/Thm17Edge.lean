@@ -4,13 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Thm16Main
 public import BipolarBusemann.Internal.Section4.Thm17Dist
 
-/-!
-# `thm_1_7_iii`: the edge `x_{k-1} → x_k` of `M_{0,∞}` (packet III, `thm17_iii_det`)
-
-For `k ≥ 1`, the edge `λ_{η_{k-1}}` of the lower-right boundary `{λ_0} ∪ β_0^R` goes from `x_{k-1}` to `x_k`
-(`lemma_4_3_right`: `λ_{τ_k}` is the `k`-th lower-right boundary edge, `eastVtx`).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BR2QPlane
 public import BipolarBusemann.Internal.Section4.ContainPath
 
-/-!
-# BR2 at the quiver level (packet BR2+), part 5: containment in the plane quiver
-
-* `subRestrQEmb`: for `E ⊆ E'`, `PlaneSubV ξ E` embeds in the restriction of `PlaneSubV ξ E'` to the arrows with
-  time in `E` (`PlaneArrowIn`), and in fact is isomorphic to it.
-* `hatReach_outClosed`: for `n : ℕ` such that no edge `λ_s`, `0 ≤ s < n`, starts at `λ_n^-`, the set
-  `hatReachSet ξ n` of plane vertices reachable from `λ_n^-` inside `M̂_{n,∞}` is out-closed in
-  `PlaneSubV ξ {t | 0 ≤ t}` for the arrows with time in `hatEdges ξ n` (plane form of BG25 Lemma 5.2,
-  from `hat_reach_no_past`).
--/
-
 @[expose] public section
 
 noncomputable section

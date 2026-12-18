@@ -3,24 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidHdetStructShared
 
-/-!
-# The stage-level structure theorem for the gluing in `BallDet` (packet G-ST), final assembly
-
-`glue_struct_full` (for `T = stageN ζ n`, `S = stageN ζ (n + j)`, `s = stageN (shiftN n ζ) j`): there are the
-embedding `π, ψ` of `s` into `S`, and interface parameters `k, r` such that
-
-* `EmbV s S π ψ`, `Cover T s S π` (old ∪ new = all edges), `NFR s S π` (first return of `S` to the image darts is `s`);
-* `FInv T S k r` (**boundary interface**): `S.UL = T.UL.take k ++ Y` with the old edges of `Y` in the consumed `UL`
-  part `T.UL.drop k` or among the activated stubs `T.UR.take r`; `S.UR = X ++ T.UR.drop r` with `X` new; the stub flags
-  change from missing to present exactly for `T.UR.take r`;
-* **(a)(b)** every old dart has a unique block of new-only darts (`IsBlock`), non-empty only at insertion corners,
-  which are `IsIface T k r` darts, hence top darts and outer-cycle corners of `T`; at most one per vertex (`InsAt`);
-* **(c)** every block dart is an image dart and consecutive block darts are consecutive in the rotation of `s`
-  (`block_chain`, `block_entry`, `block_exit`);
-* shared edges lie in `T.UL.drop k` or `T.UR.take r`; **(d)** in particular the first non-activated stub `T.UR[r]`
-  (the corner dart at the east tip) is not shared: its forward and reverse darts are old-only.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

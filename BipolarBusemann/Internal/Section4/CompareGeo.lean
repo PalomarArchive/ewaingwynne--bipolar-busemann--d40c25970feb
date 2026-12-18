@@ -4,22 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.CompareBase
 public import BipolarBusemann.Frozen.Quadrant.IsInfGeodesic
 
-/-!
-# Comparison of `M_{0,∞}` and `M̂_{n,∞}` (packet C3a), part 2: infinite geodesics
-
-For `ζ' = shiftSeq ξ n`, `ẑ = Zhat ζ'`, `ζ₀ = shiftSeq ξ 0` and a vertex `a` of `M(ẑ)` reachable from the root of
-`M̂_{n,∞}` (`HatReach`):
-
-* `hat_dist`: `XDP` distances in `HalfPlane ẑ` and in `HalfPlane ζ₀` agree on endpoints of edges;
-* `isInfGeodesic_hat_to_half`: an infinite geodesic of `M(ẑ)` from `a` is, through `hatEdgeId`, an infinite
-  geodesic of `M_{0,∞}` from the corresponding vertex;
-* `isInfGeodesic_half_to_hat`: every infinite geodesic of `M_{0,∞}` from that vertex arises this way
-  (all directed paths from a vertex of `M̂` stay in `M̂`: Lemma 4.2 / BG25 Lemma 5.2).
-
-The carriers are named explicitly: `XDPKind.dist (V := HalfPlane (Zhat (shiftSeq ξ n)))` and
-`XDPKind.dist (V := HalfPlane (shiftSeq ξ 0))`.
--/
-
 @[expose] public section
 
 noncomputable section

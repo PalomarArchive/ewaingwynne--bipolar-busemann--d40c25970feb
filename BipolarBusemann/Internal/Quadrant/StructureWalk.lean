@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Assembly
 
-/-!
-# Quadrant map: almost-sure behaviour of the walk `(L̂, R̂)` (packet G0, walk part)
-
-Consequences of `ae_infinite_AB` (infinitely many `n ≥ 1` with `A_n ∩ B_n`, Proposition 3.3's
-renewal input) and `L̂ ≥ 0`:
-
-* `L̂(n) → ∞`;
-* `inf R̂ = -∞`, every `τ_k^R` is finite, and there are infinitely many weak running minima of `R̂`.
-
-At a time `n ≥ 1` of `A_n ∩ B_n` the step is `(1, -1)`; consecutive such times make `L̂` increase by at
-least one (the middle times are `≥ L̂(n)` by `B_n`), and `R̂` decreases by at least one.
--/
-
 @[expose] public section
 
 noncomputable section

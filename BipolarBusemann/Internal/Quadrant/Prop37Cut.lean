@@ -7,22 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.RegenAdd
 public import BipolarBusemann.Internal.Quadrant.BeadLaw
 
-/-!
-# Prop 3.7, step 1: the last cut time `T_{m_k}` as a past/future decomposition (packet G5; S37.1, S37.3)
-
-`qT ζ k = T_{m_k}`, the last cut time `T_m` with `T_m ≤ τ_k^R`.  Almost surely
-(`ae_qT_eq_iff`), for every `n`,
-`T_{m_k} = n ⟺ PastOK k n ζ ∧ θ_n ζ ∈ FutSet (-k - R̂(n))`:
-
-* `PastOK k n ζ`: `n = 0` or `A_n`, and `R̂(n) ≥ -k` (an event of the first `n` coordinates);
-* `FutSet c`: `L̂' ≥ 0` forever (this is `B_n` for the unshifted walk) and every cut time `i` of the
-  shifted walk has `R̂'(i) < c`.
-
-This is the walk-level content of [BG25, Lemma 4.13] (the `E_{l,r}(k)` of its proof): the past is
-a first-passage word, the future condition only involves the shifted walk.  `measurable_qT` shows
-that `qT` is a measurable `ℕ`-valued function.
--/
-
 @[expose] public section
 
 noncomputable section

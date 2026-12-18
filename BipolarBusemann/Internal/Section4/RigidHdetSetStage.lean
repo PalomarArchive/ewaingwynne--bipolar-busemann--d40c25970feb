@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Section4.Lemma45SeedMain
 public import BipolarBusemann.Internal.Section4.RigidHdetStructFinal
 public import BipolarBusemann.Internal.Section4.Lemma43WestMain
 
-/-!
-# `BallDet` set identifications, part 2: stage lemmas for the old block (packet BD-S)
-
-Stage-level facts about `stageN ζ m` used to identify the old part of the sides of `P_{x_k}`, `k ≤ 0`:
-
-* `ulOrFace`: every edge of a stage is on the upper-left list or on the boundary of a recorded face.
-* `west_UL`: at a west time `τ_k`, `k ≤ 0`, the upper-left list of `M_{0,τ_k}` is the single active edge.
--/
-
 @[expose] public section
 
 noncomputable section

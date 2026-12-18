@@ -6,16 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.LocalLimit.WindowConcentration
 
-/-!
-# Total variation controls window-pattern sets (packet LL-B5, deliverable 3, part 1)
-
-`LOC-2` in total variation form controls the window law pattern by pattern.  Here, for a set `A` of
-patterns, we bound the difference between the average probability that the window at a uniform
-inside position lies in `A` and the product-law mass of `A` by the `ℓ¹` distance:
-
-`|pSet ρ n w A - μ{window w 0 ∈ A}| ≤ ∑' a, |uniformWindowProb ρ n w a - ∏ ν{a i}|`.
--/
-
 @[expose] public section
 
 noncomputable section

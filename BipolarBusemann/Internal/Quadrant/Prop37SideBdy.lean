@@ -7,16 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37SideKSub
 public import BipolarBusemann.Internal.KMSW.QIsQMain
 
-/-!
-# Prop 3.7, geometry, step 7: the external face of a bead as a `φ`-run (packet G5b; S37.6)
-
-At a cut stage `m` the external cycle is `fwd(UL) ++ bwd(rev LR)`.  For `K : KIso (stageN ζ m) M` and the
-dart `y` with `K.e y = 2 UL[0]`:
-* `phi_outer_val`: the face successor of an external dart is the next entry of `outerCycle`;
-* `run_left`: `K.e (φ^i y) = 2 UL[i]` for `i < |UL|`;
-* `run_right`: `K.e ((φ⁻¹)^(j+1) y) = 2 LR[j] + 1` for `j < |LR|`.
--/
-
 @[expose] public section
 
 noncomputable section

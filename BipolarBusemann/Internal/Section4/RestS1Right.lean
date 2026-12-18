@@ -3,14 +3,6 @@ module
 public import BipolarBusemann.Internal.Section4.RestS1Glue
 import BipolarBusemann.Internal.Section4.BallDetH1CShift
 
-/-!
-# Packet S-1, part 2: right-side determination of `G` and of the Busemann function along `{x_k}`
-
-* `ae_sliceG_right_fn` (N4): `G_{d+1}` is a function of the right side of the quadrant geodesic at shift `0`
-  (`slices_determined` at `m = 0` and `ae_qSide_right_eq_hat` at `k = 0`).
-* `ae_busX_right_fn` (N2): any Busemann function along `{x_k}` is, on `ℕ`, a function of that right side.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -34,7 +26,7 @@ theorem ae_sliceG_right_fn (W : Weights) (xdp : XDPKind) (left : Bool) :
   rw [this]
   simp only [Nat.cast_zero] at e ⊢
   rw [e]
-  
+
 theorem ae_busX_right_fn (W : Weights) (xdp : XDPKind) (left : Bool) :
     ∃ Θ : Option LocalMap → ℕ → ℤ, Measurable Θ ∧ ∀ᵐ ξ ∂W.lawZ, ∀ U : ℤ → ℤ,
       BusemannAlong xdp Set.univ (Set.mem_univ 0) (shiftSeq ξ 0) (xk (shiftSeq ξ 0)) (fun k => U k.1) →

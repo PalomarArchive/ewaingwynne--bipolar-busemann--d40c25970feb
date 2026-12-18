@@ -9,13 +9,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37SideUniq
 public import BipolarBusemann.Internal.CutGlue.IsoBasic
 public import BipolarBusemann.Internal.CutGlue.PartsIso
 
-/-!
-# Prop 3.7, geometry, step 15: the side piece is invariant under isomorphism (packet G5b; S37.6)
-
-For `h : DIso A B`: `bdyDartF`, `ancF`-chains, `bdyVtxF` and `dslF` are transported by `h`
-(`dslF_map`, `dslF_iff`), and a restriction of `A` is a restriction of `B` (`isRestriction_of_diso`).
--/
-
 @[expose] public section
 
 noncomputable section

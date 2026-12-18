@@ -10,14 +10,6 @@ public import BipolarBusemann.Internal.Infinite.PlaneConst
 public import BipolarBusemann.Frozen.Infinite.faceSideHalf
 public import BipolarBusemann.Frozen.Infinite.faceSidePlane
 
-/-!
-# Half-plane dictionary: the faces, at the level of stages (packet BH1)
-
-For `ζ' (δ + n) = ζ n` and every `K`, the face on a side of the edge `λ_k` of the stage `m_{n,n+K}` is the
-face of `m_{a,n+K}` (`a = n - δ`) on the same side whenever the latter is created at a time `> n`
-(`faceIdx_embed`).  The time of a face is its `faceIdx` (the index of its new active edge).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -6,14 +6,6 @@ public import BipolarBusemann.Internal.Quadrant.FinGeodBeadCut
 public import BipolarBusemann.Internal.Quadrant.FinGeodBeadLink
 public import BipolarBusemann.Internal.CutGlue.GeodesicPath
 
-/-!
-# Dictionary between a bead `B_m` and the quadrant map (packet G4, part 2)
-
-For an `A ∩ B` time `m + 1` and a map `M` that is `KIso` to the stage `m`, the arrows of the quiver of `M` are
-the active edges of the stage `m` (`arrow_edge`), and for two vertices `u v` of `M` the XDP distance in `M`
-equals the XDP distance of the vertices `vid u`, `vid v` in the quiver `HalfPlane ζ` (`dist_vid`).
--/
-
 @[expose] public section
 
 noncomputable section

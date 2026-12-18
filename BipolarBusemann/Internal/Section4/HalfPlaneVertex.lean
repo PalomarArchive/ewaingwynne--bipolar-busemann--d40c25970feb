@@ -5,17 +5,6 @@ public import BipolarBusemann.Internal.Section4.HalfPlaneInjFace
 public import BipolarBusemann.Internal.Infinite.GlueMono
 public import BipolarBusemann.Frozen.Infinite.Vtx
 
-/-!
-# Half-plane dictionary: the vertices (packet BH1)
-
-`endId_eq_iff_glue`: the vertex ids of the half-plane map `M_{n,∞}` are exactly the `Glue`-classes of the
-plane restricted to the times `≥ n`: two endpoints `(n + k, σ)` and `(n + k', σ')` have the same id in
-`M_{n,∞}` iff they are glued in the whole plane.  The proof is deterministic: it holds for every `ξ`.
-
-The hard direction is injectivity of the vertex map `ψ` of the embedding of the stage `m_{n,n+N}` into
-`m_{a,n+N}`, `a ≤ n` (`EmbV`); the other direction is `glue_mono`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

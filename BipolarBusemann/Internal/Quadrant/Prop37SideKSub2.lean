@@ -8,13 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37SideBdy
 public import BipolarBusemann.Internal.Quadrant.Prop37SideKSub
 public import BipolarBusemann.Internal.Quadrant.BeadRestrictStage
 
-/-!
-# Prop 3.7, geometry, step 14: restrictions with explicit dart bijections (packet G5b; S37.6)
-
-Versions of `ksubDM_of_kiso` and `ksubDM_comp` that expose the dart bijection of the restriction
-(`ksubDM_of_kiso_val`, `ksubDM_comp_val`), needed to compare edge ids.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -92,7 +85,6 @@ theorem ksubDM_of_kiso_val {ζ : ℕ → Step} (hL : ∀ j, 0 ≤ (ZwalkN ζ j).
     · rintro ⟨h1, -⟩; exact ⟨h1, hmissm x⟩
     · rintro ⟨h1, -⟩
       exact ⟨h1, (hpres _ (by have := hdm x; omega)).1⟩
-
 
 section Comp
 

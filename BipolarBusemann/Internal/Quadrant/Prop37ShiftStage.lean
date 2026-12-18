@@ -11,17 +11,6 @@ public import BipolarBusemann.Internal.Quadrant.StructureCutStage
 public import BipolarBusemann.Internal.KMSW.InvFace
 public import BipolarBusemann.Internal.Infinite.EmbFaceR
 
-/-!
-# Prop 3.7, shift-bead lemma, step 1: stage regeneration at a cut (packet G5c)
-
-Let `n = m + 1` be a cut time of a quadrant walk `ζ` (`A_n ∩ B_n`) and `ψ = θ_n ζ`.  The stage
-`stageN ζ (n + j)` is the stage `stageN ζ m` followed by a copy of the stage `stageN ψ j`, with
-edge `e` of the copy having id `|E_m| + e`, vertex `0` of the copy being the cut vertex `c = λ̂_n^-` and
-vertex `v ≥ 1` of the copy having id `nv_m + v - 1` (`ShiftRel`, `shiftRel_stageN`).  The step
-`ζ (n + j) = ψ j` acts only on the copy because `B_n` makes `L̂(ψ) ≥ 0`, i.e. a face step of `ψ`
-consumes only edges of the copy.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Quadrant
@@ -179,7 +168,6 @@ theorem ShiftRel.stepFace (h : ShiftRel E0 UL0 nv0 c s S) (hs : Inv s) (x y : �
     refine List.map_congr_left fun i _ => ?_
     simp only [Function.comp_apply]
     omega
-
 
 open BipolarBusemann.Infrastructure.Walk in
 /-- **Stage regeneration at a cut.**  For an `A_{m+1} ∩ B_{m+1}` time, the stage `m + 1 + j` of `ζ` is

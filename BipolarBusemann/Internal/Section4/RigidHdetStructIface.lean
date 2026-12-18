@@ -3,22 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidHdetStructMain
 
-/-!
-# The boundary interface and the flag change of the activated stubs (packet G-ST)
-
-For `T = stageN ζ n ≤ S = stageN ζ (n + j)` the old edges that lie on the boundary of `S` are described by two
-numbers `k` and `r`:
-
-* `S.UL = T.UL.take k ++ Y`, where the old edges of `Y` are in `T.UL.drop k` (the consumed, "interface" part of the
-  `UL` of `T`, which contains the old active edge) or are activated stubs `T.UR.take r`;
-* `S.UR = X ++ T.UR.drop r` with `X` new edges: the first `r` stubs of `T.UR` have been activated by east steps;
-* the flag change: the activated stubs `T.UR.take r` are missing in `T` and present in `S`; every other old edge keeps
-  its flag.
-
-`IsIface T k r d` describes the possible insertion corners: forward darts of the interface part of `UL`, of the
-activated stubs and the first non-activated stub, and the reverse of the last `LR` edge once every stub is activated.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

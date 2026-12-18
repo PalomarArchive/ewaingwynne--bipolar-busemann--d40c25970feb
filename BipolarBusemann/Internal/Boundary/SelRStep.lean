@@ -5,20 +5,6 @@ public import BipolarBusemann.Internal.Transport.RuleStage
 public import BipolarBusemann.Internal.Infinite.StageSel
 public import BipolarBusemann.Frozen.KMSW.KState_presentBwd
 
-/-!
-# Lemma 2.13, boundaries: the right selector at the vertices of `UR` (packet IN3, KR, one step)
-
-`RQ s v e` is the invariant "`e` is a present edge with tail `v` whose reverse dart is followed on its
-face by a reverse dart (so the face on the right of `e` is not an outgoing dart and `2 e` is
-`isRightOut`), and every other present outgoing dart at `v` is not `isRightOut`".  It is created when
-the edge `e = UR.head` is popped by an east step (`RQ.activate`) and preserved by every later step
-(`RQ.step`).  It implies `s.rightOut v = some e`.
-
-Only three facts about the states are used: `phi` is stable on darts that are not on the outer cycle
-(`Loc.phi_transport`), a present edge has its tail outside `urV` (`snk_pres`), and the face created by
-a face step with `fm = 0` has `phi (2 lam + 1) = 2 u` for a present `UL` edge `u`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

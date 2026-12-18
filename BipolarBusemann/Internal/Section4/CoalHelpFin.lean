@@ -4,18 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.InfGeodLocalLeftMain
 public import BipolarBusemann.Internal.Quadrant.InfGeodPrefix
 
-/-!
-# Deterministic helpers for coalescence (packet B8a-1), part 2: finite bead lemmas
-
-Finite-map ingredients of `qmost_suffix_quad`:
-
-* `barGeod_drop`: a suffix of a barrier-extreme geodesic of a bead map, started at an interior vertex
-  `y`, is the barrier-extreme geodesic from `y` for the extension `Lx ++ g1` and any extreme directed
-  path `R'` from `y`;
-* `eid_inj_of_tail`, `eq_of_map_eid_eq`: the edge id is injective on forward darts;
-* `barrierLink_all`: the barrier link holds for every good sample path (both values of `left`).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -6,23 +6,6 @@ public import BipolarBusemann.Internal.Section4.BR2QAe
 public import BipolarBusemann.Internal.Section4.HLinkMain
 public import BipolarBusemann.Internal.Section4.QBusCut
 
-/-!
-# Paths from `x_l` in `M_{0,∞}` and in `M̂_{τ_l,∞}` (packet B6b)
-
-Setting: `n = τ_l`, `Qn ξ n = UsedHP (Zhat (shiftSeq ξ n))` is the quiver of `M̂_{n,∞}` (built from the walk
-`Ẑ` of `M_{n,∞}`), and `H0 = HalfPlane (shiftSeq ξ 0)` is the quiver of `M_{0,∞}`.  `hatToHalf0 ξ n` is the
-vertex map `Qn ξ n → UsedHP (shiftSeq ξ 0)`.  `HatCtx ξ n` bundles the (almost sure) plane and walk
-hypotheses of the BR2+ transfer theorems (`ae_hatCtx` is its non-vacuity statement).
-
-* `lift_path_hat`: a directed path of `H0` from `x = λ_n^-` lifts to a path of `Qn ξ n` from the root, with
-  endpoint and vertices corresponding under `hatToHalf0`;
-* `reach_image_hat`: the converse, on reachability;
-* `hatCutVtx ξ n j`: the `j`-th cut vertex of `M̂_{n,∞}` (QB1), as a vertex of `M_{0,∞}`;
-* `hatBeadSet ξ n j`: the (finite) vertex set of the `j`-th bead, in `M_{0,∞}`; every path of `H0` from `x`
-  to a vertex outside it visits `hatCutVtx ξ n j` (`path_visits_hatCut`), the complement of that is finite
-  (`path_avoiding_finite`), and the extremal distances are additive (`hatCut_xdp_add`).
--/
-
 @[expose] public section
 
 noncomputable section

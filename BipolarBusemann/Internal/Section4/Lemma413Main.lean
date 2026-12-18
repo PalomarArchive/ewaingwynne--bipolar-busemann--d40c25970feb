@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma413UL
 public import BipolarBusemann.Internal.Section4.Lemma413Zhat
 
-/-!
-# Lemma 4.13 (packet B3): almost sure stage-level statements proved so far
-
-`lemma413_stage_ae` collects, almost surely on `ζ = shiftSeq ξ 0`: the finiteness and ordering of the times
-(4.7), Property 4 (the step at `N^R_{k+1}` is `(1, -1)` and `λ^-_{N^R_{k+1}} = λ^+_{N^L_k - 1}`), the stage-level
-content of Property 2 (`face_at_NL`), the partition of times and the infinitude of the index set of `Ẑ`.
-The geometric statements (Properties 1 and 3, `β_0` membership in Property 2, the bridge to the frozen
-`hatMap`, and the identification `M̂ = KMSW(Ẑ)`) are NOT proved here.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

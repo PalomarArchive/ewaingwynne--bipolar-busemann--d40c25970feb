@@ -24,7 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- Representatives of `M_{n,ℓ,r}`: bipolar maps on the dart set `Fin (2n)`.  Source: `paper.txt:L183-185`. -/
 def Rep (n ℓ r : ℕ) : Type := {M : DirectedMapWithMissing (Fin (2 * n)) // IsMnLR n ℓ r M}
 
 end BipolarBusemann

@@ -10,18 +10,6 @@ public import BipolarBusemann.Internal.CutGlue.SeamEuler
 public import BipolarBusemann.Internal.CutGlue.PartsMembership
 public import BipolarBusemann.Internal.CutGlue.LeftmostGeodesic
 
-/-!
-# The seam as a geodesic of `A` and of `B` (packet CG8, part 2)
-
-* `SeamCfg.seamA`, `SeamCfg.seamB`: the forward dart lists of the right boundary of `A` and of the
-  left boundary of `B`; they are dart paths between the poles.
-* `SeamCfg.mem_lrDarts_iff`, `SeamCfg.mem_ulDarts_iff`: the external darts of `A` (resp. `B`).
-* `SeamCfg.seamA_eq`: if `A` is of class `ML` then its unique geodesic is `seamA`; likewise
-  `SeamCfg.seamB_eq` for `MR`.
-* `seq_prefix`: the prefix property for a geodesic given as a vertex sequence.
-* `exists_source_reachable`: every vertex is reachable from a source.
--/
-
 @[expose] public section
 
 noncomputable section

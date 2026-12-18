@@ -7,21 +7,6 @@ public import BipolarBusemann.Frozen.Local.RFIso_symm
 public import BipolarBusemann.Frozen.Local.RFIso_trans
 public import BipolarBusemann.Frozen.Local.RFMapOn_mapIso
 
-/-!
-# Ball from interior: radius-`r` balls agree under a local embedding (packet LL-B2, deliverable 2)
-
-Pure finite combinatorics for the frozen carriers `RFMapOn`, `RFMapOn.Reach`, `RFMapOn.Keep`,
-`RFMapOn.ball` and `ballCls`.
-
-* `RFMapOn.cls_eq_of_iso`: isomorphic rooted flagged systems have the same class;
-* `RFMapOn.Reach_mono`, `RFMapOn.Reach_rot_iff`: `Reach` is increasing and invariant under `rot`;
-* `RFMapOn.Reach_image`: if `ι : D → D'` is compatible with `rot` on `A.Reach r`, with `edgeInv` and
-  the root, then `A'.Reach j = ι '' A.Reach j` for all `j ≤ r`;
-* `ballCls_eq_of_embed`: the **ball from interior** lemma.  If `ι` is injective on `A.Keep r` and
-  commutes with `rot` on the darts of `A.Reach r` (the darts at vertices within distance `r`), with
-  `edgeInv` there, and preserves the flags and the root, then `ballCls A' r = ballCls A r`.
--/
-
 @[expose] public section
 
 noncomputable section

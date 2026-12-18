@@ -9,23 +9,6 @@ public import BipolarBusemann.Internal.Infinite.GlueMono
 public import BipolarBusemann.Internal.Infinite.StageSel
 public import BipolarBusemann.Infrastructure.Probability.BlockHoeffding
 
-/-!
-# The window event `G_{K,r}`, the window ball `B`, and Lemma DC (i), (iii) (packet LL-B2)
-
-For `p : Fin (2K) → Step` let `m_p := stageN (extSeq p) (2K)` (edges `λ_{-K}, …, λ_K`) rooted at the tail
-dart of `λ_0`, i.e. at the dart `2 * lamId (extSeq p) K`.
-
-* `GPat K r p` (`G_{K,r}(p)`): every dart at distance `≤ r` (all edges, missing ones included) from
-  the root vertex lies at a vertex off the outer cycle of `m_p`;
-* `BPat K r p`: the radius-`r` ball class of `m_p`;
-* `GEv K r ⊆ (ℤ → Step)`, `BFun K r`: their pull-backs along `window (2K) (-K)`; both are measurable
-  (`measurableSet_GEv`, `measurable_BFun`) and depend only on the window;
-* `exists_loc_embed`: the stage `m_{a,a+k}` embeds locally into `m_{a',a'+k'}` for `a' ≤ a`,
-  `a + k ≤ a' + k'`;
-* `ball_stage_of_interior`: the deterministic comparison;
-* `dc_stage` (Lemma DC (i)) and `dc_finite` (Lemma DC (iii)).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

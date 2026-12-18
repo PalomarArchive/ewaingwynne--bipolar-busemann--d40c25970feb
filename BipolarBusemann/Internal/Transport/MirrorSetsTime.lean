@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Transport.MirrorSets
 
-/-!
-# The plane objects under the mirror isomorphism (packet T3a, part 2: the time order)
-
-`futureM η m` is the set of times of `η` that are the images of `{t ≥ n}` (with `m = tm n`) and
-`pastM η m` the images of `{t ≤ n}`:
-
-* `MirrorPlaneIso.image_future`: `tm '' {t | n ≤ t} = futureM η (tm n)`;
-* `MirrorPlaneIso.image_past`: `tm '' {t | t ≤ n} = pastM η (tm n)`.
-
-Both transport the two time-order descriptions of `Sub213` (`lemma_2_13_submap`) through the time
-bijection, the set images of `MirrorSets` and `MirrorFaceMap.leftFaces`/`rightFaces`.
--/
-
 @[expose] public section
 
 noncomputable section

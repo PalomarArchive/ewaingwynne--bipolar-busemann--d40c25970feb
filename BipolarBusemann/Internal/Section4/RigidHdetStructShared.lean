@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidHdetStructIface
 
-/-!
-# Shared edges lie on the interface (packet G-ST)
-
-`glue_iface`: along the run `s = stageN (shiftN n ζ) j ⊆ S = stageN ζ (n + j)` there are the embedding `π`, and
-parameters `k`, `r` such that `FInv T S k r` holds (interface description and stub flags), every insertion corner is an
-`IsIface T k r` dart, and every *shared* edge `π w < |T.E|` (an old edge that is the image of an edge of `s`) lies in
-`T.UL.drop k` (the consumed `UL` part, containing the old active edge) or in `T.UR.take r` (the activated stubs).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

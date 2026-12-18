@@ -28,8 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The isomorphism relation of rooted flagged rotation systems on all finite dart sets `Fin N`, as a setoid
-(`iseqv` is proved from `RFIso.refl`, `RFIso.symm`, `RFIso.trans`).  Source: `paper.txt:L927`. -/
 def rfSetoid : Setoid (Σ N : ℕ, RFMap N) where
   r A B := Nonempty (RFIso A.2 B.2)
   iseqv := ⟨fun _ => ⟨RFIso.refl _⟩, fun ⟨h⟩ => ⟨h.symm⟩, fun ⟨h⟩ ⟨h'⟩ => ⟨h.trans h'⟩⟩

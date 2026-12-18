@@ -5,17 +5,6 @@ public import BipolarBusemann.Internal.Section4.Lemma43Vertex
 public import BipolarBusemann.Frozen.Infinite.xk
 public import BipolarBusemann.Frozen.Infinite.llEntry
 
-/-!
-# Lemma 4.3 (packet B1): the lower-left chain, list level
-
-The lower-left boundary `LL` of the stages grows by prepending the `m = fm` new missing edges of a face
-step.  Reading `LL.reverse` from the east, the `p`-th entry is created at the unique face step `n0`
-with `|LL n0| ≤ p < |LL (n0+1)|`, and its tail is the vertex `nv + (|LL (n0+1)| - 1 - p)` where `nv` is
-the vertex count before the step.  Only the westernmost entry of the chunk (offset `0`) is the tail of the
-new active edge; the others are skipped (`not_hasOut_of_sk`).  Consequently
-`WestOut ζ t ↔ ∃ n, |LL n| = t`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

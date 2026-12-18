@@ -4,18 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetBetaLawC
 public import BipolarBusemann.Internal.Section4.HatPrimeStubMain
 
-/-!
-# `h2`: the new lower-left stubs are edges of `M̂'` (packet BALLDET-F, round 4)
-
-* `LL_created`: an edge of the lower-left list of a stage is a stub created by a face step.
-* `ll_stub_not_active`: a lower-left stub is never an active edge.
-* `stub_face_left`: for `ζ = shiftSeq ξ n` (plane regularity, long upper-left lists in the past): the face created
-  by a face step that creates lower-left stubs is on the left of `β_n` (half-plane form of BH4's `stub_S1`: the stub
-  is sent to a present edge of `β_n^L` by the embedding in a plane stage started early enough).
-* `new_ll_prime`: in the setting of `CompareBase`, a lower-left stub of a stage of `M_{0,∞}` created after time `n`
-  is an edge of `PrimeEdges ξ n`.
--/
-
 @[expose] public section
 
 noncomputable section

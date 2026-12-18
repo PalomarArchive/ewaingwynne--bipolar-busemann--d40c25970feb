@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.PiecesFaces
 
-/-!
-# Counting vertices and edges of the cut pieces (packet CG5, part 3)
-
-For a bipolar map `M` with simple source-sink path `P` (`CutSetup`) and restrictions `M'` to the
-closed sides `SideDarts M P c`:
-
-* the vertices of `M'` are the vertices of `M` touching `SideDarts M P c` (`numVertices_restrict`);
-* a vertex touches both closed sides iff it lies on `P` (`inter_vertices`), and there are
-  `|P| + 1` of them (`ncard_onPath`);
-* `numVertices M + (|P| + 1) = V_true + V_false` (`numVertices_eq`);
-* `2 * numEdges M' = |SideDarts M P c|` and the two sides overlap in the `2|P|` seam darts
-  (`two_mul_numEdges_restrict`, `numEdges_sum`).
--/
-
 @[expose] public section
 
 noncomputable section

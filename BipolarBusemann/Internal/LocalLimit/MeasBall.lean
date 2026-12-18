@@ -8,18 +8,6 @@ public import BipolarBusemann.Frozen.Local.ballOfSub
 public import BipolarBusemann.Frozen.Local.ballOfHalf
 public import BipolarBusemann.Frozen.Walk.instMeasurableSpaceStep
 
-/-!
-# Measurability of `ballOfSub` and `ballOfHalf` (packet LL-D1)
-
-For measurable edge-set traces `D`, `Xm` and a measurable root `ρ`, the map
-`ζ ↦ ballOfSub ζ (D ζ) (Xm ζ) (ρ ζ)` into `Option LocalMap` is measurable (`measurable_ballOfSub`), and in
-particular `ballOfHalf` is (`measurable_ballOfHalf`).
-
-Approach: the radius-`r` readings `IsBallAtSub r (stageN ζ k) (D ζ) (Xm ζ) (2 * ρ ζ) c` form measurable sets
-(the stage `stageN ζ k` depends on `ζ 0, …, ζ (k-1)` only, and `IsBallAtSub` on finite traces of `D`, `Xm`),
-functional in `c` by uniqueness of `KSub` witnesses; apply the EC lemma `measurable_ballLim`.
--/
-
 @[expose] public section
 
 noncomputable section

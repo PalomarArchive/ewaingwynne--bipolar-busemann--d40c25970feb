@@ -13,17 +13,6 @@ public import BipolarBusemann.Frozen.Quadrant.IsQuadrantLaw
 public import BipolarBusemann.Frozen.Quadrant.IsQMostGeodesic
 public import BipolarBusemann.Internal.Quadrant.InfGeodLocalLeftMain
 
-/-!
-# Provider for `BipolarBusemann.lemma_3_6`
-
-Implementation module for the frozen anchor `BipolarBusemann/Frozen/Anchors/lemma_3_6.lean`.
-Quarantined while that anchor is `DRAFT_SORRY`: only the anchor itself may import it.
-
-The proof is `BipolarBusemann.Internal.Quadrant.lemma_3_6_HP` (packets G4, G4b, G4c): after the R6
-re-freeze the frozen `IsInfGeodesic` (distance in the quiver `HalfPlane ζ`) and `IsQMostGeodesic` are
-definitionally the internal `IsInfGeodesicHP` and `IsQMostGeodesicHP`.
--/
-
 public section
 
 open scoped ENNReal NNReal

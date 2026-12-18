@@ -24,11 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The class type of finite planar maps with missing edges and an acyclic orientation
-(Definition 2.1; `paper.txt:L547-556`) up to isomorphism: planar (connected, Euler characteristic 2)
-and acyclic `DirectedMapWithMissing (Fin N)`, `N` arbitrary.  The finite pieces `G_k`, `H_k` with
-missing edges live in this type (and in `Option MapWM`).  A map without any dart (no edge) is not
-representable in the carrier. -/
 def MapWM : Type :=
   Quotient (Setoid.comap
     (Subtype.val : {M : Σ N : ℕ, DirectedMapWithMissing (Fin N) //

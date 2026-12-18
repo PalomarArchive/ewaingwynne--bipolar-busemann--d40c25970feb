@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma45SeedPlanar
 
-/-!
-# `BallDet` set identifications, part 1: the closed sides of a geodesic in a quadrant map (packet BD-S)
-
-For a good quadrant map `M(ζ)` (`BeadGood ζ`) and an infinite geodesic `q` from the source `0`:
-
-* `quad_frame0`: the bead frame of `q` (a simple source-sink dart path `g` in a bead at a cut stage).
-* `quad_edge_sides_cover`: every active edge lies in one of the two closed sides `SideEdgesHalf ζ (range q) true`,
-  `SideEdgesHalf ζ (range q) false` (finite form `sideDarts_union`).
-* `quad_edge_sides_inter`: an active edge in both closed sides is an edge of `q` (finite form `sideDarts_inter`).
--/
-
 @[expose] public section
 
 noncomputable section

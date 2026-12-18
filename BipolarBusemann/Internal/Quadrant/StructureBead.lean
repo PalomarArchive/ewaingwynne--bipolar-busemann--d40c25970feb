@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.StructureLemma38
 public import BipolarBusemann.Internal.Quadrant.StructureCutXdp
 
-/-!
-# Lemma 3.8, second statement (packet G1)
-
-If `A_n ∩ B_n` occurs, `n = m + 1 ≥ 1`, then the step `m` is `(1, -1)`, and the stage `m` (the map
-`M̂_{0,n-1}`) is a finite bipolar map without missing edges, with source `0 = λ̂_0^-` and sink
-`λ̂_n^-` (all other created vertices have an incoming and an outgoing edge of the stage).  Together
-with the cut property (`StructureCutProp`) this identifies `M̂_{0,n-1}` as the submap of `M̂` between the
-cut vertices `λ̂_0^-` and `λ̂_n^-`.
--/
-
 @[expose] public section
 
 noncomputable section

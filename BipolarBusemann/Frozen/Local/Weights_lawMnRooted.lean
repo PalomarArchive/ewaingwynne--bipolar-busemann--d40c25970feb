@@ -36,12 +36,7 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 namespace BipolarBusemann
 
 open Classical in
-/-- The law, on `LocalMap`, of the random `Ω`-weighted bipolar-oriented planar map `M_n` with boundary lengths `ℓ`, `r`
-(Definition 1.3, (1.2)) rooted at the tail dart of a uniformly chosen edge (Proposition 2.11, `paper.txt:L918-935`):
-`C⁻¹ ∑_{classes c} ω(c) · (average over the labelled representatives M of c of  n⁻¹ ∑_{edges e of M} δ_{(M, tail dart of e)})`.
-The average over the labelled representatives of each class is normalised class by class (`Nat.card` of the fibre), so
-no rigidity of the maps is used and no representative is chosen; the point of `LocalMap` of a finite rooted map is
-`LocalMap.ofRooted`.  `C = 0` gives the zero measure (the premise `0 < C_{n,ℓ,r}` is carried by the statements). -/
+
 def Weights.lawMnRooted (W : Weights) (n ℓ r : ℕ) : Measure LocalMap :=
   (W.massMn n ℓ r)⁻¹ • Measure.sum fun c : Mnlr n ℓ r => (weight W.ω c : ℝ≥0∞) •
     ((Nat.card {M : Rep n ℓ r // Quotient.mk (isoSetoid n ℓ r) M = c} : ℝ≥0∞)⁻¹ •

@@ -6,20 +6,6 @@ public import BipolarBusemann.Internal.Section4.PlaneRotBall
 public import BipolarBusemann.Internal.Section4.Lemma45BallFrozen
 public import BipolarBusemann.Internal.Section4.Prop41LawBall
 
-/-!
-# `h2`, gap 1: `hatMap'` as a flagged restriction of `M_{0,∞}` (packet H2-rest)
-
-Setting of `BallDetH2RFace`: a west time `n`, `ζ₀ = shiftSeq ξ 0`, `ζ' = shiftSeq ξ n`.
-
-* `betaFlags ξ n`: the edges `λ_{n+i}` with `λ'_i ∈ β_n`.
-* `primeSub ξ n K π`: the edges of `PrimeEdges ξ n` that are images under `π` of edges of the stage `K` of `M_{n,∞}`.
-* `stub_clauses_west`: a lower-left stub of `M_{n,∞}` is in the closed left side of `β_n`, its image is an edge of
-  `PrimeEdges ξ n` and a lower-left stub of `M_{0,∞}` (so missing).
-* `stage_ball_prime`, `isBall_prime`: the radius-`r` balls of the restrictions agree at every late stage.
-  The comparison is `ballCls_ksub_eq_of_embV` (to `primeSub`) followed by `ball_cmp_of_fz` (to `PrimeEdges`).
-* `hatMap'_eq_ballOfSub_prime`: **gap 1.**  `hatMap' ζ' = ballOfSub ζ₀ (PrimeEdges ξ n) (betaFlags ξ n) e₀`.
--/
-
 @[expose] public section
 
 noncomputable section

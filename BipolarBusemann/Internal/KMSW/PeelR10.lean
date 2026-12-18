@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR9
 public import BipolarBusemann.Internal.KMSW.PeelQMissRes
 
-/-!
-# The pendant case: `glue (peel M) ≅ M` (packet K5c, part 10)
-
-`PendHyp.glue_peel`: gluing the pendant edge back onto the peeled map `mkMap` of `pendPlan` gives a marked map
-isomorphic to `M`.  The dart bijection is `Plan.keptEquiv`; `phi_comm` is read on the external cycle of the glued
-map (`glue_east_b_cycChain`) and on the darts off it.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

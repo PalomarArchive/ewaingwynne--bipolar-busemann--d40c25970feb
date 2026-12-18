@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR11
 public import BipolarBusemann.Internal.KMSW.PeelQBase
 
-/-!
-# The surjectivity induction (packet K5c, part 12)
-
-`AdmRun w`: every step of `w` is admissible for the marked map of the run so far.  `surj_Q1_of_face`: for every
-`M` in `Q1` there is an admissible word `w` of length `present M - 1` whose run has marked map isomorphic to `M`,
-*assuming the face case of the peeling step* (`FaceResult`); `peel_result_of_face` assembles the three cases.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

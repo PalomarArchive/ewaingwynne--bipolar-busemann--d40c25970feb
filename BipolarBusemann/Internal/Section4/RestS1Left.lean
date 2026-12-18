@@ -3,16 +3,6 @@ module
 public import BipolarBusemann.Internal.Section4.RestS1Glue
 import BipolarBusemann.Internal.Section4.BallDetH1CShift
 
-/-!
-# Packet S-1, part 3: left-side determination of `H` and of `Y = bdPhi`
-
-Both are conditional on `SideMirror` (and, for `H`, on `HTransport`), taken as hypotheses.
-
-* `aemeasurable_qSide_Zhat_lawN` : `ζ ↦ qSideMap left xdp side (Zhat ζ) 0` is `lawN`-a.e. measurable.
-* `ae_sliceH_left_fn` (N3) : `H_{d+1}` is a function of the left side of the quadrant geodesic `P̂`.
-* `ae_bdPhi_left_fn` (N1) : `bdPhi` is a function of the left side of `P̂`.
--/
-
 @[expose] public section
 
 noncomputable section

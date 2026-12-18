@@ -3,22 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Transport.Shift
 
-/-!
-# Half-plane recovery (packet W1): forward rules with one-sided face reads
-
-In the half-plane map the faces next to the boundary edges are unbounded, so the face reads of the plane
-condition `Rule.ReadGood` (which asks for the whole face orbits of the root and of its reverse) cannot hold
-near the boundary.  The forward rules read less:
-
-* the move R3 (`Rule.succ`) reads the orbit of the root under the face permutation only when `phi root` is a
-  reverse dart (`phiL`), and otherwise only the rotation orbits;
-* the step R1 (`Rule.step`) reads the orbit of the reverse of the root under the face permutation only when
-  `phi (edgeInv root)` is a forward dart (`phiR`).
-
-This file develops the condition `CondH` for the chain `R3^k` followed by `R1`, with these smaller read sets:
-transport along agreeing maps, along balls (`condH_ball_iff`) and along isomorphisms (`CondH.of_iso`).
--/
-
 @[expose] public section
 
 noncomputable section

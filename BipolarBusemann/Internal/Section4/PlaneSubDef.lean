@@ -7,18 +7,6 @@ public import BipolarBusemann.Frozen.Infinite.planeEdgeTime
 public import BipolarBusemann.Frozen.Local.localOfRel
 public import BipolarBusemann.Frozen.Local.IsBallAtSub
 
-/-!
-# Plane sub-maps as `LocalMap` ball limits (packet BH2): definition and edge-time bookkeeping
-
-`planeSubBall ξ E X root` is the class of the sub-map of the whole-plane map `M_{-∞,∞}` on the edges whose
-times lie in `E`, with the edges of times in `X` flagged missing, rooted at the tail dart of `λ_root`: its
-radius-`r` ball is the ball of the restriction of the stage `m_{a,a+k}` to the edges of times in `E`, for `a`
-sufficiently negative and then `k` large.  (The plane analogue of `ballOfSub`, `ballOfPlane` being the case
-of all edges.)
-
-`planeEdgeTime_embed`: along a stage embedding, the time of a *present* edge is preserved.
--/
-
 @[expose] public section
 
 noncomputable section

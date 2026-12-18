@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidHdetStructCover
 
-/-!
-# The inserted block is an arc of the rotation cycle of `s` (packet G-ST, part (c))
-
-`NFR s S π`: the first return of the rotation of `S` to the image darts `pD π w` of darts of `s` is the image of the
-rotation of `s` (the conclusion of `EmbV.rot_firstRet`).
-
-* `nConsec`: if two image darts `pD π w₀`, `pD π w₁` are joined by the rotation of `S` through darts that are not image
-  darts (so only old-only darts), then `w₁ = s.leftNb w₀`.
-* `block_mem_N`: every dart of a block is an image dart (`Cover`).
-* `block_chain`: consecutive darts of a block are consecutive in the rotation of `s`.
-* `block_entry`, `block_exit`: the block is entered from the previous image dart, and left to the next one, by
-  `s.leftNb`: the block is the `s`-arc between the two interface darts.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

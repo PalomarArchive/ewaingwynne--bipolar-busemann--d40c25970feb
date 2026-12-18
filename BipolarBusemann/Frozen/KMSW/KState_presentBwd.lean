@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The dart `d = 2e + 1` is the reverse of a present edge `e` (an incoming present dart at its
-vertex).  Source: `paper.txt:L547-556, L604-679`. -/
 def KState.presentBwd (s : KState) (d : ℕ) : Bool :=
   d % 2 == 1 && (s.E[d / 2]?.map ERec.missing == some false)
 

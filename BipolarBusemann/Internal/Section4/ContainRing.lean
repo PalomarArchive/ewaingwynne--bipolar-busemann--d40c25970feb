@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Section4.BetaRing
 public import BipolarBusemann.Internal.Boundary.RightOut
 public import BipolarBusemann.Internal.Transport.SelBridgeSel
 
-/-!
-# The rotation system at a vertex, with the rightmost-out corner (packet B6a)
-
-`ring_exists_R` is `ring_exists` (B2) with the fourth clause replaced by its right-handed analogue:
-an incoming dart followed (counterclockwise) by an outgoing dart is the *rightmost* outgoing dart.
-It is read in an interior stage via `rightOut_iff_isSel`: the rightmost outgoing dart is the unique
-tail dart whose rotation predecessor is not a tail dart.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

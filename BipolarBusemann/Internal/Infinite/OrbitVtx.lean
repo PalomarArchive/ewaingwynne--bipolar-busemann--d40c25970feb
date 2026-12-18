@@ -12,13 +12,6 @@ public import BipolarBusemann.Frozen.KMSW.KState_rightOut
 public import BipolarBusemann.Frozen.KMSW.KState_outDarts
 public import BipolarBusemann.Frozen.KMSW.KState_presentFwd
 
-/-!
-# Rotation and `phiInv?` of a reachable stage (packet LL-B1)
-
-`leftNb` is the rotation `rot = α ∘ φ⁻¹` of the abstract map `kmapCM`, read through `phiInv?`.
-(That vertex ids are the rotation orbits is `Good.vt_eq_iff`, packet K4a.)
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

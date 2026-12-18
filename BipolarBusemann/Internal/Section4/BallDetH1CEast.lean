@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH1East2
 
-/-!
-# `h1`: a restriction of `M_{n,∞}` as a flagged restriction of `M_{0,∞}` at an east time (packet H1B-F)
-
-Generalisation of `BallDetH1East2` (`hatMap'` as a flagged restriction) from the closed left side of `β_n` to a piece
-`Dζ` of `M_{n,∞}` (edge ids of `ζ' = shiftSeq ξ n`) containing the closed left side of `β_n`, read in `M_{0,∞}` as a
-piece `DZ ⊇ PrimeEdges ξ n` whose other edges are active edges `λ_{n+j}`.  The lower-left stubs of `M_{n,∞}` are sent
-to old upper-left edges of `T`, which are present in `M_{0,∞}`; they are flagged in the restriction
-(`consumedUL ξ n`).  No edge of `Dζ` is flagged.
-
-* `stage_ball_pieceE`, `isBall_pieceE`: the radius-`r` balls agree at every late stage.
-* `ballOfSub_pieceE`: `ballOfSub ζ' Dζ ∅ λ'_{j0} = ballOfSub ζ₀ DZ (consumedUL ξ n) λ_{n + j0}`.
--/
-
 @[expose] public section
 
 noncomputable section

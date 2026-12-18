@@ -6,14 +6,6 @@ public import BipolarBusemann.Internal.Section4.BdCoreHat
 public import BipolarBusemann.Internal.Section4.CompareMain
 public import BipolarBusemann.Internal.Transport.MirrorVtxBeta
 
-/-!
-# N2 and Core, right selector at non-root vertices (packet BD-CORE)
-
-`rightOut_hat_prime_of_ne`: at a reachable vertex of `M(ẑ)` (`ẑ = Zhat (shiftSeq ξ n)`) the quadrant selector
-`rightOutHalf ẑ` is `λ̂_j`, and the selector of `M_{n,∞}` at the corresponding vertex is `λ_{jdict j}`.
-`rightOut_hat_half_of_ne` composes this with N1 at shifts `n` and `0`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -174,7 +166,6 @@ theorem rightOut_hat_half_of_ne (hc : CmpCtx ξ n) (a : UsedHP (Zhat (shiftSeq �
   rw [hN0]
   congr 2
   omega
-
 
 end BipolarBusemann.Internal.Section4
 

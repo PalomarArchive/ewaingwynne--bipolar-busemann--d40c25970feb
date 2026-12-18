@@ -9,15 +9,6 @@ public import BipolarBusemann.Internal.LocalLimit.ExhaustSel
 public import BipolarBusemann.Internal.LocalLimit.ExhaustOsc
 public import BipolarBusemann.Internal.LocalLimit.BallExhaust
 
-/-!
-# Almost sure exhaustion and the unconditional corollaries (packet LL-B3b)
-
-* `vertexExh_of_oscZ`: on the oscillation event `OscZ ξ` (2.10), `VertexExh ξ` holds;
-* `ae_vertexExh`: `∀ᵐ ξ ∂W.lawZ, VertexExh ξ`;
-* `tendsto_lawZ_GEv`: `W.lawZ (GEv K r) → 1` as `K → ∞`;
-* `ae_ballOfPlane_ne_none`: `∀ᵐ ξ ∂W.lawZ, ballOfPlane ξ 0 ≠ none`.
--/
-
 @[expose] public section
 
 noncomputable section

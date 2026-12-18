@@ -26,8 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- Adjacency of faces of `M_{-∞,∞}` across an edge `λ_t` not in the set `P` of edge times: the faces on
-the left and on the right of `λ_t`.  Source: `paper.txt:L957-963`. -/
 def FaceAdjPlane (ξ : ℤ → Step) (P : Set ℤ) (j j' : ℤ) : Prop :=
   ∃ t, t ∉ P ∧ faceLeftOf ξ t = some j ∧ faceRightOf ξ t = some j'
 

@@ -35,7 +35,6 @@ open Finset PowerSeries
 
 namespace BipolarBusemann.Infrastructure.Walk.Fluct
 
-
 /-- Hypotheses of the abstract renewal theory. -/
 structure RenewalData (h u : ℕ → ℝ) : Prop where
   h_nonneg : ∀ j, 0 ≤ h j
@@ -84,7 +83,6 @@ theorem RenewalData.one_sub_mul (R : RenewalData h u) :
 theorem RenewalData.coeff_mul_ones_eq (R : RenewalData h u) (n : ℕ) :
     coeff n (PowerSeries.mk u * renewalOnes) = renewalPartial u n := by
   rw [coeff_mul_renewalOnes]; simp [renewalPartial]
-
 
 theorem RenewalData.partial_h_le (R : RenewalData h u) (m : ℕ) : ∑ j ∈ range (m + 1), h j ≤ 1 :=
   sum_le_hasSum _ (fun j _ => R.h_nonneg j) R.hasSum_h
@@ -147,7 +145,6 @@ theorem RenewalData.sum_mul_tailSum (R : RenewalData h u) (x : ℕ) :
   rw [coeff_renewalOnes_mul_renewalOnes, coeff_mul_range] at this
   simpa [coeff_renewalHbar_mul_renewalOnes] using this
 
-
 theorem RenewalData.u_le_one (R : RenewalData h u) (n : ℕ) : u n ≤ 1 := by
   induction n using Nat.strong_induction_on with
   | _ n ih =>
@@ -209,7 +206,6 @@ theorem RenewalData.partialSum_eq (R : RenewalData h u) (x : ℕ) :
   refine sum_congr rfl fun k hk => ?_
   rw [add_comm 1 k]
 
-
 theorem renewalTailSum_eq (h : ℕ → ℝ) (M : ℕ) :
     renewalTailSum h M = ∑ j ∈ range (M + 1), (j : ℝ) * h j + (M + 1) * (1 - ∑ j ∈ range (M + 1), h j) := by
   induction M with
@@ -268,7 +264,6 @@ theorem RenewalData.add_one_le_mean_mul (R : RenewalData h u) (x : ℕ) :
   rw [Finset.mul_sum]
   refine sum_le_sum fun n _ => ?_
   exact (mul_le_mul_of_nonneg_left (R.tailSum_le_mean _) (R.u_nonneg n)).trans_eq (mul_comm _ _)
-
 
 section Subadditive
 
@@ -393,7 +388,6 @@ theorem RenewalData.partialSum_add_le (R : RenewalData h u) (x y : ℕ) :
 
 end Subadditive
 
-
 section Limit
 
 theorem RenewalData.partialSum_sub_le (R : RenewalData h u) {x y : ℕ} (hxy : y ≤ x) :
@@ -477,6 +471,5 @@ theorem RenewalData.tendsto_partialSum_div (R : RenewalData h u) :
       _ < a := hx
 
 end Limit
-
 
 end BipolarBusemann.Infrastructure.Walk.Fluct

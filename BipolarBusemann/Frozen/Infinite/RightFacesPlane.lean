@@ -26,7 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The faces of `M_{-∞,∞}` strictly on the right of the bi-infinite path with edge times `P` (`paper.txt:L957-969`). -/
 def RightFacesPlane (ξ : ℤ → Step) (P : Set ℤ) : Set ℤ :=
   {j | ∃ t ∈ P, ∃ j₀, faceRightOf ξ t = some j₀ ∧
     Relation.ReflTransGen (fun x y => FaceAdjPlane ξ P x y ∨ FaceAdjPlane ξ P y x) j₀ j}

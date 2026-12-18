@@ -6,14 +6,6 @@ public import BipolarBusemann.Internal.Section4.RigidHdetSetRightAe
 public import BipolarBusemann.Internal.Section4.SliceRegionJordan
 public import BipolarBusemann.Internal.Section4.Lemma45SideGeod
 
-/-!
-# `BallDet` set identifications, part 11: clause 2 almost surely (packet BD-S)
-
-`ae_sideEdges_left_prime_hat`: almost surely, for every `k ≤ 0` and `n = τ_k`, the closed left side of the q-most
-geodesic `ι ∘ P̂` of `M_{0,∞}` consists of the edges bordering a face of `M̂'_{n,∞}` (the left side of `β_n` in
-`M_{n,∞}`, shifted) and the image under `ι = hatEdgeId ξ n` of the closed left side of `P̂` in `M(Ẑ)`.
--/
-
 @[expose] public section
 
 noncomputable section

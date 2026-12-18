@@ -23,7 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The two extremal directed path problems `XDP ∈ {LDP, SDP}` (Definition 1.2, `paper.txt:L112-117`). -/
 inductive XDPKind
   | ldp
   | sdp

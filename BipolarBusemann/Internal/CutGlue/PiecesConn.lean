@@ -4,20 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.PiecesFaces
 public import BipolarBusemann.Internal.CutGlue.PiecesVertices
 
-/-!
-# The cut pieces are connected (packet CG5, part 5)
-
-Let `M'` be a restriction of the bipolar map `M` to `SideDarts M P c`.  Every dart of the closed side
-is joined to a dart of `P` by steps of the connectivity relation of `M'`:
-
-* the darts of `P` and their reverses form a chain (consecutive darts at the same vertex of `M`, hence
-  at the same vertex of `M'`);
-* the darts of the external face of colour `c` form a run of consecutive face successors starting
-  at a pole;
-* every other dart of the side is reached from these seeds by the closure steps `LStep`/`RStep`
-  of CG23, each of which is a face step of `M'` (inner darts keep their cycle) or an edge step.
--/
-
 @[expose] public section
 
 noncomputable section

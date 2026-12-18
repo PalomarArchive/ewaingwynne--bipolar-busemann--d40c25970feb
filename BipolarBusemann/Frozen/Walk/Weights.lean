@@ -23,10 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- A set of weights `Ω = (ω_{a,b})_{a,b ≥ 1}` with the constant `η` satisfying the standing assumptions
-(1.3), (1.4), (1.5) (`paper.txt:L185-229`).  The indices `a, b` range over `ℕ+`; the sums are taken in
-`ℝ≥0∞`, so that (1.4) states that the two sums equal `1` and (1.5) that the sum is finite.  The field
-`nonDiag` is (1.3), `sum_left`/`sum_right` are the two sums of (1.4) and `moment` is (1.5). -/
 structure Weights where
   ω : ℕ+ → ℕ+ → ℝ≥0
   η : ℝ

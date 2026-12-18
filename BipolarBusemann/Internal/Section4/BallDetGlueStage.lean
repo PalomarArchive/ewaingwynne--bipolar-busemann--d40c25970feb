@@ -4,21 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetGluePerm
 public import BipolarBusemann.Internal.Section4.BallDetBlock
 
-/-!
-# `BallDet`, G2: first returns of a later stage to `Old ∪ D` (packet BALLDET-F)
-
-`T = stageN ζ n`, `S = stageN ζ (n + j)`, `D` a set of edge ids (the piece), `E = Old ∪ D` with
-`Old = {e | e < |E(T)|}`.  The rotation of `S` satisfies `GlueSys` (`glueSys_stage`) with the old darts and the
-top darts of `T`; hence the first return of `S` to `E` is computed from the rotation of `T`, the first return of
-`S` to `D`, and the predicate "old dart":
-
-* `stage_next_old`: from an old dart that is not a top dart of `T`: the successor in `T`;
-* `stage_next_top`: from a top dart `d` of `T` with an anchor chain (`exists_anchor_chain`): the first return `y` of
-  the anchor to `D` if `y` is new, the successor of `d` in `T` otherwise;
-* `stage_next_new`: from a new dart `x` of `D` with first return `y` to `D`: `y` if `y` is new, the successor in
-  `T` of the top dart at the vertex of `y` otherwise.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

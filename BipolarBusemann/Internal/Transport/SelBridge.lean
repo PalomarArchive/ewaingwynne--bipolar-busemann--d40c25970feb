@@ -14,17 +14,6 @@ public import BipolarBusemann.Internal.Infinite.LocalOut
 public import BipolarBusemann.Internal.Boundary.SelLStep
 public import BipolarBusemann.Internal.Boundary.SelRStep
 
-/-!
-# Stage selectors are rotation-system selectors at interior vertices (packet LL-T4b)
-
-For a reachable state `s`, `kRF s hs r0` is its rooted flagged rotation system on the darts
-`Fin (2 * |E|)`.  At a vertex off the outer cycle (`IntV`), the four stage dart predicates
-`KState.isLeftOut`, `isRightOut`, `isLeftIn`, `isRightIn` agree with the rotation-system predicates
-`RFMapOn.isLeftOut` etc. of `kRF`, and consequently the selectors `KState.leftOut`, `rightOut`,
-`leftIn`, `rightIn` read off the unique selected dart (`RFMapOn.IsSel`) in the rotation orbit of any
-dart at the vertex.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

@@ -4,10 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Transport.RuleFace
 public import BipolarBusemann.Internal.Infinite.StepLoc
 
-/-!
-# Stability of `phi` on reverse darts of present edges (packet LL-T1)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

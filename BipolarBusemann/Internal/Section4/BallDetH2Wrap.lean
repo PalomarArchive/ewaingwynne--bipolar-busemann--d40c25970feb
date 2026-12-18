@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH2Adv
 
-/-!
-# `h2`: the wrap at the root vertex and the rotation law `LinC` (packet BALLDET-F, round 4)
-
-* `wrap_next`: at a west time, let `D` be a new dart at a vertex of the lower-left boundary whose rotation
-  successor in `S` is an old dart.  Then the vertex is the root vertex `x`, the orbit runs through old darts to the
-  forward dart of the old active edge, and (by `sector_clear`) the first return of `S` from `D` to a set `Q` with
-  the sector property is a given dart `ρ` of `Q` at `x`.
-* `beta_law_inC` (**`LinC`**): for every dart `d` of `C = PrimeEdges ξ n` that is not a dart of `A` at a frozen
-  vertex: the first return `y` of `S` to `C` is the first return to `C ∪ A`, unless `y` is the root dart of `C`
-  (the forward dart of the edge `e₀` of `β_n` at `x`), in which case the first return to `C ∪ A` is the root dart
-  `2 * ι (q 0)` of `A`.
--/
-
 @[expose] public section
 
 noncomputable section

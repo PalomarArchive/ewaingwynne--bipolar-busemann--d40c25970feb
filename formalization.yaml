@@ -1,0 +1,78 @@
+version: v0.4
+project:
+  name: Busemann functions for directed distances in bipolar-oriented planar maps
+  description: >-
+    For the infinite bipolar-oriented half-plane map obtained by sewing a random walk,
+    the formalization treats both longest and shortest directed paths. Under the paper's
+    weight and moment conditions it proves almost sure existence and uniqueness of
+    normalized Busemann functions on the boundary and along two leftmost paths,
+    with measurable versions. It establishes independent increments, identical increment
+    laws within each index range, one-sided bounds at positive indices, nondegeneracy,
+    independence of the first path
+    process from the nonnegative boundary process, and equality in law of the two
+    path processes.
+  authors: [Jacopo Borga, Ewain Gwynne, Yuanzheng Wang]
+  responsible_maintainers: [Jacopo Borga, Ewain Gwynne, Yuanzheng Wang]
+  license: MIT
+classification:
+  arxiv: [math.PR, math.CO]
+  msc2020: [60D05, 05C10]
+sources:
+  - title: Busemann functions for directed distances in bipolar-oriented planar maps
+    authors: [Jacopo Borga, Ewain Gwynne, Yuanzheng Wang]
+    type: paper
+    id: arxiv:2612.18914v1
+    url: https://arxiv.org/abs/2612.18914v1
+    relationship: formalizes
+    note: Definition 1.5, Theorems 1.6 and 1.7 and Proposition 1.8, pages 7–9.
+  - title: "Directed distances in bipolar-oriented triangulations: exact exponents and scaling limits"
+    authors: [Jacopo Borga, Ewain Gwynne]
+    type: paper
+    id: arxiv:2510.26123v2
+    relationship: background
+    note: Earlier work on directed distances in the triangulation setting.
+related_formalizations:
+  - id: https://github.com/ewaingwynne/bipolar-busemann
+    relationship: builds-on
+    note: >-
+      Contains the proof development needed for the thirteen compared declarations,
+      taken from revision 361c872b310e04b83e96ad1912e39993c416d0d3.
+      The entry applies the arXiv transfer to the previously established results.
+  - id: https://github.com/jacopoborga/DLQG1-bipolar-triangulations-Lean
+    relationship: builds-on
+    note: >-
+      Uses general infrastructure at revision 5c4602bfd296e4e095fa3ea0e489c235ca1654e1.
+      See ATTRIBUTION.md for the two distance definitions and adapted source.
+status:
+  scope: >-
+    One entry for the thirteen main claims in Theorems 1.6, 1.7 and Proposition 1.8.
+    Supporting results in the rest of the paper are outside the list of compared claims.
+  axioms: [propext, Quot.sound, Classical.choice]
+  sorry_count: 13
+  sorry_in_definitions: 0
+  known_gaps: >-
+    The thirteen deliberate proof holes occur only in the Challenge. No known missing
+    proof in the Solution source. A fresh full Solution build and end-to-end verification
+    of the release remain pending.
+fidelity:
+  divergences: >-
+    Partial vertex lookups are proved to succeed almost surely. Measurable versions are
+    supplied explicitly. The original reachability condition is transferred to eventual
+    positive finite distance on an event common to all candidates. The local Lemma 4.2
+    proof correction and conventions are recorded in docs/ERRATA-AND-DEVIATIONS.md.
+automation:
+  methods:
+    - method: agent
+      models: [Claude Sonnet, Claude Fable]
+      tool_setup: Lean and Mathlib with project-specific proof and audit tooling.
+      prompting_notes: Original proof development, supporting lemmas and separate statement audits.
+    - method: agent
+      models: [OpenAI Codex]
+      tool_setup: Lean 4.36.0-rc2, Mathlib, Lake, and the lean-public-release workflow.
+      prompting_notes: arXiv v1 transfer, comparison interface, release preparation and targeted checks.
+review:
+  status: agent-reviewed
+  notes: >-
+    Prior statement audits and targeted agent review of the v1 interface.
+    No claim of independent human certification, full replay of the present snapshot
+    or Palomar review. Novelty of the formalization is unknown.

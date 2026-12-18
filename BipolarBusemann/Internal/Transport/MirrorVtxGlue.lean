@@ -6,16 +6,6 @@ public import BipolarBusemann.Internal.Transport.MirrorSel
 public import BipolarBusemann.Internal.Infinite.GlueMono
 public import BipolarBusemann.Frozen.Infinite.Glue
 
-/-!
-# Gluing is transported by the time bijection (packet LL-T4d2, part 1)
-
-* `vt_eq_iff_of_partIso`: two darts of `Reach r` have the same vertex id iff their images do;
-* `glue_at_iff_of_partIso`: the corresponding statement for the `endId` equalities at the window start;
-* `exists_window_two_large`: a window, admissible for both `ξ` and `η`, large in both parameters, whose
-  ball contains two given labelled darts;
-* `glue_iff_of_tmData`: `Glue ξ p q ↔ Glue η (tm p) (tm q)` for a time map `tm` (given by `TmData`).
--/
-
 @[expose] public section
 
 noncomputable section

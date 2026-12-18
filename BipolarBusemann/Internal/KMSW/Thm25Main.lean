@@ -7,17 +7,6 @@ public import BipolarBusemann.Internal.KMSW.PeelGlue
 public import BipolarBusemann.Internal.KMSW.PeelR23
 public import BipolarBusemann.Frozen.KMSW.ConeWalk
 
-/-!
-# Assembly of Theorem 2.5 (packet K67, deliverables 3, 5, 6)
-
-* `exists_kreps_cone`: forward half, every cone walk represents a class;
-* `peel_induction` / `eq_of_qiso_admRun`: two admissible words of the same length with isomorphic marked maps
-  are equal (peel the last step with `peel_kmapQ_step` and `peel_iso`);
-* `inj_cone`: injectivity of `w ↦ class`;
-* `exists_cone_of_class`: backward existence via `surj_Q1`;
-* `thm25_main`: the two clauses of Theorem 2.5.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

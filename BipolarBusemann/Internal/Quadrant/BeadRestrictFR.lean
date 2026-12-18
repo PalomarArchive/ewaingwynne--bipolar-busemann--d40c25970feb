@@ -8,14 +8,6 @@ public import BipolarBusemann.Frozen.KMSW.KState_rotIter_opt
 public import BipolarBusemann.Frozen.KMSW.KState_leftNb
 public import BipolarBusemann.Frozen.KMSW.KState
 
-/-!
-# First returns of the rotation of a state (packet G78b, deliverable 3, part 1)
-
-`FirstRet s n d y` says that `y` is the first return to the darts `< n` of the rotation orbit of `d` in
-the map of `s`.  `FirstRet.trans` composes first returns across a step: if each step `s → s'` restricts to
-`s` on the darts `< n'`, then a first return to the darts `< n ≤ n'` of `s` is one of `s'`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

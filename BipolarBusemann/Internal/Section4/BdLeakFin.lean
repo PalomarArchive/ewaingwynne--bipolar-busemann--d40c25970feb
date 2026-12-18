@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.InfGeodSides
 
-/-!
-# No leak (packet BD-G2), part 1: finite planar lemmas
-
-For a bipolar map `M`, an extension `Lx`, and dart lists `g`, `R` with `Lx ++ g`, `Lx ++ R` simple source-sink
-paths and `g` in the closed `!c`-side of `Lx ++ R`:
-
-* `bdLeak_seed_not_outer`: the seed side of a dart of `g` outside `R` is not the external face;
-* `bdLeak_region_not_outer`: a dart outside `g ∪ R` whose face is a region face (`RegionFacesC M c g R`) does
-  not have the external face on its other side.
-
-Both follow from the side colouring of a simple source-sink path: a boundary dart of the left (resp. right)
-boundary path has no right (resp. left) face of the path on its inner side.
--/
-
 @[expose] public section
 
 noncomputable section

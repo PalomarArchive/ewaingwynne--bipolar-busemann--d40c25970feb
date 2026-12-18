@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.InvEast
 public import BipolarBusemann.Internal.KMSW.InvFace
 
-/-!
-# KMSW procedure: `wf` along runs (packet K0, invariant I1)
-
-`KState.wf` alone is not preserved by `step` (see `KState.wf_not_inductive`); the strengthening
-`KState.Inv` is.  Hence `wf_step_of_inv`, `inv_runSteps`, `wf_runSteps`, and the "no default"
-lemmas for reachable states.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

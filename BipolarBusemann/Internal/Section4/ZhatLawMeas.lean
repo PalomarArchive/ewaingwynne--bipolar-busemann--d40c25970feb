@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.ZhatLawStop
 
-/-!
-# The law of `Ẑ` (packet B4): the event decomposition of the cylinders of `Ẑ`
-
-For a word `w` of length `n`, `ZlZEv w` is the event that `Ẑ ζ` starts with `w` (on good `ζ`).  By the recursion
-`zl_zhat_lt`, `zl_zhat_eq`, `zl_zhat_add` it is the union of
-
-* `ZlD0 w`: `ζ` starts with `w` and `L ≥ 0` up to time `n` (the first piece has not ended), and
-* `ZlDev w a`, `a < n`: `ζ` starts with `w|[0,a)`, jumps below `0` at step `a` (the replaced jump), `w a = east`,
-  and the sequence shifted by the stopping time `N^R_1` lies in `ZlZEv (w.drop (a+1))`
-
-(`zl_zev_iff`).  These events are pairwise disjoint (`disjoint_*`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

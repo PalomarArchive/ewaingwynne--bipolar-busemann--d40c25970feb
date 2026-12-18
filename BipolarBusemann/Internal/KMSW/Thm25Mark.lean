@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.KMSW.Thm25Final
 public import BipolarBusemann.Internal.Maps.FaceShapeRep
 public import BipolarBusemann.Frozen.Maps.Rep
 
-/-!
-# Marking a representative of `M_{n,ℓ,r}` (packet K67, deliverable 1)
-
-For `M : Rep n ℓ r`, `markRep M` is the final marked map with completed map `M.1`, `UL` the forward run of the
-external face from the source (of length `ℓ`), `LR` the reverse of the backward run (of length `r`) and
-`UR = LL = []` (by the face-shape lemma FS (iii), `FaceShape.rep_outer_shape`).  The starting dart of the forward
-run is the unique external dart `y` with `tail y` and `¬ tail (φ⁻¹ y)` (`markStart`), so `markRep` does not
-depend on a choice: it respects `DIso` (`qiso_markRep`).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

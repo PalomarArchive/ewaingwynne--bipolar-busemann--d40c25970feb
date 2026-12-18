@@ -11,20 +11,6 @@ public import BipolarBusemann.Frozen.Infinite.instQuiverVtx
 public import BipolarBusemann.Frozen.Infinite.IsActiveEdge
 public import BipolarBusemann.Frozen.Infinite.edgeEnd
 
-/-!
-# Half-plane dictionary: vertices and edges (packet BH1)
-
-`PlaneSubV ξ E` is the quiver of the whole-plane map restricted to the edges with times in `E` (a type
-synonym of `Vtx ξ`, so that no second `Quiver (Vtx ξ)` instance clashes with `instQuiverVtx`).
-
-`HalfToPlaneAt ξ n` is the dictionary between the half-plane map `M_{n,∞}` (the quiver
-`HalfPlane (shiftSeq ξ n)`, whose vertex ids include ids that are never an endpoint of an edge and
-are therefore isolated) and `PlaneSubV ξ {t | n ≤ t}`: the vertex map `f`, injective on the used ids,
-an equivalence of arrows between used ids, and `f` hits every plane vertex incident to an arrow.
-It is built unconditionally (`halfToPlaneAt`); the quiver-embedding `QEmb` of the design is
-`f` together with these fields.
--/
-
 @[expose] public section
 
 noncomputable section

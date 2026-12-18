@@ -12,19 +12,6 @@ public import BipolarBusemann.Internal.Walk.StepLaw
 public import BipolarBusemann.Internal.LocalLimit.AssemblyTransfer
 public import BipolarBusemann.Infrastructure.Walk.Fluct.Oscillation
 
-/-!
-# The two-sided oscillation (2.10) for the walk `Z` under `W.lawZ` (packet LL-B3b)
-
-`OscZ ξ` collects the eight statements of (2.10) for the frozen `Zwalk ξ`:
-`inf = -∞` and `sup = +∞` of `L(n)`, `L(-n)`, `R(n)`, `R(-n)` as `n → ∞` (written `∀ x, ∃ n, …`).
-`ae_oscZ` proves `∀ᵐ ξ ∂W.lawZ, OscZ ξ`.
-
-Route: the non-degenerate centred laws `W.nu.map Lstep`, `W.nu.map Rstep` satisfy the generic
-oscillation theorem of `Fluct.Oscillation`; the forward increments `j ↦ f (ξ (j+1))` and the
-backward increments `j ↦ f (ξ (-j))` both push `W.lawZ` forward to `iidLaw (W.nu.map f)`
-(`measurePreserving_compInj`), and `Zwalk ξ n`, `Zwalk ξ (-n)` are the (negated) partial sums.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -227,8 +214,6 @@ theorem ae_bwd (W : Weights) (f : Step → ℤ) [NondegStepLaw (W.nu.map f)] :
     rw [map_lawZ_bwd]; exact ae_exists_walkSum_le (p := W.nu.map f))
   filter_upwards [h1, h2] with ξ a b using ⟨a, b⟩
 
-/-- **Oscillation (2.10)** (paper `paper.txt:L881-L887`): almost surely the four coordinates
-`L(n)`, `L(-n)`, `R(n)`, `R(-n)` of the two-sided walk have `inf = -∞` and `sup = +∞`. -/
 theorem ae_oscZ (W : Weights) : ∀ᵐ ξ ∂W.lawZ, OscZ ξ := by
   filter_upwards [ae_fwd W Lstep, ae_bwd W Lstep, ae_fwd W Rstep, ae_bwd W Rstep]
     with ξ ⟨a1, a2⟩ ⟨b1, b2⟩ ⟨c1, c2⟩ ⟨d1, d2⟩

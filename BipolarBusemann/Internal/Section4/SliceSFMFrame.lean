@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceOuterBdy
 
-/-!
-# Slice structure (packet SS), round 3: the frame of a late stage
-
-`SliceFrame`: the data of a late stage `K` used by the outer-face analysis: the arc `B` of the outer cycle from
-`x_k` to `x_{k-1}` and a face colouring `hc` of the stage (constant on every face cycle, the outer cycle included)
-which changes exactly across the edges of the closed curve `C = p[0, θ^-) ∪ q[0, θ) ∪ B`, is `0` on the outer
-cycle and on the first edge of the common tail, and `1` on the faces of the region.
-
-`slice_frame`: every late stage carries a frame (`slice_stage_outer_all`, `slice_bottom_arc2`, and the
-creation-time induction `stage_new_face_color` for the value `0` on the outer cycle).
--/
-
 @[expose] public section
 
 noncomputable section

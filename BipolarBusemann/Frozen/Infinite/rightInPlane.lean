@@ -27,7 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The time of the rightmost incoming edge at the vertex `[(j, σ)]` of `M_{-∞,∞}` (`paper.txt:L324-333`). -/
 def rightInPlane (ξ : ℤ → Step) (j : ℤ) (σ : Bool) : Option ℤ := planeLim KState.rightIn ξ j σ
 
 end BipolarBusemann

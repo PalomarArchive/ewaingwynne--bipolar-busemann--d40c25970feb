@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The set of walks of Theorem 2.5 (`paper.txt:L702-706`): walks with increments in `I`, starting at
-`(0, 0)`, ending at `(ℓ - 1, -r + 1)`, with `n - 1` steps, staying in `[0, ∞) × [-r + 1, ∞)`. -/
 def ConeWalk (n ℓ r : ℕ) : Type := {w : List Step // IsConeWalk n ℓ r w}
 
 end BipolarBusemann

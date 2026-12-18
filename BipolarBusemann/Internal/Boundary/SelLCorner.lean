@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.SelLShape
 
-/-!
-# Lemma 2.13, boundaries: the left selector (KL), corners at the vertices of `UL` (packet IN3)
-
-If `g, f` are `UL` edges with `head g = tail f` and `phi (2 g) = 2 f`, then at `u = tail f` every
-in-dart `d ≠ 2 g + 1` is followed (`phi (d xor 1)`) by an in-dart.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BdCoreLeft
 public import BipolarBusemann.Internal.LocalLimit.PropsInOut
 
-/-!
-# N1, right selector (packet BD-CORE)
-
-The right selector is not local: the corner to the right of a present out-dart may be external in the
-half-plane stage `s` although the plane stage `S` has more darts there.  The first-return clause
-`EmbV.rot_firstRet` shows that this cannot happen to the right of an out-dart whose image is not the
-`S`-rightmost one, provided the `S`-rightmost out-dart is itself an image (this is the hypothesis `m ≤ t`).
--/
-
 @[expose] public section
 
 noncomputable section

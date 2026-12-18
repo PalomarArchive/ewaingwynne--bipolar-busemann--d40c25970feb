@@ -1,8 +1,4 @@
-/-
-Busemann functions for directed distances in bipolar-oriented planar maps: a Lean formalization.
-Vendored from the author's directed-distance-ust project (file Infrastructure/Walk, commit 49cf5c9);
-only the namespace and module paths were changed. See PROVENANCE.md.
--/
+/- Adapted from the author’s earlier work on directed distances (49cf5c9). See ATTRIBUTION.md. -/
 module
 
 public import BipolarBusemann.Infrastructure.Walk.IIDShift

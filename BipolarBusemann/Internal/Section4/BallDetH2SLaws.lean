@@ -6,18 +6,6 @@ public import BipolarBusemann.Internal.Section4.BallDetH2Wrap
 public import BipolarBusemann.Internal.Section4.BallDetBetaLawP
 public import BipolarBusemann.Internal.Section4.Lemma45BallHat
 
-/-!
-# `h2`: the rotation laws of the glued restriction at late stages (packet H2-rest, round 2)
-
-* `leftA ξ n q`: the closed left side of `q` in `M(ẑ)`, read in `M_{0,∞}` (abbreviation).
-* `sideReachId_fz`: the darts of the radius-`R` reach of a restriction rooted at a dart of vertex `v0` are at frozen
-  vertices once `BVf` is frozen.
-* `laws_stage`: **`Lfwd`, `LinA`, `LinC` of `restrPartIso_glue2`** (the first returns of the stage to `C = PrimeEdges`,
-  to `A = leftA` and to `C ∪ A`) on the radius-`R` reaches of the two pieces, for all late stages `n + j`; from
-  `beta_law_fwd`, `beta_law_inA_all`, `beta_law_inC` and the frozen thresholds `bvf_frozen`.  The root of `C` is the
-  forward dart of the first edge of `β_n` (`betaE ξ n 0`), the root of `A` is `2 * hatEdgeId ξ n (q 0)`.
--/
-
 @[expose] public section
 
 noncomputable section

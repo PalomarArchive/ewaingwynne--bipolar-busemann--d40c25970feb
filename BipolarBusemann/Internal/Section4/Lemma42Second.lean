@@ -4,18 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma42Ring
 public import BipolarBusemann.Internal.Section4.BetaMain
 
-/-!
-# Lemma 4.2, second claim (packet B2), conditional on the Jordan-type disjointness `hJ`
-
-For `P = β_n^L ∪ β_n` (a simple path, `BetaSimple`), `lemma42_second_of_jordan` shows: if the left and
-right faces of `P` are disjoint (`hJ`), no directed path of `M_{-∞,∞}` from `λ_n^-` reaches a vertex of
-`M̂'_{n,∞}` that is not on `β_n`.  The proof follows the paper: along a path from `λ_n^-`, the vertices are
-on `β_n` or off `P`; leaving `β_n` by an edge other than the leftmost outgoing one lands on the right of
-`P` (`ring_out`), and around a vertex off `P` all faces are on the same side (`ring_const`).  The fact
-`hJ` is the one piece of planar topology (Jordan) which is not proved here; it is a hypothesis of this
-conditional helper only.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.InfGeodLocalStage
 public import BipolarBusemann.Internal.Quadrant.InfGeodMain
 
-/-!
-# The local rule for the leftmost geodesic (`left = true`) (packet G4c, part 11)
-
-`localOut_true`: `LocalOut ζ X true` holds for every good sample path, i.e. the rightmost directed path
-of a frame follows `rightOutHalf`.  `lemma_3_6_HP_true` is Lemma 3.6 for the corrected definitions in the
-case `left = true`.
--/
-
 @[expose] public section
 
 noncomputable section

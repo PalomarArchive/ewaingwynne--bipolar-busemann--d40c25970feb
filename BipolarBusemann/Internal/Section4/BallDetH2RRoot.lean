@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.Section4.BallDetH2Chain
 public import BipolarBusemann.Internal.Section4.BallDetH2Stub
 public import BipolarBusemann.Internal.Section4.CompareFace
 
-/-!
-# `h2`: root data of the piece `C` (packet H2-rest, gap 2)
-
-`h2r_root`: at a context `CmpCtx ξ n`, the first edge of `β_n` (the value of `leftOutHalf` at the root of
-`M_{n,∞}`) is `λ_{jdict i0}` for an edge `λ̂_{i0}` of `M(ẑ)` (`beta_edge_hat`).  In `M_{0,∞}` its image
-`e₀ = hatEdgeId ξ n (lamId ẑ i0)` is the edge `λ_{n + jdict i0}`; it is an edge of `PrimeEdges ξ n` (the face on
-its left in the plane is a face of `M̂'`), and its tail is the root vertex `x = endId ζ₀ n false` of the west
-time.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -60,7 +50,6 @@ theorem h2r_root (hc : CmpCtx ξ n) :
     rw [edgeEnd_lam_false] at t1
     have := Option.some.inj t1
     exact (endId0_iff ξ n k0 0 false false).2 (by simpa using this)
-
 
 end BipolarBusemann.Internal.Section4
 

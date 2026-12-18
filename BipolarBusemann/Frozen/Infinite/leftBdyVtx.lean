@@ -28,10 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The `i`-th vertex (`i ≥ 0`) of the left boundary of the quadrant map built from `ζ` (Definition 3.1,
-S3-P5): `λ̂_0^-` for `i = 0`, and the terminal vertex of the `(i-1)`-st edge of the left boundary, i.e. of the
-`(i-1)`-st entry of the upper-left boundaries `∂^L m_{0,j}` that stays for all large `j`
-(`paper.txt:L1479-1485, L1536-1540`).  `none` if the path has fewer vertices. -/
 def leftBdyVtx (ζ : ℕ → Step) : ℕ → Option ℕ
   | 0 => some (endId ζ 0 false)
   | i + 1 => (ulEntry ζ i).bind fun e => edgeEnd ζ e true

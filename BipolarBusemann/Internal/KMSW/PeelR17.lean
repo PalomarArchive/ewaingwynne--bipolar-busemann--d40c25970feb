@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR16
 
-/-!
-# The face case: the boundary of the deleted darts (packet K5c, part 17)
-
-A deleted dart `y` whose rotation successor survives is either `l` or the first dart of the backward run
-(`φ` of the last forward dart): `FaceHyp.boundary`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

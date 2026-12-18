@@ -7,18 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37SideDef
 public import BipolarBusemann.Internal.Quadrant.Prop37SideVert
 
-/-!
-# Prop 3.7, geometry, step 9: ancestors in the side of the bead (packet G5b; S37.6)
-
-Setting (`SideSetup`): a cut stage `m`, a bead `M` with `K : KIso (stageN ζ m) M`, a dart path `g` of `M`
-whose old edges are those of the infinite path `P`, and a restriction `Ml` of `M` (`ι`) to the closed side
-`SideDarts M g side`.  `Φ u = vid (vmap u)` is the vertex id of a vertex of `Ml`.
-
-* `eid_mem_iff_range`: `eid K d ∈ SideEdgesHalf ζ P side ↔ d ∈ range ι`;
-* `fwd_ends_side`: for a forward dart `d'` of `Ml`, the ids of its ends in `M_{0,∞}`;
-* `anc_iff`: `a ⇝ u` in `Ml` iff `Φ a ⇝ Φ u` by edges of the side in `M_{0,∞}`.
--/
-
 @[expose] public section
 
 noncomputable section

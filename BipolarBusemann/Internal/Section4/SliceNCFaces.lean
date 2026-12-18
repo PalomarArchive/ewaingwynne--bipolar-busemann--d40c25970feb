@@ -208,7 +208,6 @@ theorem slice_left_face_last {X : XDPKind} {ζ : ℕ → Step} {x x' K : ℕ} {p
     sliceFaceSide_of_stage (σ := false) (by simpa using hx)
   exact ⟨ψ, hleft, ⟨q 0, ⟨0, rfl⟩, ψ0, hseed, hr⟩⟩
 
-
 /-- **The faces along the two segments of a slice.**  Almost surely, for the slice between `p = P_{k-1}` and
 `q = P_k`: the left face of every edge of `q[0, θ)` is on the right of `p`, and every edge of `p[0, θ^-)` has a
 face on the left of `q`. -/

@@ -6,19 +6,6 @@ public import BipolarBusemann.Internal.Quadrant.BeadFacePersist
 public import BipolarBusemann.Internal.Infinite.LamId
 public import BipolarBusemann.Frozen.Quadrant.hatMap
 
-/-!
-# Lemma 4.13 (packet B3F), Properties 1 and 3: the edges of `M̂_{0,∞}` are the `S_1`-created edges
-
-`hatEdges_eq_S1c`: the edge set of the frozen `hatMap` (the active edges of `M_{0,∞}` in the closed right
-side of `β_0`) is exactly the set `{e | S1c ζ e}` of the edges created at the `S_1` times
-`N^R_k ≤ j ≤ N^L_k - 1`.
-
-The proof is a closure argument on the stage lists: the faces strictly on the right of `β_0` are exactly the
-faces created at `S_1` times (`rightFaces_sub`, `F1_rightFaces`); an edge crossed by a dual path avoiding
-`β_0` has the same colour as the two faces it separates (`A1`, `A2`); every `S_1`-created edge becomes active
-(`ur_active`) and ends on `β_0` or on the right boundary of a later `S_1` face (`s1_fate`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

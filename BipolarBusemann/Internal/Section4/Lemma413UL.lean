@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma413Stack
 
-/-!
-# Lemma 4.13 (packet B3), stage level: the upper-left list during an `S_1` excursion
-
-While `L` stays weakly above its value at time `i` the upper-left list keeps its first `|UL(i)| - 1` entries
-and only its last block `Z` (the sub-map's upper-left boundary `∂^L M_{i,j}`, of length `L(j) - L(i) + 1`)
-changes (`ul_stack`).  At time `N^L` the face `F_k` created has `Z(N^L - 1)` as a suffix of its right
-boundary (`face_at_NL`): this is the stage-level content of Property 2.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

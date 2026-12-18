@@ -4,19 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetBetaGlue
 public import BipolarBusemann.Internal.Section4.Lemma45BallFrozen
 
-/-!
-# `h2`: the reach of a restriction is the same in all late stages (packet BALLDET-F, round 4)
-
-* `restrPartIso_id_of_frozen`: if the vertices at distance `≤ J` from the root in the restriction to `D` are frozen
-  at a stage `k0 ≤ k ≤ k'`, the identity of dart ids is a `RestrPartIso` of radius `J` between the restrictions of
-  the stages `k` and `k'` (the rotation and the flags at frozen vertices do not change).
-* `sideReachId_stage_iff`: hence the radius-`j` reach, `j ≤ J`, as a set of dart ids, is the same at the stages `k`
-  and `k'`.
-
-This is the stabilisation needed to choose the radius of the pieces after the walks (the bookkeeping of the
-pointwise gluing).
--/
-
 @[expose] public section
 
 noncomputable section

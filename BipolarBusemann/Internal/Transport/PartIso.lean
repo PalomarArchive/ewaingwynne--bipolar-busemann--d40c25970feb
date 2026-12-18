@@ -6,19 +6,6 @@ public import BipolarBusemann.Internal.Transport.Sel
 public import BipolarBusemann.Internal.Transport.MirrorBall
 public import BipolarBusemann.Frozen.Local.RFMapOn_mirror
 
-/-!
-# Partial isomorphisms of balls and rigidity (packet LL-T4a)
-
-`PartIso A B r ι` is the hypothesis package of `ballCls_eq_of_embed`: a map `ι : D → D'` that is injective on
-the darts of the radius-`r` ball of `A`, commutes with `rot` and `edgeInv` on the darts at vertices within
-distance `r`, preserves the flags on the ball and the root.
-
-* `PartIso.ballCls_eq`: it identifies the ball classes;
-* `PartIso.unique`: **rigidity**, two partial isomorphisms agree on `A.Keep r`;
-* `PartIso.mono`, `PartIso.comp`, `PartIso.mirror_both`, `PartIso.symm`, `PartIso.reach_image`;
-* `PartIso.isSel_iff`: transport of the selectors `RFMapOn.IsSel`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

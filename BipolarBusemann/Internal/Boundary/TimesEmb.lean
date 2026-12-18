@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Boundary.StageBasic
 public import BipolarBusemann.Internal.Infinite.PlaneConst
 public import BipolarBusemann.Frozen.Infinite.urTimes
 
-/-!
-# Lemma 2.13, boundaries: time transport across starts (packet IN1-b, embeddings)
-
-For `a' ≤ a` and `δ = (a - a').toNat`, the stage `m_{a,a+N}` embeds into `m_{a',a'+δ+N}` (`Emb.run`).
-Here the embedding is made *coherent* along the run (later maps extend earlier ones), which gives the
-transport of activation times of edges present in the earlier stage:
-`π (lamId ζ i) = lamId ζ' (δ + i)` for every `i`, as soon as `lamId ζ i` is an edge of the stage `N`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

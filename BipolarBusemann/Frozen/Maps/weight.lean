@@ -34,9 +34,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The weight `∏_{a,b} ω_{a,b}^{f_{a,b}(m)}` of a class `m ∈ M_{n,ℓ,r}` (`paper.txt:L190-206`).  It is
-the `Quotient.lift` of `weightRep`; the proof that `weightRep` is constant on isomorphism classes
-transports faces, face types and the external face along the isomorphism. -/
 def weight (ω : ℕ+ → ℕ+ → ℝ≥0) {n ℓ r : ℕ} : Mnlr n ℓ r → ℝ≥0 :=
   Quotient.lift (fun M : Rep n ℓ r => weightRep ω M) (by
     intro M M' hh

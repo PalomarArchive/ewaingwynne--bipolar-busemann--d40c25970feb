@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RecoverBall
 public import BipolarBusemann.Internal.Transport.Phi
 
-/-!
-# Half-plane recovery (packet W1): the map `Φ̂` on `LocalMap` and its measurability
-
-The step `ζ n` of the quadrant walk is read from a point `m : LocalMap` as follows: take the least radius `ρ`
-such that some representative `B` of the ball class `m ρ` satisfies `CondH B ρ (n + 1) s` (the chain of
-`n + 1` moves R3 from the root `λ_0`, then R1 at `λ_{n+1}`, is read inside the radius-`ρ` ball).
-
-* `PhiHAt n m : Option Step`, `PhiHT : LocalMap → ℕ → Step`, `PhiHDom`, `PhiHalf : LocalMap → Option (ℕ → Step)`;
-* `measurable_PhiHT`, `measurableSet_PhiHDom`: measurability (the condition only depends on `m ρ`).
--/
-
 @[expose] public section
 
 noncomputable section

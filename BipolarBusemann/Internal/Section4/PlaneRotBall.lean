@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.PlaneRotSet
 public import BipolarBusemann.Internal.Section4.PlaneSubEngine
 
-/-!
-# Balls of restrictions along a stage embedding, boundary version (packet BH3)
-
-`ballCls_ksub_eq_of_embV`: the version of `ballCls_ksub_eq_of_loc` that does not need the ball to avoid the outer
-cycle.  The restriction `A'` of the larger stage `S` to the edge set `D'` receives the restriction `A` of the
-smaller stage `s` to `D`: the first-return rotation clause `EmbV.firstRet_set` carries every first return of `s`
-to `D` to a first return of `S` to `D'`, provided every dart of `D'` is an image (`hD2`) and `D`, `D'`
-correspond under `π` (`hD`).  The flags correspond on `D` (`hflag`), missing edges of `s` included.
--/
-
 @[expose] public section
 
 noncomputable section

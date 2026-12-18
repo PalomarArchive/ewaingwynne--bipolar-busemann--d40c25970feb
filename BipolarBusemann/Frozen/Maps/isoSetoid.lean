@@ -26,7 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The isomorphism relation on `Rep n ℓ r`, restricted from `dmapSetoid`.  Source: `paper.txt:L183-185`. -/
 def isoSetoid (n ℓ r : ℕ) : Setoid (Rep n ℓ r) :=
   Setoid.comap (fun M : Rep n ℓ r => (⟨2 * n, M.1⟩ : Σ N : ℕ, DirectedMapWithMissing (Fin N))) dmapSetoid
 

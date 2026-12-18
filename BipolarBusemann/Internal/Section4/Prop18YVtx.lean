@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.Section4.Prop18YCore
 public import BipolarBusemann.Internal.Section4.Lemma413Beta
 public import BipolarBusemann.Internal.Section4.Lemma43EastMain
 
-/-!
-# Proposition 1.8, existence along `y_k` (packet B12a), part 2: the vertices `y_k`
-
-* `yVtx_eq_bvtx`: for `ζ` with `L`, `R` unbounded below, the vertices `y_k = yVtx ζ k`, `k ≥ 0`, all exist and
-  are the vertices `bvtx ζ k` of the leftmost path `β_0` (Lemma 4.13 Property 2);
-* `yVtx_tail`: each `y_k` is the tail `λ_m^-` of an active edge (the next edge of `β_0`);
-* `ae_y_vtx`: almost surely, with `ζ = shiftSeq ξ 0`, every `y_k` exists, is a vertex of `M̂_{0,∞}` reachable from
-  its root, and is a tail `λ_m^-`.
--/
-
 @[expose] public section
 
 noncomputable section

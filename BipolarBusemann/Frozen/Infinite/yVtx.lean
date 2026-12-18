@@ -26,9 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The vertices `y_k`, `k ∈ ℤ≥0`, of the leftmost directed path `β_0^V` in `M_{0,∞}` from `x_0` to `∞`,
-labelled in directed order with `y_0 = x_0` (`paper.txt:L437-441`); `ζ` is the step sequence of
-`M_{0,∞}`. -/
 def yVtx (ζ : ℕ → Step) (k : ℕ) : Option ℕ := leftVtxHalf ζ (endId ζ 0 false) k
 
 end BipolarBusemann

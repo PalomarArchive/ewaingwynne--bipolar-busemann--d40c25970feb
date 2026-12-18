@@ -8,13 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37SideCut
 public import BipolarBusemann.Internal.Quadrant.StructureBdy
 public import BipolarBusemann.Internal.Quadrant.BeadLinkIdx
 
-/-!
-# Prop 3.7, geometry, step 12: boundary vertices of the side piece vs. `M_{0,∞}` (packet G5b; S37.6)
-
-For the left piece `Ml` of a bead (`bdyVtxF` along `φ`) and `s < |UL|`: the `s`-th boundary vertex of
-`Ml` has vertex id `leftBdyVtx ζ s`.  The same on the right with `eastVtx`.
--/
-
 @[expose] public section
 
 noncomputable section

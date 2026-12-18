@@ -6,17 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37Prod
 
-/-!
-# Prop 3.7, geometry, step 6: monotonicity of `F_k`, walk part (packet G5b; S37.3)
-
-For `k ≤ K` let `n = T_{m_k}`, `ζ' = θ_n ζ = qFut ζ k` and `z = Ẑ(n)`.  Then
-`T_{m_K} = n + N'` exactly when `N'` is the largest `c` with `c = 0` or `c` a cut time of `ζ'` and
-`-K ≤ z.2 + R̂'(c)` (`qT_add_iff`), so (`qFut_add`, `ZwalkN_qT_add`)
-`θ_{T_{m_K}} ζ = θ_{N'} ζ'` and `Ẑ(T_{m_K}) = z + Ẑ'(N')`.  Hence `(qFut ζ K, Ẑ(T_{m_K}))` is
-a measurable function `qPsi1 K` of `(qFut ζ k, Ẑ(T_{m_k}))` (`qPsi1_eq`, `measurable_qPsi1`):
-the walk part of `F_K ≤ F_k`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -11,20 +11,6 @@ public import BipolarBusemann.Frozen.Local.instTopologicalSpaceLocalMap
 public import BipolarBusemann.Frozen.Local.instMeasurableSpaceLocalMap
 public import BipolarBusemann.Frozen.Local.instBorelSpaceLocalMap
 
-/-!
-# `LocalMap.mirror` is an involutive homeomorphism commuting with balls (packet LL-C2)
-
-Convention (frozen): `LocalMap.mirror` inverts `rot` ball by ball and keeps `edgeInv`, the flags and the
-root.
-
-* `ballCls_mirror`: `ballCls A.mirror r = BallClass.mirror (ballCls A r)` for a finite rooted flagged map;
-* `LocalMap.mirror_ofRooted`: `(ofRooted A).mirror = ofRooted A.mirror`;
-* `LocalMap.ball_mirror`: `x.mirror.ball r = BallClass.mirror (x.ball r)`;
-* `LocalMap.mirror_mirror`: involution;
-* `LocalMap.mirrorHomeo : LocalMap ≃ₜ LocalMap`, `LocalMap.continuous_mirror`,
-  `LocalMap.measurable_mirror`.
--/
-
 @[expose] public section
 
 noncomputable section

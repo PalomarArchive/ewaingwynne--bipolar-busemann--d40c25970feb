@@ -4,20 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BetaRing
 public import BipolarBusemann.Internal.Section4.BetaIn
 
-/-!
-# Lemma 4.2: side-transport lemmas around a vertex (packet B2)
-
-Let `P` be a set of edge times and `F` a set of faces closed under crossing the edges outside `P`
-(`FClosed`; both `LeftFacesPlane ξ P` and `RightFacesPlane ξ P` are).  Using the rotation system of
-`ring_exists`:
-
-* `ring_const`: around a vertex with no edge of `P`, once one dart has its right face in `F`, every
-  dart has both its faces in `F`;
-* `ring_out`: if the leftmost outgoing edge `c` at `y` lies in `P` and is the only outgoing edge of
-  `P` at `y`, and the face on the right of `c` is in `F`, then both faces of every outgoing edge at `y`
-  are in `F` (the outgoing edges other than `c` lie on the right of `c`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

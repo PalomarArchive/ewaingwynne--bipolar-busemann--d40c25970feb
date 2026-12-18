@@ -7,14 +7,6 @@ public import BipolarBusemann.Frozen.Walk.instIsProbabilityMeasureNu
 public import BipolarBusemann.Frozen.Local.LocalMap
 public import BipolarBusemann.Frozen.Local.instMeasurableSpaceOptionLocalMap
 
-/-!
-# Prop 4.1, packet T6a: independence of the past and future of an i.i.d. two-sided sequence
-
-* `indepFun_iic_ici`: the coordinates `≤ 0` and `≥ 1` of `W.lawZ` are independent.
-* `indep_of_geo`: the independence argument from the GEO-5 functional form and the coupling law
-  `W.lawZ.map Ψ = W.dual.lawZ`.
--/
-
 @[expose] public section
 
 noncomputable section

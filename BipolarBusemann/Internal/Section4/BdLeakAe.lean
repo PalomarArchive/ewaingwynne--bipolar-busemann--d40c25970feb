@@ -4,19 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BdLeakMain
 public import BipolarBusemann.Internal.Section4.CompareAe
 
-/-!
-# No leak (packet BD-G2), part 4: the quadrant walks `Ẑ` are good, almost surely
-
-`noLeak_hat_of_barrier` needs `BeadGood ẑ` (`L̂ ≥ 0` and infinitely many cut times) for the quadrant walk
-`ẑ = Zhat (shiftSeq ξ n)`.  This is an almost sure property of a quadrant law (`ae_beadGood`), transferred to
-`ξ` exactly as `ae_qmost_hat_zero` / `ae_qmost_hat_tau` transfer Lemma 3.6:
-
-* `ae_beadGood_hat_zero`: `n = 0`;
-* `ae_beadGood_hat_tau`: `n = τ_k`, all `k ∈ ℤ`;
-* `ae_noLeak_hat_tau_of_barrier`, `ae_noLeak_hat_zero_of_barrier`: the no-leak statement, almost surely, still
-  conditional on the barrier equality (G1).
--/
-
 @[expose] public section
 
 noncomputable section

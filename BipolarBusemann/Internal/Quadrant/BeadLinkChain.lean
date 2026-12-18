@@ -9,15 +9,6 @@ public import BipolarBusemann.Internal.Quadrant.StructureBead
 public import BipolarBusemann.Internal.Quadrant.StructureBeadReach
 public import BipolarBusemann.Internal.Quadrant.StructureLemma38
 
-/-!
-# The two boundary chains of the stage map at a cut time (packet G78b)
-
-At an `A_{m+1} ∩ B_{m+1}` time, the upper-left list `UL` and the lower-right list `LR` of the stage
-`stageN ζ m` are two forward chains of present edges from the source `0` to the sink
-`endId ζ (m+1) false`.  Every cut vertex `λ̂_j^-` (`1 ≤ j ≤ m`, `A_j ∩ B_j`) is an end vertex of an edge
-of each of the two chains (cut property).
--/
-
 @[expose] public section
 
 noncomputable section

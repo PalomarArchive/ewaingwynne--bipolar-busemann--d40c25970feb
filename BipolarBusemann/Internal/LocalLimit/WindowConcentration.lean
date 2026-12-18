@@ -7,28 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Infrastructure.Probability.BlockHoeffding
 public import BipolarBusemann.Infrastructure.Probability.Scheffe
 
-/-!
-# LOC-2: window-pattern concentration under a sub-exponentially unlikely conditioning
-
-Generic statement for an i.i.d. two-sided sequence `ξ : ℤ → S` with law
-`μ = Measure.infinitePi (fun _ => ν)` (design `review/plans/local-limit-design.md` §2.4).  Let
-`E k` be measurable events with `μ (E k) ≥ c₁ exp (-c₂ (n k)^α)`, `α < 1`, `n k → ∞`, and
-`ρ k = μ[|E k]` the conditional law.  For a window length `w ≥ 1` and a pattern `a : Fin w → S`,
-`window w j ξ = (ξ (j+1), …, ξ (j+w))`.
-
-* `loc2_tail`: with `F = empFreq (n k - w) w a` the empirical frequency of `a` among the
-  `n k - w` windows inside `[1, n k - 1]`,
-  `ρ k {|F - ∏ ν{a i}| > δ + w/(n k - w)} → 0`
-  (unconditioned Hoeffding of `BlockHoeffding`, divided by the lower bound on `μ (E k)`);
-* `loc2_avg`: `windowAvg (ρ k) (n k - w) w a → ∏ ν{a i}`, the probability that the window at a
-  uniform inside position equals `a`;
-* `loc2_uniform`, `loc2_centered`: the same for a uniform start in `{0, …, n k - 1}` (windows
-  not inside `[1, n k - 1]` count as failures), and for the centered window `ξ|[u-K+1, u+K]`,
-  `w = 2K`;
-* `loc2_tv`, `loc2_tv_uniform`: total-variation (`ℓ¹`) convergence on a countable alphabet, by
-  the generic Scheffé lemma `Infrastructure.Scheffe.tendsto_tsum_abs_sub`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -101,7 +79,6 @@ theorem abs_windowAvg_sub_le (ρ : Measure (ℤ → S)) [IsProbabilityMeasure ρ
         simpa [Real.norm_eq_abs] using norm_integral_le_integral_norm (μ := ρ)
           (fun ω => empFreq N w a ω - p)
     _ ≤ _ := h2.trans h3.le
-
 
 theorem tendsto_exp_rpow_sub {c a b α : ℝ} (hc : 0 ≤ c) (ha : 0 < a) (hα : α < 1) :
     Tendsto (fun x : ℝ => Real.exp (c * x ^ α - a * x + b)) atTop (𝓝 0) := by

@@ -4,10 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Boundary.SelLStep
 public import BipolarBusemann.Internal.KMSW.GlueStepBase
 
-/-!
-# Lemma 2.13, boundaries: the left selector (KL), the invariant `LQ` (packet IN3)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

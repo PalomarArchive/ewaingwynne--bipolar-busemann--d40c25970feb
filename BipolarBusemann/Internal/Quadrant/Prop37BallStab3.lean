@@ -8,17 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37BallStab2
 public import BipolarBusemann.Internal.Quadrant.Prop37SideKSub2
 public import BipolarBusemann.Internal.Quadrant.Prop37SideAnc
 
-/-!
-# Prop 3.7, ball stabilisation in the stage (packet G6b; G3)
-
-* `active_of_lt_stage`, `dart_lt_of_cutInt`: every edge of every stage is active, and a dart at a
-  non-sink vertex of a bead is an old dart of the bead;
-* `leftNb_persist`: the rotation at a non-sink bead vertex does not change in later stages;
-* `ksub_reach_gball`: the vertices of the radius-`j` ball of a restriction lie in `GBall ζ j`;
-* `ball_stage_const`: for a radius `r` and cut stages `M ≤ m ≤ k`, the radius-`r` balls of the
-  restrictions of the stages `m` and `k` to the same edge set and root coincide.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -5,13 +5,6 @@ public import BipolarBusemann.Internal.Maps.FaceShape
 public import BipolarBusemann.Internal.KMSW.QIsQMain
 public import BipolarBusemann.Internal.LocalLimit.PropsInOut
 
-/-!
-# Lemma 2.13, boundaries: the left selector (KL), the corner at a vertex of `UL` (packet IN3)
-
-Around a non-pole vertex of a bipolar map there are exactly two switch corners (`FaceShape.card_changes`).
-Hence two in-darts whose right neighbours are out-darts coincide (`two_ft_eq`).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

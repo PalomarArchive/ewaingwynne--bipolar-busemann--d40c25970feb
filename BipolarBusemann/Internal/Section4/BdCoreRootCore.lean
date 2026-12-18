@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BdCoreRootEmb
 public import BipolarBusemann.Internal.Section4.BdCoreRootHat
 
-/-!
-# Core, right selector (packet BD-CORE, root closure)
-
-`rightOut_hat_half`: at every reachable vertex `a` of `M(ẑ)` with an out-edge the rightmost out-edge of the
-quadrant map `ẑ` is `e` and the rightmost out-edge of `M_{0,∞}` at the corresponding vertex is `hatEdgeId e`.
-At the root of `ẑ` both are `λ_0` (`rightOutHalf_root`, `rightOutHalf_root_shift`); elsewhere the plane
-rightmost out-edge is not past (`hat_reach_no_past`), so N1 applies (`rightOut_hat_half_of_ne`).
--/
-
 @[expose] public section
 
 noncomputable section

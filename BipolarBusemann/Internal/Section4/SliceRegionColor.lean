@@ -3,26 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.JordanPlane
 
-/-!
-# Slice structure (packet SS), the planar source: dart colourings of a stage map
-
-The stage map `kmapCM (stageN ζ K)` is a finite planar map whose faces are the recorded faces and the external
-face `outerCycle`.  `planar_cycle_eq_faceBoundary` (DLQG1) writes a mod-two cycle as a sum of face boundaries.
-
-* `stage_coloring`: if the chain `γ + A` (`γ` a set of edges, `A` a list of darts) has even degree at every
-  vertex, there is a function `g` on darts with `g d + g (d xor 1) = [d / 2 ∈ γ]` which is constant along every
-  face cycle up to the indicator of `A`.
-* `coloring_rot`, `coloring_vertex`: the rule for one rotation step, and the vertex lemma: at a vertex with
-  exactly two darts of `γ` and no switching corner the two darts have different colours.
-* `walk_parity`: the chain of a walk of darts has even degree except at its two ends.
-* `outer_arc`, `outer_infix_switch`: two outer darts at different vertices cut an arc `A` out of the outer cycle,
-  and membership in `A` changes along the face permutation only at the ends of the arc.
-* `stage_path_coloring_arc`, `stage_path_coloring`: for a simple path of the stage between two vertices of the outer cycle there is a
-  colouring that changes exactly across the edges of the path, is constant on the darts of every recorded face
-  and takes one value on the left darts of all the edges of the path (the discrete Jordan fact for a path
-  joining two boundary vertices).
--/
-
 @[expose] public section
 
 open DirectedDistances.PlanarMap (CombinatorialMap planar_cycle_eq_faceBoundary edgeClass vertexClass

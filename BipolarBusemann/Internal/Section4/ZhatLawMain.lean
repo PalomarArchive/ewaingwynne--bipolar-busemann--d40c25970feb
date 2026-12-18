@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.ZhatLawAlg
 
-/-!
-# The law of `Ẑ` (packet B4, BR1): the cylinders of `Ẑ` have the quadrant-law masses
-
-`zl_prob_ZEv`: for every word `w`, `ZlZEv w` is measurable and `P (ZlZEv w) = ZlQL W w = ν(w) U(l_n) 1{l ≥ 0}`, by strong
-induction on the length of `w`: the first piece of `Ẑ` is the walk up to its first jump below `0`, which is
-replaced by the forced east step at time `N^R_1 - 1`; the remainder is `Ẑ` of the shifted sequence, independent of
-the first piece by the strong Markov property (`zl_prob_Dev`), and `zl_qsum_eq` is the B-comb identity.
-
-`zl_br1_isQuadrantLaw` is the statement `(W.lawZ.map (fun ξ => Zhat (shiftSeq ξ 0)))` satisfies the frozen `IsQuadrantLaw W 0`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

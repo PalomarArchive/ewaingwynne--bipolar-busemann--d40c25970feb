@@ -6,14 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37TailZ
 
-/-!
-# Prop 3.7, tail triviality, step 3: measurability and permutation invariance (packet G6; S37.7)
-
-* `measurable_zPsi`: `zPsi X k` is measurable (discrete σ-algebra on words).
-* `zPsi_perm`: if `σ` fixes every index `≥ N` and `zMk z k ≥ N`, then `zPsi X k (z ∘ σ) = zPsi X k z`:
-  the generating variable of `F_k` is symmetric in the first `m_k` segments.
--/
-
 @[expose] public section
 
 noncomputable section

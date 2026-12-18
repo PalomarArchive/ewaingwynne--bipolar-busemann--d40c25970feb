@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidHdetStructBlock
 public import BipolarBusemann.Internal.Section4.PlaneRotAe
 
-/-!
-# Old and new darts cover the later stage (packet G-ST, cover)
-
-`Cover T s S π`: every edge of `S` is an edge of `T` ("old") or the image under `π` of an edge of `s` ("new").
-`embV_run_cover`: along the run `s = stageN (shiftN n ζ) j`, `S = stageN ζ (n + j)`, the embedding `EmbV` can be chosen with
-`Cover`.  The new edges created by a step are read off the lists `UL` and the last face, which `Emb` relates.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

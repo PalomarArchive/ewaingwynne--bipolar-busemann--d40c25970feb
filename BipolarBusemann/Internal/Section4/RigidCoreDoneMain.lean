@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreDone
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 3, part 9: `SegGeodCoreOn` and `slices_determined`
-
-* `segGeodCoreOn_good5`: **the geodesic core on the almost sure good set `SliceGood5`**: a partial isomorphism
-  of the sides maps the darts of `p[0, θ^-)`, `q[0, θ)` onto the corresponding darts, and `θ' = θ`
-  (`geod_transport` for `p` and `q` up to a common vertex of `P_m`, then the minimality of the coalescence
-  numbers in both walks).
-* `slices_determined`: **the slices are determined by the sides**, uniform form
-  (`review/plans/chain47-interface.md` §4), unconditionally.
--/
-
 @[expose] public section
 
 noncomputable section

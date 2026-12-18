@@ -8,14 +8,6 @@ public import BipolarBusemann.Internal.Section4.ContainTau
 public import BipolarBusemann.Internal.Section4.Prop41LawMain
 public import BipolarBusemann.Internal.Transport.Coupling
 
-/-!
-# Prop 4.1 (a), packet T6a
-
-* `indep_tau1`: `hatMap` and `hatMap'` at `τ₁` are independent (`indep_of_geo` with `Ψ = Psi`).
-* `law_pair_tau1`: the pair at `τ₁` has the law of the pair at `0` (strong Markov).
-* `prop41_indep`: conjunct (a) of `prop_4_1`, for every `n`.
--/
-
 @[expose] public section
 
 noncomputable section

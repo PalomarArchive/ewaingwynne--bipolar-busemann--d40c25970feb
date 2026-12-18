@@ -5,15 +5,6 @@ module
 
 public import Mathlib
 
-/-!
-# Conditional expectation of a countable-valued variable given a fiberwise kernel (packet G5)
-
-Kernel-free abstract lemma behind [BG25, Lemma 4.13/4.14] in the form used by `Prop37Cond`.
-`X : Ω → β` (countable) and `Φ : Ω → Ψ` with a countable-valued function `ζΓ ∘ Φ`.  If
-`μ(X = b, Φ ∈ H) = p b · μ(Φ ∈ H, ζΓ(Φ) = γ b)` for all measurable `H` and the weights `p` sum to
-at most `1` on each fibre `γ = g`, then `E[1_{X ∈ S} | σ(Φ)] = Σ_{b ∈ S, γ b = ζΓ(Φ)} p b`.
--/
-
 @[expose] public section
 
 noncomputable section

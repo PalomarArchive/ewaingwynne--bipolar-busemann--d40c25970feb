@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR10
 
-/-!
-# The pendant case: the result (packet K5c, part 11)
-
-`pendant_result` is the analogue of `missingize_result` for the pendant case: the peeled map is in `Q1`,
-standard, has one present edge fewer, and gluing back the peeled step gives a map isomorphic to `M`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

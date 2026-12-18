@@ -4,10 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Boundary.BetaLRHit
 public import BipolarBusemann.Frozen.Infinite.lrTimes
 
-/-!
-# Lemma 2.13, boundaries: (R3), the lower-right boundary (packet IN4)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -10,17 +10,6 @@ public import BipolarBusemann.Frozen.Maps.dmapSetoid
 public import BipolarBusemann.Frozen.Maps.isoSetoid
 public import BipolarBusemann.Frozen.Maps.Mnlr
 
-/-!
-# `KIso`, `DIso` and `QIso` (packet K67, deliverables 1-2)
-
-* `diso_of_phi`: a `DIso` from a bijection of darts commuting with `edgeInv` and `faceSucc` (the rotation is
-  recovered from them);
-* `kisoDiso`: two `KIso`s from the same reachable state `s` compose to a `DIso` between the two maps;
-* `qiso_markRep`: `markRep` respects `DIso`;
-* `qiso_of_kiso` / `kiso_of_qiso`: for `s = runSteps w` with `UR = LL = []`, `KIso s M.1` holds iff the marked map of
-  `s` is `QIso` to `markRep M`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

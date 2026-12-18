@@ -23,10 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The smallest coalescence numbers `(θ_k^-, θ_k)` of two infinite paths `p` (from `x_{k-1}`) and `q` (from `x_k`):
-the componentwise smallest pair of natural numbers with `p (t + θ^-) = q (t + θ)` for all `t ≥ 0` ((4.4),
-`paper.txt:L2458-2466`; the index shift by one is the paper's `t ∈ ℤ≥1`); `none` if there is no such pair or no smallest
-pair. -/
 def coalescence? (p q : ℕ → ℕ) : Option (ℕ × ℕ) := by
   classical
   exact if h : ∃ θ : ℕ × ℕ, (∀ t, p (t + θ.1) = q (t + θ.2)) ∧

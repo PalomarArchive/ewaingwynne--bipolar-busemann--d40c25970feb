@@ -6,15 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamRestr
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 10): rotation cycles meeting both sides
-
-A rotation cycle of the glue containing a dart of `A` and a dart of `B` contains a dart
-`iA (aL k)`, `k ≤ h`, i.e. it is a seam vertex (`cross`).  Consequently the vertices of the glue are
-the vertices of `A` and the vertices of `B`, identified exactly along the seam vertices
-(`vertex_cross`).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelDef
 public import BipolarBusemann.Internal.KMSW.GlueCong
 
-/-!
-# `peel` commutes with `QIso` (packet K5a, deliverable 3)
-
-`peel_iso`: if `I : QIso M N` (and `M`, `N` have no missing edge in `B`, which `QIso` does not transport), then
-`peel M` and `peel N` undo the same step and the previous maps are isomorphic.  The proof transports the plan
-(`Plan.Rel`): every ingredient of `plan` is built from `φ`, `α`, `tail`, `miss` and the four lists.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

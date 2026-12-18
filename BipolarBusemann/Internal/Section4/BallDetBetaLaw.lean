@@ -4,24 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetBetaFace
 public import BipolarBusemann.Internal.Section4.BallDetBetaGlue
 
-/-!
-# `BallDet`, G3: the rotation law at frozen vertices, parts `Lfwd` and `LinA` (packet BALLDET-F, round 3)
-
-Setting of `CompareBase` at a west time: `C = PrimeEdges ξ n`, `A = ι '' (closed left side of q in M(ẑ))`,
-`S = stageN ζ₀ K` a stage in which the vertex of the dart `d` is frozen.
-
-* `leftFaces_of_edge`: both faces of an edge off `P` that borders a left face of `P` are left faces of `P`.
-* `beta_law_fwd` (**`Lfwd`**): from the forward dart of an edge of `C` that is the image of an edge of `M(ẑ)` (a
-  shared edge, an edge of `β_n`), the first return of `S` to `C` is the first return to `C ∪ A`: the face on its left
-  is a face of `M̂'`.
-* `beta_law_inA` (**`LinA`**, off the geodesic): from a dart of `A` that is neither a forward shared dart nor a dart
-  of `ι ∘ q`, the first return of `S` to `A` is the first return to `C ∪ A`: the face on its left is the image of a
-  left face of `q`.
-
-Not proved here (see the report): `LinA` at the reverse darts of `ι ∘ q` (the sector on the right of the geodesic)
-and `LinC`.
--/
-
 @[expose] public section
 
 noncomputable section

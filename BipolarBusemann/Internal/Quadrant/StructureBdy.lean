@@ -7,16 +7,6 @@ public import BipolarBusemann.Internal.Infinite.EmbRun
 public import BipolarBusemann.Frozen.Infinite.leftBdyVtx
 public import BipolarBusemann.Frozen.Infinite.eastVtx
 
-/-!
-# Quadrant map: the left and right boundaries are infinite simple paths (packet G0)
-
-Under `L̂ ≥ 0`, infinitely many times of `A_n ∩ B_n` (hence `L̂ → ∞` and `inf R̂ = -∞`): for every `i`
-the `i`-th edge of the left boundary (`ulEntry`) and of the right boundary (`lrEntry`) exists, is an
-active edge, consecutive edges are head-to-tail chained, vertices are pairwise distinct (the stages
-are acyclic), both boundaries start at the source `0`, and `λ̂_0` is the first edge of the right
-boundary.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Quadrant

@@ -6,13 +6,6 @@ public import BipolarBusemann.Internal.Quadrant.StructureBdy
 public import BipolarBusemann.Frozen.Infinite.CutVertex
 public import BipolarBusemann.Frozen.Infinite.endId
 
-/-!
-# Lemma 3.8, backward half (packet G1), first part
-
-Let `n = m + 1 ≥ 1` and assume `λ̂_n^-` is a cut vertex different from all `λ̂_j^-`, `j < n`.  Then
-the step `m` is `(1, -1)` and the upper-right boundary of the stage `m` is empty (so `A_n` holds).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Quadrant

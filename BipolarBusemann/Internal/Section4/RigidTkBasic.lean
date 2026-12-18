@@ -7,18 +7,6 @@ public import BipolarBusemann.Frozen.Local.IsBallAtSub
 public import BipolarBusemann.Frozen.Local.localOfRel
 public import BipolarBusemann.Frozen.Infinite.stageN
 
-/-!
-# Rigidity toolkit (packet RigidTk), part 1: finite partial isomorphisms from class equality
-
-* `ballOfSub_some_spec`: if `ballOfSub ζ D X e = some c`, then for every radius `r` and all late stages the
-  radius-`r` ball class of the stage restriction is `c.1 r`.
-* `RestrPartIso`: a radius-`r` partial isomorphism between two stage restrictions, read on dart ids by `f`.
-* `ksub_partIso`: two `KSub` witnesses for the same data are connected by a partial isomorphism of every radius
-  (witness independence).
-* `exists_restrPartIso_of_ballOfSub_eq`: equal limits give `RestrPartIso` of every radius at late stages.
-* `RestrPartIso.agree`: two such isomorphisms of radii `r ≤ R` agree on the radius-`r` keep darts.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

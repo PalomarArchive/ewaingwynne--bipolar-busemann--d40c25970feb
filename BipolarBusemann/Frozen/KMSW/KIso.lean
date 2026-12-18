@@ -29,12 +29,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The state `s` represents the abstract map `M`: a bijection of the darts of `M` with the darts of
-`s` commuting with the edge involution (`d ↦ d xor 1`), with the face permutation (`phi?` is
-`faceSucc`: both are "next dart on the face on the left"), preserving missing edges and the forward
-(tail) darts, and sending the marked dart of `M` into the external `phi`-cycle.  This is the RELATIONAL
-link between the list-based procedure and the abstract carrier (no proof obligation inside a
-definition).  Source: `paper.txt:L702-708`. -/
 structure KIso {N : ℕ} (s : KState) (M : DirectedMapWithMissing (Fin N)) where
   e : Fin N ≃ s.Dart
   edgeInv : ∀ d, (e (M.edgeInv d)).1 = (e d).1 ^^^ 1

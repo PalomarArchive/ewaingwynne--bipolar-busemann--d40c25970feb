@@ -8,15 +8,6 @@ public import BipolarBusemann.Internal.CutGlue.InverseGlueCut
 public import BipolarBusemann.Internal.CutGlue.SeamCongr
 public import BipolarBusemann.Internal.CutGlue.PartsSome
 
-/-!
-# Injectivity of the parts map (packet CG9b, part 2)
-
-* `glue_cut_class`: if `A` and `B` are representatives of the left and right parts of a representative
-  `M`, then `M` is isomorphic to `glueRep A B`;
-* `parts_injective`: two classes of `M_{n,ℓ,r}` with the same left part, right part and geodesic length
-  are equal.
--/
-
 @[expose] public section
 
 noncomputable section

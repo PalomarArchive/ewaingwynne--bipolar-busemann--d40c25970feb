@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.GlueIsQ
 
-/-!
-# `present (glue M t) = present M + 1` (packet K4b, deliverable 5)
-
-One more present edge after every admissible step: in case (1)(a) the missing edge `UR[0]` becomes present,
-in case (1)(b) and (2)(a) the new active edge is present and the other new edges are missing.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

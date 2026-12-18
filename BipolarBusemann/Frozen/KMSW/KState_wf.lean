@@ -27,11 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- Decidable well-formedness of a state (the fencing predicate for the total-function conventions of
-`KState.edge`, `KState.active`, `KState.stepFace`): `UL` is non-empty, all edge ids in the boundary
-lists are `< |E|`, all endpoints `< nv`, `UL ∪ LR` consist of present and `UR ∪ LL` of missing edges, and
-the cycles are nodup, pairwise disjoint and cover exactly the darts `< 2|E|`.  It holds on `init` and is
-preserved by `step` (to be proved downstream); states reachable from `init` are well-formed.  Source: `paper.txt:L604-679`. -/
 def KState.wf (s : KState) : Bool :=
   let nd := s.E.length
   let all := s.cycles.flatten

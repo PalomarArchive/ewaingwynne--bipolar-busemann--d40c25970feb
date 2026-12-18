@@ -5,22 +5,6 @@ public import BipolarBusemann.Internal.Section4.RigidCoreStage
 public import BipolarBusemann.Internal.Section4.BallDetBetaFace
 public import BipolarBusemann.Internal.Section4.CoalMain
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 2, part 1: basic stage facts for `ae_arcFacts`
-
-* `isInfGeodesic_head_ne_start`, `geod_dart_at_start`: the only dart of an edge of an infinite geodesic from `x`
-  that starts at `x` is the forward dart of its first edge;
-* `rtg_of_rotIter`: a dart of `D` on the rotation orbit of `d` is reached from `d` by first returns to `D`;
-* `stageNext_vt`, `rtg_vt`: first returns stay at the same vertex;
-* `hasOut_of_stage_edge`: a present edge of a stage gives `HasOut` at its tail;
-* `LL_right_none`: the right side of a lower-left edge is the external face of `M_{0,∞}`;
-* `outer_frozen_odd`: an outer dart of a stage with an end at a frozen vertex is the reverse dart of an edge
-  with the external face on its right;
-* `OuterOne ζ K v`: `v` is frozen at the stage `K` and at most one outer dart starts at `v`;
-  `eventually_outerOne_west`, `eventually_outerOne_xk`: it holds at all late stages for the western boundary
-  vertices and for the vertices `x_k`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,22 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.LeftmostExists
 
-/-!
-# Extreme elements of a splice-closed family of source-sink paths (packet G3, part 1)
-
-The proof of `CutGlue.existsUnique_leftmostGeodesic` uses about the set of XDP geodesics only that
-its members are simple source-sink paths, that the set is finite, that all members have the same
-length (for uniqueness) and that two members through a common vertex can be spliced.  We isolate
-this as `SpliceFamily` and prove, for a bipolar map `M`:
-
-* `exists_leftmost_family`, `exists_rightmost_family`: a family has a member `P` such that every
-  member lies in the closed right side (resp. left side) of `P`;
-* `leftmost_family_unique`, `rightmost_family_unique`: uniqueness for families of paths of equal
-  length.
-
-`SpliceFamily.nonvacuous` shows that the set of XDP geodesics is such a family.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -185,8 +169,6 @@ theorem leftmost_of_min_family (hB : IsBipolar M) (hF : SpliceFamily M 𝒢) {s 
   · exact Or.inl h1
   · exact (hC.mem_sideDarts_iff false d).mpr (Or.inl h1)
 
-
-
 theorem rightmost_of_max_family (hB : IsBipolar M) (hF : SpliceFamily M 𝒢) {s t : MapVertex M}
     (hs : IsSourceV M s) (ht : IsSinkV M t) {a₀ : Fin N} (ha₀ : SrcRef M s a₀)
     {P : List (Fin N)} (hP : P ∈ 𝒢)
@@ -311,7 +293,6 @@ theorem extreme_div_false (hB : IsBipolar M) (hF : SpliceFamily M 𝒢) (c : Boo
   · have a1 := lc1.mp s1'
     have a2 := lc2.mp s2'
     omega
-
 
 /-- Uniqueness of the extreme member (leftmost for `c = false`, rightmost for `c = true`) of a
 family of paths of equal length. -/

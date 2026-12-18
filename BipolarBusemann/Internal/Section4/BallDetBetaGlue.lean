@@ -4,28 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetGlueSpec
 public import BipolarBusemann.Internal.Section4.Prop41LawBall
 
-/-!
-# `BallDet`, G3: the assembly of two pieces glued along a shared chain (packet BALLDET-F, round 3)
-
-Two edge sets `C` (the piece `M̂'`, with the flag set `Xc`) and `A` (the left part of `M̂`) of one stage `S`, with
-roots `ρC`, `ρA`; `G = C ∪ A` rooted at `ρA`.  The *rotation law* (hypotheses `Lfwd`, `LinA`, `LinC`) says how the first return of `S` to `G`
-is read from the first returns to `C` and to `A`:
-
-* from a forward dart of a shared edge: the first return to `C`;
-* from any other dart of `A`: the first return to `A`;
-* from a dart of `C` that is not a dart of `A`: the first return to `C`, except that the return to the root `ρC`
-  of `C` is replaced by the root `ρA` of `A` (the two roots are at the first vertex of the shared chain, where the
-  darts of `C` are followed by the darts of `A`).
-
-`restrPartIso_glue2`: if two stages `S`, `S'` satisfy the law, the pieces are related by partial isomorphisms
-`fC`, `fA` of radius `R` that agree on the shared darts and respect the type of a dart (shared or not), and the
-radius-`r` ball of the glued restriction of `S` lies in the radius-`(R-1)` balls of the pieces, then
-`f = fA` on the darts of `A` and `fC` elsewhere is a partial isomorphism of radius `r` of the glued restrictions.
-
-`restrPartIso_of_dartMap_weak` is `restrPartIso_of_dartMap` with the parity hypothesis only for present darts
-(the parity of the image of a missing dart is not determined by a `RestrPartIso`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

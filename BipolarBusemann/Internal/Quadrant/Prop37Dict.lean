@@ -12,18 +12,6 @@ public import BipolarBusemann.Internal.LocalLimit.BallRF
 public import BipolarBusemann.Frozen.Maps.MapWM_mk
 public import BipolarBusemann.Frozen.Maps.dmapSetoid
 
-/-!
-# Prop 3.7, reading balls off finite sides (packet G6b; G4)
-
-* `dmRF M d`: the rooted flagged rotation system of a finite directed map with missing edges `M`, rooted
-  at the dart `d` (forget the planar structure and the external face);
-* `Qroot side M d`: `d` is the dart at the source on the external face used as the root of the infinite
-  side map: for `side = true` the dart whose reverse is external, for `side = false` the external dart;
-* `Qroot_unique`: in a bipolar map such a dart is unique;
-* `gRead side r o`: the radius-`r` ball of the finite side `o`, rooted at the `Qroot` dart (when this
-  is well defined on the whole isomorphism class); `gRead_eq_some`, `gRead_correct`.
--/
-
 @[expose] public section
 
 noncomputable section

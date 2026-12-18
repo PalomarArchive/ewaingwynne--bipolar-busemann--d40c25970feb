@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Section4.ZhatLawMeas
 public import BipolarBusemann.Internal.Section4.BComb
 public import BipolarBusemann.Internal.Walk.QuadrantLaw
 
-/-!
-# The law of `Ẑ` (packet B4): probabilities of the pieces
-
-For `W : Weights`, `P = W.lawN`: `P (zl_cylL w) = ∏ ν(w_i)`; `P (ZlD0 w)` is that product if all partial sums of the
-first coordinate are nonnegative and `0` otherwise; the first piece ends at step `a` with probability
-`ν(w|[0,a)) · P[a ≤ -(l_a + 1)]` (`zl_prob_Aev`), and by the strong Markov property at `N^R_1`
-(`strongMarkov_inter`) `P (ZlDev w a) = P (ZlAev w a) · P (ZlZEv (w.drop (a+1)))` (`zl_prob_Dev`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

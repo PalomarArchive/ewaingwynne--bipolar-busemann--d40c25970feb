@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreArcAeOut
 public import BipolarBusemann.Internal.Section4.RigidCoreArcAeRoot
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 2, part 5: `ArcFacts` holds almost surely
-
-* `arcFacts_of_reg`: `ArcFacts` for a walk with the regularity of the coordinates, `SliceGood3` and J1 for the
-  geodesics `P_m`;
-* `ae_arcFacts`: **`ArcFacts` holds almost surely** (the non-vacuity of `ArcFacts`, `ArcR`, `ArcL`);
-* `SliceGood4`, `ae_sliceGood4`: the good set `SliceGood3 ∧ ArcFacts`;
-* `segArcCoreOn_good4`: **the arc core on `SliceGood4`**.
--/
-
 @[expose] public section
 
 noncomputable section

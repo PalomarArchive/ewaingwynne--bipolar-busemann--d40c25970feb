@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.GeoAcyc
 
-/-!
-# KMSW procedure: connectedness of every stage (invariant I3)
-
-`CR s x y` ("`x`, `y` lie on a common `phi`-cycle, or are the two darts of an edge") generates the
-connectivity of the map of `s`.  `Conn s` says that every dart `< 2|E|` is `CR`-connected to the dart `0`.
-Packet K3.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann
@@ -147,7 +139,6 @@ theorem mem_faceCycle_iff {rl : List ℕ × List ℕ} {x : ℕ} :
     · exact Or.inr ⟨a, ha, h.symm⟩
 
 end KState
-
 
 end BipolarBusemann
 

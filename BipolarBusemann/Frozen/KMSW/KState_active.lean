@@ -24,8 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The active edge `λ_j`: the last edge of the upper-left boundary.  The value `0` for `UL = []`
-is a total-function convention that is never reached on well-formed states (`KState.wf`).  Source: `paper.txt:L573-587, L604-679`. -/
 def KState.active (s : KState) : ℕ := s.UL.getLast?.getD 0
 
 end BipolarBusemann

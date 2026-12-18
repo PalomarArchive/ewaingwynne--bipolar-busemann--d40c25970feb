@@ -9,14 +9,6 @@ public import BipolarBusemann.Internal.KMSW.GeoEast
 public import BipolarBusemann.Internal.KMSW.KMapStep
 public import BipolarBusemann.Internal.Quadrant.Persist
 
-/-!
-# Prop 4.1 (packet B5a): frozen vertices of a stage
-
-A vertex `v` of a stage `s` is *frozen* (`p41Fz s v`) if it is not an end of an edge of the upper-left or
-upper-right boundary and is not the terminal vertex of the last lower-right edge.  Such a vertex receives
-no new edge in later stages, keeps the flags of its edges, and keeps the rotation (`leftNb`) of its darts.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann
@@ -104,7 +96,6 @@ theorem p41_new_ends {s : KState} (hs : Good s) (t : Step) {f : ℕ} (hf1 : s.E.
           split_ifs at h
           · right; omega
           · left; rw [← h]; exact p41_active_end hs
-
 
 theorem p41_nv_le (s : KState) (t : Step) : s.nv ≤ (s.step t).nv := by
   cases t with
@@ -221,7 +212,6 @@ theorem p41_act_step {s : KState} (hs : Good s) (t : Step) {a : ℕ} (h : p41Act
         omega
     · exact p41_new_ends hs t (by omega) hE1 (Or.inr hhead)
 
-
 theorem p41_prv_append {P P2 Q T : List ℕ} {d : ℕ} (h1 : (P ++ Q).Nodup) (h2 : (P2 ++ Q ++ T).Nodup)
     (hd : d ∈ Q) (hpos : 0 < Q.idxOf d) :
     CycPart.prv (P ++ Q) d = CycPart.prv (P2 ++ Q ++ T) d := by
@@ -263,7 +253,6 @@ theorem p41_prv_append {P P2 Q T : List ℕ} {d : ℕ} (h1 : (P ++ Q).Nodup) (h2
     rw [this]
   rw [e1, e2]
 
-
 theorem p41_outer_step {s : KState} (t : Step) (hs : Good s) :
     ∃ P2 T : List ℕ, (s.step t).outerCycle = P2 ++
       (s.LR.reverse.map (fun e => 2 * e + 1) ++ s.LL.reverse.map (fun e => 2 * e + 1)) ++ T := by
@@ -288,7 +277,6 @@ theorem p41_outer_step {s : KState} (t : Step) (hs : Good s) :
     change (s.stepFace x y).outerCycle = _
     simp [outerCycle, stepFace_UL, stepFace_UR, stepFace_LR, stepFace_LL, List.map_append,
       List.reverse_append]
-
 
 theorem p41_outer_nodup {s : KState} (hs : Good s) : s.outerCycle.Nodup := by
   have h1 : s.cycles.flatten.Nodup := hs.perm.nodup_iff.mpr List.nodup_range
@@ -352,7 +340,6 @@ theorem p41_leftNb_step {s : KState} (hs : Good s) (t : Step) {d : ℕ} (hd : d 
     rw [hid, Option.map_id] at h4
     have h5 : (s.step t).phiInv? d = s.phiInv? d := h4
     rw [h5]
-
 
 theorem p41_fz_step {s : KState} (hs : Good s) (t : Step) {v : ℕ} (h : p41Fz s v) :
     p41Fz (s.step t) v := by

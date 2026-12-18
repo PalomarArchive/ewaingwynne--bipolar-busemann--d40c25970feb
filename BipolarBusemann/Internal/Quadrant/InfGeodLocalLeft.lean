@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.InfGeodLocal
 
-/-!
-# The leftmost directed path follows the locally leftmost out-dart (packet G4c, part 12)
-
-Mirror of `rightmost_local` (`leftmost_local`): for a dart `r` of the leftmost directed path with tail `v`,
-the corner to the left of `r` is external, or `rot r = r`, or `rot r` is not a forward dart; and no other
-forward dart at `v` has this property.
--/
-
 @[expose] public section
 
 noncomputable section

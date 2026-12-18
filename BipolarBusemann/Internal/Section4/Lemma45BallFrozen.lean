@@ -3,24 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.PlaneRotHat
 
-/-!
-# Lemma 4.5, ball limits of restrictions rooted at an arbitrary vertex (packet B9A-REST)
-
-`Prop41LawBall` proves the stabilisation of the radius-`r` balls of the restrictions of the stages of a
-half-plane walk for roots at the vertex `0` (`BV`, `p41_bv_frozen`, `p41_ksub_reach_bv`).  Here the same is done
-for a root at an arbitrary vertex `v0`:
-
-* `BVf ζ D v0 j`: the vertices at distance `≤ j` from `v0` through edges of `D`;
-* `bvf_frozen`, `ksub_reach_bvf`: these vertices are eventually frozen, and contain the radius-`j` ball of a
-  restriction rooted at `v0`;
-* `ball_cmp_of_fz`: comparison of the balls of two restrictions (to `D1 ⊆ D`, at stages `k ≤ k'`) which
-  agree at the frozen vertices;
-* `ballOfSub_spec_of_root`: existence of `ballOfSub ζ D Xm e0`, with its radius-`r` class read at every late
-  stage;
-* `isBallAtSub_trunc`: at late stages the restriction to `D` and to the edges of `D` already active have the
-  same radius-`r` ball.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,25 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceRegionJordan
 
-/-!
-# Slice structure (packet SS): the slice region is separated from the common tail
-
-For two infinite geodesics `p`, `q` from `x_{k-1}`, `x_k` that coincide after `θ`, the sum of the two geodesic
-colourings of a late stage (`geod_stage_coloring_arc`) changes exactly across the edges of the two segments
-`p[0, θ^-)`, `q[0, θ)`: the two paths leave the stage at the same edge of the common tail, so the contributions
-of the tail cancel.
-
-* `slice_stage_separation`: for a face `f` on the right of `p` and on the left of `q`, every late stage carries
-  a function on darts that changes exactly across the two segments, is constant on recorded faces, is `1` on `f`
-  and `0` on both sides of the first edges of the common tail.  This is the Jordan input of the finite model of
-  the region (SFM): a chain of faces from `f` to a face touching the common tail crosses a segment.
-* `ae_segments_edge_disjoint`, `ae_slice_stage_separation`: the almost sure forms for the q-most geodesics.
-
-Not proved here (see the packet report): the finiteness of the region.  It needs in addition the values of the
-colouring on the outer cycle (the arcs of `geod_stage_coloring_arc` differ by the part of the lower boundary
-between `x_k` and `x_{k-1}`) and the induction over the creation times of the faces created after a fixed stage.
--/
-
 @[expose] public section
 
 noncomputable section

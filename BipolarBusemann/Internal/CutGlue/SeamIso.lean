@@ -11,14 +11,6 @@ public import BipolarBusemann.Frozen.Maps.DIso
 public import BipolarBusemann.Internal.CutGlue.IsoBasic
 public import BipolarBusemann.Internal.Maps.FaceShape
 
-/-!
-# Relabelling a directed map on an arbitrary finite dart type to `Fin N` (packet CG7, part 17)
-
-For a bijection `e : D ≃ Fin N` and a directed map `M` on `D`, `relabelG e M` is the directed map on
-`Fin N` obtained by transport.  All structural properties used for `IsBipolar` (planarity,
-acyclicity, source, sink, external face, boundary lengths) transfer (`isBipolar_relabelG`).
--/
-
 @[expose] public section
 
 noncomputable section
@@ -267,7 +259,6 @@ theorem isBipolar_relabelG (hnm : ∀ d, ¬ M.missing d) (hp : M.toCombinatorial
     rw [← vtxG_tail, hdv]; simp
 
 end Fin
-
 
 end CutGlue
 

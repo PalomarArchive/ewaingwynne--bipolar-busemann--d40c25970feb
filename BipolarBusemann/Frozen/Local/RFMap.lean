@@ -24,7 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The finite rooted flagged rotation systems on the dart set `Fin N`.  Source: `paper.txt:L927`. -/
 abbrev RFMap (N : ℕ) := RFMapOn (Fin N)
 
 end BipolarBusemann

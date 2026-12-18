@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelGlueAux
 
-/-!
-# Assembling `peel_glue` from the plan of the glued map (packet K5a)
-
-If the plan of `G = glue M' t` has step `t`, deletes exactly the new darts, and its lists are the lists of `M'`
-(with `inl`), then `peel G` has step `t` and previous map isomorphic to `M'`.  The case analysis (which plan the
-glued map has) is in `PeelGlueEast` and `PeelGlueFace`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

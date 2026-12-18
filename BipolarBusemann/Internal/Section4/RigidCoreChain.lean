@@ -4,29 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceTransportFinal
 public import BipolarBusemann.Internal.Section4.BallDetGlueSpec
 
-/-!
-# Rigidity core (packet RIGID-CORE), part 1: transport of first-return chains
-
-Dart-level tools for the transport of the outer-face walk of a side restriction along a
-`RestrPartIso`:
-
-* `ksub_stageNext_inj`: the first return of a restriction is injective;
-* `SideHasOut s D c`: the vertex of the dart `c` carries a present forward dart of `D` (an
-  intrinsic notion of the
-  restriction: the rotation orbit of `c` contains an even non-missing dart);
-  `sideHasOut_transport`: it is
-  preserved, in both directions, by a `RestrSpec`;
-* `chain_transport_idx`: two chains of a deterministic step relation that start at corresponding
-  darts, whose
-  steps are transported by `f`, and whose last elements are the only marked ones, correspond
-  under `f`;
-* `ArcR`, `ArcL`: the stage facts of an arc `B` of the outer face of the side restriction,
-  walked backwards
-  (right side) or forwards (left side) from an anchor dart; `arcR_transport`, `arcL_transport`:
-  two arcs with
-  corresponding anchors correspond, `B' = B.map f`.
--/
-
 @[expose] public section
 
 noncomputable section

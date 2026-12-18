@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The vertex id `v` has an outgoing edge in `M_{0,∞}`: it is the initial vertex of some edge `λ_k`
-(`paper.txt:L372-381`). -/
 def HasOut (ζ : ℕ → Step) (v : ℕ) : Prop := ∃ k, endId ζ k false = v
 
 end BipolarBusemann

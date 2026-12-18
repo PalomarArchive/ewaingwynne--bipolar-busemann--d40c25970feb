@@ -2,15 +2,6 @@ module
 
 public import Mathlib
 
-/-!
-# First return of a permutation to a subset (packet CG4, part 1)
-
-For a permutation `ρ` of a finite type and a subset `S`, the first return map `x ↦ ρ^[k] x` with
-`k > 0` minimal and `ρ^[k] x ∈ S` is a bijection of `S`.  This is the combinatorial content of the
-frozen `IsRestriction` (the rotation of a restricted map is the first return of the rotation).
-The proofs are written from scratch; the idea follows DLQG1 `PermutationSplice` only in spirit.
--/
-
 @[expose] public section
 
 noncomputable section

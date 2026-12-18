@@ -5,13 +5,6 @@ public import BipolarBusemann.Internal.KMSW.PeelQMissGlue
 public import BipolarBusemann.Internal.KMSW.PeelQOK
 public import BipolarBusemann.Internal.KMSW.GluePresent
 
-/-!
-# The case `missingize`: all results (packet K5b, part 7)
-
-`missingize_result`: for a plan of shape `planAt M l` with `peelCaseAt M l = missingize`, the peeled map is in `Q1`,
-standard, has one present edge fewer, and gluing the peeled step back gives a map isomorphic to `M`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

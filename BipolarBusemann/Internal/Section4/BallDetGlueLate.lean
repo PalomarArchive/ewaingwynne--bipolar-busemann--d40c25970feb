@@ -7,18 +7,6 @@ public import BipolarBusemann.Internal.Section4.SliceOuterEast
 public import BipolarBusemann.Internal.Section4.Lemma45BallFrozen
 public import BipolarBusemann.Internal.Section4.PlaneRotHat
 
-/-!
-# `BallDet`, late stages: flags of the old edges and presence of the piece (packet BALLDET-F)
-
-* `ur_empty_eta`: at the east times `η_k` the upper-right list is empty.
-* `flags_late`: for a walk whose second coordinate is unbounded below, in every late stage `S = stageN ζ (n + j)`
-  the upper-right stubs of `T = stageN ζ n` are all activated: an old edge is missing in `S` iff it is missing in
-  `T` and is not a stub of `T.UR` (the flag hypothesis `hflag` of `restrPartIso_glue`, for two walks with the same
-  `T`).
-* `present_late`: for a set `D` of active edges, the darts of the radius-`R` reach of the restriction of a late
-  stage to `D` are present (the hypothesis `hpres`).
--/
-
 @[expose] public section
 
 noncomputable section

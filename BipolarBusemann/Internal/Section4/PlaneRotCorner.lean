@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.HalfPlaneInj
 public import BipolarBusemann.Internal.KMSW.QExtraFace
 
-/-!
-# At most two outer corners at a vertex of a stage (packet BH3)
-
-The outer cycle of a stage consists of the forward darts of the edges of the directed path `UL ++ UR` and the
-backward darts of the edges of the directed path `LL ++ LR`.  A directed path has distinct vertices, so a vertex
-is the tail of at most one edge of `UL ++ UR` and the head of at most one edge of `LL ++ LR`: at most two darts of
-the outer cycle start at a given vertex (`outer_three_bh3`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

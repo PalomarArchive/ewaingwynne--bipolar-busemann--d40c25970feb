@@ -8,18 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.BeadRestrictStep
 public import BipolarBusemann.Internal.KMSW.KMapPlanar
 public import BipolarBusemann.Internal.CutGlue.RestrictLemmas
 
-/-!
-# Finite restrictions of a stage (packet B8b, `sliceG` class existence, part 2)
-
-* `isAcyclic_of_restriction`: a restriction of an acyclic map is acyclic;
-* `ksubDM_univ_of_kiso`: a map `KIso` to a good state is its `KSubDM` for all edges;
-* `exists_ksub_restriction`: for a good state `s` and a set `D` of edge ids, a restriction of `kmap s` to
-  the darts with edge id in `D` is a `KSubDM` of `s` for `D` (this is where the generalisation of
-  `exists_restriction` to maps with missing edges is used);
-* `ofRel_isSome_of_restriction`: class existence for the eventual restrictions, from the planarity of one
-  restriction (conditional helper: planarity is a hypothesis).
--/
-
 @[expose] public section
 
 noncomputable section

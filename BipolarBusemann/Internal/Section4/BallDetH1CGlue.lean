@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH1AChain2
 
-/-!
-# `h1`: the glued restriction with the flags of the new piece cleared (packet H1B-F)
-
-The new piece `D` (for `h1`: `PrimeEdges ∪ ι '' left side`, the restriction of `M_{n,∞}` read in `M_{0,∞}`) carries a
-flag set `X` of *old* edges (the consumed upper-left edges of `T`, which are missing stubs in `M_{n,∞}`).  In the glued
-restriction to `Old ∪ D` these edges are present, so the glued restriction carries no flags.
-
-* `restrPartIso_glue_flagged_clear`: `restrPartIso_glue_flagged` with output flags `∅`, when `X`, `X'` consist of old
-  edges and the old edges have the same missing flags in the two stages.
-* `restrPartIso_glue_ulchain_pred`: the shared edges read off as a first-return chain `P` (the upper-left list of `T`),
-  anchored by the fact that the first return of the piece from the reverse dart of the last edge of `P` is the root
-  dart (in both stages): the fixed darts propagate down `P` by injectivity of the first return.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

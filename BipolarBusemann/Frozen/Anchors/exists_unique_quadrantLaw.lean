@@ -1,7 +1,7 @@
 /-
 Busemann functions for directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
--- FROZEN_ANCHOR_PREFIX_BEGIN
+
 module
 
 public import Mathlib
@@ -29,19 +29,13 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- Definition 3.1 / (3.3)-(3.4) (`paper.txt:L1427-1446`; non-vacuity of `IsQuadrantLaw`): for every starting height `x ∈ ℤ≥0` there is
-exactly one probability measure on the step sequences `ℕ → Step` that is the law of the first coordinate-conditioned walk
-`Ẑ` under `P̂_{(x,y)}` (the h-transform (3.3)-(3.4)). -/
 theorem exists_unique_quadrantLaw (W : Weights) (x : ℕ) :
     ∃! μ : Measure (ℕ → Step), IsProbabilityMeasure μ ∧ IsQuadrantLaw W x μ :=
--- FROZEN_ANCHOR_PROOF_BEGIN
+
   by exact BipolarBusemann.Internal.exists_unique_quadrantLaw W x
--- FROZEN_ANCHOR_PROOF_END
--- FROZEN_ANCHOR_SUFFIX_BEGIN
 
 end BipolarBusemann
 
 end
 
 end
--- FROZEN_ANCHOR_SUFFIX_END

@@ -25,10 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The walks of Theorem 2.5 as a predicate on a list of steps: the walk has `n - 1` steps (so `n ≥ 1`),
-starts at `(0, 0)`, ends at `(ℓ - 1, -r + 1)`, and stays in `[0, ∞) × [-r + 1, ∞)`
-(`paper.txt:L702-706`; the `n - 1` of AU-carriers-2 is `w.length + 1 = n`, so `n = 0` is excluded
-rather than read as `n = 1`). -/
 def IsConeWalk (n ℓ r : ℕ) (w : List Step) : Prop :=
   w.length + 1 = n ∧ partSum w w.length = ((ℓ : ℤ) - 1, 1 - (r : ℤ)) ∧
     ∀ j ≤ w.length, 0 ≤ (partSum w j).1 ∧ 1 - (r : ℤ) ≤ (partSum w j).2

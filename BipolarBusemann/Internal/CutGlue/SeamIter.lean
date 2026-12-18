@@ -6,15 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Maps.CycleChanges
 
-/-!
-# Iterates along a shape (packet CG7, part 1)
-
-Elementary index facts for a `Shape π b y a c`: the iterates `π^[i] y` are pairwise distinct for
-`i < a + c`, every element of the cycle of `y` is one of them, and the first `a` are in `b` and the
-last `c` are not.  These are used to index the external face of a bipolar map (the forward run `UL`
-and the backward run `LR`) in the construction of the glue of two maps along a seam.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

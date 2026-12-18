@@ -6,20 +6,6 @@ public import BipolarBusemann.Internal.Section4.Thm17Incr
 public import BipolarBusemann.Internal.Section4.Thm17Wts
 public import BipolarBusemann.Internal.Section4.ZhatLawMain
 
-/-!
-# `thm_1_7_iv`: the support of `X(1)` is not a singleton (packet B10b, S17.5)
-
-Almost surely, for every Busemann function `Y` along `{x_k}`, with `ζ̂ = Zhat (shiftSeq ξ 0)`:
-
-* on `{ζ̂ ∈ cyl [east] ∩ B_1}` (first bead the single edge) `Y(1) = -1` (`ae_t17_values`, `Thm17One`);
-* on `{ζ̂ ∈ cyl u_{a,b} ∩ B_{a+b}}` (first bead the single face `(a, b)`) `Y(1) ≤ b - 1 - a` (LDP) resp. `Y(1) ≥ b - 1 - a`
-  (SDP) (`Thm17Quad`, `Thm17Bridge`).
-
-By BR1 (`zl_br1_isQuadrantLaw`) and the probability identity of Lemma 3.14 (`quadrantLaw_cyl_inter_quadB`) these events have
-positive probability when `ω_{a,b} ≠ 0`, and (1.3), (1.4) give `ω_{a,b} ≠ 0` with `a > b` and with `a < b`
-(`t17_wts_gt`, `t17_wts_lt`).  The law of `Y(1)` is therefore not a point mass.
--/
-
 @[expose] public section
 
 noncomputable section

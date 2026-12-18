@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.JordanPlane
 
-/-!
-# Parity of the symmetric difference of two chains with common ends (packet B2b, Jordan fact, part 2)
-
-Two finite directed chains of edges (`hd`/`tl`: head and tail vertices) with the same start and the
-same end have symmetric difference with even incidence at every vertex (`even_symmDiff_chains`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann
@@ -68,7 +61,6 @@ theorem even_symmDiff_chains {V : Type*} (hd tl : ℤ → V) (a b : ℕ → ℤ)
   have := CharTwo.add_self_eq_zero (if yb q = x then (1 : ZMod 2) else 0)
   have h2 := CharTwo.add_self_eq_zero (if yb 0 = x then (1 : ZMod 2) else 0)
   linear_combination this + h2
-
 
 end BipolarBusemann
 

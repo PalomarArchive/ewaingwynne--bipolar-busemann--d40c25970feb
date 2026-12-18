@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.HatPrimeStubMain
 
-/-!
-# `bh_hatMap'` (packet BH4)
-
-`hatMap'_eq_planeSubBall_of_late_stub` is `hatMap'_eq_planeSubBall_of_stub` with the stub clauses required only for
-`K` larger than a bound depending on `a`; `bh_hatMap'` discharges them almost surely with `stub_clauses`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -98,7 +91,6 @@ theorem hatMap'_eq_planeSubBall_of_late_stub {ξ : ℤ → Step} {n : ℤ} {t : 
     exact hk1 _ (by
       have := le_trans (le_trans (le_max_right _ _) (le_max_left _ _)) hK
       omega)
-
 
 /-- **`bh_hatMap'`**: almost surely, for all `n`, the frozen complementary map `hatMap' (shiftSeq ξ n)` is the plane
 sub-map class of `hatEdges' ξ n`, with the flags `hatMissing' ξ n`, rooted at `β_n(1)`. -/

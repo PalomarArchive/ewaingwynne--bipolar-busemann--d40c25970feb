@@ -7,16 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37Tail
 public import BipolarBusemann.Internal.Quadrant.Prop37Prod
 
-/-!
-# Prop 3.7, finite-`s` independence, step 1: the abstract argument (packet G6; S37.7)
-
-`indep_of_determined`: if two measurable events `A`, `B` coincide, almost surely on `E_k(s)` and for
-every `k ≥ 1`, with the events that the left (right) part of the past map lies in `SA` (`SB`), then
-`μ(A ∩ B) = μ(A) μ(B)`.  This is the combination of `product_formula_of_determined` (with `C = univ`), the
-reverse-martingale corollary `tendsto_integral_condExp_mul_condExp_mul_indicator`, tail triviality
-(`tail_trivial`) and `μ(E_k(s)) → 1`.
--/
-
 @[expose] public section
 
 noncomputable section

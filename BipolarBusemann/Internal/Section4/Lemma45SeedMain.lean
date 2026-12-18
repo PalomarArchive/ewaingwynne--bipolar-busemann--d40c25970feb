@@ -6,15 +6,6 @@ public import BipolarBusemann.Internal.Section4.Lemma45SeedBdy
 public import BipolarBusemann.Internal.Section4.Lemma45BallHat
 public import BipolarBusemann.Internal.Section4.BdLeakAe
 
-/-!
-# Lemma 4.5, the right side at `τ_k`, `k ≥ 0`, is the quadrant side (packet B9A-REST, (S) and (B))
-
-* `ae_sideEdges_right_hat` ((S), for `k ≥ 0`): almost surely, for `n = τ_k`, `k ≥ 0`, the closed right side of
-  `ι ∘ P̂` in `M_{0,∞}` is the image of the closed right side of `P̂` in `M(Ẑ)`.  ((S) fails for `k < 0`: there
-  the right side of `P^q_{x_k}` contains `M_{0,τ_k}`, see Figure 8.)
-* `ae_qSide_right_eq_hat`: the statement of `review/plans/chain47-interface.md` §5, unconditionally.
--/
-
 @[expose] public section
 
 noncomputable section

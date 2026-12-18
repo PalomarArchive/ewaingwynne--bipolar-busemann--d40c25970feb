@@ -8,19 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37LocFin
 public import BipolarBusemann.Internal.LocalLimit.BallRF
 public import BipolarBusemann.Frozen.KMSW.KSub
 
-/-!
-# Prop 3.7, ball comparison for restrictions of stages (packet G6b; G3)
-
-Pure combinatorics of `KSub` witnesses.
-
-* `rotIter_vt`: the rotation orbit of a dart stays at its vertex;
-* `ksub_rot_vt`, `ksub_inv_vt`: vertex bookkeeping for `KSub` witnesses;
-* `ksub_ball_eq`: **ball comparison.**  Let `A1`, `A2` be restrictions of the stages `s1`, `s2` to the
-  edge sets `D1 ⊆ D2` with the same root.  If the radius-`r` ball of `A1` lies at vertices of a set
-  `V` where the rotation of `s1`, `s2` agree, all `D2`-darts at `V` are `D1`-darts of `s1`, and the
-  flags agree, then the radius-`r` balls of `A1` and `A2` have the same class.
--/
-
 @[expose] public section
 
 noncomputable section

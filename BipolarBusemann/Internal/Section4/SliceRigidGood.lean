@@ -5,17 +5,6 @@ public import BipolarBusemann.Internal.Section4.SliceNCMain
 public import BipolarBusemann.Internal.Section4.Lemma45Some
 public import BipolarBusemann.Internal.Section4.BdDictFinal2
 
-/-!
-# Slice rigidity: the good set `SliceGood` and the reduction of `slices_determined`
-
-* `SliceGood left X ζ`: the package of `review/plans/rigid-interface.md` §3 (existence and uniqueness of the
-  q-most geodesics from the `x_k`, existence of `θ_k`, of the slices and of the sides, and the non-crossing
-  clauses NC).
-* `ae_sliceGood`: it holds almost surely (non-vacuity).
-* `slices_determined_of_sliceRigid` (conditional helper, distinct name): `slices_determined` (uniform form) from
-  the two rigidity statements on `SliceGood` alone.
--/
-
 @[expose] public section
 
 noncomputable section

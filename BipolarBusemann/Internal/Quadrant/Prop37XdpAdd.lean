@@ -7,16 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37XdpCut
 public import BipolarBusemann.Internal.Quadrant.Prop37Mono
 
-/-!
-# Prop 3.7, XDP monotonicity, step 2: additivity of `hfun` over a later cut (packet G5c)
-
-For a good sample path `ζ`, a time `n` which is `0` or a cut time, and `N'` which is `0` or a cut time of
-the shifted walk `θ_n ζ`, the time `n + N'` is `0` or a cut time of `ζ`, and (`hfun_add`)
-`hfun X (ζ|[0, n+N')) = (hfun X (ζ|[0, n)) - 1) + hfun X ((θ_n ζ)|[0, N'))` if `N' ≠ 0`.  This is the XDP
-part of `F_K ≤ F_k`: the shift-bead lemma (`dist_endId_shift`) turns
-`XDP(λ̂_0^-, λ̂_{n+N'}^-) = XDP(λ̂_0^-, λ̂_n^-) + XDP(λ̂_n^-, λ̂_{n+N'}^-)` into the shifted statement.
--/
-
 @[expose] public section
 
 noncomputable section

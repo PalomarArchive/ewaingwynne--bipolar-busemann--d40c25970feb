@@ -6,16 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37BallStab3
 
-/-!
-# Prop 3.7, radius-`r` balls of restrictions are stage-independent (packet G6b; G3)
-
-* `ksub_reach_gball`: the vertices of the radius-`j` ball of a restriction of a stage lie in
-  `GBall ζ j`, provided the root dart starts at the source `0`;
-* `ball_stage_const`: for a radius `r` there is `M` such that for all cut stages `M ≤ m ≤ k`, any
-  restrictions of the stages `m` and `k` to the same edge set with the same root (starting at `0`)
-  have the same radius-`r` ball class.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,12 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR7
 
-/-!
-# The pendant case of `peel_isQ1`: `IsQ` of the peeled map (packet K5c, part 8)
-
-`PendHyp.mkMap_isQ`: the peeled map of `pendPlan` is in `Q`, standard, with `LL = []`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

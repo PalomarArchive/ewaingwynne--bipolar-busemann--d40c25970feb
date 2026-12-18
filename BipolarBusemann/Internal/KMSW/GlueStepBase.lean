@@ -9,13 +9,6 @@ public import BipolarBusemann.Internal.KMSW.QIso
 public import BipolarBusemann.Internal.KMSW.GlueChain
 public import BipolarBusemann.Internal.KMSW.GluePhi
 
-/-!
-# The step relation `kmapQ (s.step t) ≅ glue (kmapQ s) t`: common tools (packet K4b, deliverable 4)
-
-The dart bijection `dsplit : Fin (2 * a') ≃ Fin (2 * a) ⊕ Fin (2 * n)` (`a' = a + n`), and the reduction of
-`phi_comm` to `CycChain` statements along the cycles of the new state.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

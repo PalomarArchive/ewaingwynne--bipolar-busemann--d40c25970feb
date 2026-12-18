@@ -8,13 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.BeadRestrictFR
 public import BipolarBusemann.Internal.Transport.RuleFace
 public import BipolarBusemann.Internal.Infinite.OrbitVtx
 
-/-!
-# One KMSW step restricts to the previous map (packet G78b, deliverable 3, part 2)
-
-For a reachable state `s` with `LL = []` and a step `t` of the quadrant (no new lower-left edges), the first
-return of the rotation of `s.step t` to the old darts is the rotation of `s`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

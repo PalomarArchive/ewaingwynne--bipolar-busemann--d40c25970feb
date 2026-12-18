@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelGlueAssemble
 
-/-!
-# The plan of `glue M' east` (packet K5a): pendant case
-
-For `UR = []` the glued map `glue M' east` has a pendant top edge: `peel` is in case (a) and its plan has the
-shape required by `peel_glue_of_shape`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

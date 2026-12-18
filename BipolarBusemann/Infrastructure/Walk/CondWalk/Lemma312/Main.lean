@@ -6,16 +6,6 @@ module
 public import BipolarBusemann.Infrastructure.Walk.CondWalk.Lemma312.Divergence
 public import BipolarBusemann.Infrastructure.Walk.CondWalk.Lemma312.Deviation
 
-/-!
-# Lemma 3.12 (generic form): `∑ₙ P̂₀(Aₙ ∩ Bₙ) = ∞`
-
-Assembly of the direct route (design `fluctuation-design.md` §4, Steps 1–4): the lower deviation
-`P̂₀[R_n ≤ -c √n] ≥ p` (`Phat_zero_Rsum_lower`) and Doob's bound
-`P̂₀[max_{j ≤ n} L_j ≥ K √n] ≤ p/2` (`Phat_zero_max_le`) give, for `n = n_k ≍ k²`, an event of
-probability `≥ p/2` on which `R` first hits `-k` before time `n_k` at a point where `L ≤ K' k`.
-That is condition (G) of `tsum_Phat_zero_A_inter_B_eq_top`.
--/
-
 @[expose] public section
 
 noncomputable section

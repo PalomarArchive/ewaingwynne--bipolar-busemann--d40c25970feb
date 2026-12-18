@@ -26,8 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The `m`-fold iterate `rot^m d` of the rotation of the map of the state (`rot = leftNb`), as a partial
-function on darts (`none` if some intermediate dart is in no cycle).  Source: `paper.txt:L604-679`. -/
 def KState.rotIter? (s : KState) : ℕ → ℕ → Option ℕ
   | 0, d => some d
   | m + 1, d => (s.rotIter? m d).bind s.leftNb

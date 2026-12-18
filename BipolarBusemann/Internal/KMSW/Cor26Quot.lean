@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.Cycles
 
-/-!
-# Faces as cycles of a partition (packet K8, helper for the face census)
-
-For a partition `cs` of `range N` into nonempty cycles and `σ = phiPerm hp`, the `σ`-orbits are in
-bijection with the lists of `cs`: `Quotient.mk d` is the orbit of the list containing `d`
-(`card_quot_filter`).  Also `card_getElem_eq_count`: the number of positions of a list holding a given
-value is its count.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

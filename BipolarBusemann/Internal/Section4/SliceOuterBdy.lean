@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceSFMAll
 
-/-!
-# Slice structure (packet SS), round 3: the lower boundary arc, with its vertices
-
-`slice_bottom_arc2` is `slice_bottom_arc` (`SliceRegionFinBdy`) with more information on the arc `B`: the ends
-of its darts are pairwise distinct and different from `x_k` (`westVtx_inj`: the western boundary vertices are
-pairwise distinct; for `k ≥ 1` the boundary edge is not a loop), for `k ≥ 1` the arc is the reverse dart of the
-boundary edge `λ_{η_{k-1}}`, and for `k ≤ 0` its darts are reverse darts of lower-left (missing) edges.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -300,7 +291,6 @@ theorem slice_bottom_arc2 {ζ : ℕ → Step} (hR : ∀ c : ℤ, ∃ n, Rw2 ζ n
       have h3 := Nat.count_monotone (WestOut ζ) (show t' + 1 ≤ j by omega)
       have h4 := Nat.count_monotone (WestOut ζ) (show j + 1 ≤ t₁ + 1 by omega)
       omega
-
 
 end BipolarBusemann.Internal.Section4
 

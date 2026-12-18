@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.GlueChain
 
-/-!
-# Splicing a cycle into a permutation (packet K4b)
-
-Generic permutation combinatorics for `glue`: given a permutation `φ` of `D`, a cycle list `P ++ C ++ S`
-of `φ`, and a permutation `ρ` of `D ⊕ Y` that is a cycle along `[inl c] ++ F ++ [inl q] ++ B` (`c = head C`,
-`q = head S`) and fixes everything else, the permutation `π = ρ ∘ (φ ⊕ id)` is a cycle along
-`P ++ F ++ S` (the face is cut open and the new darts `F` are inserted) and along `C ++ B` (the new face),
-and it still moves along every other `φ`-cycle.  The pendant version has no `C`, `B`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

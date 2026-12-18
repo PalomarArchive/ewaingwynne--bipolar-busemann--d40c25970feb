@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Quadrant.FinGeodBeadKSub
 public import BipolarBusemann.Internal.KMSW.QBridge
 public import BipolarBusemann.Internal.Infinite.OrbitVtx
 
-/-!
-# Vertex ids of a map `KIso` to a state (packet G3, part 5e)
-
-For `K : KIso S M` with `S` good, `vid K : MapVertex M → ℕ` sends the vertex of a dart to the vertex id
-`S.vt` of the corresponding state dart.  It is injective (`vid_inj`), and on forward present darts
-`vid K` of the tail (head) is the tail (head) of the state edge (`dart_edge`); every present state edge
-is the edge of a forward dart (`dart_of_edge`).
--/
-
 @[expose] public section
 
 noncomputable section

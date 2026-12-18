@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreGeodSector
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 2, geodesic part 3: the closed side is closed off the geodesic
-
-`side_vertex_closed`: at a frozen vertex `v` of a stage that carries no dart of an edge of the path `P`, if
-one dart at `v` belongs to the closed side `SideEdgesHalf ζ P side`, then every dart at `v` does.  (The faces
-around `v` are joined across edges off `P`; the external corner, if `v` is a boundary vertex, cuts the cyclic
-sequence of wedges only once: `sector_free` applied to the full turn around `v`.)
-
-This is the local input of the distance exchange (a directed path of `M_{0,∞}` can leave the closed side of
-`P_m` only at a vertex of `P_m`).
--/
-
 @[expose] public section
 
 noncomputable section

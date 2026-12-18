@@ -3,21 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreGeodEdge
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 3, part 1: splicing infinite geodesics
-
-For a sequence `π` of active edges of `M_{0,∞}` that is a directed path from `x`:
-
-* `dirSeq_paths`: its vertices `t i` and the quiver paths `t a ⟶* t b` of length `b - a`;
-* `isInfGeodesic_of_far`: **extremal subpaths.**  If the distance from `x` to the head of `π n` is `n + 1`
-  for arbitrarily large `n`, then `π` is an infinite geodesic (a subpath of an extremal path is extremal; both
-  kinds of distance);
-* `isInfGeodesic_splice`: **the geodesic splice.**  A directed sequence from `x` that coincides with an
-  infinite geodesic `P` from `x` from some index on is an infinite geodesic;
-* `geod_index_bound`: a directed sequence `ρ` from `x` whose `i`-th vertex is the `i'`-th vertex of an infinite
-  geodesic `P` from `x` satisfies `i' ≤ i` (shortest paths) or `i ≤ i'` (longest paths).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -7,15 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37DictPin
 public import BipolarBusemann.Internal.Quadrant.Prop37Main
 
-/-!
-# Prop 3.7, identification of the infinite sides (packet G6b; G5) and the main assembly
-
-* `qSideMap_eq_lamLim`: for a good sample path, `qSideMap` is the limit `lamLim (gRead side)` of the ball
-  readings of the finite sides `(M^side_s)_s`;
-* `ae_hid`: the hypothesis `hid` of `prop_3_7_of_identification`;
-* `prop_3_7_main`: the statement of the anchor `prop_3_7`.
--/
-
 @[expose] public section
 
 noncomputable section

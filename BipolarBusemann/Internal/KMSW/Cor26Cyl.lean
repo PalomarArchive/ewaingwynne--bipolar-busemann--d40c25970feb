@@ -14,17 +14,6 @@ public import BipolarBusemann.Frozen.Maps.Weights_massMn
 public import BipolarBusemann.Frozen.Maps.instFiniteMnlr
 public import BipolarBusemann.Frozen.Walk.instIsProbabilityMeasureNu
 
-/-!
-# Cylinders of the two-sided walk and the cone event (packet K8, deliverable 3)
-
-* `Cor26.cyl w`: the cylinder `{ξ | walkPrefix ξ |w| = w}`; `lawZ_cyl : lawZ (cyl w) = ∏ ν{w_j}`;
-* `Cor26.coneEquiv`: the bijection of Theorem 2.5 between `ConeWalk n ℓ r` and `Mnlr n ℓ r`
-  (hence `ConeWalk n ℓ r` is finite);
-* `Cor26.mem_coneEvent_iff`: `ξ ∈ coneEvent n ℓ r ↔ IsConeWalk n ℓ r (walkPrefix ξ (n - 1))`;
-* `Cor26.coneEvent_eq_iUnion`: the cone event is the disjoint union of the cylinders of the cone walks;
-* `Cor26.lawZ_cyl_cone`: `lawZ (cyl w) = c^{n-1} · weight (class of w)`.
--/
-
 open scoped ENNReal NNReal
 open MeasureTheory
 

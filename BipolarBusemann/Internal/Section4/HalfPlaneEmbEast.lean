@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Infinite.EmbEast
 
-/-!
-# Half-plane dictionary: the east step of the stage embedding, with the vertex map exposed (packet BH1)
-
-A copy of the proof of `KState.Emb.stepEast` whose conclusion also records the vertex map `ψ'`:
-it is unchanged on old vertices, and the vertex created by an east step of the smaller stage is sent to
-the head of the first upper-right edge of the larger stage, or to its new vertex.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

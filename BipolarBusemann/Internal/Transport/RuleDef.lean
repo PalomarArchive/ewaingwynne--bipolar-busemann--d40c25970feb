@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Frozen.Local.RFMapOn
 public import BipolarBusemann.Frozen.Walk.Step
 
-/-!
-# The local walk-recovery rules R1, R2, R3 on a flag-free rooted rotation system (packet LL-T1)
-
-Conventions (`review/plans/local-limit-design.md` §4.2): darts of an edge are exchanged by `edgeInv`; the
-orientation is read from `tail` (forward darts), the root is the forward dart of `λ_n`; `phi d = rot⁻¹ (edgeInv d)`
-is the next dart on the face on the left of `d`, and `rot⁻¹` is the clockwise neighbour at the origin.  The rules
-read `rot`, `edgeInv`, `tail` and `root` only: no flags `missing`, no times.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Section4.PlaneRotMain
 public import BipolarBusemann.Internal.Quadrant.BeadRestrictFR
 public import BipolarBusemann.Internal.Quadrant.Prop37BallStab
 
-/-!
-# First returns to a dart set along a stage embedding (packet BH3)
-
-`EmbV.firstRet_set`: let `Ts` be a set of darts of `s` and `TS` a set of darts of `S` whose members are all
-images of darts of `s`, with `TS (pD π d) ↔ Ts d`.  A first return of the rotation of `s` to `Ts` is carried by
-`pD π` to a first return of the rotation of `S` to `TS`.  This is the form needed for the restrictions
-(`KSub`) of the two stages to edge sets that correspond under `π`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

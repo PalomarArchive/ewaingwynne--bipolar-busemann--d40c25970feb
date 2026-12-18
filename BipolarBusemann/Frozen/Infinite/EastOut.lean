@@ -26,8 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The `t`-th eastern boundary vertex exists, is not `λ_0^-` and has an outgoing edge in `M_{0,∞}`
-(`paper.txt:L372-381`). -/
 def EastOut (ζ : ℕ → Step) (t : ℕ) : Prop := 1 ≤ t ∧ ∃ v, eastVtx ζ t = some v ∧ HasOut ζ v
 
 end BipolarBusemann

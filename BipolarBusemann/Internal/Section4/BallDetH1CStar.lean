@@ -5,25 +5,6 @@ public import BipolarBusemann.Internal.Section4.BallDetGlueStar
 public import BipolarBusemann.Internal.Section4.BallDetBetaLaw
 public import BipolarBusemann.Internal.Section4.BallDetH1BStage
 
-/-!
-# `h1`: the first return of the left piece to its root (packet H1B-F)
-
-The mirror image of `star_next` (clause 3) for the closed left side.
-
-`star_prev`: let `P` be an infinite geodesic of `M(ζ)` from the head `x` of the active edge of `T = stageN ζ n`
-(an east time of `T`: `T.UR = []`), without a face on both sides (J1), with `P 0` a new edge, and let `D` be a piece
-consisting, away from the old edges, of the edges of the closed left side of `P`, whose old edges are the upper-left
-edges of `T`.  In a later stage `S` in which `x` is frozen and every outer dart at `x` is old, the first return of the
-rotation of `S` to `D` from the reverse dart of the active edge of `T` is the root dart `2 * P 0`.
-
-Proof: forwards along the rotation at `x` from a dart `u` of `D` strictly between the reverse dart of the active edge
-and the root.  An old dart of `D` at `x` is the reverse dart of the active edge (`ul_head_active`).  For a new dart
-`u`, the face on the left of `u` is recorded and is a left face of `P`; it is the face on the right of the next dart
-`v`, which is therefore again a dart of the closed left side; `v` is new (an old dart after a new one would force the
-root dart to be old, `GlueSys.old_orbit`); at the root dart the face on the right of `P 0` would be a left face of
-`P`, contradicting J1.
--/
-
 @[expose] public section
 
 noncomputable section

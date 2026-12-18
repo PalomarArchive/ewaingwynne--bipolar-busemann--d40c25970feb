@@ -8,22 +8,6 @@ public import BipolarBusemann.Internal.Section4.BallDetH2Chain
 public import BipolarBusemann.Internal.Section4.BallDetH2ChainA
 public import BipolarBusemann.Internal.Section4.BallDetH2RRoot
 
-/-!
-# `h2`: the chain `β_n` inside the pieces (packet H2-rest, round 2, gap 3 for the real objects)
-
-Setting of `CompareBase` at a west time `n`, `Z = shiftSeq ξ 0`, `ζ' = shiftSeq ξ n`.
-
-* `jbeta ξ n k`: the index of the `k`-th edge of `β_n` among the edges `λ'_j` of `M_{n,∞}`; `betaE ξ n k` is
-  `λ_{n + jbeta k}`, the `k`-th shared edge, read in `M_{0,∞}` (`betaE_prime`, `betaE_hat`, `shared_betaE`,
-  `betaE_inj`).
-* `endId_beta_iff`: the tails and heads of the edges `betaE k` coincide exactly when the vertices of the simple path
-  `β_n` do (`bVtx_inj`).
-* `chainC_step`: from the reverse dart of `betaE i` the first return to `PrimeEdges` is the forward dart of
-  `betaE (i+1)`.
-* `chainA_step`: from the forward dart of `betaE (i+1)` the first return to the closed left side `ι '' …` is the
-  reverse dart of `betaE i`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -191,7 +175,6 @@ theorem chainC_step
     (by rw [← hi', ← hib, hend1, hend2])
   rw [← hi', ← hib] at this
   omega
-
 
 include hc hg hq in
 /-- **The chain rule in `A`, identified with `β_n`.** -/

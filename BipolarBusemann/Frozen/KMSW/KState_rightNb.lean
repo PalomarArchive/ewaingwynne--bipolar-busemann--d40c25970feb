@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The dart immediately to the right of `d` at its vertex, i.e. `rot⁻¹ d = phi (d xor 1)`.  Source:
-`paper.txt:L316-333`. -/
 def KState.rightNb (s : KState) (d : ℕ) : Option ℕ := s.phi? (d ^^^ 1)
 
 end BipolarBusemann

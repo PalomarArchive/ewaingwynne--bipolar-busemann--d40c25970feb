@@ -5,17 +5,6 @@ public import BipolarBusemann.Internal.Quadrant.InfGeodRegion
 public import BipolarBusemann.Internal.Quadrant.InfGeodFaceDict
 public import BipolarBusemann.Frozen.Infinite.BetweenEdgesHalf
 
-/-!
-# The frozen `BetweenEdgesHalf` on the edges of a bead (packet G4b, part 3)
-
-Let `K : KIso (stageN ζ m) M` for a cut stage `m`, let `g` and `R` be lists of forward darts of `M`, and let
-`P`, `Bs` be sets of edge ids whose old edges (`< m + 1`) are those of `g`, resp. `R`.  Then for every dart `d`
-of `M`, the edge `eid K d` lies in `BetweenEdgesHalf ζ P Bs c` iff the dart lies in `g`, `R`, or an edge of
-a face of `RegionFacesC M c g R` (`between_iff`).  The ids of the old faces are those of the stage
-(`faceSide_old`), new faces are never dual-adjacent to old ones (`faceSide_new`), and the dictionary between
-face ids and faces of `M` is `fid_eq_of_sameCycle` / `sameCycle_of_fid`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -96,7 +85,6 @@ theorem exists_dart_of_edge {e : ℕ} (he : e < (stageN ζ m).E.length) (σ : Bo
     rw [hx]; cases σ <;> simp
 
 end Basic
-
 
 section Chain
 

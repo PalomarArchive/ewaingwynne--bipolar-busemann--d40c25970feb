@@ -4,22 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreArc
 public import BipolarBusemann.Internal.Section4.SliceOuterLate
 
-/-!
-# Rigidity core (packet RIGID-CORE), part 3: stage facts for the outer arcs
-
-Single-walk stage facts towards `ArcFacts` (the hypothesis of `segArcCoreOn_arcFacts`):
-
-* `stageNext_of_rot`: a rotation step of the stage that lands on a dart of `D` is a first return to `D`;
-* `rot_of_outer_next`: if `d'` is the only dart of the outer cycle starting at the end of the outer dart `d`,
-  then `rot d' = d xor 1` (the two darts are consecutive on the outer cycle);
-* `stageNext_outer_next`: hence `d xor 1` is the first return to `D` from `d'`, for `d / 2 ∈ D`;
-* `west_outer_unique`: **the outer corner at a western boundary vertex**: in all late stages the only dart of
-  the outer cycle starting at `westVtx ζ a` is the reverse dart of the `a`-th lower-left edge (the western
-  analogue of `east_outer_unique`);
-* `walk_en_vt`, `arc_step_of_unique`: the clause `step` of `ArcR`/`ArcL` for an arc all of whose inner
-  vertices have a unique outer dart.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -4,22 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.FinGeodExt
 public import BipolarBusemann.Internal.Quadrant.FinGeodBead
 
-/-!
-# The extension `M_x⁺` (packet G3, deliverable 1)
-
-For a bipolar map `M`, a vertex `x`, a directed path `Lx` from the source to `x` and the leftmost
-and rightmost directed paths `RL`, `RR` from `x` to the sink, put `PL = Lx ++ RL` and
-`PR = Lx ++ RR`.  `ExtMap M PL PR` is `M_x⁺ = cutLeft (cutRight M PL) PR`: the right piece of `M`
-cut along `PL`, then the left piece of that cut along the lift `P'` of `PR`.
-
-* `exists_extMap` (Claim A): the data exist and both pieces are bipolar;
-* `extMap_paths`, `extMap_geodesic` (Claim B): the source-sink dart paths (the XDP geodesics) of
-  `M_x⁺` are exactly the paths `Lx ++ g` with `g` a dart path (an XDP geodesic) from `x` to the
-  sink, transported along the embedding `ι1 ∘ ι2`;
-* `extMap_range` : the dart set of `M_x⁺` is `SideDarts M PL false ∩ SideDarts M PR true`, the
-  region between the two barriers.
--/
-
 @[expose] public section
 
 noncomputable section

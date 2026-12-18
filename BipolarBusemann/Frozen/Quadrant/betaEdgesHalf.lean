@@ -26,8 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The edges of `β_n`, the leftmost directed path in `M_{n,∞}` from `λ_n^-` to `∞`, for `ζ = shiftSeq ξ n`
-((4.1), `paper.txt:L2105-2118`: `β_n` is also the leftmost path in `M_{n,∞}`). -/
 def betaEdgesHalf (ζ : ℕ → Step) : Set ℕ := {e | ∃ i, leftPathHalf ζ i (endId ζ 0 false) = some e}
 
 end BipolarBusemann

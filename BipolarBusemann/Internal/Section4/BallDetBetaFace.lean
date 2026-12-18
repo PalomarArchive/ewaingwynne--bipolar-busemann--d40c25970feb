@@ -5,23 +5,6 @@ public import BipolarBusemann.Internal.Section4.BallDetGlueShared
 public import BipolarBusemann.Internal.Section4.RigidHdetSetLeftAe
 public import BipolarBusemann.Internal.Section4.RigidHdetSetLeftOld
 
-/-!
-# `BallDet`, G3: faces and rotation at the vertices of the pieces (packet BALLDET-F, round 3)
-
-Tools for the rotation law of the two pieces `C = PrimeEdges ξ n` (the edges of `M̂'_{n,∞}`) and
-`A = ι '' (closed left side of q in M(ẑ))`:
-
-* `stageNext_rot`: if the rotation successor of a dart is a dart of `Q`, it is the first return to `Q`.
-* `rot_face`: a dart off the outer cycle and its rotation successor: the face on the left of the first is the face
-  on the right of the second (as faces of `M_{0,∞}`).
-* `LR_created`, `LR_right_none`: an edge of the lower-right boundary is the first edge or is created by an east
-  step with empty upper-right list; it has no face on its right.
-* `prime_not_hat`, `hat_right_not_prime`: a face of `M̂'` is not the image of a face of `M(ẑ)`; the right face of
-  the image of an edge of `M(ẑ)` is not a face of `M̂'`.
-* `prime_hat_edge_mem`: the image of an edge of `M(ẑ)` bordering a face of `M̂'` is in the closed left side of
-  every geodesic `q` from the source (it is an edge of `β_n`): the shared edges of the two pieces.
--/
-
 @[expose] public section
 
 noncomputable section

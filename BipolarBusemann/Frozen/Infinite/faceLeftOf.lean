@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The face on the left of the edge `λ_t` of `M_{-∞,∞}` (the time of the face step creating it; each edge of
-`M_{-∞,∞}` has a face on each side).  Source: `paper.txt:L176-181`, `paper.txt:L661-678`. -/
 def faceLeftOf (ξ : ℤ → Step) (t : ℤ) : Option ℤ := faceSidePlane ξ t false
 
 end BipolarBusemann

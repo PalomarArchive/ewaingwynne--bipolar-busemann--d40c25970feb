@@ -26,9 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The point of `LocalMap` whose radius-`r` ball is related to the `r`-th class by `R r`, if there is exactly
-one such point; `none` otherwise (no choice, no default).  This is the extraction of an infinite rooted map
-from its eventual balls (AUTO-6, AUTO-9).  Source: `paper.txt:L927`. -/
 def localOfRel (R : ℕ → BallClass → Prop) : Option LocalMap := by
   classical
   exact if h : ∃! x : LocalMap, ∀ r, R r (x.1 r) then some h.choose else none

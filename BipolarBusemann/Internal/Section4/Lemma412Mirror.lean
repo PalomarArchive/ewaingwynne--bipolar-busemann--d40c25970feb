@@ -4,18 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Mirror.Class
 public import BipolarBusemann.Internal.Section4.Thm17iLen
 
-/-!
-# `lemma_4_12` (packet T6bF-pre), part 1: the mirror of a class in `MapWM`
-
-`MapWM.mirror : MapWM → MapWM` is the class of the finite mirror `DirectedMapWithMissing.mirror` (the mirror keeps
-`edgeInv`, `missing` and `tail`, and inverts `rot`; AUTO-28).  It is well defined on classes because the mirror
-preserves planarity and acyclicity (DLQG1) and respects isomorphisms (`Mirror.dIso_mirror`).
-
-* `MapWM.mirror_mirror`: an involution (`MapWM.mirrorEquiv`);
-* `MapWM.measurable_mirror`, `MapWM.measurable_optionMap_mirror`: measurable (`MapWM` carries `⊤`);
-* `mapLeftLen_mirror`, `mapRightLen_mirror`: the boundary lengths exchange.
--/
-
 @[expose] public section
 
 noncomputable section

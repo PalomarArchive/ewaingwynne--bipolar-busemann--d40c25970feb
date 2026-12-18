@@ -7,16 +7,6 @@ public import BipolarBusemann.Frozen.Quadrant.sliceG
 public import BipolarBusemann.Frozen.Busemann.BusemannAlong
 public import BipolarBusemann.Frozen.Infinite.xk
 
-/-!
-# Increments of Busemann functions as slice functionals (packet B10a-pre, conditional)
-
-* `ae_increment_eq_slice_of_lengths` (conditional helper, distinct name from `ae_increment_eq_slice`): if almost
-  surely `leftLen G_k = θ_k^-` and `rightLen G_k = θ_k + [k ≥ 1]` (the S17.1 content), then every `U` with
-  `BusemannAlong` has `U k - U (k-1) = sliceIncr k (sliceG … k)`;
-* `thm_1_7_i_of_lemma47_lengths`, `thm_1_7_ii_of_lemma47_lengths`: the conclusions of `thm_1_7_i`, `thm_1_7_ii`
-  from the statement of `lemma_4_7` (for a fixed `left`) and the slice lengths.
--/
-
 @[expose] public section
 
 noncomputable section

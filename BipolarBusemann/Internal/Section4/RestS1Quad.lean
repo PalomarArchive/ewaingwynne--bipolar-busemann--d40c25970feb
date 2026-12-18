@@ -8,16 +8,6 @@ import BipolarBusemann.Internal.Section4.BdLeakAe
 import BipolarBusemann.Internal.Section4.BR2QAe
 import BipolarBusemann.Internal.Section4.CompareBase
 
-/-!
-# Packet S-1, S4: the class of a closed side of the quadrant geodesic is a plane sub-ball
-
-`ae_qSide_quad_eq_planeSub`: almost surely, for all `n = τ_k`, the class `qSideMap` of either closed side of the
-q-most geodesic `P̂` of the quadrant `M̂_{n,∞}(ξ)` is `planeSubBall ξ (sideTimes ξ n left xdp side) ∅
-(sideRoot ξ n left xdp)`.  Route: `ae_qGeod_hat` (existence of `P̂`), `ae_ball_hat` (quadrant to the half-plane at
-shift `0`), `ballOfSub_zero_eq_planeSubBall` (half-plane at shift `0` to the plane), and the dictionary
-`hatEdgeId_lam` / `quadTime_lamId`.
--/
-
 @[expose] public section
 
 noncomputable section

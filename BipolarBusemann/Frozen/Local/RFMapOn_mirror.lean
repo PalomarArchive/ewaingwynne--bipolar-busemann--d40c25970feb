@@ -24,9 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The mirror image of a rooted flagged rotation system: the rotation is inverted (counter-clockwise becomes
-clockwise), the edge involution, the flags and the root are kept.  This is the action on combinatorial maps
-of an orientation-reversing homeomorphism (Lemma 2.14, AUTO-4, `paper.txt:L1066-1075`). -/
 def RFMapOn.mirror {D : Type} [Fintype D] [DecidableEq D] (A : RFMapOn D) : RFMapOn D :=
   { A with rot := A.rot⁻¹ }
 

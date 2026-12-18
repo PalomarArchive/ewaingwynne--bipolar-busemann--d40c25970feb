@@ -26,8 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The quiver of the whole-plane map `M_{-∞,∞}`: the edges from `v` to `w` are the times `j ∈ ℤ` such
-that `λ_j` goes from `v` to `w`.  Source: `paper.txt:L868-876`, `paper.txt:L957-963`. -/
 instance instQuiverVtx (ξ : ℤ → Step) : Quiver (Vtx ξ) where
   Hom v w := {j : ℤ // Quot.mk _ (j, false) = v ∧ Quot.mk _ (j, true) = w}
 

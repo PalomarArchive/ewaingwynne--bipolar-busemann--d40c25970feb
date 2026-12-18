@@ -83,7 +83,6 @@ theorem integrable_normPow (W : Weights) : Integrable (fun s : Step => ‖s.vec�
             ENNReal.ofReal_add (by positivity) (by norm_num)]
           simp
 
-
 theorem norm_vec_rpow_le {a b : ℝ} (ha : 0 < a) (hab : a ≤ b) (s : Step) :
     ‖s.vec‖ ^ a ≤ ‖s.vec‖ ^ b := by
   rcases Nat.eq_zero_or_pos (supNat s.vec) with h | h

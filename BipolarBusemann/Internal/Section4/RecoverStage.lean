@@ -6,14 +6,6 @@ public import BipolarBusemann.Internal.Transport.RecoverStage
 public import BipolarBusemann.Internal.Quadrant.InfGeodStable
 public import BipolarBusemann.Internal.Quadrant.BeadAssemble
 
-/-!
-# Half-plane recovery (packet W1): the rules on the stages of the quadrant map
-
-For `ζ` with `BeadGood ζ` and a cut stage `m` (`IsCut ζ m`) all edges of `stageN ζ m` are present, so the
-flagged rotation system `halfA ζ m = kRF (stageN ζ m)` has the same rules as the flag-free map of the stage.
-Soundness (`condH_sound`): if `CondH (halfA ζ m) ρ (n + 1) s` and `n + 2 ≤ m`, then `s = ζ n`.
--/
-
 @[expose] public section
 
 noncomputable section

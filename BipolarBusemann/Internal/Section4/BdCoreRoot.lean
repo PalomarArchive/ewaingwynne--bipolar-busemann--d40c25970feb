@@ -5,14 +5,6 @@ public import BipolarBusemann.Internal.Section4.BdCoreRootHat
 public import BipolarBusemann.Internal.Quadrant.Persist
 public import BipolarBusemann.Internal.Quadrant.Forward
 
-/-!
-# The rightmost out-edge at the source vertex `0` (packet BD-CORE, root closure)
-
-`RootInv s`: no missing edge starts at the vertex `0`, no edge of the left boundary of a recorded face ends at
-`0`, the edge `0` is present and `0` is on the lower-right list.  It holds at every stage.  Under it the dart `0`
-is the unique rightmost out-dart at the vertex `0` (`rightOut_stage_zero`), hence `rightOutHalf ζ 0 = λ_0`.
--/
-
 @[expose] public section
 
 noncomputable section

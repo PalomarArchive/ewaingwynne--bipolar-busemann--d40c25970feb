@@ -6,18 +6,6 @@ public import BipolarBusemann.Internal.Quadrant.StructureBdy
 public import BipolarBusemann.Internal.Infinite.LocalOut
 public import BipolarBusemann.Internal.KMSW.GlueStepBase
 
-/-!
-# Lemma 4.13 (packet B3F): the leftmost outgoing edge at an interior vertex of a face boundary
-
-`RInt s f` says that `f` is a non-first edge of the right boundary of a recorded face of the state `s` (so the
-tail of `f` is an interior vertex of that boundary and the face lies immediately to the left of `f`).  The
-invariant `OutInv` of reachable states (`outInv_stageN`) records that every recorded face starts its left
-boundary with a present edge younger than its right boundary, and that at the tail of an `RInt` edge `f` no
-other present outgoing edge is on the upper-left boundary or is itself `RInt`.  Consequently
-(`leftOut_of_rint`) the frozen selector `KState.leftOut` at the tail of a present `RInt` edge `f` is `f`:
-this is the uniqueness half of "every edge of `Z` is the leftmost outgoing edge of its tail".
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

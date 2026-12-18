@@ -6,15 +6,6 @@ public import BipolarBusemann.Internal.Quadrant.InfGeodFaceDict
 public import BipolarBusemann.Internal.Quadrant.BeadFacePersist
 public import BipolarBusemann.Internal.Boundary.SelRStep
 
-/-!
-# Stability of the rightmost out-edge at the vertices of a bead (packet G4c, part 8)
-
-For a cut stage `m` and a vertex `v` of the bead other than the cut vertex, the rightmost outgoing
-dart of the stage `m` is also the rightmost outgoing dart of every later stage
-(`rightOut_persist`), so `rightOutHalf ζ v` is the rightmost outgoing edge of the stage `m`
-(`rightOutHalf_of_stage`).
--/
-
 @[expose] public section
 
 noncomputable section
@@ -197,7 +188,6 @@ theorem rightOut_persist {v e : ℕ} (hv : v < (stageN ζ m).nv) (hvc : v ≠ en
   rcases L with _ | ⟨d, _ | ⟨d2, t⟩⟩ <;> simp at h
   rw [key d hl]
   simp [h]
-
 
 end Stable
 

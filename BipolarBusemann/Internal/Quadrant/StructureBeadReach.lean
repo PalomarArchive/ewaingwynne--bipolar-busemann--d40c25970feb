@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.StructureBead
 
-/-!
-# Lemma 3.8, second statement: the bead as the set of vertices between the cut vertices (packet G1)
-
-For `n = m + 1` with `A_n ∩ B_n`, the vertices of `M̂_{0,n-1}` (the ids `< (stageN ζ m).nv`) are exactly
-the vertices lying on a directed path of the quadrant map from the source `λ̂_0^- = 0` to `λ̂_n^-`:
-`v < N ↔ Reachable 0 v ∧ Reachable v λ̂_n^-` (in the quiver `HalfPlane ζ`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Quadrant

@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.BetaRBase
 
-/-!
-# Lemma 2.13, boundaries: `β^R` is the sequence of the times of `UR` (packet IN4, (U3))
-
-For `OscZ ξ`: `betaR ξ n (p+1) = some t_p` where `t_p = lim_{a → -∞}` of the activation time of the
-`p`-th edge of `UR (stage ξ a (n-a))`, and `(U3)`:
-`⋃_{a ≤ n} urTimes ξ a (n-a) = {t | ∃ k, betaR ξ n k = some t}`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -1,7 +1,7 @@
 /-
 Busemann functions for directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
--- FROZEN_ANCHOR_PREFIX_BEGIN
+
 module
 
 public import Mathlib
@@ -36,12 +36,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- Proposition 2.11, second statement (`paper.txt:L925-933`; AUTO-6, AUTO-9): there is one probability measure `μ` on
-`LocalMap`, the law of the walk-built rooted map `(M_{-∞,∞}, λ_0)` (cylinder-characterized by `IsPlaneLaw`), such that for any
-`ℓ, r ≥ 1` and any strictly increasing sequence `{n_k}` of positive integers satisfying the bound of the first statement
-for some `c₁, c₂ > 0`, `α ∈ (0, 1)`, the laws `lawMnRooted (n_k) ℓ r` of the random map `M_{n_k}` rooted at a uniformly
-chosen edge are probability measures converging to `μ` in the Benjamini-Schramm local topology.  In particular the limit
-does not depend on `ℓ`, `r` and `{n_k}`. -/
 theorem prop_2_11_limit (W : Weights) :
     ∃ μ : ProbabilityMeasure LocalMap, W.IsPlaneLaw (μ : Measure LocalMap) ∧
       ∀ (ℓ r : ℕ) (n : ℕ → ℕ), 1 ≤ ℓ → 1 ≤ r → StrictMono n → (∀ k, 1 ≤ n k) →
@@ -49,14 +43,11 @@ theorem prop_2_11_limit (W : Weights) :
           ∀ k, ENNReal.ofReal (c₁ * Real.exp (-(c₂ * (n k : ℝ) ^ α))) ≤ W.lawZ (coneEvent (n k) ℓ r)) →
         ∃ ν : ℕ → ProbabilityMeasure LocalMap,
           (∀ k, (ν k : Measure LocalMap) = W.lawMnRooted (n k) ℓ r) ∧ Tendsto ν atTop (𝓝 μ) :=
--- FROZEN_ANCHOR_PROOF_BEGIN
+
   by exact BipolarBusemann.Internal.prop_2_11_limit W
--- FROZEN_ANCHOR_PROOF_END
--- FROZEN_ANCHOR_SUFFIX_BEGIN
 
 end BipolarBusemann
 
 end
 
 end
--- FROZEN_ANCHOR_SUFFIX_END

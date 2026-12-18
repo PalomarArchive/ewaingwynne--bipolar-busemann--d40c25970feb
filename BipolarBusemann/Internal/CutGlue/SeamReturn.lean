@@ -6,15 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamCycle
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 7): first returns
-
-The rotation of the glue restricted (by first return) to the darts coming from `A` is the rotation of
-`A`, and the same for `B`: `firstRet_A` and `firstRet_B`.  (These are the statements that
-`IsRestriction (glue) A iA` and `IsRestriction (glue) B iB` consist of, on the dart type of the
-glue.)
--/
-
 @[expose] public section
 
 noncomputable section

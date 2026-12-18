@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH1AChain
 
-/-!
-# `h1`, Stage A: the chain in later stages and the downward assembly (packet H1-pre)
-
-* `stage_chain_next_ul`: **the T.UL analogue of `stage_chain_next`**: in every later stage `S` and for every piece
-  `D` whose old edges are the edges of `T.UL`, the first return of `S` to `D` from the reverse dart of `UL[i]` is the
-  forward dart of `UL[i+1]`.
-* `StageNext.inj_of_mem`: the first return to a set of darts is injective on that set.
-* `restrPartIso_glue_ulchain_flagged`: the assembly of the flagged glue when the shared edges are `T.UL`, read
-  downwards from the root.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

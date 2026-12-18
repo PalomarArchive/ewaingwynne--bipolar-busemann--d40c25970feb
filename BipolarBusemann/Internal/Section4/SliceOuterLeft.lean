@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceOuterCollar
 
-/-!
-# Slice structure (packet SS), round 3: the link to the left of `q` when `θ = 0`
-
-When `θ = 0` the vertex `x_k` lies on `p` and `q` is the common tail.  `slice_left_link`: the face on the right
-of the last edge of the first segment is on the left of `q`.  Around `x_k`, the rotation from the boundary arc
-to the reverse of the last segment edge passes the first edge of `q`; the faces after it have colour `0`, are
-not the outer face (hypothesis `HU`: the outer cycle starts at `x_k` only with a dart of the arc), and are
-joined across edges off `q`; the last step crosses the last segment edge.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.GeoMeasSameFirst
 public import BipolarBusemann.Internal.Section4.PlaneSubEngine
 
-/-!
-# Balls of restrictions along a same-start extension (packet HREG-S1, part 3)
-
-`ballCls_ksub_eq_of_sameStart`: the analogue of `ballCls_ksub_eq_of_embV` for two stages of the SAME start, `S`
-extending `s` (`SameStart s S`) with the first-return clause `SameStart.FirstRet s S`.  The restriction `A'` of `S`
-to the edge set `D'` receives the restriction `A` of `s` to `D`, the root being the same dart, provided that the
-two edge sets agree on the old edges at the vertices selected by an abstract vertex predicate `V` (`hD`), that
-every `D'`-edge at a `V`-vertex of `S` is old (`hD2`), and that the flags agree there (`hflag`).  The vertex
-predicate is a parameter: the ball of radius `r` of `A` only visits `V`-vertices (`hV`).
--/
-
 @[expose] public section
 
 noncomputable section
@@ -89,7 +78,6 @@ theorem SameStart.firstRet_set {s S : KState} (hs : Good s) (hS : Good S) (h : S
     subst hzw
     exact hmin i' hi1 hi2 z hw
       ((hT1 z hwl (by rw [(Internal.Quadrant.rotIter_vt hs i' d hd z hw).2]; exact hVd)).1 hTz)
-
 
 theorem ballCls_ksub_eq_of_sameStart {s S : KState} (hs : Good s) (hS : Good S) (_hq : QExtra s)
     (h : SameStart s S) (hf : SameStart.FirstRet s S) {D X D' X' : Set ℕ} {r0 N N' : ℕ}

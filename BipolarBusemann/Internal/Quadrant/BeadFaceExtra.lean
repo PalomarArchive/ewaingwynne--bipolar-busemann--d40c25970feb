@@ -9,14 +9,6 @@ public import BipolarBusemann.Internal.Quadrant.BeadCount
 public import BipolarBusemann.Internal.Quadrant.Len
 public import BipolarBusemann.Internal.Quadrant.StructureBead
 
-/-!
-# Later faces use only new edges (packet G78c, deliverable 3, part 2)
-
-Let `m + 1` be an `A ∩ B` time.  For `k ≥ m` the upper-left boundary of `stageN ζ k` is `UL_m ++ T` with all
-entries of `T` new edges (`≥ m + 1`), and the faces of `stageN ζ k` are the faces of `stageN ζ m` followed by
-faces all of whose edges (right and left boundary) are new.
--/
-
 @[expose] public section
 
 noncomputable section

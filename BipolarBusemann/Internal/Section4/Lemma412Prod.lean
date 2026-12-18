@@ -9,15 +9,6 @@ public import BipolarBusemann.Frozen.Walk.Weights_lawN
 public import BipolarBusemann.Frozen.Infinite.shiftSeq
 public import BipolarBusemann.Internal.Section4.ZhatLawMain
 
-/-!
-# `lemma_4_12` (packet T6bF-pre), part 4: future and past of the two-sided walk
-
-The two-sided walk is a product of its future `ζ = shiftSeq ξ 0` and its past `ω i = ξ (-i)`:
-`map_lawZ_future_past : lawZ.map (future, past) = lawN.prod lawN`.  Consequently an almost sure property of
-`shiftSeq ξ 0` (not necessarily measurable) is an almost sure property of the one-sided walk
-(`ae_lawN_of_ae_lawZ_shift0`), the converse of `ae_shiftSeq_of_lawN`.
--/
-
 @[expose] public section
 
 noncomputable section

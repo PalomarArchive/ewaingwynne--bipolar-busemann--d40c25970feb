@@ -29,8 +29,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `ν` is a probability measure (S1-P1: `∑ ω < ∞` follows from (1.5) because `a^{2+η} + b^{2+η} ≥ 2`
-for `a, b ≥ 1`; the total mass is then `c (1 + ∑ ω) = 1`; `paper.txt:L236-251`). -/
 instance instIsProbabilityMeasureNu (W : Weights) : IsProbabilityMeasure W.nu where
   measure_univ := by
     have hS : (∑' p : ℕ+ × ℕ+, (W.ω p.1 p.2 : ℝ≥0∞)) ≠ ⊤ := by

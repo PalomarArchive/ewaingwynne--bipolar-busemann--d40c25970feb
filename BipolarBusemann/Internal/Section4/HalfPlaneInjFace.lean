@@ -3,10 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.HalfPlaneInj
 
-/-!
-# Half-plane dictionary: the face step preserves `EmbV` (packet BH1)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

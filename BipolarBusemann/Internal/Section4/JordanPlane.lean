@@ -6,19 +6,6 @@ public import DirectedDistances.PlanarMap.PlanarFaceCycleSpace
 public import BipolarBusemann.Internal.KMSW.KMapPlanar
 public import BipolarBusemann.Internal.KMSW.QBridge
 
-/-!
-# Finite cycles of `M_{-∞,∞}` bound face sets (packet B2b, Jordan fact, part 1)
-
-`plane_cut_exists`: let `c` be a finite set of edges of the whole-plane map with even incidence at every
-vertex (`EvenAt`).  Then, for every finite set `E` of edges, there is a function `G` on faces with
-`G (left face of e) + G (right face of e) = [e ∈ c]` (mod 2) for all `e ∈ E`.
-
-The proof reads everything in one large stage `m_{a, a+k}` in which all endpoints of the edges of `c ∪ E`
-are interior vertices: there the faces on both sides of such an edge are the plane faces
-(`faceSide_of_stage`), the stage map `kmapCM` is planar, and `planar_cycle_eq_faceBoundary` (DLQG1,
-Apache-2.0) writes the mod-two cycle `c` as the boundary of a set of faces.
--/
-
 @[expose] public section
 
 open DirectedDistances.PlanarMap (CombinatorialMap planar_cycle_eq_faceBoundary edgeClass vertexClass
@@ -276,7 +263,6 @@ theorem plane_cut_exists {ξ : ℤ → Step} (hV : VertexExh ξ) {c : Finset ℤ
     omega
   · have h := hK₀ e σ K (by cases σ <;> simp [(hKe e he).1, (hKe e he).2.1])
     simpa [sub_neg_eq_add] using h
-
 
 end BipolarBusemann
 

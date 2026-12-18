@@ -4,13 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BdCoreDict
 public import BipolarBusemann.Internal.Section4.BdCoreRight
 
-/-!
-# N2, stage level, right selector (packet BD-CORE, root closure)
-
-The right-selector analogue of `BdCoreDict`: for `DictB s ŝ D ι ν`, `isRightOut` agrees on the two sides at a
-vertex all of whose present out-darts of `s` lie in `D`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -49,7 +42,6 @@ theorem bd_dict_rightNb {s ŝ : KState} {D : Set ℕ} {ι ν : ℕ → ℕ} (hs 
     have : dPhi ι d ^^^ 1 ∈ KState.faceCycle (rl.1.map ι, rl.2.map ι) := by
       rw [faceCycle_map, ← dPhi_xor]; exact List.mem_map.mpr ⟨_, hdc, rfl⟩
     exact outer_disjoint_face hs hfm this
-
 
 /-- From `s` to `ŝ`. -/
 theorem bd_dict_isRightOut_of {s ŝ : KState} {D : Set ℕ} {ι ν : ℕ → ℕ} (hs : Good s) (hŝ : Good ŝ)

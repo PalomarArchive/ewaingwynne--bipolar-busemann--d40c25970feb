@@ -26,10 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The boundary vertex `x_k`, `k ∈ ℤ`, of `M_{0,∞}` built from `ζ` (`paper.txt:L372-381`, `paper.txt:L372-381`): the
-vertices on the boundary `β_0^R ∪ {λ_0} ∪ β_0^L` that have an outgoing edge, enumerated from west to east
-with `x_0 = λ_0^-` and `x_1 = λ_0^+`.  `none` if the vertex does not exist (Theorem 1.6 asserts that
-`xk ζ k` is `some _` for every `k ∈ ℤ` almost surely, AUTO-8). -/
 def xk (ζ : ℕ → Step) (k : ℤ) : Option ℕ :=
   if 0 < k then xEast ζ (k - 1).toNat else xWest ζ (-k).toNat
 

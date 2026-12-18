@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.LeftmostLocal
 public import BipolarBusemann.Internal.CutGlue.LeftmostGeodesic
 
-/-!
-# Existence and uniqueness of the leftmost XDP geodesic (packet CG6, part 5)
-
-The leftmost geodesic is the lexicographic minimum of the geodesics for the key
-`keyAux`, which records at every dart its scan position (`scanIdx`) at the vertex, with respect to
-the reference dart given by the previous dart (`nextRef`).  The local colour lemma `local_colour`
-turns "the key is minimal" into "every geodesic stays weakly to the right".
--/
-
 @[expose] public section
 
 noncomputable section

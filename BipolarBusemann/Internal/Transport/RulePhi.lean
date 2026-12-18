@@ -6,15 +6,6 @@ public import BipolarBusemann.Internal.KMSW.KMapStep
 public import BipolarBusemann.Internal.KMSW.Reach
 public import BipolarBusemann.Internal.KMSW.InvFace
 
-/-!
-# Which values of `phi` change in one KMSW step (packet LL-T1)
-
-Master lemmas: in an east step of case (b) only the value of `phi` at the forward dart of the active edge
-and at the last dart of the outer cycle may change; in a face step only the values at the forward darts of
-the last edge kept in `UL`, of the active edge, and at the last dart of the outer cycle.  East steps of
-case (a) leave `phi` unchanged.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

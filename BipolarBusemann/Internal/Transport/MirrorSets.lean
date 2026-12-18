@@ -7,19 +7,6 @@ public import BipolarBusemann.Internal.Section4.BetaIn
 public import BipolarBusemann.Internal.Section4.BetaMain
 public import BipolarBusemann.Frozen.Infinite.pathTimes
 
-/-!
-# The plane objects under the mirror isomorphism (packet T3a, part 1: sets and faces)
-
-For `I : MirrorPlaneIso ξ η` (which keeps `tail` and `σ`, AUTO-28) the image of
-* `β_n^L` (leftmost in-path to `λ_n^-`) is the rightmost in-path to `λ_{tm n}^-`: `betaRLSet`;
-* `β_n` (leftmost path from `λ_n^-`) is the rightmost path from `λ_{tm n}^-`: `betaRVSet`;
-* `β_n^R` (rightmost path from `λ_n^+`) is the leftmost path from `λ_{tm n}^+`: `betaLRSet`;
-* `pathTimes ξ n` is `pathTimesM η (tm n)`.
-
-The face statements use a `MirrorFaceMap`: left faces of a set of edges go to the right faces of the
-image edges and conversely (`image_hatFaces`, `image_hatFaces'`).
--/
-
 @[expose] public section
 
 noncomputable section
@@ -83,7 +70,6 @@ theorem image_pathTimes (n : ℤ) : I.tm '' pathTimes ξ n = pathTimesM η (I.tm
     Set.image_singleton]
   rfl
 
-/-- `β_n^R` goes to `β_m` for `λ_m^- = λ_{tm n}^+` (AUTO-28-correct form, set version). -/
 theorem image_betaRSet_betaVSet (n : ℤ) {m : ℤ} (hm : Glue η (m, false) (I.tm n, true)) :
     I.tm '' {t | ∃ k : ℕ+, betaR ξ n k = some t} = betaVSet η m :=
   image_optionRange (fun k => I.betaR_betaV n hm k)

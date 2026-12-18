@@ -3,10 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Infinite.LocalInt
 
-/-!
-# Leftmost and rightmost outgoing edges at interior vertices are preserved by an embedding (packet LL-B1)
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

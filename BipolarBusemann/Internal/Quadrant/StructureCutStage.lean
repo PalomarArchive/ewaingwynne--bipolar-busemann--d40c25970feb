@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.StructureCutInv
 public import BipolarBusemann.Internal.Quadrant.StructureMap
 
-/-!
-# Quadrant map: the cut invariant along `stageN`, and monotonicity of boundary vertex sets (packet G1)
-
-* `cutInv_stageN`: `CutInv (stageN ζ m) (stageN ζ k)` for `k > m` as long as the upper-left boundary
-  stays longer than at the base stage;
-* `OnUpper.step`, `OnLR.step`: a vertex on the upper boundary (resp. the lower-right boundary) of the
-  next stage was on it before or is new.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Quadrant

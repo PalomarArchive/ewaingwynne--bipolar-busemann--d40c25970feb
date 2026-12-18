@@ -28,10 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- An XDP geodesic from the source to the sink of a bipolar map (Definition 2.16,
-`paper.txt:L1159-1164`; S2-P9: the definition is used only from the source to the sink of a bipolar
-map): a directed path `p` from a source `s` to a sink `t` whose length is `XDP_M(s, t)`, the value of
-Definition 1.2 in the quiver of present edges. -/
 def IsXDPGeodesic {N : ℕ} (M : DirectedMapWithMissing (Fin N)) (X : XDPKind) (P : List (Fin N)) : Prop :=
   ∃ s t : MapVertex M, IsSourceV M s ∧ IsSinkV M t ∧ IsDartPathFromTo M s t P ∧
     X.dist s t = (((P.length : ℕ) : ℕ∞) : WithBot ℕ∞)

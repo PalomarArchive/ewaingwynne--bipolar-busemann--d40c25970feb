@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Quadrant.QInv
 public import BipolarBusemann.Internal.KMSW.InvFace
 public import BipolarBusemann.Internal.KMSW.GeoEast
 
-/-!
-# Quadrant map: four further invariants of the KMSW stages (packet G0)
-
-* `miss`: every missing edge lies on the upper-right or the lower-left boundary;
-* `vin`: every vertex is either on `ssV` (the lower-left side) or the head of an edge;
-* `vout`: every vertex is either on `urV` (the upper-right side) or the tail of an edge;
-* `lrchain`: consecutive edges of the lower-right boundary are head-to-tail chained.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Quadrant

@@ -14,17 +14,6 @@ public import BipolarBusemann.Frozen.Quadrant.IsQuadrantLaw
 public import BipolarBusemann.Frozen.Quadrant.qSideMap
 public import BipolarBusemann.Internal.Quadrant.Prop37Lambda2
 
-/-!
-# Provider for `BipolarBusemann.prop_3_7`
-
-Implementation module for the frozen anchor `BipolarBusemann/Frozen/Anchors/prop_3_7.lean`.
-Quarantined while that anchor is `DRAFT_SORRY`: only the anchor itself may import it.
-
-The proof is `BipolarBusemann.Internal.Quadrant.prop_3_7_main`: the finite sides `M^L_s`, `M^R_s` are
-independent (packet G6), and the infinite sides `qSideMap` are, almost surely, the measurable limit
-`lamLim (gRead side)` of the ball readings of the finite sides (packet G6b).
--/
-
 public section
 
 open scoped ENNReal NNReal

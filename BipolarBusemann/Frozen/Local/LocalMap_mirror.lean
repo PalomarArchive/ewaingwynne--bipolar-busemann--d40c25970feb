@@ -41,10 +41,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The mirror image of a rooted locally finite map, ball by ball (Lemma 2.14, AUTO-4,
-`paper.txt:L1066-1075`): `rot` is replaced by `rot⁻¹`, so that `x.mirror.ball r = (x.ball r).mirror`.  The
-compatibility of the mirrored balls uses that the radius-`r` ball of the mirror image is the mirror image of the
-ball (the set of darts at vertices within distance `r` is unchanged by inverting the rotation). -/
 def LocalMap.mirror (x : LocalMap) : LocalMap :=
   ⟨fun r => BallClass.mirror (x.1 r), fun r => by
     have key : ∀ (D : Type) [Fintype D] [DecidableEq D] (A : RFMapOn D) (r : ℕ),

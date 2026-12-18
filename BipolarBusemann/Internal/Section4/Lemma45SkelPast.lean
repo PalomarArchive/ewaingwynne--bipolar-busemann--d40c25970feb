@@ -7,14 +7,6 @@ public import BipolarBusemann.Infrastructure.Walk.StrongMarkov
 public import BipolarBusemann.Internal.Section4.ZhatLawMain
 public import BipolarBusemann.Internal.Section4.Indep41Main
 
-/-!
-# Lemma 4.5, the past block at `τ_k` and its independence of the future (packet B9a)
-
-* `pastOf ξ k`: the steps of `shiftSeq ξ 0` before `τ_k`.
-* `indep_past_future_tau`: the past block is independent of the walk `shiftSeq ξ τ_k` after `τ_k`
-  (strong Markov for the coordinate stopping time `tauStop k`).
--/
-
 @[expose] public section
 
 noncomputable section
@@ -82,7 +74,7 @@ theorem indepFun_pastBlock_shift (W : Weights) (k : ℤ) :
     · rintro ⟨a, b⟩
       have b' := e2.1 b
       refine ⟨?_, b'⟩
-      rw [b'] 
+      rw [b']
       rw [b] at a
       simpa using e1.1 (by simpa using a)
     · rintro ⟨a, b⟩

@@ -3,12 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.StraddleBeta
 
-/-!
-# Lemma 2.13, submap: the face of a face step (packet IN6)
-
-If `ξ j` is a face step then the face `j` is on the left of `λ_{j-1}` and on the right of `λ_j`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

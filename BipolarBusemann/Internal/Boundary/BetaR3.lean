@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.BetaLR
 
-/-!
-# Lemma 2.13, boundaries: (R3) (packet IN4)
-
-`⋃_j lrTimes ξ n j = {n} ∪ {β^R_n(k)}`: the `i`-th edge of `LR (stage ξ n j)` has the time of the
-`(i-1)`-st edge of `UR (stage ξ a (n-a))` for `a ≪ 0` (both are the first hitting time of `-i` by `R`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

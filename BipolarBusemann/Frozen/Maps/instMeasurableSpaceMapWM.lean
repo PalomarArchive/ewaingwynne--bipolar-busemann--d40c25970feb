@@ -24,7 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The discrete σ-algebra on `MapWM`.  Source: `paper.txt:L547-556`. -/
 instance instMeasurableSpaceMapWM : MeasurableSpace MapWM := ⊤
 
 end BipolarBusemann

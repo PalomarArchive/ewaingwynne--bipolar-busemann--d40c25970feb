@@ -8,10 +8,6 @@ public import BipolarBusemann.Internal.Section4.HatMeasTau
 public import BipolarBusemann.Internal.Quadrant.Prop37Lambda2
 public import BipolarBusemann.Frozen.Anchors.prop_3_7
 
-/-!
-# Lemma 4.5, the skeleton `past ⟂ A ⟂ B ⟂ C` at `τ_k` (packet B9a)
--/
-
 @[expose] public section
 
 noncomputable section

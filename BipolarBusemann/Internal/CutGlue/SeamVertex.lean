@@ -6,14 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamCross
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 11): the vertices of the glue
-
-The vertices of `A` and of `B` embed into the vertices of the glue (`fV`, `gV`), every vertex of the
-glue is in the image of one of them, and `fV u = gV w` iff `u` and `w` are the `i`-th seam vertices
-of `A` and `B` (`vertex_cross`).  Every directed step of the glue comes from a step of `A` or of `B`.
--/
-
 @[expose] public section
 
 noncomputable section

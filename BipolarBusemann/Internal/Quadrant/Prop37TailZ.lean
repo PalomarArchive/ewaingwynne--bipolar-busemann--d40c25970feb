@@ -6,19 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37TailCat
 
-/-!
-# Prop 3.7, tail triviality, step 2: `F_k` in terms of the i.i.d. segments (packet G6; S37.7)
-
-`Zs ζ = (Z_1, Z_2, …)` is the sequence of bead segments (indexed from `0`).  The generating variable
-of `F_k` is, almost surely, a function of the segment sequence only:
-
-`qPhi (hfun X) k ζ = zPsi X k (Zs ζ)` (`ae_qPhi_eq_zPsi`),
-
-`zPsi X k z = (⌢ θ_{m} z, Σ_{j<m} Ẑ(z_j), 1 + Σ_{j<m} (hfun z_j - 1))` with `m = zMk z k`, the number of
-segments up to the hitting time of `-k` by `R̂`.  The point of the formula is that, for `z`
-with `zMk z k ≥ N`, it is invariant under permutations of the first `N` segments.
--/
-
 @[expose] public section
 
 noncomputable section

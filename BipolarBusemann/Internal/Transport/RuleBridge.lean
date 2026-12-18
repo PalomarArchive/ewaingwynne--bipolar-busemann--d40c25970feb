@@ -5,13 +5,6 @@ public import BipolarBusemann.Internal.Transport.RuleDef
 public import BipolarBusemann.Internal.Transport.RuleStage
 public import BipolarBusemann.Internal.KMSW.KMap
 
-/-!
-# The flag-free rooted map of a stage (packet LL-T1)
-
-`KState.ffMap s h r` is the rotation system of a reachable stage `s`, rooted at the forward dart `2r`, with all
-flags erased: `missing` is constantly `false` and `tail` is the orientation (forward darts are the even ones).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

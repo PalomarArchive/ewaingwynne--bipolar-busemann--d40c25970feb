@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Indep41Main
 
-/-!
-# Prop 4.1 (a) for every `n`, packet T6a
-
-* `law_pair_tau1`: the pair `(hatMap, hatMap')` at `τ₁` has the law of the pair at `0`.
-* `prop41_indep`: conjunct (a) of `prop_4_1` for all `n`.
--/
-
 @[expose] public section
 
 noncomputable section

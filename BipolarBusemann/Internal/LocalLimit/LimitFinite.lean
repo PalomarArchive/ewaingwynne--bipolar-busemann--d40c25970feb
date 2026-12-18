@@ -11,16 +11,6 @@ public import BipolarBusemann.Frozen.Maps.weight
 public import BipolarBusemann.Frozen.Maps.instFiniteMnlr
 public import BipolarBusemann.Frozen.Local.instMeasurableSpaceLocalMap
 
-/-!
-# The finite rooted law as a sum over cone walks (packet LL-B5, deliverable 2, part 2)
-
-For `n = m + 1`, `ℓ, r ≥ 1`, and a measurable `T ⊆ LocalMap`,
-`lawMnRooted n ℓ r T = C⁻¹ ∑_{classes c} ω(c) · n⁻¹ ∑_{j ≤ m} 1_T (locOf (stepSeq w_c) m j)`
-where `w_c` is the cone walk of `c` (Theorem 2.5).  The fibre average over labelled representatives
-cancels because `ofRooted` of the rooted systems is isomorphism invariant (`rfIso_of_diso`), and the
-non-missing tail darts of a representative are the edges `λ_0, …, λ_m` (`tails_sum`).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

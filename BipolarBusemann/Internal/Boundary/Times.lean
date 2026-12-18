@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.TimesEmb
 
-/-!
-# Lemma 2.13, boundaries: time transport (packet IN1-b)
-
-The conjuncts (L1), (U1), (U2) of `lemma_2_13_boundaries`.
-
-* (L1), (U1): the upper-left and upper-right time sets increase as the start `a` decreases, by the
-  coherent embedding of `TimesEmb`.
-* (U2): an edge of `UR (stage ξ a (n-a))` is missing at the stage `n - a`, hence is not `λ_n`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -5,13 +5,6 @@ public import BipolarBusemann.Internal.KMSW.Cycles
 public import BipolarBusemann.Frozen.KMSW.KState_phi_opt
 public import BipolarBusemann.Frozen.KMSW.KState_cycles
 
-/-!
-# Cyclic successors in appended lists (packet LL-T1)
-
-The cyclic successor `CycPart.nxt` of an element of a block of an appended list `A ++ B ++ C` is the successor
-inside the block, unless the element is the last of its block.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

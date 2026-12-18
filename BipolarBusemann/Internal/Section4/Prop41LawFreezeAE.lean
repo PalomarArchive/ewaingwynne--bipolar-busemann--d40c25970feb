@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.Section4.Prop41LawFreeze
 public import BipolarBusemann.Internal.Quadrant.Len
 public import BipolarBusemann.Internal.Quadrant.StructureMap
 
-/-!
-# Prop 4.1 (packet B5a): every vertex is eventually frozen
-
-If the coordinates `L` and `R` of the walk are unbounded below, every vertex of the stage maps is frozen
-(`p41Fz`) in some stage.  Take a time `τ` at which `R` reaches a strict new minimum (so `UR = ∅` and the
-active edge is a new east edge hanging off a new vertex), and the next time `j > τ` at which `L` reaches a
-strict new minimum (so `UL` is a single new edge).  From `τ` on the ends of `UR`, of the active edge and of
-the last lower-right edge are never old vertices.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann
@@ -117,7 +107,6 @@ theorem p41InvB_stageN (ζ : ℕ → Step) {B τ : ℕ} (h : p41InvB B (stageN �
   induction k, hk using Nat.le_induction with
   | base => exact h
   | succ k hk ih => rw [stageN_succ]; exact p41InvB_step (good_stageN ζ k) ih _
-
 
 theorem p41InvB_east_nil {s : KState} (hs : Good s) (hUR : s.UR = []) : p41InvB s.nv s.stepEast := by
   obtain ⟨hE, hUL, hUR2, hLR2, -, hnv, -⟩ := stepEast_nil_fields s hUR

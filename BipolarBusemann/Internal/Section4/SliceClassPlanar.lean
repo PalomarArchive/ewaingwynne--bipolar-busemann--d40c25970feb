@@ -5,20 +5,6 @@ public import BipolarBusemann.Internal.Section4.SliceClassRestr
 public import DirectedDistances.PlanarMap.PlanarFaceCycleSpace
 public import DirectedDistances.PlanarMap.CombinatorialMapEulerBound
 
-/-!
-# A connected restriction of a planar map is planar (packet B8b)
-
-Let `M'` be a restriction of the planar combinatorial map `M` to an `edgeInv`-closed dart set (first return of the
-rotation).  If `M'` is connected, it is planar.  The proof is the cycle-space criterion
-(`eulerChar_eq_two_iff_range_faceBoundary_eq_cycleSpace`): a cycle of `M'` lifts to a cycle of `M` (zero off the
-darts of `M'`), which is a sum of faces of `M` (`planar_cycle_eq_faceBoundary`); the face set is constant along
-the edges outside the dart set (the lifted cycle vanishes there), hence descends to the faces of `M'`, which are
-glued from faces of `M` across such edges (`rcm_face_step`).
-
-* `rcm_planar_of_restriction`: the statement for a first-return embedding `FirstRetCM`;
-* `isPlanar_restrictCM`: the corollary for `CutGlue.restrictCM`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -250,7 +236,6 @@ theorem rcm_planar_of_restriction [Nonempty (Fin N')] (hM : M.IsPlanar)
     exact h1
 
 end Main
-
 
 /-- **The restriction `restrictCM` of a planar map to an `edgeInv`-closed dart set is planar as soon as it
 is connected.** -/

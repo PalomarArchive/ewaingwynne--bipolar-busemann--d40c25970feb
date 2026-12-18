@@ -5,12 +5,6 @@ public import BipolarBusemann.Internal.Quadrant.InfGeodStable
 public import BipolarBusemann.Internal.Infinite.LocalOut
 public import BipolarBusemann.Internal.Infinite.OrbitVtx
 
-/-!
-# Stability of the leftmost out-edge at the vertices of a bead (packet G4c, part 13)
-
-The mirror of `InfGeodStable`: `leftOut_persist`, `leftOutHalf_of_stage`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -141,8 +135,6 @@ theorem leftOut_persist {v e : ℕ} (hv : v < (stageN ζ m).nv) (hvc : v ≠ end
   rcases L with _ | ⟨d, _ | ⟨d2, t⟩⟩ <;> simp at h
   rw [key d hl]
   simp [h]
-
-
 
 theorem leftOutHalf_of_stage {v e : ℕ} (hv : v < (stageN ζ m).nv) (hvc : v ≠ endId ζ (m + 1) false)
     (h : (stageN ζ m).leftOut v = some e) : leftOutHalf ζ v = some e := by

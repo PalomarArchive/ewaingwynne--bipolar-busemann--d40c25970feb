@@ -43,7 +43,6 @@ theorem ae_hatMap'_mirror_planeSubBall (W : Weights) : ∀ᵐ ξ ∂W.lawZ,
   rw [hbh (tau1Z ξ)]
   exact planeSubBall_mirror hV hVΨ hx hiso I.tm htm htm' _ _ _
 
-
 /-- The root of the mirrored sub-map is `λ_{τ̄₁}`: `ι(β_{τ₁}(1))` is the rightmost out-edge of `x̄₁`. -/
 theorem ae_mirror_root (W : Weights) : ∀ᵐ ξ ∂W.lawZ, ∀ I : MirrorPlaneIso ξ (Transport.Psi ξ),
     I.tm ((betaV ξ (tau1Z ξ) 1).getD (tau1Z ξ)) = tau1Z (Transport.Psi ξ) := by

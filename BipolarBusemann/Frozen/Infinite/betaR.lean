@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `β_n^R(k)`, `k ≥ 1`: the `k`-th edge, following the orientation, of the rightmost directed path in
-`M_{-∞,∞}` from `λ_n^+` to `∞`, as a time (`paper.txt:L957-963`). -/
 def betaR (ξ : ℤ → Step) (n : ℤ) (k : ℕ+) : Option ℤ := rightPathPlane ξ ((k : ℕ) - 1) (n, true)
 
 end BipolarBusemann

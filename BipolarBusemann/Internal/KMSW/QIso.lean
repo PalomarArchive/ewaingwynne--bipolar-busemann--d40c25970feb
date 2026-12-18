@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.QMap
 
-/-!
-# Isomorphisms of marked maps (packet K4a)
-
-`QIso M N` is a bijection of darts commuting with the edge involution, the face permutation, the orientation
-and the missing set, and mapping the four boundary lists elementwise.  (The marked dart `B.outer` is not part
-of the data: under `IsQ` it is just a dart of the external face.)
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

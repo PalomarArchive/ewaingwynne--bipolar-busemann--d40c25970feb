@@ -26,10 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- A bead (Definition 3.13, `paper.txt:L1915-1917`): a finite bipolar-oriented planar map (which has at
-least one edge, as every `DirectedMapWithMissing (Fin N)` has a dart) whose left and right boundary
-paths have no common vertices other than the source and the sink.  The left (right) boundary path is
-the set of present edges whose forward dart (reverse dart) lies on the external face. -/
 def IsBead {N : ℕ} (M : DirectedMapWithMissing (Fin N)) : Prop :=
   IsBipolar M ∧ ∀ v : MapVertex M,
     (∃ d ∈ M.ulDarts, dartTailVertex M d = v ∨ dartHeadVertex M d = v) →

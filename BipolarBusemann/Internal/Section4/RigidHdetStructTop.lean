@@ -5,22 +5,6 @@ public import BipolarBusemann.Internal.Section4.RigidHdetStructAgree
 public import BipolarBusemann.Internal.Section4.HalfPlaneInj
 public import BipolarBusemann.Internal.KMSW.QIsQ
 
-/-!
-# The top darts of a stage and the insertion corners (packet G-ST, part 2)
-
-`IsTop T d`: `d` is a forward `UL` dart, a forward `UR` dart, or the reverse `2 f + 1` of the last `LR` edge `f`
-of `T`.  These darts lie on the outer cycle of `T` and have pairwise distinct vertices
-(`IsTop.vt_inj`).
-
-`JInv T S`: the old edges that sit on `UL`/`UR`/`LR` of the later state `S` are old boundary edges of `T`
-(an old edge on `UL` of `S` is an old `UL` edge or an old `UR` stub that has been activated, an old edge on `UR` of `S`
-is an old stub, and `LR S = LR T ++ new edges`).  It is preserved by a step.
-
-`leftNb_stageN_eq_of_not_top`: along `stageN ζ n ≤ stageN ζ (n + j)` the rotation of an old dart outside
-`IsTop (stageN ζ n)` is unchanged.  So the *insertion corners* (old darts whose rotation successor changes) are top
-darts of `T`, hence outer-cycle corners (b) and at most one per vertex (a).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

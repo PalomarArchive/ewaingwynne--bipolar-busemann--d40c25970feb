@@ -6,14 +6,6 @@ public import BipolarBusemann.Internal.Quadrant.BeadLaw
 public import BipolarBusemann.Internal.Quadrant.BeadWeight
 public import BipolarBusemann.Internal.Quadrant.BeadCone
 
-/-!
-# `thm_1_7_iv`: the walk of the single-face bead (packet B10b, S17.5)
-
-For `a, b ≥ 1` the word `w_{a,b} = east^{b-1}, face (b-1) (a-1), east^{a-1}` is a cone walk for `(n, ℓ, r) = (a + b, a, b)`
-(it builds the single face `(a, b)`), and `u_{a,b} = w_{a,b} ++ [east]`.  The quadrant law of `{cyl u_{a,b}} ∩ B_{a+b}` is
-`ν(east)^{a+b-1} ν(face (b-1) (a-1)) = c^{a+b} ω_{a,b}`, positive when `ω_{a,b} ≠ 0`.
--/
-
 @[expose] public section
 
 noncomputable section

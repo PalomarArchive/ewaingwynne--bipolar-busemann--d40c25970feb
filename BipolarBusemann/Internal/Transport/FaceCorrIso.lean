@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Transport.FaceCorrMirror
 public import BipolarBusemann.Internal.Transport.MirrorVtx
 
-/-!
-# Mirror plane isomorphisms with their window data (packet LL-T4e1, part 4)
-
-`MirrorPlaneIso` forgets the window data that defines its time bijection.  The face correspondence
-`faceSide_mirror` needs it, so this file proves that a `MirrorPlaneIso` with window data exists.
-
-* `exists_tm_data`: a time bijection with `TmData` in both directions;
-* `exists_mirrorPlaneIso_data`: a `MirrorPlaneIso ξ η` whose time bijection has `TmData` in both directions;
--/
-
 @[expose] public section
 
 noncomputable section

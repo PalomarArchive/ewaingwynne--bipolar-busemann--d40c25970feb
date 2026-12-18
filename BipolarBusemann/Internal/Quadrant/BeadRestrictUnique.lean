@@ -8,14 +8,6 @@ public import BipolarBusemann.Frozen.KMSW.KSubDM
 public import BipolarBusemann.Frozen.Maps.DIso
 public import BipolarBusemann.Internal.CutGlue.IsoBasic
 
-/-!
-# Uniqueness of `KSubDM` maps up to `DIso` (packet G78b, deliverable 1)
-
-Two finite maps with `KSubDM` data for the same `(s, D, Xm, o)` are `DIso`: the rotation is the
-first-return rotation of `s` to the dart set, hence determined, and the external face is the one
-containing `o`.
--/
-
 @[expose] public section
 
 noncomputable section

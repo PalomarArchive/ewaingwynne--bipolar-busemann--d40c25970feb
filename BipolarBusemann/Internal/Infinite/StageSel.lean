@@ -10,15 +10,6 @@ public import BipolarBusemann.Frozen.Infinite.planeLim
 public import BipolarBusemann.Frozen.Infinite.leftOutPlane
 public import BipolarBusemann.Frozen.Infinite.rightOutPlane
 
-/-!
-# (M1) and (M2): leftmost and rightmost outgoing edges at interior vertices (packet LL-B1)
-
-`selTime f ξ a k j σ` is the time of the edge selected by `f` (`KState.leftOut` or `KState.rightOut`) at the
-endpoint `(j, σ)`, seen in the stage `m_{a,a+k}`; it is the term inside the double limit `planeLim`.
-(M1): it does not depend on `k ≥ k₀` once the vertex is off the outer cycle of the stage `k₀`.
-(M2): it does not depend on the start `a' ≤ a` once `a + k₀ ≤ a' + k`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

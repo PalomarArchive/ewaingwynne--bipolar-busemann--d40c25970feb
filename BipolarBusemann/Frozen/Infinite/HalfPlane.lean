@@ -24,9 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The vertex set of the half-plane map `M_{a,∞}` built from the step sequence `ζ` (Definition 2.9,
-`paper.txt:L847-876`): the vertex ids `ℕ`.  Ids not yet created are isolated and never used; every
-vertex id is eventually created (`HalfPlane ζ` is only used through its quiver). -/
 def HalfPlane (_ζ : ℕ → Step) : Type := ℕ
 
 end BipolarBusemann

@@ -3,21 +3,6 @@ module
 public import BipolarBusemann.Internal.CutGlue.SeparationSign
 public import DirectedDistances.PlanarMap.PlanarFaceCycleSpace
 
-/-!
-# The planar side colouring of a source-sink path (packet CG2, part 4)
-
-For a bipolar map `M` and a simple source-sink dart path `P` we construct
-`side : Fin N → Bool` with
-
-* `side = true` on `ulDarts ∪ P` and `side = false` on `lrDarts ∪ α P`;
-* `side (φ d) = side d` for every internal dart `d` (`φ = faceSucc`);
-* `side (α d) = side d` for every dart off the seam `P ∪ α P`.
-
-The cycle `P + ulDarts` of the mod-two edge space is a sum of face boundaries
-(`planar_cycle_eq_faceBoundary`, DLQG1, Apache-2.0); the sign on the path is the potential-flow
-argument of `sign_of_edge_eq`.
--/
-
 @[expose] public section
 
 noncomputable section

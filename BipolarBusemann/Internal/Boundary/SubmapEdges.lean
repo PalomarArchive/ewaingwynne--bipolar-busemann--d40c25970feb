@@ -3,12 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.SubmapFaces
 
-/-!
-# Lemma 2.13, submap: (F3) and (F4) (packet IN6)
-
-The edge sets of the two halves.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

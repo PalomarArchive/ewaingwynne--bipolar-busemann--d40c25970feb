@@ -8,15 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37Cond
 public import BipolarBusemann.Internal.Quadrant.BeadCone
 public import BipolarBusemann.Internal.Quadrant.BeadAssemble
 
-/-!
-# Prop 3.7, step 5: admissible past words are cone walks followed by an east step (packet G5; S37.4)
-
-For `u ≠ []` with `PastOKw k u`, `Lok u` and `Ẑ(u) = (ℓ, -r)` (`ℓ, r ≥ 1`) one has `u = w ++ [east]`
-with `w` a cone walk of `M_{|u|, ℓ, r}` (`cone_of_pastWord`), and conversely
-(`pastWord_of_cone`, for `r ≤ k`).  Together with Theorem 2.5 this identifies the admissible past
-words of endpoint `(ℓ, -r)` with the classes of `M_{ℓ,r}` (see `Prop37Boltz`).
--/
-
 @[expose] public section
 
 noncomputable section

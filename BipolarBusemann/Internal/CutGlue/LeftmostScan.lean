@@ -2,19 +2,6 @@ module
 
 public import Mathlib
 
-/-!
-# Scan order along a permutation cycle (packet CG6, part 1)
-
-For a permutation `ρ` of a finite type and a dart `a`, `scanIdx ρ a x` is the least `k ≥ 1` with
-`(ρ ^ k) a = x` (the position of `x` when the cycle of `a` is scanned starting after `a`).  The
-abstract local lemma `scan_colour` says: if a colouring `c` of the cycle is constant along `ρ`
-except at the two special darts `a` (after which it is `true`) and `p` (after which it is `false`),
-then for every other `x` of the cycle `c x = true` exactly when `x` comes before `p` in the scan.
-
-It is applied with `ρ = rot⁻¹` to the side colouring at the vertices of a path (see
-`LeftmostLocal`).
--/
-
 @[expose] public section
 
 noncomputable section

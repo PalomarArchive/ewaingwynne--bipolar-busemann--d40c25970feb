@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR6
 
-/-!
-# The pendant case of `peel_isQ1`: poles and assembly (packet K5c, part 7)
-
-Poles of the peeled map are read on the rotation orbits of `M` that contain a surviving dart
-(`keptB_isSnk_iff`, `keptB_isSrc_iff`).  `PendHyp.mkMap_isQ` assembles `IsQ` of the peeled map.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

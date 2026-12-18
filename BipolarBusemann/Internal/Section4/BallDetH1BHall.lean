@@ -3,21 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH1BLeave
 
-/-!
-# `h1`, Stage A: the old upper-left edges lie in `PrimeEdges` (packet H1-B)
-
-* `fm_pos_of_old`: a face step of `M_{0,∞}` at time `n + τ` that consumes an old edge `e ≠ λ_n` of `T` has lower-left
-  stubs in `M_{n,∞}` (`fm > 0`): otherwise it would consume only images of edges of the stage `τ` of `M_{n,∞}`, which
-  are `λ_n` and new edges.
-* `hall_UL`: **every old upper-left edge `e ≠ λ_n` of `T` is an edge of `PrimeEdges ξ n`** (it is consumed by a face
-  with stubs, which is on the left of `β_n`).
-* `lamn_mem_prime`: `λ_n ∈ PrimeEdges ξ n` when `β_n(1) = λ'_0`.
-* `hall_of_jbeta_zero`: in that case all of `T.UL` is in `PrimeEdges ξ n`.
-
-Correction to the plan: `λ_n ∈ PrimeEdges ξ n` fails in general when `β_n(1) ≠ λ'_0` (the face to the left of `λ'_0` is then
-on the right of `β_n`), so `hall` as stated for all of `T.UL` holds exactly in the case `jbeta ξ n 0 = 0`.
--/
-
 @[expose] public section
 
 noncomputable section

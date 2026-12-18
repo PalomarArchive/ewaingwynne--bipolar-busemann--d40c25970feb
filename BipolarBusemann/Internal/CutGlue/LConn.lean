@@ -2,20 +2,6 @@ module
 
 public import BipolarBusemann.Internal.CutGlue.LConnFaces
 
-/-!
-# L-connectedness: the frozen sides are the colour classes (packet CG3, part 2)
-
-For a bipolar map and a simple source-sink path `P` with side colouring `side`
-(`IsSideColouring`), every internal dart of colour `true` (resp. `false`) lies in a face of
-`LeftFaces M P` (resp. `RightFaces M P`).  This is the design's "risk 1": the frozen closures
-`LeftFaces`/`RightFaces` never pass through the external face, while the colouring is seeded there.
-
-Proof: a set `X` of darts of colour-`true` internal faces not reached from `P` is stable under the
-face permutation, and also under `α` unless the reverse dart lies on the outer arc `ulDarts`; the
-discrete Stokes lemma `stokes_tail` (acyclicity) shows no such boundary dart exists, so `X` is
-stable under `α` too, hence empty by connectedness (it misses the external face).
--/
-
 @[expose] public section
 
 noncomputable section

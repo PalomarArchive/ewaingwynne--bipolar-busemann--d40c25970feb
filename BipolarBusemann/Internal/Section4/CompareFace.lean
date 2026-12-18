@@ -6,18 +6,6 @@ public import BipolarBusemann.Internal.Section4.Lemma413Side
 public import BipolarBusemann.Internal.Section4.HalfPlaneFace
 public import BipolarBusemann.Internal.Section4.HatPrimeFace
 
-/-!
-# Comparison of `M_{0,∞}` and `M̂_{n,∞}` (packet C3a), part 4: the faces of `M̂_{n,∞}` are faces of `M_{0,∞}`
-
-* `faceSide_hat_to_prime`: a face on a side of `λ̂_i` in `M(ẑ)` is, through the canonical dictionary of BR2+
-  (`λ̂_i ↦ λ_{jdict ζ' i}`), the face on the same side of `λ_{jdict ζ' i}` in `M_{n,∞}`.  The faces are
-  recorded at their creation (`faceSide_origin`, `faceSide_newFace`), and the dictionary `DictB` maps recorded
-  faces to recorded faces.
-* `faceSide_prime_to_half0`: a face of `M_{n,∞}` on a side of `λ_k` is the face of `M_{0,∞}` on the same side
-  of `λ_{n+k}` (BH1: `side_dict`).
-* `faceSide_hat_to_half0`: the combination, in terms of `hatEdgeId`.
--/
-
 @[expose] public section
 
 noncomputable section

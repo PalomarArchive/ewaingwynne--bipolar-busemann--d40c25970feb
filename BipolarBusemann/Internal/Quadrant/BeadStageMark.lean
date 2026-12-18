@@ -9,15 +9,6 @@ public import BipolarBusemann.Internal.Quadrant.BeadFaceSet
 public import BipolarBusemann.Internal.KMSW.Thm25Iso
 public import BipolarBusemann.Internal.CutGlue.PartsIso
 
-/-!
-# Re-marking and `Rep` existence at a cut time (packet G78c, deliverable 1)
-
-Moving the marked dart of a finite map within its external face (`remark`) keeps the external face, hence the
-bipolar structure, `leftLen`, `rightLen` and the isomorphism class.  At an `A_{m+1}` time the stage `m` has a
-representative `M' : Rep (m+1) ℓ r` with a `KIso` whose marked dart is any prescribed dart of the external
-`phi`-cycle of the stage.
--/
-
 @[expose] public section
 
 noncomputable section

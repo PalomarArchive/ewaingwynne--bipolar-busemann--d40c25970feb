@@ -5,18 +5,6 @@ public import BipolarBusemann.Internal.Section4.HatMeasMain
 public import BipolarBusemann.Internal.Section4.ContainTau
 public import BipolarBusemann.Internal.Section4.GeoRoot
 
-/-!
-# Measurability of `hatMap`, `hatMap'` under `W.lawZ`, at fixed and random shifts (packet D2)
-
-* `aemeasurable_hatMap_shift`, `aemeasurable_hatMap'_shift`: for every `n`, `ξ ↦ hatMap (shiftSeq ξ n)` (resp.
-  `hatMap'`) is measurable, hence `AEMeasurable` under every measure on `ℤ → Step`;
-* at the random time `τ_k` (`tauZ ξ k`): `ξ ↦ hatMap (shiftSeq ξ (tauZ ξ k))` is `W.lawZ`-a.e. equal to the measurable
-  map `ξ ↦ hatMap (shiftN (tauStop k (shiftSeq ξ 0)).toNat (shiftSeq ξ 0))` (`ae_shiftSeq_tauZ`), hence
-  `AEMeasurable` under `W.lawZ` (`aemeasurable_hatMap_tauZ`, `aemeasurable_hatMap'_tauZ`), and likewise for `tau1Z`.
-
-The random-time statements are `AEMeasurable` only: `tauZ` is the junk value `0` off an almost sure event.
--/
-
 @[expose] public section
 
 noncomputable section

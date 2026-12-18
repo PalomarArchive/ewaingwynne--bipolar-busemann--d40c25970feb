@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR13
 
-/-!
-# The face case: structure of the plan (packet K5c, part 14)
-
-Cycles `O` (external, `U ++ X ++ B`), `C` (the face of `α l`, `F ++ Y`), `N` (new external, `U ++ F ++ B`),
-nodup and disjointness facts, `FaceHyp.junc` and the data `xl`, `yh` of the junction.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

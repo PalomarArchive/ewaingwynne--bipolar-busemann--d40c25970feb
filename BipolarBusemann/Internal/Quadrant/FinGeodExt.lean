@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.FinGeodScan
 public import BipolarBusemann.Internal.CutGlue.PiecesMain
 
-/-!
-# The extension `M_x⁺` and its sides (packet G3, part 1b)
-
-For a bipolar map `M`, two source-sink paths `PL`, `PR` with `PL` weakly left of `PR` and a right
-piece `M1` of `M` cut along `PL`, the side colouring of `PR` pulled back along `ι1` is the side
-colouring of the lift of `PR` in `M1` (`isSideColouring_restrict`).  Consequently the closed left
-side of the lift in `M1` is the preimage of the closed left side of `PR` in `M`
-(`sideDarts_restrict_true`): the range of the second cut is the intersection of the two closed sides.
--/
-
 @[expose] public section
 
 noncomputable section

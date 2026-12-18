@@ -6,13 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamCount
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 16): the Euler characteristic
-
-`V ≥ V_A + V_B - (h + 1)`, `E = E_A + E_B - h`, `F ≥ F_A + F_B - 1`; hence, with the upper bound
-`eulerChar_le_two_of_isConnected`, the glue of two planar maps is planar.
--/
-
 @[expose] public section
 
 noncomputable section

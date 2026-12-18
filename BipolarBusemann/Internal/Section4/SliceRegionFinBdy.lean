@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceRegionFinArc
 public import BipolarBusemann.Internal.Section4.Lemma43West
 
-/-!
-# Slice structure (packet SS), finiteness, part 2: the lower boundary between `x_k` and `x_{k-1}`
-
-`slice_bottom_arc`: there is a stage `K0` such that in every later stage the outer cycle contains an arc `B`
-which is a walk from `x_k` to `x_{k-1}`, consists of darts of edges of the stage `K0`, and whose darts start at
-`x_k` or at vertices without outgoing edge.  For `k ≥ 1` it is the reverse dart of the boundary edge
-`λ_{η_{k-1}}` (`sliceBdy_edge`); for `k ≤ 0` it is the stretch of the lower-left boundary between the two
-western vertices (`west_bottom_arc`: the reversed list `LL` is stable, `lemma_2_7_mono_LL`, and the vertices
-strictly between two consecutive `x`'s have no outgoing edge by the definition of `xWest`).
--/
-
 @[expose] public section
 
 noncomputable section

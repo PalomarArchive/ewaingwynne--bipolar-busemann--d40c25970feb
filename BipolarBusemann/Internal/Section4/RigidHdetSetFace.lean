@@ -5,17 +5,6 @@ public import BipolarBusemann.Internal.Section4.Lemma45SeedMain
 public import BipolarBusemann.Internal.Section4.BdLeakMain
 public import BipolarBusemann.Internal.Section4.RigidHdetSetStage
 
-/-!
-# `BallDet` set identifications, part 3: faces of `M_{0,∞}` on a side of `λ_{n+j}` (packet BD-S)
-
-Setting of `CompareBase`: `ẑ = Zhat (shiftSeq ξ n)`, `ζ₀ = shiftSeq ξ 0`, `ι = hatEdgeId ξ n`, `CmpCtx ξ n`.
-
-* `OldFace ζ n f`: the face `f` of `M_{0,∞}` is created before time `n` (a face of `M_{0,n}`).
-* `faceSide_right_half0_dich` (**R₋**): the face of `M_{0,∞}` on the right of the image `ι ê` of an edge of
-  `M(ẑ)` is either an old face, or the image of the face of `M(ẑ)` on the right of `ê`.  (This is (R) of the
-  right-side identification without the assumption `k ≥ 0`: for `k ≥ 0` the first alternative cannot occur.)
--/
-
 @[expose] public section
 
 noncomputable section

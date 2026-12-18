@@ -8,12 +8,6 @@ public import DirectedDistances.PlanarMap.CombinatorialMapEulerBound
 public import BipolarBusemann.Internal.CutGlue.RestrictLemmas
 public import BipolarBusemann.Internal.CutGlue.SeamOuter
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 15): dart count and connectedness
-
-The glue has `NA + NB - 2h` darts, and it is connected as soon as `A` and `B` are.
--/
-
 @[expose] public section
 
 noncomputable section

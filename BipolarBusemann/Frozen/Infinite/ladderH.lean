@@ -26,8 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The strict descending ladder heights `H_k = -L(T_k)`, `k ≥ 0`, of `L` ((3.1), `paper.txt:L1401-1407`); `none`
-when `T_k` is infinite. -/
 def ladderH (ζ : ℕ → Step) (k : ℕ) : Option ℤ := (ladderT ζ k).map fun t => -(ZwalkN ζ t).1
 
 end BipolarBusemann

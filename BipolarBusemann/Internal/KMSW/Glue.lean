@@ -5,24 +5,6 @@ public import BipolarBusemann.Frozen.Walk.Step
 public import BipolarBusemann.Internal.KMSW.QMap
 public import BipolarBusemann.Internal.KMSW.KMap
 
-/-!
-# One forward step as surgery on a marked map: `glue` (packet K4b, deliverable 2)
-
-`QMap.glue M hM t` is Definition 2.3, the one-sided cases (1)(a), (1)(b), (2)(a) with `m = 0`, as a
-construction on the marked map `M`, on the dart type `D ⊕ Fin (2 * glueN M t)` (the new edges have the darts
-`inr ⟨2 i, _⟩` (forward) and `inr ⟨2 i + 1, _⟩` (backward), `i < glueN M t`):
-
-* `east`, `UR = u :: _` (case (1)(a)): no new edge, `u` becomes present: `UL := UL ++ [u]`, `UR := UR.tail`;
-* `east`, `UR = []` (case (1)(b)): one new edge (a pendant edge at the top) appended to `UL` and `LR`;
-* `face x y`, `x + 1 ≤ |UL|` (case (2)(a)): `y + 1` new edges; edge `0` is the new active edge, the edges
-  `1..y` are new missing edges, prepended to `UR`; the face has right run the last `x + 1` edges of `UL`.
-
-The face permutation is `ρ ∘ (φ ⊕ id)` where `ρ` is one explicit cycle (`List.formPerm`) through the darts
-where the old face cycle is cut, and the new darts.  `glue` needs `hM : ∀ d, ¬ M.B.missing d` (the completed
-map of a marked map is a map without missing edges: this is the orientation `tail_iff` of `B`); this is the
-only hypothesis and is part of `IsStd`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

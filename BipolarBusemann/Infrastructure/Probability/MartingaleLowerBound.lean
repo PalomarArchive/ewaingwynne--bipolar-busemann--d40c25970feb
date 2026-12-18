@@ -9,24 +9,6 @@ public import Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
-/-!
-# A lower-deviation bound for martingales
-
-Abstract core of the direct route to Lemma 3.12 (design `fluctuation-design.md` §4, Step 3).
-For a martingale difference sequence `ξ j` (`ℱ (j+1)`-measurable, `E[ξ j | ℱ j] = 0`) with
-conditional variance `≤ V`, `(2+η)`-moment `≤ C`, and quadratic variation `∑_{j<n} E ξ_j² ≥ v n`,
-we prove `P(∑_{j<n} ξ_j ≤ -c √n) ≥ p` for all large `n`
-(`martingale_lower_deviation`, and `martingale_lower_deviation_of_integral_moment` which only
-uses the unconditional bound `E |ξ j|^(2+η) ≤ C`).
-
-Route: clamp at `t = √n` and recentre (`recentred`), the clamping error is `o(√n)` in `L¹` by the
-moment bound, the recentred sum has second moment `≥ v n/4` and fourth moment `≤ C' n²`
-(`integral_partialSum_pow4_le`), and an elementary anticoncentration argument
-(`anticoncentration`: `E|M| ≥ c √n` from `E M² ≥ a n`, `E M⁴ ≤ D n²`, then a Paley–Zygmund type
-estimate for `M⁻`) gives the bound for the recentred sum, transferred to `ξ` by Markov
-(`transfer_lower_deviation`).
--/
-
 @[expose] public section
 
 noncomputable section
@@ -804,7 +786,6 @@ theorem truncation_estimates (hV : 0 ≤ V) (ht : 0 < t) (n : ℕ) :
 end Estimates
 
 section Main
-
 
 theorem anticoncentration_exists {α β D : ℝ} (hα : 0 < α) (hβ : 0 < β) (hD : 0 < D) :
     ∃ c > 0, ∃ p > 0, ∀ {Ω : Type u} [MeasurableSpace Ω] (μ : Measure Ω) [IsProbabilityMeasure μ]

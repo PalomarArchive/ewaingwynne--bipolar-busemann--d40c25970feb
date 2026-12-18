@@ -3,22 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceNCFaces
 
-/-!
-# Non-crossing of the q-most geodesics (NC), part 2: the induction
-
-For the Lean side definition `SideEdgesHalf` (dual connectivity that never enters the external face):
-
-* `rightFaces_subset_of_nc`, `leftFaces_subset_of_nc`: if `Q` lies in the closed right side of `P`, `P` lies in the
-  closed left side of `Q`, and `Q` has no face on both sides (J1), then the right faces of `Q` are right faces
-  of `P` (and the mirror statement).  A chain from a right seed of `Q` cannot cross an edge of `P` off `Q`: such
-  an edge has a face on the left of `Q`.
-* `nc_induction`: for a family of paths with consecutive coalescence and the faces of `ae_slice_seg_faces`, both
-  non-crossing statements hold at every distance `n`, by a joint induction on `n`.
-* `ae_nc`: almost surely `P_j ⊆` the closed right side of `P_m` for `m ≤ j` and the closed left side for
-  `j ≤ m` (the clause NC of `review/plans/rigid-interface.md` §3); `ae_rightFaces_mono`: the right faces of
-  `P_j` are right faces of `P_m` for `m ≤ j`, and the mirror statement.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -8,17 +8,6 @@ public import BipolarBusemann.Frozen.Maps.weight
 public import BipolarBusemann.Frozen.Walk.Weights_nuMass
 public import BipolarBusemann.Frozen.Walk.Weights_c
 
-/-!
-# The weight of a class represented by a stage, and the product formula (packet K8)
-
-* `Cor26.faceCount_diso`: `faceCount` is invariant under `DIso` (the same transport as in the proof that
-  `weight` is well defined);
-* `Cor26.weightRep_eq_of_kiso`: if `KIso (runSteps w) M.1` (`M` a representative of `M_{n,ℓ,r}`), then
-  `weightRep ω M = ∏_{face steps (-x,y) of w} ω_{y+1, x+1}`.  This is the face census I10 with the
-  convention `faceType = (|left|, |right|) = (y + 1, x + 1)`;
-* `Cor26.prod_nuMass`: `∏_j ν{w_j} = c^{|w|} ∏_{face steps} ω_{y+1,x+1}` (in `ℝ≥0∞`).
--/
-
 open scoped ENNReal NNReal
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 

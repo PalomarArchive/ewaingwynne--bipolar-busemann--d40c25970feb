@@ -12,18 +12,6 @@ public import BipolarBusemann.Internal.KMSW.Thm25Main
 public import BipolarBusemann.Internal.KMSW.Cor26Cyl
 public import BipolarBusemann.Frozen.Geodesic.IsBead
 
-/-!
-# Lemma 3.14, the bead criterion from two geometric links (packets G7, G8)
-
-The two geometric inputs of packet G7 are isolated as the propositions `BeadStageLink` (the frozen
-`firstBead` is the class of the stage map `m_{0,T-1}`, `T` the first `A_n ∩ B_n` time) and
-`BeadNoEarlierCut` (a bead has no earlier cut time).  From them, `beadCriterion_of_links` derives
-`BeadCriterion` (a.s. `{firstBead = d}` = cylinder of the walk of `d` followed by an east step, intersected
-with `B_n`), using Theorem 2.5 (injectivity of cone walks) and the walk-level facts of `BeadCone`.
-These are conditional helpers: the two propositions are statements about the real objects (they are
-exactly the geometry of `paper.txt:L1915-1931`), to be discharged by G7.
--/
-
 @[expose] public section
 
 noncomputable section

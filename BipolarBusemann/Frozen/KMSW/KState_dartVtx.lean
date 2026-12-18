@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The vertex id at which the dart `d` starts (the tail of the edge for the forward dart `2e`, its head
-for the reverse dart `2e + 1`).  Source: `paper.txt:L604-679`. -/
 def KState.dartVtx (s : KState) (d : ℕ) : Option ℕ :=
   (s.E[d / 2]?).map fun e => if d % 2 == 0 then e.tail else e.head
 

@@ -26,8 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The faces of `M_{0,∞}` strictly on the right of the infinite path with edge ids `P` (as `LeftFacesHalf`,
-starting from the faces on the right of the edges of `P`).  Source: `paper.txt:L1586-1593`. -/
 def RightFacesHalf (ζ : ℕ → Step) (P : Set ℕ) : Set ℕ :=
   {f | ∃ e ∈ P, ∃ f₀, faceSideHalf ζ e true = some f₀ ∧
     Relation.ReflTransGen (fun x y => FaceAdjHalf ζ P x y ∨ FaceAdjHalf ζ P y x) f₀ f}

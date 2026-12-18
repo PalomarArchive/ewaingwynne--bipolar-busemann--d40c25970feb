@@ -7,18 +7,6 @@ public import BipolarBusemann.Internal.Section4.BdDictFinal2
 public import BipolarBusemann.Internal.Section4.CompareFace
 public import BipolarBusemann.Internal.Section4.SliceClassCond
 
-/-!
-# `HQuadCompare` (packet T6bF-2), part 3: the slice region of `M_{0,∞}` is the image of that of `M̂_{0,∞}`
-
-For a good quadrant walk `ẑ = Zhat (shiftSeq ξ n)` and `ι = hatEdgeId ξ n`:
-
-* `bfh_forward`: the region `BetweenFacesHalf` of the quadrant between active paths maps into the region of
-  `M_{0,∞}` between the images (the converse is `bdLeak_faces_image`);
-* `bfh_face_active`: faces of the region of the quadrant are active ids;
-* `bfh_image_iff`: for an active face `f̂`, `ι f̂` is in the region of `M_{0,∞}` iff `f̂` is in the one of `ẑ`;
-* `sliceDSet_hat_image`: the edge set of the slice of `M_{0,∞}` is the image of the one of `ẑ`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,25 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Maps.FaceShape
 
-/-!
-# Corollaries of the face-shape lemma used by `peel` (packet K2, corollaries (1)-(3))
-
-Stated for an arbitrary finite dart type and a map `M` satisfying `FSHyp` (a total orientation
-`fwd` is `tail` of a map without missing edges), with `λ = l` a forward dart and `φ = faceSucc`,
-`α = edgeInv`.  Note `φ (α l) = rot⁻¹ l`: it is the dart at the tail `s` of `l` just before `l`
-in the rotation order, and `rot l` is the dart just after `l`.
-
-* (1) `phi_eq_edgeInv_iff`, `rot_fixed_iff`: `φ l = α l` iff the head of `l` has degree one
-  (pendant); `not_outer_edgeInv_of_tail_phi`: if `φ (α l)` is forward and `l` does not start at the
-  source then the face of `α l` is not the external face.
-* (2) `tail_phi_edgeInv_iff`, `source_tail_phi_edgeInv`: if the dart after `l` in the rotation order is
-  backward, then `φ (α l)` is forward iff `s` has a second outgoing edge; at the source it is always
-  forward.
-* (3) `edgeInv_face_shape`: if `φ (α l)` is forward, the face cycle of `α l` starts at `φ (α l)`
-  (forward run, then the backward run ending with `α l`); its two extremal corners are `α l` (at `s`,
-  the bottom) and the last dart of the forward run (at the top).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

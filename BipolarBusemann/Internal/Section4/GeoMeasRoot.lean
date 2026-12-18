@@ -5,14 +5,6 @@ public import BipolarBusemann.Internal.Section4.HatPrimeFinal
 public import BipolarBusemann.Internal.Section4.HLinkMain
 public import BipolarBusemann.Internal.Section4.GeoRoot
 
-/-!
-# GEOm, part 1: `hatMapL` and its plane form (packet GEOm)
-
-`hatMapL ζ` is `hatMap ζ` re-rooted at the leftmost out-edge of the root vertex of the half-plane.  For
-`ζ = shiftSeq ξ n` with first leftmost step `betaV ξ n 1 = some t` the root is `λ_{t-n}`, and the plane
-form is `planeSubBall ξ (hatEdges ξ n) ∅ t` (`bh_hatMapL`): the proof of `bh_hatMap` with another root.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -119,7 +111,6 @@ theorem hat_ball_pairJ {ξ : ℤ → Step} {n a : ℤ} (ha : a ≤ n) (hG : ZlGo
       rw [e2] at this
       rw [this, hpS]; simp
     exact ⟨fun h => absurd (h.resolve_left (by simp)) c1, fun h => absurd (h.resolve_left (by simp)) c2⟩
-
 
 theorem hat_isBall_pairJ {ξ : ℤ → Step} {n a : ℤ} (ha : a ≤ n) (hG : ZlGoodSeq (shiftSeq ξ n))
     (hlink : ∀ k : ℕ, S1c (shiftSeq ξ n) (lamId (shiftSeq ξ n) k) ↔ n + (k : ℤ) ∈ hatEdges ξ n)

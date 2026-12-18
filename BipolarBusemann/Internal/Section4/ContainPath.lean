@@ -6,19 +6,6 @@ public import BipolarBusemann.Internal.Section4.ContainTau
 public import BipolarBusemann.Internal.Section4.ContainQEmb
 public import BipolarBusemann.Internal.Quadrant.StructureCutProp
 
-/-!
-# BG25 Lemma 5.2: directed paths from `x_k` lie in `M̂_{τ_k,∞}` (packet B6a)
-
-`tauK_spec`: `τ_k` is the first time `n` at which `x_k = λ_n^-` (so no earlier edge starts at `x_k`).
-
-`pathEdgeIds p`: the ids `e.1` of the arrows of a path in a half-plane quiver.
-
-`contain_paths`: almost surely, for every `k ∈ ℤ` with `τ_k = n` and `x_k = v`, every arrow of every directed
-path of the quiver `HalfPlane (shiftSeq ξ 0)` starting from `v` is `λ_j` for a time `j` with `n ≤ j` and
-`j ∈ hatEdges ξ n`, i.e. an edge of `M̂_{τ_k,∞}`.  The proof is the induction along the path of the plane-level
-statement `hat_no_past_out` (via the BH1 dictionary `planeVtxOf`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

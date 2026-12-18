@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.JordanMain
 
-/-!
-# Lemma 4.2, first claim: the angle lemma at the vertices of `β_n^L` (packet B2b)
-
-At a vertex `y = jVtx ξ n m₀`, `m₀ < 0`, of `β_n^L` other than `λ_n^-`, the only edges of
-`pathTimes ξ n` are those of `β_n^L` (`pathTimes_at_left`: the others would close a directed cycle).
-Hence every other edge of `M_{n,∞}` at `y` lies in the angle on the left of `β_n^L ∪ β_n`, with both
-faces in `LeftFacesPlane` (`angle_left`).  Consequently no edge of `M̂_{n,∞}` touches `β_n^L` except at
-`λ_n^-` (`hatEdges_not_at_left`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -7,13 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.BeadFaceShape
 public import BipolarBusemann.Internal.KMSW.KMap
 
-/-!
-# The face id of a dart in a reachable state (packet G78c, deliverable 3, part 3)
-
-For a reachable state, the `phi`-cycles are pairwise disjoint (the external cycle and the recorded faces), so
-`faceIdOfDart s d` is the id `lam` of the unique recorded face containing `d`, if there is one.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

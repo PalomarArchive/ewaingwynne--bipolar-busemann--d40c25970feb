@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceOuterWalk
 
-/-!
-# Slice structure (packet SS), round 3: the boundary walk of the slice in a late stage
-
-`sliceWalk p q θ B`: the closed walk `p[0, θ^-)` forwards, `q[0, θ)` backwards, then the lower boundary arc `B`
-from `x_k` to `x_{k-1}`.  `slice_walkCol`: with the colouring of a frame (`SliceFrame`) it is a `WalkCol`
-(closed walk, injective ends, flip weight carried by the walk), so the junction lemmas of `SliceOuterWalk` apply.
-`sliceWalk_zero`: the colouring vanishes on the walk (the outer face of the slice is on its left).
--/
-
 @[expose] public section
 
 noncomputable section

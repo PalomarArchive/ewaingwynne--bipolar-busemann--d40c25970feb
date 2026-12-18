@@ -6,18 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37Antitone
 
-/-!
-# Prop 3.7, tail triviality, step 1: concatenation of words (packet G6; S37.7)
-
-`wordsCat z` is the infinite word `z 0 ++ z 1 ++ ⋯` (junk `east` if the total length is finite).
-
-* `catLen z m = Σ_{j<m} |z j|`; `catLen_add`, `catLen_mono`.
-* `wordsCat_shift`: `wordsCat (z ∘ (· + m)) = θ_{catLen z m} (wordsCat z)`.
-* `wordsCat_seg`: if `T` is an unbounded strictly increasing sequence of times, `T 0 = 0`, then the
-  concatenation of the segments `ζ|[T_j, T_{j+1})` is `ζ`.
-* `measurable_wordsCat`: measurability, for the discrete σ-algebra on words.
--/
-
 @[expose] public section
 
 noncomputable section

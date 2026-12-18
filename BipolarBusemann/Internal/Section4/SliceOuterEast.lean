@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceOuterLeft
 public import BipolarBusemann.Internal.Section4.Prop41LawFreezeAE
 
-/-!
-# Slice structure (packet SS), round 3: the outer corner at an eastern boundary vertex
-
-* `ll_dart_vt`: the reverse dart of the `p`-th lower-left edge (from the east) starts at the western vertex `p`.
-* `westVtx_ne_east`: a western boundary vertex is not an eastern vertex `x_{j+1}`.
-* `east_outer_unique`: in all late stages, the only dart of the outer cycle starting at `x_{j+1}` is the reverse
-  dart of the boundary edge `λ_{η_j}` (the vertex is frozen, so it is not an end of an upper boundary edge; the
-  heads of the lower-right boundary edges are pairwise distinct).
-* `theta_snd_pos_west`: for `k ≤ 0` the second coalescence number is positive (no edge enters `x_k`).
--/
-
 @[expose] public section
 
 noncomputable section

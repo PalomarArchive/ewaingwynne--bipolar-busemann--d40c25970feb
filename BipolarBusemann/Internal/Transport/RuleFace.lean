@@ -3,10 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Transport.RuleCreate
 
-/-!
-# Values of `phi` created by a face step (packet LL-T1)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.Restrict
 
-/-!
-# Restrictions of maps with missing edges (packet B8b, finding 7)
-
-`CutGlue.exists_restriction` assumes `∀ d, ¬ M.missing d`.  The slices `G_k`, `k ≤ 0`, contain missing
-lower-left edges, so the existence statement is generalised: the restriction keeps the flags
-(`IsRestriction` already says `M'.missing d ↔ M.missing (ι d)`).  The extra field `missing_outer` of
-`DirectedMapWithMissing` becomes a hypothesis `MissingOuterS`: every missing dart of the dart set lies, or
-has its reverse lying, on the face of the marked dart *in the restriction*.
-
-* `restrictCM`, `restrictMapM`: the restriction with flags;
-* `exists_restriction_missing`: existence with the marked dart prescribed.
--/
-
 @[expose] public section
 
 noncomputable section

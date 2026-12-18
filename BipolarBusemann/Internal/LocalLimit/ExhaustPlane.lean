@@ -10,17 +10,6 @@ public import BipolarBusemann.Frozen.Local.instBorelSpaceLocalMap
 public import BipolarBusemann.Frozen.Local.instCountableBallClass
 public import DirectedDistances.Probability.BSLocalCylinderMeasurable
 
-/-!
-# The law of the whole-plane map exists (conditional on the compatibility of balls) (packet LL-B3b)
-
-`exists_isPlaneLaw_of_compat` builds, from the almost sure exhaustion, a probability measure `μ` on
-`LocalMap` with `W.IsPlaneLaw μ`.  The only hypothesis, `hcompat`, is the compatibility of the
-radius-`r` and radius-`(r+1)` balls of a point of `LocalMap` (the cylinders form a basis of the
-topology; the frozen docstring of `instTopologicalSpaceLocalMap` calls it "a lemma"); it is **not**
-proved in this file (the helper is conditional on it and has a distinct name).  `hcompat` is
-used only to identify the Borel σ-algebra of `LocalMap` with the cylinder σ-algebra.
--/
-
 @[expose] public section
 
 noncomputable section

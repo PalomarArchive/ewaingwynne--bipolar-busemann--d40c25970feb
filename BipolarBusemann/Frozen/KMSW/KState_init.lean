@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The stage `(m_0, λ_0)`: a single directed active edge `λ_0` (west to east) with
-`∂^L m_0 = ∂^R m_0 = {λ_0}` (`paper.txt:L609-611`). -/
 def KState.init : KState where
   E := [⟨0, 1, false⟩]
   nv := 2

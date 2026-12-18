@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Prop18BEdge
 public import BipolarBusemann.Frozen.Busemann.BusemannAlong
 
-/-!
-# `prop_1_8_iii`: the bounds on the increments along `y_k` (packet B12b)
-
-Almost surely, every function `Y` with the Busemann property along `{y_k}` (`BusemannAlong`, `K = Ici 0`) has
-`Y(k) - Y(k-1) ≤ -1` (LDP) resp. `≥ -1` (SDP) for `k ≥ 1`: the right boundary is an admissible sequence
-(`ae_east_admissible_tails`, `y_k` is a tail of an active edge) and `y_{k-1} → y_k` is an edge of `β_0`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.TDStage
 
-/-!
-# Lemma 2.13, submap: stage-level facts for straddling (packet IN6)
-
-* `faceIdx_outer_gt`: a dart on the outer cycle of the stage `N` can only get a face created after `N`;
-* `outer_of_faces`: if the right face of `λ_i` exists by time `N` and the left face is created after `N`,
-  then `λ_i` is an upper-left or upper-right edge of the stage `N`;
-* `ul_nodup`: the upper-left boundary has no repetition.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

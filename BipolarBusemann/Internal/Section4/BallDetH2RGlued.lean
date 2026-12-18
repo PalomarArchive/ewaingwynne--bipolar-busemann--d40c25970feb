@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH2RReach
 
-/-!
-# `h2`: reach bookkeeping of the glued restriction (packet H2-rest, gap 4, abstract form)
-
-* `sideReach_induction`: an induction principle for the radius-`j` reach of a restriction, on dart ids (closure under
-  the first return and under `d ↦ d xor 1` with radius `+1`).
-* `glued_reach_bound`: with the rotation law of `restrPartIso_glue2`, a dart of `C ∪ A` in the radius-`j` reach of the
-  glued restriction (rooted at the root `ρA` of `A`) that is a dart of `A` (resp. `C`) lies in the radius-`(j + B)`
-  reach of `A` (resp. `C`), if the shared darts of the radius-`(r+1)` reach of the glued restriction lie in the
-  radius-`B` reach of both pieces.  The proof is the observation that the first return of `C ∪ A` stays in `A` from a
-  dart of `A` that is not a forward shared dart, stays in `C` from a forward shared dart or a dart of `C` only, and
-  jumps to `ρA` only at the root dart of `C`; so only shared darts connect the two pieces.
-* `glued_reach_R1`: the hypotheses `hreachA`, `hreachC` of `restrPartIso_glue2` for `R = r + B + 2`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

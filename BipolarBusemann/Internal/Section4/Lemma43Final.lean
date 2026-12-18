@@ -6,17 +6,6 @@ public import BipolarBusemann.Internal.LocalLimit.ExhaustOsc
 public import BipolarBusemann.Internal.Boundary.BetaR3
 public import BipolarBusemann.Internal.Boundary.BetaRMain
 
-/-!
-# Lemma 4.3 (packet B1): the almost sure statements
-
-For `W : Weights` and `ζ = shiftSeq ξ 0`, almost surely (on `OscZ ξ`):
-
-* `lemma_4_3_exists`: every `x_k`, `k ∈ ℤ`, exists;
-* `lemma_4_3_left`: `τ_{-k} = T_k` and `T_k` is the first stage at which `x_{-k}` is a vertex;
-* `lemma_4_3_right`: `τ_k` is the first time `R = -k`, `λ_{τ_k}` is the `k`-th lower-right boundary edge,
-  and `β_0^R(k) = τ_k` as times.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

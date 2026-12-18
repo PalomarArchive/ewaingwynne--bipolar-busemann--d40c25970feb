@@ -28,9 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The renewal function `U(x) = ∑_{k ≥ 0} P_0[H_k ≤ x]`, `x ∈ ℝ≥0`, of the strict descending ladder heights of
-`L|[0,∞)` under `P_0` = the law `lawN` of the walk started at `0` ((3.2), `paper.txt:L1413-1418`), in `ℝ≥0∞`;
-the event `H_k ≤ x` includes `T_k < ∞`.  `U(0) = 1`. -/
 def Weights.U (W : Weights) (x : ℝ≥0) : ℝ≥0∞ :=
   ∑' k : ℕ, W.lawN {ζ | ∃ h : ℤ, ladderH ζ k = some h ∧ (h : ℝ) ≤ (x : ℝ)}
 

@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RecoverChain
 
-/-!
-# Half-plane recovery (packet W1): `CondH` is a function of the ball
-
-Transport of `CondH` along `Agree`-families (`CondH.map`), along the inclusion of the radius-`ρ` ball
-(`condH_ball_iff`) and along isomorphisms of rooted systems (`CondH.of_iso`).
--/
-
 @[expose] public section
 
 noncomputable section

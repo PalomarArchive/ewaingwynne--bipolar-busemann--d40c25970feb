@@ -7,16 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.RestrictLemmas
 public import BipolarBusemann.Frozen.Maps.faceCount
 
-/-!
-# Cycle bookkeeping for the face-count identity of the glue (packet CG10, part 1)
-
-* `cycle_card_map`: an injective equivariant map between invariant sets carries the cycle of `x`
-  onto the cycle of `f x`, so the number of elements of the cycle satisfying a predicate agrees;
-* `ncard_cycMeet_union`: the number of cycles meeting a disjoint union of invariant sets;
-* `faceType_faceSucc`, `faceCount_eq_ncard`: the face type is constant on faces, and the face count
-  is the number of face cycles meeting the set of inner darts of the given type.
--/
-
 @[expose] public section
 
 noncomputable section

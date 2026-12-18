@@ -8,19 +8,6 @@ public import BipolarBusemann.Internal.Transport.RulePhi
 public import BipolarBusemann.Internal.Transport.RuleNxt
 public import BipolarBusemann.Internal.Infinite.LamId
 
-/-!
-# Half-plane recovery (packet W1): faces at a cut stage
-
-At a cut stage `m` (`UR = LL = []`) the external face is `fwd(UL) ++ bwd(rev LR)`.
-
-* `phi_fwd_of_outer`: if the forward dart of `λ_j`, `j < m`, lies on the external face, `phi` of it is again a
-  forward dart (it is followed by the next edge of `UL`);
-* `phi_bwd_of_outer`: if the reverse dart of `λ_j`, `j ≥ 1`, lies on the external face, `phi` of it is a reverse
-  dart (it is followed by the previous edge of `LR`);
-* `orbit_bound_half`: a face orbit disjoint from the external face of the stage `m₀` has the same shape in
-  every later stage, so its length is bounded by `orderOf (KState.phiOf ·)` of the stage `m₀`.
--/
-
 @[expose] public section
 
 noncomputable section

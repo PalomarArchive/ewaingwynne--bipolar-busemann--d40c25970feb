@@ -25,9 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The edge with id `e` is a (non-missing) edge `λ_k` of the half-plane map `m_{0,∞}` built from `ζ`: the
-edges of `m_{0,∞}` are exactly `{λ_k : k ≥ 0}` (`paper.txt:L847-856`, `paper.txt:L968-969`); the other
-edge ids are the missing edges of the boundary `∂^L m_{0,∞}`. -/
 def IsActiveEdge (ζ : ℕ → Step) (e : ℕ) : Prop := ∃ k, lamId ζ k = e
 
 end BipolarBusemann

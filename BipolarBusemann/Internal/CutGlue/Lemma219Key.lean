@@ -10,15 +10,6 @@ public import BipolarBusemann.Frozen.Maps.Weights_lawMLR
 public import BipolarBusemann.Frozen.Maps.Weights_massMLR
 public import BipolarBusemann.Frozen.Maps.instMeasurableSpaceMLR
 
-/-!
-# Lemma 2.19: the key lemma (packet CG11, part 1)
-
-For `S_h = {m | geodLen? X m.2 = some h}`, `A' = {m | leftPart? X m.2 ∈ A}` and
-`B' = {m | rightPart? X m.2 ∈ B}`, the total weights `W(T) = ∑_{m ∈ T} c^{|m|} weight m` satisfy
-`W(S_h) * W(S_h ∩ A' ∩ B') = W(S_h ∩ A') * W(S_h ∩ B')` (`key_lemma`), by the bijection `PhiMap` of
-CG10 and the weight identity (2.21).  The law `lawMLR` is `Z⁻¹ * W(·)` (`lawMLR_eq_wsum`).
--/
-
 @[expose] public section
 
 noncomputable section

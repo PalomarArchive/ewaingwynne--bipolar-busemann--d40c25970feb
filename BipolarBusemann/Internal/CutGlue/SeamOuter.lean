@@ -6,14 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamPoles
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 14): the external face
-
-The external face of the glue is the cycle `UL(A) ++ LR(B)`: `iA (aU 0), …, iA (aU (ℓ-1)),
-iB (bL 0), …, iB (bL (r-1))`.  Hence the glue has `ℓ` forward and `r` backward darts on its external
-face.
--/
-
 @[expose] public section
 
 noncomputable section

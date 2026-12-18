@@ -20,17 +20,6 @@ import BipolarBusemann.Internal.Boundary.ConsumePartial
 import BipolarBusemann.Internal.Boundary.BetaR3
 import BipolarBusemann.Internal.Boundary.BetaLFinal
 
-/-!
-# Provider for `BipolarBusemann.lemma_2_13_boundaries`
-
-Implementation module for the frozen anchor `BipolarBusemann/Frozen/Anchors/lemma_2_13_boundaries.lean`.
-Quarantined while that anchor is `DRAFT_SORRY`: only the anchor itself may import it.
-
-The eleven conjuncts (B1)-(B3), (U1), (U2), (R1), (R2), (L1), (L2), (E1), (E2) come from
-`lemma_2_13_boundaries_partial` (packets IN1, IN2); (U3), (R3) from KR (`bdy_U3`, `bdy_R3`);
-(B4), (E3), (L3) from KL (`bdy_B4`, `bdy_E3`, `bdy_L3`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal

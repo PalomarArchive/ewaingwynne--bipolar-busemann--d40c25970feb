@@ -6,16 +6,6 @@ public import BipolarBusemann.Internal.KMSW.QCone
 public import BipolarBusemann.Frozen.KMSW.IsConeWalk
 public import BipolarBusemann.Frozen.KMSW.ConeWalk
 
-/-!
-# Cone walks and the boundary lists (packet K67, deliverables 4 and 6, walk side)
-
-* `admRun_of_nonneg`, `admRun_of_cone`: every step of a cone walk is admissible (`x + 1 ≤ |UL|`, by Lemma 2.7(1)
-  and `L ≥ 0`), i.e. `AdmRun w`;
-* `LL_take_cone`: `LL = []` along every prefix of a cone walk;
-* `isConeWalk_of_lengths`: the converse reading of Lemma 2.7(1): if `UR = LL = []`, `|UL| = ℓ`, `|LR| = r` and
-  `|w| + 1 = n`, then `w` is a cone walk.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

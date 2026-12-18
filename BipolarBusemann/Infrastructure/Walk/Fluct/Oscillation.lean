@@ -5,19 +5,6 @@ module
 
 public import BipolarBusemann.Infrastructure.Walk.Fluct.Recurrence
 
-/-!
-# Oscillation of a centred, non-degenerate integer walk (packet LL-B3b, first half)
-
-For a `NondegStepLaw p` (a probability law on `ℤ` with finite second moment, mean zero and not
-concentrated at `0`; no skip-free hypothesis) the walk `S_n = ω 0 + ⋯ + ω (n-1)` on `iidLaw p`
-is almost surely unbounded above (`ae_exists_walkSum_ge`) and, applying this to the reflected law
-`p.map Neg.neg`, unbounded below (`ae_exists_walkSum_le`).
-
-Route: the one-sided proof of `Fluct.Recurrence` (Mathlib CLT + Hewitt-Savage) did not use the
-upward skip-free hypothesis except to obtain `σ² > 0`; here `σ² > 0` is derived from `p ≠ δ₀`
-(`NondegStepLaw.stepVar_pos`).
--/
-
 @[expose] public section
 
 noncomputable section

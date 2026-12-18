@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.KMapPlanar
 
-/-!
-# Vertex ids are the vertices of the map (packet K4a)
-
-For a reachable state `s` the vertex id `s.vt d` of a dart is a complete invariant of its rotation cycle:
-`s.vt x = s.vt y ↔ rot.SameCycle x y` (the map has exactly `nv` vertices, by `χ = 2` and the count
-invariant).  Consequently directed steps, sources and sinks of the completed map are read on the ids.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

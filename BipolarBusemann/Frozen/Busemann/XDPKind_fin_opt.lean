@@ -25,9 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The value `XDP(a, b)` of Definition 1.2 when it is a finite number: `some n` if `XDP(a, b) = n ∈ ℕ`, and `none` if
-there is no directed path from `a` to `b` or (for LDP) the path lengths are unbounded.  The Busemann predicate
-requires the values in (1.12) to be finite (AUTO-5, S1-P5).  Source: `paper.txt:L112-117`, `paper.txt:L361-371`. -/
 def XDPKind.fin? {V : Type*} [Quiver V] (X : XDPKind) (a b : V) : Option ℕ := by
   classical
   exact if h : ∃ n : ℕ, X.dist a b = (((n : ℕ) : ℕ∞) : WithBot ℕ∞) then some h.choose else none

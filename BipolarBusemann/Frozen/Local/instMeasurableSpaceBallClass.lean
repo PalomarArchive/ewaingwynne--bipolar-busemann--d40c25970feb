@@ -24,7 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The discrete σ-algebra on the countable set of ball classes.  Source: `paper.txt:L927`. -/
 instance instMeasurableSpaceBallClass : MeasurableSpace BallClass := ⊤
 
 end BipolarBusemann

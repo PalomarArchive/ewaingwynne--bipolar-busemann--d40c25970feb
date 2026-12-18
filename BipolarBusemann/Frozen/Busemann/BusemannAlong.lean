@@ -28,10 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The Busemann function `U : K → ℤ` of the half-plane map `M_{0,∞}` built from `ζ` along the vertices `{v k}_{k ∈ K}`
-(Definition 1.5, `paper.txt:L356-371`): the vertices `v k`, `k ∈ K`, all exist (`v k = some _`; this is the
-presupposition of the enumeration `{x_k}_{k ∈ ℤ}`, AUTO-8) and `U` has the Busemann property (`IsBusemann`, AUTO-5)
-along them in the quiver `HalfPlane ζ` of present edges. -/
 def BusemannAlong (xdp : XDPKind) (K : Set ℤ) (h0 : (0 : ℤ) ∈ K) (ζ : ℕ → Step) (v : ℤ → Option ℕ)
     (U : K → ℤ) : Prop :=
   ∃ u : ℤ → HalfPlane ζ, (∀ k ∈ K, v k = some (show ℕ from u k)) ∧ IsBusemann xdp K h0 u U

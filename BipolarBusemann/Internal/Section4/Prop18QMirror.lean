@@ -6,18 +6,6 @@ public import BipolarBusemann.Internal.Section4.BR2QPlane
 public import BipolarBusemann.Internal.Section4.QEmb
 public import BipolarBusemann.Internal.Transport.MirrorVtx
 
-/-!
-# `prop_1_8_i`, `prop_1_8_ii` (packet T6bQ), part 2: the mirror as a quiver embedding
-
-Carriers (named explicitly, ERRATA R6): `PlaneSubV ξ E` is the plane quiver of `ξ` restricted to the edges
-with times in `E` (a type synonym of `Vtx ξ`).
-
-* `mirrorSubQEmb I E : QEmb (PlaneSubV ξ E) (PlaneSubV η (I.tm '' E))`: the mirror isomorphism `I` of plane
-  maps is an isomorphism of the restricted plane quivers (`I.vtxHom_bijective`, restricted to the time sets).
-  In particular `IsBusemann` is preserved (`QEmb.isBusemann_iff`).
-* `reach_mirror`: directed reachability inside the edges `E` is carried to reachability inside `I.tm '' E`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -28,7 +16,6 @@ open Quiver Relation
 
 variable {ξ η : ℤ → Step}
 
-/-- A plane vertex, viewed in the restricted plane quiver of the times `E` (ERRATA R6: the carrier is named). -/
 abbrev toSub (η : ℤ → Step) (E : Set ℤ) (v : Vtx η) : PlaneSubV η E := v
 
 /-- The mirror isomorphism on the arrows of the restricted plane quivers. -/
@@ -55,7 +42,6 @@ def mirrorSubQEmb (I : MirrorPlaneIso ξ η) (E : Set ℤ) :
 
 theorem mirrorSubQEmb_f (I : MirrorPlaneIso ξ η) (E : Set ℤ) (a : PlaneSubV ξ E) :
     (mirrorSubQEmb I E).f a = toSub η (I.tm '' E) (I.vtx (a : Vtx ξ)) := rfl
-
 
 /-- The mirror embedding, with the image time set `E'` given by `I.tm '' E = E'`. -/
 def mirrorSubQEmb' (I : MirrorPlaneIso ξ η) {E E' : Set ℤ} (h : I.tm '' E = E') :

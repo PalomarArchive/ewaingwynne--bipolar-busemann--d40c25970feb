@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.KMSW.PeelGlueFace
 public import BipolarBusemann.Internal.KMSW.PeelIso
 public import BipolarBusemann.Internal.KMSW.GlueStep
 
-/-!
-# `peel (glue M' t) = (t, M')` (packet K5a, deliverables 4-5)
-
-`peel_glue_of_isQ`: for *every* marked map `M'` in the class `Q` and admissible `t`, `peel (glue M' t)` undoes
-the step `t` and its previous map is isomorphic to `M'` (no hypothesis that `M'` comes from the procedure, and no
-`LL = []`).  `peel_glue` is the form of the brief (`M'` isomorphic to a stage, `IsStd`), and `peel_kmapQ_step` the
-corollary used by the injectivity packet: `peel` of the marked map of the stage `s.step t` undoes `t` and returns
-(a map isomorphic to) the marked map of `s`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 
@@ -45,13 +35,10 @@ end QMap
 
 namespace KState
 
-/-- **`peel_glue`** (deliverable 4): `M'` isomorphic to a stage of the procedure (hence in `Q`), standard, and the
-step admissible; the hypotheses `IsQ1` of the brief are not needed. -/
 theorem peel_glue {w : List Step} {D : Type u} [Fintype D] [DecidableEq D] {M' : QMap D}
     (I : QMap.QIso (kmapQ (runSteps w) (good_runSteps w)) M') (hS : M'.IsStd) (t : Step) (ht : M'.Adm t) :
     (QMap.peel (QMap.glue M' hS.1 t)).step = t ∧ Nonempty (QMap.QIso (QMap.peel (QMap.glue M' hS.1 t)).map M') :=
   QMap.peel_glue_of_isQ (I.isQ hS (isQ_kmapQ_runSteps w)) t ht
-
 
 /-- **`peel_kmapQ_step`** (deliverable 5): peeling the marked map of the stage `s.step t` (`s = runSteps w`
 reachable, `t` admissible) returns the step `t` and (a map isomorphic to) the marked map of `s`. -/

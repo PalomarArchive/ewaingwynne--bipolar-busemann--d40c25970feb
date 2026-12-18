@@ -24,7 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `P` is a directed dart path from the vertex `s` to the vertex `t` (the empty path only if `s = t`).  Source: `paper.txt:L112-117, L1159-1164`. -/
 def IsDartPathFromTo {N : ℕ} (M : DirectedMapWithMissing (Fin N)) (s t : MapVertex M)
     (P : List (Fin N)) : Prop :=
   IsDartPath M P ∧ (∀ d ∈ P.head?, dartTailVertex M d = s) ∧ (∀ d ∈ P.getLast?, dartHeadVertex M d = t) ∧

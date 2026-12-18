@@ -25,9 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The index `i ≤ k` with `lamId ζ i = e`, i.e. the time offset at which the edge with id `e` is the active
-edge `λ_i`, among the first `k + 1` stages; `none` if `e` is not (yet) an active edge.  Edge ids at
-different starting times `a` are compared through these times.  Source: `paper.txt:L968-969`. -/
 def edgeTime (ζ : ℕ → Step) (k e : ℕ) : Option ℕ :=
   (List.range (k + 1)).find? fun i => lamId ζ i == e
 

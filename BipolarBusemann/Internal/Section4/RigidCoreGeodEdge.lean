@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreGeodClosed
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 2, geodesic part 4: edges at a vertex off the geodesic
-
-`side_edge_closed`: in `M_{0,∞}` (regular walk), let `v` be a vertex that is not the tail of an edge of the
-infinite geodesic `pm`.  If an edge of the closed side `SideEdgesHalf ζ (range pm) side` has an end at `v`,
-then every edge with an end at `v` belongs to the closed side.  Hence a directed path of `M_{0,∞}` leaves a
-closed side of `P_m` only at a vertex of `P_m` (the input of the distance exchange).
--/
-
 @[expose] public section
 
 noncomputable section

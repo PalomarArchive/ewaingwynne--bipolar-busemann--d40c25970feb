@@ -24,8 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The `phi`-cycle of a recorded face with right boundary `rl.1` (forward darts) and left boundary
-`rl.2` (traversed backwards, reversed).  Source: `paper.txt:L573-587, L661-678`. -/
 def KState.faceCycle (rl : List ℕ × List ℕ) : List ℕ :=
   rl.1.map (2 * ·) ++ (rl.2.reverse.map (2 * · + 1))
 

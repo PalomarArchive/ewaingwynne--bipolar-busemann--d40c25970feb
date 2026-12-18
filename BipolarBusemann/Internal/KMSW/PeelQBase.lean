@@ -5,13 +5,6 @@ public import BipolarBusemann.Internal.KMSW.PeelQPend
 public import BipolarBusemann.Internal.KMSW.PeelQMissGlue
 public import BipolarBusemann.Internal.KMSW.QCone
 
-/-!
-# The base case `present = 1` (packet K5b, deliverable 5)
-
-A marked map of `Q1` with exactly one present edge is a single edge (`UL = LR = [l]`, `UR = LL = []`, the dart
-type is `{l, α l}`); two such maps are isomorphic, in particular to `kmapQ KState.init`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

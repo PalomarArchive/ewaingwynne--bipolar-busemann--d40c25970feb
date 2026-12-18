@@ -4,21 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BR2QEmb
 public import BipolarBusemann.Internal.Section4.BetaMain
 
-/-!
-# BR2 at the quiver level (packet BR2+), part 4: `M̂_{n,∞}` in the plane quiver
-
-Composition of the embedding `hatQEmb` with the BH1 dictionary `planeVtxOf`/`halfArrowEquiv`.
-
-The link between the half-plane edge set of `M̂` (the `S_1`-created edges, `hatEdges_eq_S1c`) and the plane edge
-set `hatEdges ξ n` is the BH2 content (the frozen `SideEdgesHalf ζ (betaEdgesHalf ζ) false` is `hatEdges ξ n`
-shifted by the face dictionary of BH1); it is not available in committed form.  The statements here take it
-as the explicit hypothesis
-`hlink : ∀ k : ℕ, S1c ζ (lamId ζ k) ↔ n + (k : ℤ) ∈ hatEdges ξ n` (`ζ = shiftSeq ξ n`), written inline.
-
-* `hatPlaneQEmb`: `QEmb (UsedHP (Zhat ζ)) (PlaneSubV ξ (hatEdges ξ n))`, `endId (Zhat ζ) i σ ↦ [n + jdict ζ i, σ]`.
-* `hatPlane_range`: its image is the set of plane vertices `[n + k, σ]` with `n + k ∈ hatEdges ξ n`.
--/
-
 @[expose] public section
 
 noncomputable section

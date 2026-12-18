@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Transport.TimeMap
 public import BipolarBusemann.Internal.Section4.PlaneSubDef
 public import BipolarBusemann.Internal.Section4.MirrorClassRestrict
 
-/-!
-# Labels and sub-map edge sets under the window partial isomorphism (packet T3b)
-
-* `planeSubSet ξ a k T`: the edges of the stage `m_{a,a+k}` whose plane times lie in `T`;
-* `partIso_label_tm`: a window `PartIso` carries the dart labelled `(t, σ)` to the dart labelled `(tm t, σ)`;
-* `window_sub_corr`: the window partial isomorphism corresponds `planeSubSet ξ _ _ T` with
-  `planeSubSet η _ _ (tm '' T)`.
--/
-
 @[expose] public section
 
 noncomputable section

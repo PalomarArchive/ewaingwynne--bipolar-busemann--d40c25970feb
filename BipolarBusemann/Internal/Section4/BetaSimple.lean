@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BetaVtx
 public import BipolarBusemann.Frozen.Infinite.betaV
 
-/-!
-# `β_n^L ∪ β_n` is a simple path (packet B2, S41.2)
-
-Using the acyclicity of `M_{-∞,∞}` (`prop_2_11_limit_properties`), the
-vertices `bVtx ξ n k` of `β_n`
-and `lVtx ξ n k` of `β_n^L` (both starting at `λ_n^-` for `k = 0`) are pairwise distinct, and
-`β_n`, `β_n^L` meet only at `λ_n^-` (`bVtx_lVtx_eq`).  Consequently the edges of `β_n` are pairwise
-distinct, those of `β_n^L` are pairwise distinct and the two edge sets are disjoint.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

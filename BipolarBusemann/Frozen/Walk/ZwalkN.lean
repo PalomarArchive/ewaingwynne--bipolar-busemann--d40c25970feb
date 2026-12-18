@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The one-sided walk `Z : ℕ → ℤ²` with `Z(0) = (0, 0)` and increments `Z(i+1) - Z(i) = (ζ i).vec`
-(`paper.txt:L711-712`, `paper.txt:L932`). -/
 def ZwalkN (ζ : ℕ → Step) (n : ℕ) : ℤ × ℤ := ∑ i ∈ Finset.range n, (ζ i).vec
 
 end BipolarBusemann

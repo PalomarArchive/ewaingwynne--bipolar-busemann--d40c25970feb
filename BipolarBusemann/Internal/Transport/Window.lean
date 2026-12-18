@@ -9,19 +9,6 @@ public import BipolarBusemann.Internal.KMSW.QBridge
 public import BipolarBusemann.Internal.Boundary.TimesEmb
 public import BipolarBusemann.Frozen.Infinite.planeEdgeTime
 
-/-!
-# Window partial isomorphisms for the mirror transport (packet LL-T4c1, part 1)
-
-* `dartLab`, `winRF`: the label `(t, σ)` of a dart of the window map `winRF ξ K` (the map `m_{-K,K}` of the
-  plane sequence `ξ`, rooted at the tail dart of `λ_0`);
-* `partIso_of_loc`: a local embedding of stages is a `PartIso` of the flagged rotation systems (the proof of
-  `ballCls_kRF_eq_of_loc`, packaged);
-* `locDart_mem_reach`: the embedding maps `Reach` into `Reach` (no interiority needed);
-* `WinEmb`, `exists_winEmb`: the compatibility of windows `K ≤ K1` (radii, reaches and labels);
-* `exists_window_partIso`: for two plane sequences with mirror balls, a `PartIso` between the mirrored window
-  maps.
--/
-
 @[expose] public section
 
 noncomputable section

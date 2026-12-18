@@ -7,19 +7,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37SideEval
 public import BipolarBusemann.Frozen.Quadrant.sliceMap
 public import BipolarBusemann.Frozen.Maps.MapWM_ofRel
 
-/-!
-# Stage persistence and uniqueness of finite restrictions (packet B8b, `sliceG` class existence, part 1)
-
-For a finite set `D` of edge ids, a `KSubDM` restriction of a stage `stageN ζ k₀` to `D` persists to every
-later stage (new darts never reorder old ones: `firstRet_stageN`), provided the flags of the `D`-edges
-are stable.  Two `KSubDM`s for the same data are `DIso` (`ksubDM_diso`).  Hence:
-
-* `ksub_persist`: persistence of `KSubDM` along a first-return extension;
-* `ofRel_eq_some_of_ksub`: if one planar acyclic restriction exists at a stage `k₀` after which the flags of `D`
-  are stable, the class `MapWM.ofRel (∀ᶠ k, Nonempty (KSubDM (stageN ζ k) D ∅ o ·))` exists and equals it;
-* `sliceMap_eq_some_of_ksub`: the same for `sliceMap` with its edge set.
--/
-
 @[expose] public section
 
 noncomputable section

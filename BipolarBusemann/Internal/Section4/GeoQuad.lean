@@ -3,21 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.GeoRoot
 
-/-!
-# GEO-D, part 2: the quadrant statement (`geo_quad`)
-
-The planar content of S4-P4(d) for `M̂_{τ₁,∞}`.  By Lemma 4.2 (edge level), `E(M̂_{n,∞})` is the set of
-`λ_t`, `t ≥ n`, whose tail is reachable from `λ_n^-`.  For `n = τ₁` the condition `t ≥ n` is automatic
-(`reach_ge`, `hat_no_past_out` and the fact that `τ₁` is the first time `x_1` is a tail), so
-`hatEdges ξ τ₁ = {t | λ_t^- reachable from x_1}`.  Directed reachability is invariant under the mirror
-isomorphism (it preserves orientation), and `ι(x_1) = x̄_1`, whence `geo_quad`.
-
-* `PlaneReg ξ`: the almost sure regularity package used by the deterministic statements;
-  `ae_planeReg`, `ae_planeReg_psi` are its non-vacuity.
-* `hatEdges_tau_iff`: `t ∈ hatEdges ξ τ₁ ↔ λ_t^- reachable from x_1`.
-* `geo_quad`: `ι '' hatEdges ξ τ₁ = hatEdges η τ̄₁`.
--/
-
 @[expose] public section
 
 noncomputable section

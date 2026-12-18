@@ -251,7 +251,6 @@ theorem ae_sliceLate_tail (W : Weights) (X : XDPKind) (left : Bool) :
   exact ⟨x, x', sliceLate_eventually_tail hreg (hG 0) hx hx' hpq.1 hqq.1 (coalescence_spec hθ).1
     (hroot k p q θ hp hq hθ).1 hd1 hd2 (hV k p q θ hp hq hθ).1 ⟨k₀, hk₀⟩⟩
 
-
 end BipolarBusemann.Internal.Section4
 
 end

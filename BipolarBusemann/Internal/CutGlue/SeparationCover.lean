@@ -1,19 +1,7 @@
+/- The arc-closure construction follows PlanarPathCut in DLQG1 (5c4602b, Apache-2.0). It is adapted to general faces. See ATTRIBUTION.md. -/
 module
 
 public import BipolarBusemann.Internal.CutGlue.SeparationColouring
-
-/-!
-# The arc closures `Lset`, `Rset` of a source-sink path: cover and disjointness (packet CG2)
-
-`Lset M P` (resp. `Rset M P`) is the closure of `ulDarts ∪ P` (resp. `lrDarts ∪ α P`) under the face
-permutation on internal darts, the face permutation inside the outer arc, and the edge involution
-off the seam `P ∪ α P`.  This is the arc closure of the DLQG1 path cut
-(`pathCutLeftDarts`/`pathCutRightDarts`, Apache-2.0), on the general-face carrier.
-
-* `lset_rset_cover`: every dart lies in `Lset` or `Rset` (connectedness of the map);
-* `lset_inter_rset`: the two closures are disjoint (colouring);
-* `lset_rset_disjoint`: in particular they are disjoint off the seam.
--/
 
 @[expose] public section
 

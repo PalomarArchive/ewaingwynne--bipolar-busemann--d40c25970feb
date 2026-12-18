@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.HatPrimeFace
 
-/-!
-# `bh_hatMap'`, part 3: the root (packet BH4)
-
-`hatPrime_root`: for `ζ = shiftSeq ξ n`, the edge `leftOutHalf ζ (endId ζ 0 false)` is the active edge
-`λ_{t - n}` where `t = β_n(1)`; in particular the root `e0` of `hatMap' ζ` is `lamId ζ ((betaV ξ n 1).getD n - n).toNat`.
--/
-
 @[expose] public section
 
 noncomputable section

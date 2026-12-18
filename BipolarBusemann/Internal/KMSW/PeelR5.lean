@@ -4,13 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR4
 public import BipolarBusemann.Internal.KMSW.PeelQOK
 
-/-!
-# The pendant case of `peel_isQ1`: the plan (packet K5c, part 5)
-
-The explicit plan `pendPlan` of the pendant case, its external lists, junction-regularity (`pend_junc`),
-the deleted darts (`pend_rem_iff`) and the data of the Euler count.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

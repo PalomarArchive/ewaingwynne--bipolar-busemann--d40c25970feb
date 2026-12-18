@@ -26,10 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `x_{-i}`, `i ≥ 0`: the `i`-th (from `0`) of the boundary vertices west of and including `λ_0^-` that have
-an outgoing edge in `M_{0,∞}`, in directed order from east to west (`paper.txt:L372-381`, AUTO-3/S1-P8:
-chain vertices without outgoing edges are skipped).  `Nat.count` pins the index, so the value is `none`
-exactly when fewer than `i + 1` such vertices exist; no default vertex. -/
 def xWest (ζ : ℕ → Step) (i : ℕ) : Option ℕ := by
   classical
   exact if h : ∃ t, WestOut ζ t ∧ Nat.count (WestOut ζ) t = i then westVtx ζ h.choose else none

@@ -25,9 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The discrete-on-`none` σ-algebra on `Option LocalMap`: a set is measurable iff its preimage under `some` is
-Borel (so `none` is an isolated point).  Needed for laws and independence of random variables with values
-in `LocalMap` or `none`.  Source: `paper.txt:L927`. -/
 instance instMeasurableSpaceOptionLocalMap : MeasurableSpace (Option LocalMap) where
   MeasurableSet' S := MeasurableSet (some ⁻¹' S)
   measurableSet_empty := MeasurableSet.empty

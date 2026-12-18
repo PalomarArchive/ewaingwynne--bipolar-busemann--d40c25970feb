@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Transport.RuleDef
 
-/-!
-# Stabilisation of the rules under embeddings (packet LL-T1, deliverable T2)
-
-The rules `Rule.step`, `Rule.pred`, `Rule.succ` read only the darts at the tail `s` and at the head `T` of
-the root edge (the rotation orbits of the root and of its reverse) and the darts of the two faces adjacent to
-the root edge (the `phi`-orbits of the root and of its reverse).  A map `ι` between rooted rotation systems
-which preserves the root, `edgeInv`, the orientation, `rot` on the vertex orbits and `phi` on the face orbits
-(injectively on the face orbit of the reverse of the root) leaves all three rules unchanged.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -4,12 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.StructureCutProp
 public import DirectedDistances.DirectedPath.LongestDistance
 
-/-!
-# Infinite paths through a cut vertex, and XDP additivity (packet G1)
-
-Continuation of `StructureCutProp` with the same hypotheses (`UR_m = []`, east step at `m`, `B_{m+1}`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Quadrant

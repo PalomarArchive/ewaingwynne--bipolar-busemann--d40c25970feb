@@ -3,21 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma413BR2
 
-/-!
-# BR2 at the quiver level (packet BR2+), part 1: the canonical dictionary
-
-The committed dictionary `match_all` of `Lemma413BR2` gives, for every time `k`, *some* edge map `ι` and vertex map `ν`
-(`DictB`) between `stageN ζ k` and `stageN (Zhat ζ) (nS ζ k)`; it does not say which.  Here the invariant is
-strengthened by the canonical identification of the active edges, `CanonQ ζ k ι`:
-`ι (λ̂_i) = λ_{jdict ζ i}` for all `i ≤ nS ζ k`, where `λ̂_i = lamId (Zhat ζ) i`.
-
-* `canonQ_all`: for every `k` there are `ι ν` with `DictB` and `CanonQ ζ k ι`;
-* `canon_exists`: for every `i` there are `k, ι, ν` with `DictB`, `CanonQ` and `i ≤ nS ζ k`, `jdict ζ i ≤ k`.
-
-The step lemmas replay the proofs of `Lemma413BR2` (`match1_step`, `match_other`, `match1_to_2`, `match2_step`,
-`match2_to_1`) with the extra conjunct; the committed lemmas are used for the dictionary itself.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

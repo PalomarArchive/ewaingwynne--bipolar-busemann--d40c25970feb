@@ -3,24 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.PlaneRotPerm
 
-/-!
-# `BallDet`, G2 core: first returns of a permutation with one inserted block per cycle (packet BALLDET-F)
-
-Abstract (permutation) form of the attachment step.  `σ` is a permutation of a finite set (the rotation of the later
-stage), `O` the old elements, `P` the elements of the piece, `Top` the possible insertion corners.  Hypotheses
-(`GlueSys`): an old element that is not a corner is followed by an old element, and a cycle contains at most one
-corner.  Hence a cycle with a corner `d` is `d`, a block of non-old elements, then old elements back to `d`
-(`GlueSys.old_after`).
-
-`FRet σ Q x y`: `y` is the first return of `σ` from `x` to `Q`.  With `E = O ∪ P`:
-
-* `GlueSys.fret_old`: from an old non-corner element, the first return to `E` is the successor;
-* `GlueSys.fret_top`: from a corner `d` with an anchor `s ∈ O ∩ P` before it: the first return to `E` is the first
-  return `y` of `s` to `P` if `y` is not old, and the old successor of `d` otherwise;
-* `GlueSys.fret_new`: from a non-old element `x` of `P` with first return `y` to `P`: the first return to `E` is `y`
-  if `y` is not old, and the old successor of the corner of the cycle otherwise.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

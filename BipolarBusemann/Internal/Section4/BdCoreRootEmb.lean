@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.Section4.BdCoreRoot
 public import BipolarBusemann.Internal.Section4.BdCoreRootHat
 public import BipolarBusemann.Internal.Quadrant.Persist
 
-/-!
-# The rightmost out-edge at the root `λ_n^-` of `M_{n,∞}`, inside `M_{0,∞}` (packet BD-CORE, root closure)
-
-The stage `s` of `ζ_n` embeds in the stage `S` of `ζ_0` run `n` steps longer (`EmbV`).  At the vertex `r = ψ 0`
-(`= λ_n^-`) every present out-dart of `S` is the image of a present out-dart of `s` at the source vertex `0`
-(this is `CmpCtx.hmin`).  The non-zero ones are not rightmost in `S` (their right neighbour in `s` is a present
-out-dart, and the rotation is transported off the outer cycle of `s`), and the image of the dart `0` is rightmost
-(`bd_root_F3`).  Hence `rightOutHalf ζ_0 λ_n^- = λ_n`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetGlueChain
 
-/-!
-# `h1`, pre-step 1: the glued restriction with flags on the new piece (packet H1-pre)
-
-Flagged copies of `restrPartIso_of_dartMap`, `restrPartIso_glue`, `restrPartIso_glue_chain`.  The pieces `D`, `D'`
-carry flag sets `X`, `X'` (edges treated as missing, in addition to the edges that are missing in the stages), and the
-glued restrictions to `Old ∪ D`, `Old ∪ D'` keep the same flags `X`, `X'`.
-
-* `restrPartIso_of_dartMap_flagged`: the parity hypothesis is only required at unflagged darts.
-* `restrPartIso_glue_flagged`: the flags of the old edges are compared by `hflag` (the old edges may belong to `X`,
-  `X'`); on the new darts the flags are those of the piece.  No `hpres` hypothesis is needed: a flagged new dart needs
-  no parity.
-* `restrPartIso_glue_chain_flagged`: the same with the shared edges read off as a first-return chain.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

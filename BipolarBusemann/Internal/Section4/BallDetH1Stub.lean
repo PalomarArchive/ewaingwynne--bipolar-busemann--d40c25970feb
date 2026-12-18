@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH2SFinal
 
-/-!
-# `h1`: stubs of `M_{n,∞}` at an arbitrary time (packet H1, east-time tools)
-
-`BallDetH2RUL.stub_image` (west times) uses that the upper-left lists of `stageN ζ₀ (n+m)` and `stageN ζ' m` have the
-same length.  At an east time `n = τ_k = η_k` this fails: `T.UL` is a long list and the stubs of `M_{n,∞}` (the edges
-of `β_n^L`) are sent by the stage embedding to the **old upper-left edges of `T`** consumed by the face steps.
-
-* `stub_image_east`: the image of an edge of the left list of a face step `t` of `ζ'` is on the left list of the face
-  step `n + t` of `Z = ζ₀`, and not in the image of the upper-left list of `ζ'` (so it is a new stub or an old
-  upper-left edge of `T`); no hypothesis on `T`.
-* `stub_prime_east`: such a stub is in the closed left side of `β_n`, and its image is an edge of `PrimeEdges ξ n`.
--/
-
 @[expose] public section
 
 noncomputable section

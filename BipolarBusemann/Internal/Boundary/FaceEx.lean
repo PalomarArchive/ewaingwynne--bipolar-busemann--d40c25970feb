@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.FaceExTransport
 
-/-!
-# Lemma 2.13, submap: faces exist under `VertexExh` (packet IN5, FS-ex)
-
-On `VertexExh ξ`, every edge `λ_t` has a face on its left and a face on its right
-(`faceLeftOf ξ t` and `faceRightOf ξ t` are `some`).  More generally, `faceSidePlane_nonouter`:
-if the dart of `λ_t` is off the outer cycle in some stage, the face exists and is read off that stage.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

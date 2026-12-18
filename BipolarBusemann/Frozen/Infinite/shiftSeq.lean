@@ -24,8 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The increments `ξ (a + 1), ξ (a + 2), …` of a two-sided step sequence, as a one-sided sequence: the
-increments of `Z|[a, ∞)` (`paper.txt:L847-856`, `paper.txt:L711-712`). -/
 def shiftSeq (ξ : ℤ → Step) (a : ℤ) : ℕ → Step := fun i => ξ (a + i + 1)
 
 end BipolarBusemann

@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.PlaneSubExists
 
-/-!
-# Plane sub-maps: existence of the ball limit (packet BH2), main statement
-
-`planeSubBall_exists`: on `VertexExh ξ`, `planeSubBall ξ E X root` is defined for every edge set `E` of times
-containing the root and every flag set `X`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -29,10 +29,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The infinite rooted map obtained from the restriction of the half-plane map `M_{0,∞}` built from `ζ` to the
-edges with ids in `D`, with the edges `Xm` flagged missing and rooted at the tail dart of the edge with id `e0`:
-its radius-`r` ball is the ball of the stage restriction for all large `k` (AUTO-9); `none` if there is
-no such point or it is not unique.  The flags of the missing edges of `M_{0,∞}` come from the stage. -/
 def ballOfSub (ζ : ℕ → Step) (D Xm : Set ℕ) (e0 : ℕ) : Option LocalMap :=
   localOfRel fun r c => ∀ᶠ k in Filter.atTop, IsBallAtSub r (stageN ζ k) D Xm (2 * e0) c
 

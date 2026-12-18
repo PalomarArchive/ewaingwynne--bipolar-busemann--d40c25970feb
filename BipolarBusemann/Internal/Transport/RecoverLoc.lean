@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Transport.RecoverStage
 public import BipolarBusemann.Internal.LocalLimit.BallExhaust
 
-/-!
-# Face orbits are stable under the embedding of stages (packet LL-T3)
-
-If a dart `x` of a stage `s` is not on the outer cycle, its whole `phi`-orbit is not on the outer cycle, and
-an embedding `s ↪ S` (`Loc`) maps this orbit onto the `phi`-orbit of the image.  Hence the face orbit of the
-image has length at most `orderOf (phiOf hs)`, independently of the larger stage `S`.  This gives the bound
-`M` used for `Rule.readGood_of_orbits`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH1AChain2
 
-/-!
-# `h1`, Stage A: the downward assembly from a root on the shared path (packet H1-B)
-
-`restrPartIso_glue_ulchain_root_flagged`: as `restrPartIso_glue_ulchain_flagged`, but the root dart is the forward dart
-of the last shared edge `P[|P| - 1]` (for Stage A with `β_n(1) = λ'_0`: the root edge is the old active edge `λ_n`, the
-last edge of `T.UL`).  Then `f₂` fixes the root dart for free (`RestrSpec.root`), and no hypothesis about the first return
-from the root is needed: the fixed darts propagate down `P` by injectivity of the first return.  The case `|P| = 1`
-is included.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

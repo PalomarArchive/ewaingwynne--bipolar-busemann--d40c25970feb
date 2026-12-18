@@ -3,23 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreArcAeBasic
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 2, part 2: the root anchors (sector argument)
-
-For an infinite geodesic `pm` from a boundary vertex `x` without a face on both sides (J1), at a stage `K`
-where `x` is frozen and carries at most one outer dart (`OuterOne`):
-
-* `root_anchor_right`: the first return of the rotation to the closed right side of `pm` from the root dart
-  `2 * pm 0` is the reverse of the outer dart `c` ending at `x`;
-* `root_anchor_left`: the first return to the closed left side of `pm` from the outer dart `w` starting at `x`
-  is the root dart `2 * pm 0`.
-
-Proof (sector argument): the darts strictly between are not outer (outer uniqueness), so the wedge faces
-between consecutive darts are recorded faces; starting from the face on the left (resp. right) of `pm 0` they
-are all left (resp. right) faces of `pm`, being adjacent across edges off `pm`; an edge of the other closed
-side in the sector would have a face on both sides of `pm`.
--/
-
 @[expose] public section
 
 noncomputable section

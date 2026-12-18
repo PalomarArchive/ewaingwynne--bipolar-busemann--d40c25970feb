@@ -7,15 +7,6 @@ public import BipolarBusemann.Internal.Section4.BdDictG1
 public import BipolarBusemann.Internal.Section4.CoalMainY
 public import BipolarBusemann.Frozen.Quadrant.qGeodY
 
-/-!
-# `HQuadCompare` (packet T6bF-2), part 2: the `y`-geodesics of `M_{0,∞}` and of the quadrant `M̂_{0,∞}`
-
-`ae_qGeodY_hat`: almost surely, for every `j`, the vertex `y_j` of `M̂_{0,∞}` is a reachable vertex `a` of the
-quadrant map, `y_j` of `M_{0,∞}` is its image `hatToHalf0 a`, and the q-most geodesic from `y_j` in `M_{0,∞}` is the
-image `hatEdgeId ξ 0 ∘ q` of the q-most geodesic `q` from `a` in the quadrant (C3a with the barrier equality and
-no-leak).
--/
-
 @[expose] public section
 
 noncomputable section

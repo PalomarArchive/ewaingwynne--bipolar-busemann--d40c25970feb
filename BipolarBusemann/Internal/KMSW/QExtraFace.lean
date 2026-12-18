@@ -3,12 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.QExtra
 
-/-!
-# Extra list-level invariants for `Q`: the face step (packet K4a)
-
-Preservation of `QExtra` under `KState.stepFace`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

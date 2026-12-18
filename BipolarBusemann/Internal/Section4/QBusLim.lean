@@ -5,28 +5,6 @@ public import BipolarBusemann.Internal.Section4.QBusLimVtx
 public import BipolarBusemann.Internal.Section4.QBusAe
 public import BipolarBusemann.Frozen.Infinite.shiftSeq
 
-/-!
-# QB2: the measurable Busemann function `busLim` and its uniqueness (packet QB2)
-
-The Busemann function along a boundary family `u` of the quiver `HalfPlane ζ`, as an explicit
-(`ecLim`-style) functional of the walk `ζ`: `busAlong X ζ e a b` is the eventually constant value of
-`XDP(a, e_{m+1}) - XDP(b, e_{m+1})` (both distances finite), `e : ℕ → Option ℕ` the vertex ids of a
-target sequence (`eastVtx ζ` for `busLim`, `busLimY`, `busLimZ`; the cut vertices `qbCutSeq ζ` for the
-quadrant map), and `0` if there is no such value.  Every distance is taken in the named carrier
-`V := HalfPlane ζ` (ERRATA R6, F7).
-
-* `measurable_busAlong`, `measurable_busLim`, `measurable_busLimY`, `measurable_busLimZ`,
-  `measurable_busLim_shift`, `measurable_busLimY_shift`, `measurable_busLimZ_shift`:
-  measurability (everywhere, no a.s. input), via the EC lemma `Meas.measurable_ecLim`.
-* `busAlong_eq_of_isBusemann`: **uniqueness**.  If the target sequence `seqOf ζ e` is an admissible
-  sequence for the family `u` and `U` is a Busemann function of `u` (`IsBusemann`), then
-  `U k = busAlong X ζ e (u k) (u 0)`.  `isBusemann_busAlong` repackages: `busAlong` is a Busemann function
-  as soon as one exists.
-* `busAlong_cut_eq_qbBus`, `ae_busAlong_cut_east`, `ae_busAlong_cut_left`: for a quadrant walk, the
-  cut vertex target gives the QB1 function `qbBus`, hence `busAlong` is the Busemann function of every
-  boundary family, almost surely, with `qbSeq ζ` an admissible sequence.
--/
-
 @[expose] public section
 
 noncomputable section

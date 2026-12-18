@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.PlaneSubMain
 public import BipolarBusemann.Internal.Section4.MirrorClassLabel
 
-/-!
-# Stability and degenerate cases of `planeSubBall` (packet T3b)
-
-* `planeSubBall_spec`: unfolding `planeSubBall = some x`;
-* `planeSubBall_eq_none`: if the root time is not in the edge set, there is no limit;
-* `planeSub_exists_ksub`, `planeSub_hcls`: the restriction of a stage exists and has a stage-independent ball
-  beyond an interior stage (a re-statement, for later reuse, of the inline argument of `planeSubBall_exists`);
-* `planeSub_class_stable`: for `planeSubBall ξ E X root = some x`, the radius-`r` ball class of the restriction
-  of every stage `m_{a,a+k}` with `a` very negative and `a + k` very positive is `x.1 r`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -10,17 +10,6 @@ public import BipolarBusemann.Frozen.Maps.Rep
 public import BipolarBusemann.Frozen.Maps.leftLen
 public import BipolarBusemann.Frozen.Maps.rightLen
 
-/-!
-# `DIso` transport of bipolarity and of the boundary lengths (packet CG6, part 6)
-
-For an isomorphism `h : DIso M M'`:
-
-* `isBipolar_of_diso`: `IsBipolar M → IsBipolar M'`;
-* `leftLen_diso`, `rightLen_diso`: the boundary lengths agree;
-* `exists_rep_of_bipolar`: a bipolar map `M'` on `Fin N'` is isomorphic to a representative
-  `Rep n ℓ r` (the dart count is even, as `edgeInv` has no fixed point).
--/
-
 @[expose] public section
 
 noncomputable section

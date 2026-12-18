@@ -6,13 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamAcyclic
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 13): the poles
-
-The glue has exactly one source, the image of the source of `A` (equivalently of `B`), and exactly one
-sink, the image of the sink of `A` (equivalently of `B`).
--/
-
 @[expose] public section
 
 noncomputable section

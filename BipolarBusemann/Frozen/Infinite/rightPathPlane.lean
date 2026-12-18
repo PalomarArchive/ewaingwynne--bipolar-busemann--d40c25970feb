@@ -26,7 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The times of the edges of the rightmost directed path in `M_{-∞,∞}` from `p` to `∞` (`paper.txt:L316-333`). -/
 def rightPathPlane (ξ : ℤ → Step) : ℕ → ℤ × Bool → Option ℤ
   | 0, p => rightOutPlane ξ p.1 p.2
   | n + 1, p => (rightOutPlane ξ p.1 p.2).bind fun t => rightPathPlane ξ n (t, true)

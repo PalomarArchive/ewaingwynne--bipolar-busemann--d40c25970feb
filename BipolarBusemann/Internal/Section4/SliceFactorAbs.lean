@@ -103,7 +103,6 @@ theorem exists_measurable_factor {Ω α β : Type*} [MeasurableSpace Ω] [Standa
       exact Set.disjoint_left.1 (hdisj b') this hmem'
     exact (hΦS _ _ hmem).symm
 
-/-- The interface statement (§4 of `chain47-interface.md`), with the extra `[Nonempty β]`. -/
 theorem exists_measurable_factor_ae {Ω α β : Type*} [MeasurableSpace Ω] [StandardBorelSpace Ω]
     [MeasurableSpace α] [StandardBorelSpace α] [MeasurableSpace β] [Countable β]
     [MeasurableSingletonClass β] [Nonempty β]

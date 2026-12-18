@@ -29,12 +29,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `p` is the leftmost (`left = true`) or rightmost (`left = false`) XDP geodesic in `M_{0,∞}` from `x` to `∞`
-(Definition 3.5, `paper.txt:L1586-1598`), literally: an XDP geodesic such that every other XDP geodesic from `x` to `∞`
-lies in the closed region to the right (resp. left) of `p` **and** to the left (resp. right) of the rightmost (resp.
-leftmost) directed path from `x` to `∞` (`BetweenEdgesHalf`; both bounding paths included).  The barrier clause is
-now explicit: it is not implied when `x` is off the external face (it is for starts on the external face), contrary to
-the claim of the earlier version of this docstring. -/
 def IsQMostGeodesic (left : Bool) (X : XDPKind) (ζ : ℕ → Step) (x : ℕ) (p : ℕ → ℕ) : Prop :=
   IsInfGeodesic X ζ x p ∧ ∀ p', IsInfGeodesic X ζ x p' → ∀ i, p' i ∈
     BetweenEdgesHalf ζ (Set.range p) (if left then rightPathEdgesHalf ζ x else leftPathEdgesHalf ζ x) (!left)

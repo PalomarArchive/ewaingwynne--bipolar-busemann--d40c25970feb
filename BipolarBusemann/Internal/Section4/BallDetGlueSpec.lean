@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetIso
 
-/-!
-# `BallDet`, G4 tools: dart-level reading of a `RestrPartIso` (packet BALLDET-F)
-
-* `StageNext.unique`, and the closure properties of `SideReachId` (the radius-`j` reach of a restriction, on dart
-  ids): monotone, closed under the first return (`SideReachId.next`), under first returns along the stage orbit
-  (`SideReachId.orbit`: restrictions have the rotation cycles of the stage), and `d ↦ d xor 1` raises the radius by
-  one.
-* `RestrSpec R s s' D X D' X' ρ ρ' f`: the dart map `f` carries first returns to first returns, is injective,
-  commutes with the edge involution, and preserves flags and parity, on the radius-`R` reach.
-* `restrSpec_of_restrPartIso`: a `RestrPartIso` satisfies `RestrSpec` (non-vacuity: `RestrPartIso.refl`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

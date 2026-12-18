@@ -9,16 +9,6 @@ public import BipolarBusemann.Frozen.Maps.instMeasurableSpaceOptionMapWM
 public import BipolarBusemann.Frozen.Maps.instCountableMapWM
 public import BipolarBusemann.Frozen.Local.instMeasurableSpaceOptionLocalMap
 
-/-!
-# Prop 3.7, a measurable limit map into `Option LocalMap` (packet G6b; G5)
-
-For any family `g r : Option MapWM → Option BallClass` of partial "ball readings" of finite sides,
-`lamLim g` sends a sequence `σ` of finite sides to the point `y` of `LocalMap` such that for every `r`
-the defined readings `g r (σ s)` are eventually equal to the radius-`r` ball of `y` and occur
-infinitely often (and to `none` if there is no such point).  It is measurable
-(`measurable_lamLim`), by the cylinder pattern of `Phi.measurable_ball`.
--/
-
 @[expose] public section
 
 noncomputable section

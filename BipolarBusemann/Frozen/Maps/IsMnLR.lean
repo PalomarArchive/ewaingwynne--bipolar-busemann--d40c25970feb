@@ -26,8 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `M` is (a representative of) an element of `M_{n,ℓ,r}`: a bipolar map with `n` edges (`2n`
-darts), left boundary length `ℓ` and right boundary length `r` (Definition 1.3, `paper.txt:L183-185`). -/
 def IsMnLR (n ℓ r : ℕ) (M : DirectedMapWithMissing (Fin (2 * n))) : Prop :=
   IsBipolar M ∧ leftLen M = ℓ ∧ rightLen M = r
 

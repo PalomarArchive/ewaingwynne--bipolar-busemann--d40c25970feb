@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreChain
 
-/-!
-# Rigidity core (packet RIGID-CORE), part 2: the outer arcs are transported (`SegArcCore`, two-walk part)
-
-* `ArcFacts left X ζ`: the single-walk facts about the outer arcs `B` of the slices on a side of `P_m`, at late
-  stages: the arcs of consecutive slices follow each other on the outer face of the side restriction, starting
-  from the root dart (`ArcR`, `ArcL`).
-* `SegArcCoreOn Good left X`: the statement `SegArcCore left X` with the good set `SliceGood3 left X` replaced
-  by `Good` (`segArcCore_iff`: `SegArcCore left X` is `SegArcCoreOn (SliceGood3 left X) left X`).
-* `segArcCoreOn_arcFacts`: **the arc core holds on the walks satisfying `SliceGood3` and `ArcFacts`**.  The
-  proof is the induction along the slices of the side: the arc of the first slice is found from the root dart,
-  the arc of the next slice from the arc of the previous one (`arcR_transport`, `arcL_transport`).
--/
-
 @[expose] public section
 
 noncomputable section

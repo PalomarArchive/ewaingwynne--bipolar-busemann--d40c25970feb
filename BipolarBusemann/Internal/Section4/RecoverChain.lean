@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RecoverRule
 
-/-!
-# Half-plane recovery (packet W1): the chain condition and its transport
-
-`CondH A ρ k s`: the chain of `k` moves R3 from the root of `A` reads inside the radius-`ρ` ball (with the
-one-sided face reads `phiL`, `phiR`) and the step R1 at its end is `s`.  The condition is a function of the
-radius-`ρ` ball (`condH_ball_iff`) and is invariant under isomorphisms (`CondH.of_iso`).
--/
-
 @[expose] public section
 
 noncomputable section

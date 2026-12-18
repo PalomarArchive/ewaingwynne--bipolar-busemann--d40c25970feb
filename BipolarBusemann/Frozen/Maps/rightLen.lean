@@ -23,9 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The number of edges on the right boundary of the external face: the present backward darts on the
-external face, i.e. the edges oriented with the external face on their right (Definition 2.2;
-`paper.txt:L573-587`). -/
 def rightLen {N : ℕ} (M : DirectedMapWithMissing (Fin N)) : ℕ :=
   Nat.card {e : Fin N // M.IsOuter e ∧ ¬ M.missing e ∧ ¬ M.tail e}
 

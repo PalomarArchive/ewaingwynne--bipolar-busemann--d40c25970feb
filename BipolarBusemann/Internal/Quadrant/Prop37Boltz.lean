@@ -9,16 +9,6 @@ public import BipolarBusemann.Internal.KMSW.Cor26Main
 public import BipolarBusemann.Frozen.Maps.Weights_lawMLR
 public import BipolarBusemann.Frozen.Maps.Weights_massMLR
 
-/-!
-# Prop 3.7, step 6: admissible past words and the Boltzmann map (packet G5; S37.4)
-
-`clsAll u : Option MAll` is the class of `KMSW(u.dropLast)` of a past word `u`.  For each `ℓ, r ≥ 1`
-the map `ι : MLR ℓ r → List Step`, `ω ↦ (cone walk of ω) ++ [east]` is an injection whose range is
-the set of admissible past words of endpoint `(ℓ, -r)` (for `r ≤ k`), `clsAll (ι ω) = ω`, and
-`ν(ι ω) = c^{|ω|} weight(ω)`: the weights of the past words are the Boltzmann weights of
-Definition 2.17 (`tsum_pastWords`, the sum identity used with Lemma 2.19).
--/
-
 @[expose] public section
 
 noncomputable section

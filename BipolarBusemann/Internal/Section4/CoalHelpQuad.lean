@@ -6,20 +6,6 @@ public import BipolarBusemann.Internal.Section4.CoalHelpFin
 public import BipolarBusemann.Internal.Quadrant.InfGeodLocalLeftMain
 public import BipolarBusemann.Internal.Quadrant.InfGeodPrefix
 
-/-!
-# Deterministic helpers for coalescence (packet B8a-1), part 3: frames of a suffix
-
-For a good sample path `ζ` and an infinite geodesic `p` from `x` that is the glued geodesic of a base `b`
-(`exists_infGeodesicHP_prefix`), the suffix `p (i + ·)` is the glued geodesic of the base `suffixBase`
-of the middle vertex: its frames over the later cut times are the suffixes of the frames of `b`.
-
-* `isQMostHP_of_prefix`: the glued geodesic of a base is q-most (the first half of
-  `exists_unique_qmost_of_barrierLink`, for an arbitrary base);
-* `frame_bridge`: the dart list of a frame represents the glued geodesic on the old edges;
-* `suffixBase`, `exists_suffixFrameData`: the frame of the suffix base at a later cut, whose geodesic is
-  the suffix `F2.g.drop i` of the geodesic of the frame of `b` (finite lemma `barGeod_drop`).
--/
-
 @[expose] public section
 
 noncomputable section

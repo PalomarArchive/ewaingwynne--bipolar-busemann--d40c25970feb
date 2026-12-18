@@ -3,21 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetGlueChain
 
-/-!
-# `BallDet`, clause 3: the old stage at its top boundary (packet BALLDET-F)
-
-`T` a reachable state, `L = T.active :: T.UR` (the old active edge followed by the upper-right stubs: a directed
-path, `urV T = L.map head`).
-
-* `ur_chain_rot`: at the head of `L[i]`, the rotation of `T` leads from the reverse dart of `L[i]` to the forward
-  dart of the next edge `T.UR[i]` through darts that are not top darts and are not darts of `L`.
-* `stage_chain_next`: hence in every later stage `S` and for every piece `D` whose old edges are the edges of `L`,
-  the first return of `S` to `D` from the reverse dart of `L[i]` is the forward dart of `L[i+1]` (the chain
-  hypotheses `hch` of `restrPartIso_glue_chain`).
-* `west_anchor`: if `T.UL = [T.active]` (a west time), every top dart of `T` has a dart of `L` at its vertex (the
-  hypothesis `hanc`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Boundary.TimesEmb
 public import BipolarBusemann.Frozen.Walk.ZwalkN
 
-/-!
-# Lemma 2.13, boundaries: consumption of the upper-right boundary (packet IN2, deterministic part)
-
-`UR` evolves by east steps (pop the head, which becomes the new active edge) and face steps (prepend
-`y` new ids).  Hence an edge at depth `p` of `UR (stageN ζ N)` is, at each later stage `N + m`, either
-already activated (its id is `lamId ζ k`, `N < k ≤ N + m`) or still in `UR` at depth
-`p + R(N+m) - R(N)`, where `R = (ZwalkN ζ ·).2`.  Consequently the edge is activated as soon as
-`R(N+m) - R(N) ≤ -(p+1)`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

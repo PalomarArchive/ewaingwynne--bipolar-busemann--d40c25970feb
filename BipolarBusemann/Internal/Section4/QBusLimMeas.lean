@@ -11,23 +11,6 @@ public import BipolarBusemann.Frozen.Infinite.IsActiveEdge
 public import BipolarBusemann.Frozen.Infinite.lamId
 public import BipolarBusemann.Internal.LocalLimit.MeasBall
 
-/-!
-# QB2: measurability of the distances in the quiver `HalfPlane ζ` (packet QB2)
-
-For a quadrant (or half-plane) walk `ζ : ℕ → Step` the vertex set of `HalfPlane ζ` is `ℕ`; only the
-quiver depends on `ζ`.  Every distance statement names the carrier `V := HalfPlane ζ` (ERRATA R6, F7).
-
-* `QbMeasOpt g`: an `Option α`-valued function of the walk with measurable level sets `{g = some c}`.
-  Closed under `bind` (`QbMeasOpt.bind`) and under eventual limits of stage readings
-  (`qbMeasOpt_evLim`, the EC pattern of `Meas.measurableSet_eventually`).
-* `qbMeasOpt_edgeEnd`: the edge endpoints `edgeEnd ζ e σ`; `measurableSet_qbAdj`: adjacency in
-  `HalfPlane ζ` is a measurable event, for each pair of vertices.
-* `measurableSet_qbWalk`: "there is a directed path of length `n`" is measurable.
-* `measurableSet_fin_eq`: `ζ ↦ XDPKind.fin? (V := HalfPlane ζ) X a b` has measurable level sets, for
-  both XDP kinds.  The proof needs no a.s. input: both `LDP = n` and `SDP = n` are determined by the
-  countably many events "there is a path of length `m`".
--/
-
 @[expose] public section
 
 noncomputable section

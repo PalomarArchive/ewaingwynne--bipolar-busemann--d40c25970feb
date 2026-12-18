@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma413Rot
 
-/-!
-# Lemma 4.13 (packet B3F), BR2: the dictionary `DictB` along the steps
-
-* `dict_stepOther`: a step of `s` that creates no edge of `D` and does not activate an edge of the image of
-  `ι` (an `S_2` step) keeps the dictionary with the same `ŝ`;
-* `dict_stepEast`, `dict_stepFace`: the same step applied to `s` and to `ŝ` (an `S_1` step) extends the
-  dictionary (`extMap`: the new edge and vertex ids correspond in order), provided the upper-right lists
-  correspond and, for a face step, the consumed edges lie in the corresponding blocks of the upper-left
-  lists.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

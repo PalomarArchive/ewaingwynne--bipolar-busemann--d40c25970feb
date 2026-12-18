@@ -29,8 +29,7 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 namespace BipolarBusemann
 
 open Classical in
-/-- The class of the radius-`r` stub ball of a rooted flagged rotation system.  Source: `paper.txt:L927`
-([BG25, Def. 3.8]; AUTO-6). -/
+
 def ballCls {D : Type} [Fintype D] [DecidableEq D] (A : RFMapOn D) (r : ℕ) : BallClass :=
   (A.ball r).cls
 

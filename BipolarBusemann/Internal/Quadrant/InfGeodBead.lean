@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Quadrant.StructureCutXdp
 public import BipolarBusemann.Internal.Quadrant.StructureBeadReach
 public import BipolarBusemann.Internal.Quadrant.StructureBead
 
-/-!
-# Directed paths between bead vertices stay in the bead (packet G4, part 1)
-
-For an `A ∩ B` time `m + 1` (`n = m + 1`), a directed path of the quadrant map between two vertices of
-the bead `M̂_{0,n-1}` (ids `< (stageN ζ m).nv`) only visits vertices `< (stageN ζ m).nv`
-(`path_vertices_lt`), and an active edge with both endpoints in the bead is an edge of the stage `m`
-(`edge_lt_of_ends`).  Consequently the XDP distance between two bead vertices only depends on the bead.
--/
-
 @[expose] public section
 
 noncomputable section

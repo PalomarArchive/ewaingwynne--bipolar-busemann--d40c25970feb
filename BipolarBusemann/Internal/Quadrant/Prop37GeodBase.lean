@@ -7,19 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.InfGeodLocalMain
 public import BipolarBusemann.Internal.Quadrant.InfGeodLocalLeftMain
 
-/-!
-# Prop 3.7, geometry, step 1: the q-most geodesic from a base at an arbitrary cut (packet G5b; S37.5)
-
-The committed `exists_infGeodesicHP_prefix` chooses its own base cut `m0`.  Here the base bead is an
-argument, so the prefix property can be used for the bead of any cut time (by taking the base to be that
-bead):
-
-* `exists_prefix_of_base`: for a base `b` at a cut `m0` there is an infinite geodesic `p` from `x`
-  whose edges are a prefix of the geodesic edges of every frame of `b` at a later cut;
-* `qmost_of_prefix`: under the barrier link such a `p` is the q-most geodesic;
-* `barrierLink_of_good`: the barrier link holds for every good sample path.
--/
-
 @[expose] public section
 
 noncomputable section

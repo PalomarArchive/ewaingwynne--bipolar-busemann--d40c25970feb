@@ -6,22 +6,6 @@ public import BipolarBusemann.Internal.Section4.Lemma413Perm
 public import BipolarBusemann.Internal.Quadrant.Prop37BallStab
 public import BipolarBusemann.Internal.KMSW.QBridge
 
-/-!
-# Lemma 4.13 (packet B3F), BR2: from an edge/vertex dictionary to the rotation of the restriction
-
-`DictB s ŝ D ι ν`: a static dictionary between the states `ŝ` and `s`: `ι` is a bijection of the edge ids of
-`ŝ` onto the edge ids of `s` in `D`, `ν` an injection of vertex ids, the edge records correspond, every
-recorded face of `ŝ` is (through `ι`) a recorded face of `s`, the lower-right lists correspond and `ŝ` has
-no lower-left edge.
-
-`stageMatch_of_dict`: such a dictionary makes `ŝ` the restriction of `s` to `D` (`StageMatch`).  The rotation
-of the restriction (the first return of the rotation of `s` to the darts of `D`) and the rotation of `ŝ`
-agree at every dart of `ŝ` on a recorded face (one rotation step, since the face cycle is the same), have
-the same orbits (the vertices), and every vertex carries at most two darts of the external cycle of `ŝ`
-(one forward on the upper boundary path, one backward on the lower-right path); hence they are equal by
-`perm_eq_of_agree_off`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

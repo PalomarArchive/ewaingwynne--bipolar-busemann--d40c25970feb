@@ -27,9 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The `m`-th edge (from the west, `m ≥ 0`) of the upper-left boundary of `m_{0,k}`, as `k → ∞`: the edge
-id that stays at position `m` of `∂^L m_{0,k}` for all large `k` (the edges of `∂^L m_{0,k}` that stay
-form the left boundary of the quadrant map, S3-P5, `paper.txt:L1479-1485, L1536-1540`); `none` if there is none. -/
 def ulEntry (ζ : ℕ → Step) (m : ℕ) : Option ℕ := evLim fun k => (stageN ζ k).UL[m]?
 
 end BipolarBusemann

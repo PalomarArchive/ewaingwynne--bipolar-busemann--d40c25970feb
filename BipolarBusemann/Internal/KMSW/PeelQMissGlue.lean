@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelQMiss
 
-/-!
-# `glue ∘ peel = id` in the case `missingize` (packet K5b, part 3)
-
-`glue (missN M l) east` is isomorphic to `M`: `UR` of `missN M l` is nonempty, so the east step adds no dart
-and makes `l` present again.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

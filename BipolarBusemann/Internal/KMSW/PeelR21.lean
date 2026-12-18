@@ -5,14 +5,6 @@ public import BipolarBusemann.Internal.KMSW.PeelR20
 public import BipolarBusemann.Internal.KMSW.PeelR11
 public import BipolarBusemann.Internal.KMSW.GlueStepFace
 
-/-!
-# The face case: `glue (peel M) ≅ M` (packet K5c, part 21)
-
-`FaceHyp.glue_peel`: gluing the face back onto the peeled map `mkMap` of `facePlan` gives a marked map
-isomorphic to `M`.  The new forward darts `newF` are the deleted run `l :: T`, the new backward darts `newB`
-the reversed `α`-images (`newF_rv`, `newB_rv`).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

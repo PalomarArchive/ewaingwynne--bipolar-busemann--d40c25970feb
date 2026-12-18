@@ -26,9 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The normalizing constant `C_{n,ℓ,r} = ∑_{m ∈ M_{n,ℓ,r}} ∏_{a,b} ω_{a,b}^{f_{a,b}(m)}` of (1.2), as an
-element of `ℝ≥0∞` (`paper.txt:L197-203`).  The set is finite, so the value is finite; the paper's
-standing premise `C_{n,ℓ,r} > 0` (footnote 4, `paper.txt:L219-220`) is NOT built in. -/
 def Weights.massMn (W : Weights) (n ℓ r : ℕ) : ℝ≥0∞ := ∑' m : Mnlr n ℓ r, (weight W.ω m : ℝ≥0∞)
 
 end BipolarBusemann

@@ -7,13 +7,6 @@ public import BipolarBusemann.Frozen.Maps.IsBipolar
 public import BipolarBusemann.Frozen.Maps.leftLen
 public import BipolarBusemann.Frozen.Maps.rightLen
 
-/-!
-# Final marked maps are bipolar maps (packet K4b)
-
-For `M : QMap (Fin N)` with `IsFinal M`, the completed map `M.B` is a bipolar map (`IsBipolar`), and the
-lengths of the left and right boundary of the external face are `|UL|` and `|LR|`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

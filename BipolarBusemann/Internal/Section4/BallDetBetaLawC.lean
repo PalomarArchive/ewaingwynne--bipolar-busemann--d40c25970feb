@@ -3,21 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetBetaLawP
 
-/-!
-# `BallDet`, G3: the rotation law at the darts of `C`, away from the lower-left boundary (packet BALLDET-F, round 3)
-
-Setting of `BallDetBetaLaw`.
-
-`beta_law_inC_inner` (**`LinC`**, except at the reverse darts of the lower-left stubs): from a dart `d` of
-`C = PrimeEdges ξ n` that is not a dart of `A` and is not the reverse dart of an edge of the lower-left list of the
-stage, at a frozen vertex, the first return `y` of the stage to `C` is the first return to `C ∪ A`, and `y` is not
-the root dart `ρC` of `C` (the forward dart of the image of an edge of `M(ẑ)`): the face on the left of `d` is a face
-of `M̂'`, hence the rotation successor of `d` is a dart of `C` with this face on its right, which the root dart is not.
-
-The remaining case of `LinC` (the reverse dart of a lower-left stub: the corner of the outer face of `M_{0,∞}` on
-the lower-left boundary `β_n^L`) is not proved; see the report.
--/
-
 @[expose] public section
 
 noncomputable section

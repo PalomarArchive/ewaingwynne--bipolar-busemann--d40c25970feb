@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Infinite.EmbDef
 
-/-!
-# Stage embedding across starts: the right boundary of a new face (packet LL-B1)
-
-`rbd S x i` is the `i`-th edge (from the west, `i ≤ x`) of the right boundary of the face created by
-`S.stepFace x y`: the new missing lower-left edges first, then the consumed edges of `UL`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

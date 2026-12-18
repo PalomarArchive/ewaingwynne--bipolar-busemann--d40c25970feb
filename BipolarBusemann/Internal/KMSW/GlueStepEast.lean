@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.GlueStepBase
 
-/-!
-# The step relation for the east step (packet K4b, deliverable 4)
-
-`kmapQ (s.step east) ≅ glue (kmapQ s) east`, in the two cases (1)(a) (`UR ≠ []`, an existing missing edge
-becomes present) and (1)(b) (`UR = []`, a new pendant edge).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

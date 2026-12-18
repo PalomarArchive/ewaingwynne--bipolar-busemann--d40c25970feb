@@ -6,20 +6,6 @@ public import BipolarBusemann.Internal.Transport.RecoverLoc
 public import BipolarBusemann.Internal.LocalLimit.ExhaustMain
 public import BipolarBusemann.Frozen.Local.ballOfPlane
 
-/-!
-# Walk recovery `WR` (packet LL-T3)
-
-* `phiAt_ballOfPlane`: on `VertexExh ξ`, the step recovered at every time `n ∈ ℤ` from the plane map of `ξ` is
-  `ξ n`;
-* `phi_ballOfPlane`: hence `Phi (ballOfPlane ξ 0) = ξ` on `VertexExh ξ`;
-* `ae_phi_ballOfPlane`: almost surely, `∀ m, ballOfPlane ξ 0 = some m → Phi m = some ξ`.
-
-The proof reads the rules on the window maps `planeA ξ K`.  Soundness: for every radius `ρ` the radius-`ρ` ball
-of the plane map is that of `planeA ξ K` for `K` large (Lemma DC (ii)), the chain of moves of any representative
-is then the chain of the roots `λ_{±i}` (`one_step`, from `rules_stage`) and the step read is `ξ n`.
-Completeness: the read sets of the chain stay in a ball whose radius does not depend on `K` (`readGood_stable`).
--/
-
 @[expose] public section
 
 noncomputable section

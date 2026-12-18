@@ -28,8 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The ball class of a rooted flagged rotation system on any finite dart type (transport to `Fin |D|`).
-Source: `paper.txt:L927`. -/
 def RFMapOn.cls {D : Type} [Fintype D] [DecidableEq D] (A : RFMapOn D) : BallClass :=
   Quotient.mk rfSetoid ⟨Fintype.card D, A.map (Fintype.equivFin D)⟩
 

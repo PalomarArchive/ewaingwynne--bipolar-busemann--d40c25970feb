@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.Cycles
 
-/-!
-# Cyclic successors under list surgery (packet HREG-S1, part 2a)
-
-Generic facts on `CycPart.nxt`, the cyclic successor in a list, used to compare the `phi`-cycles of a state with
-those of a later state of the same start.  `face_surg`: the outer cycle `P ++ C ++ Q` of a state is replaced, by a
-face step, by `P ++ A ++ Q ++ T`, and the block `C` moves to the new face cycle `U ++ C ++ W`; the successor of every
-old dart is unchanged except at the two first darts `C.head` and `Q.head`.  `east_surg`: the insertion of a block
-`X` into `A ++ B` changes the successor only at `B.head`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann
@@ -51,7 +41,6 @@ theorem nxt_last_eq {l : List ℕ} {p : ℕ} (hp : p ∈ l) (h : l.idxOf p + 1 =
   cases l with
   | nil => simp at hp
   | cons b B => simp
-
 
 theorem face_surg {P C Q A T U W : List ℕ} {B : ℕ}
     (hnd : (P ++ (C ++ Q)).Nodup) (hC : C ≠ []) (hQ : Q ≠ [])

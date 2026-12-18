@@ -5,27 +5,6 @@ public import BipolarBusemann.Frozen.Busemann.IsBusemann
 public import BipolarBusemann.Frozen.Busemann.XDPKind_fin_opt
 public import BipolarBusemann.Internal.Section4.QBusCut
 
-/-!
-# QB1: finiteness of the distances and existence of Busemann functions (packet QB1)
-
-In the quiver `HalfPlane ζ` of a quadrant map with infinitely many cut times (`QbGood ζ`):
-
-* `qb_dist_finite`, `qb_fin_some`: for created vertices `x, y` with `x ⟶* y`, `XDP(x, y)` is a finite
-  natural number (every directed path between vertices of a bead has length `< qbBead`);
-* `qb_fin_add`: additivity through a cut vertex in terms of `XDPKind.fin?`;
-* `qbBus`: the explicit candidate `U(k) = XDP(u_k, c) - XDP(u_0, c)` for a cut vertex `c` beyond both;
-* `qb_isBusemann`: `qbBus` is a Busemann function (`IsBusemann`) of any family of created vertices,
-  and `qb_exists_admissible_isBusemann` packages this with the existence of an admissible sequence, so
-  that `IsBusemann` is not vacuous (ERRATA F2);
-* `qb_isBusemann_unique`: given one admissible sequence, the Busemann function is unique.
-
-[Definition 1.5(1) in arXiv v1](https://arxiv.org/pdf/2612.18914v1#page=7) requires
-`0 < XDP(u_k, w_j) < ∞` eventually for each `k`. Given `hU : IsBusemann X K h0 u U` and
-`hw : Admissible K u w`, the case `hU.2 w hw k k` gives eventual finiteness via `X.fin?`.
-Injectivity of `w` rules out `w j = u k` for all but at most one `j`, so the distance is
-eventually positive. Conversely, positive finite distance implies reachability.
--/
-
 @[expose] public section
 
 noncomputable section

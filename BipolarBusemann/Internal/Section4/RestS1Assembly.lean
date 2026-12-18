@@ -4,13 +4,6 @@ public import BipolarBusemann.Internal.Section4.RestS1Glue
 public import BipolarBusemann.Internal.Section4.RestS1Right
 public import BipolarBusemann.Internal.Section4.RestS1Left
 
-/-!
-# Packet S-1, part 4: conditional assemblies of `lemma_4_12` and `prop_1_8_v`
-
-These have distinct names from the anchors: `lemma_4_12_final` and `prop_1_8_v_final`.  They are conditional only on
-`hS : SideMirror W xdp left` and (for `lemma_4_12_final`) `hT : HTransport W xdp left`.
--/
-
 @[expose] public section
 
 noncomputable section

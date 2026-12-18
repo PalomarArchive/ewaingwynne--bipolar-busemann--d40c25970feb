@@ -6,18 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37Indep
 
-/-!
-# Prop 3.7, step 8: conditional independence of the sides given `F_k` (packet G5; S37.5)
-
-With `hf = hfun xdp` (the coded XDP length of the past map `M̂(T_{m_k})`), `F_k = qFilt (hfun xdp) k`,
-and `SL`, `SR` the events that the left (right) part of the past map lies in `A` (`B`):
-
-* `pastCond_eq`: `pastCond S g = NW(S) · NW(univ)⁻¹`;
-* `condIndep_sides`: a.e. on `E_k(s) = {min(L̂(T_{m_k}), -R̂(T_{m_k})) ≥ s + 1}`,
-  `E[1_{SL ∩ SR} | F_k] = E[1_{SL} | F_k] · E[1_{SR} | F_k]` (`bg25:lem4.14`);
-* `Ek` is `F_k`-measurable.
--/
-
 @[expose] public section
 
 noncomputable section

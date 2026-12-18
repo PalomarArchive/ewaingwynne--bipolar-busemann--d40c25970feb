@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The edge ids of the leftmost directed path from the vertex `x` in `M_{0,∞}` (the edges `leftPathHalf ζ n x`,
-`n ≥ 0`); the barrier of Definition 3.5 for the rightmost geodesic (`paper.txt:L1586-1598`). -/
 def leftPathEdgesHalf (ζ : ℕ → Step) (x : ℕ) : Set ℕ := {e | ∃ n, leftPathHalf ζ n x = some e}
 
 end BipolarBusemann

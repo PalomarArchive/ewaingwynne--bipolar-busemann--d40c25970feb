@@ -4,18 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma42First
 public import BipolarBusemann.Internal.Section4.Lemma42Second
 
-/-!
-# Lemma 4.2, edge level (packet B2b)
-
-`lemma42_edges`: `t ∈ hatEdges ξ n ↔ n ≤ t ∧ λ_t^-` is reachable from `λ_n^-` in `M_{-∞,∞}`, i.e.
-`E(M̂_{n,∞}) = {λ_j : j ≥ n, λ_j^- reachable from λ_n^-}`.
-
-`→` is the first claim (`lemma42_first`).  `←` uses the invariant of `lemma42_second_of_jordan`
-(re-proved here as `reach_inv`, without the Jordan hypothesis): a vertex reachable from `λ_n^-` is on `β_n`
-or off `β_n^L ∪ β_n` with a face on its right; the outgoing edges at such a vertex are on `β_n` or have a
-face on the right (`ring_out`, `ring_const`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

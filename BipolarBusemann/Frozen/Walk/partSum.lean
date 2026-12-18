@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The sum of the first `j` increments of a finite list of steps, `Z(j) - Z(0)` for the walk with
-these increments (`paper.txt:L604-607`). -/
 def partSum (w : List Step) (j : ℕ) : ℤ × ℤ := ((w.take j).map Step.vec).sum
 
 end BipolarBusemann

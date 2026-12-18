@@ -1,7 +1,7 @@
 /-
 Busemann functions for directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
--- FROZEN_ANCHOR_PREFIX_BEGIN
+
 module
 
 public import Mathlib
@@ -34,9 +34,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- Lemma 4.7 (`paper.txt:L2495-2497`): for `XDP ∈ {LDP, SDP}` and `q ∈ {L, R}` (`left = true` for `L`), the `q`-most XDP geodesic
-slices `G^q_k`, `k ∈ ℤ`, of `M_{0,∞}` are independent; the slices `G^q_k`, `k ≥ 1`, all have the same law, and the slices
-`G^q_k`, `k ≤ 0`, all have the same law. The first conjunct (AU-M1-anchors F-D): almost surely all slices `G^q_k` are defined (`isSome`). -/
 theorem lemma_4_7 (W : Weights) (xdp : XDPKind) (left : Bool) :
     (∀ᵐ ξ ∂W.lawZ, ∀ k : ℤ, (sliceG left xdp (shiftSeq ξ 0) k).isSome) ∧
     iIndepFun (fun (k : ℤ) (ξ : ℤ → Step) => sliceG left xdp (shiftSeq ξ 0) k) W.lawZ ∧
@@ -44,14 +41,11 @@ theorem lemma_4_7 (W : Weights) (xdp : XDPKind) (left : Bool) :
       W.lawZ W.lawZ) ∧
     (∀ k : ℤ, k ≤ 0 → IdentDistrib (fun ξ => sliceG left xdp (shiftSeq ξ 0) k) (fun ξ => sliceG left xdp (shiftSeq ξ 0) 0)
       W.lawZ W.lawZ) :=
--- FROZEN_ANCHOR_PROOF_BEGIN
+
   by exact BipolarBusemann.Internal.lemma_4_7 W xdp left
--- FROZEN_ANCHOR_PROOF_END
--- FROZEN_ANCHOR_SUFFIX_BEGIN
 
 end BipolarBusemann
 
 end
 
 end
--- FROZEN_ANCHOR_SUFFIX_END

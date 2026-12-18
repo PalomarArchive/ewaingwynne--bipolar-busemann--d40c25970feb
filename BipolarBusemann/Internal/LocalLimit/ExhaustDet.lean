@@ -7,22 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.LocalLimit.ExhaustRun
 public import BipolarBusemann.Internal.KMSW.Main
 
-/-!
-# Deterministic exhaustion: the endpoint of `λ_t` is interior at a later stage (packet LL-B3b)
-
-`vertexExh_of_times` is the exact deterministic statement used for `VertexExh`.  With
-`L = (Zwalk ξ ·).1`, `R = (Zwalk ξ ·).2` and times `a₀ < t < i < j` such that
-
-* (H1) `R a₀ < R u` for `a₀ < u ≤ t` (a strict past minimum of `R`; this makes the upper-right boundary
-  non-empty at all times `a₀ < u ≤ t` and the first step a face step),
-* (H2) some `s` with `a₀ ≤ s < t` has `L s < L t` (only needed for the tail endpoint),
-* (H3) `R i ≤ R u` for `a₀ ≤ u ≤ i` (a weak running minimum of `R`: the upper-right boundary is empty),
-* (H4) `L j < L u` for `a₀ ≤ u < j` (a strict running minimum of `L`: the upper-left boundary is the new
-  active edge, whose tail is a new vertex),
-
-both endpoints of `λ_t` are off the outer cycle of the stage `m_{a₀, j}`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -81,7 +65,6 @@ theorem UR_eq_nil (ξ : ℤ → Step) (a : ℤ) (k : ℕ)
   have h0 : (stage ξ a k).UR.length = 0 := by omega
   exact List.length_eq_zero_iff.1 h0
 
-
 theorem UL_len (ξ : ℤ → Step) (a : ℤ) (k : ℕ) {b : ℤ} (hb : a + k = b) (hab : a ≤ b) :
     ((stage ξ a k).UL.length : ℤ) = (Zwalk ξ b).1 -
       (Finset.Icc a b).inf' (Finset.nonempty_Icc.mpr hab) (fun j => (Zwalk ξ j).1) + 1 := by
@@ -121,7 +104,6 @@ theorem UL_new_at_strict_min (ξ : ℤ → Step) {a j : ℤ} (haj : a < j)
     omega
   rw [stageN_succ, hz]
   exact face_UL_new hs x y hfm
-
 
 /-- **Deterministic exhaustion.**  Under (H1)-(H4) below, both endpoints of `λ_t` are off the outer cycle
 of the stage `m_{a₀, j}`. -/

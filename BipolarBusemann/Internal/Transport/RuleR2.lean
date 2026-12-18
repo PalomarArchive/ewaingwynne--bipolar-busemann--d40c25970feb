@@ -3,10 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Transport.RuleR3
 
-/-!
-# Rule R2 (predecessor recovery) as an invariant of KMSW stages (packet LL-T1)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

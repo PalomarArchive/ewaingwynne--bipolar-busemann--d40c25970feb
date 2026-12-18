@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceTransportMain
 
-/-!
-# Slice transport (packet TR), part 5: the isomorphism quantifier is universal
-
-`segTransport_of_univ`: the existential `∃ f` of the segment transport `hSeg` of `SliceTransportMain` may be
-replaced by the universal statement `∀ f` (for every `RestrPartIso f` of radius `R` with `f (2 pm 0) = 2 pm' 0`):
-the isomorphism exists by `exists_restrPartIso_of_ballOfSub_eq` (equal side classes).  This is the form in which
-the geodesic transport has to be proved (`slices_determined_of_segTransportU`).
--/
-
 @[expose] public section
 
 noncomputable section

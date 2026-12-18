@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.QBusLim
 public import BipolarBusemann.Internal.Section4.QBusFin
 
-/-!
-# `prop_1_8_i`, `prop_1_8_ii` (packet T6bQ), part 4: Busemann differences along a target sequence
-
-`busAlong_diff_of_isBusemann`: if the target sequence `seqOf ζ e` is admissible for the family `u` and `U` is a
-Busemann function of `u` in the quiver `HalfPlane ζ`, then `U k' - U k = busAlong X ζ e (u k') (u k)` for all
-`k k' ∈ K` (the version of `busAlong_eq_of_isBusemann` with an arbitrary base point `k`).
--/
-
 @[expose] public section
 
 noncomputable section

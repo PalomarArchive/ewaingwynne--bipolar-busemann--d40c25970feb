@@ -26,8 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- An isomorphism of rooted flagged rotation systems is an isomorphism of their mirror images.  Source:
-`paper.txt:L1066-1075`. -/
 def RFIso.mirror {D D' : Type} [Fintype D] [DecidableEq D] [Fintype D'] [DecidableEq D']
     {A : RFMapOn D} {B : RFMapOn D'} (h : RFIso A B) : RFIso A.mirror B.mirror where
   e := h.e

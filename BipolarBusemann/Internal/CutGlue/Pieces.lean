@@ -6,21 +6,6 @@ public import BipolarBusemann.Frozen.Maps.IsBipolar
 public import BipolarBusemann.Frozen.Maps.leftLen
 public import BipolarBusemann.Frozen.Maps.rightLen
 
-/-!
-# The cut pieces are bipolar, with the expected boundary lengths (packet CG5)
-
-Let `M` be bipolar, `P` a simple source-sink path (`IsSSPath`; for the application a geodesic) and
-`(M', ι)` a restriction of `M` to the closed left side `SideDarts M P true` (resp. closed right
-side `SideDarts M P false`) whose marked face contains the reversed darts of `P` (resp. the darts of
-`P`).  Then
-
-* `isBipolar_cutLeft` (resp. `isBipolar_cutRight`): `IsBipolar M'`;
-* `leftLen M' = leftLen M` and `rightLen M' = |P|` for the left piece;
-  `leftLen M'' = |P|` and `rightLen M'' = rightLen M` for the right piece.
-
-For the paper's Lemma 2.19 the lengths are `ℓ`, `|P| = h` and `h`, `r`.
--/
-
 @[expose] public section
 
 noncomputable section

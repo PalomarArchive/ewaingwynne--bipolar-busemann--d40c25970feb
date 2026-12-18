@@ -25,7 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The external face.  Source: `paper.txt:L82, L1274-1279`. -/
 def IsOuterFace {N : ℕ} (M : DirectedMapWithMissing (Fin N)) (q : MapFace M) : Prop :=
   ∃ d, faceOf M d = q ∧ M.IsOuter d
 

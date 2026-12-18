@@ -24,8 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The set `M_{ℓ,r} = ∪_n M_{n,ℓ,r}` of Definition 2.17 (`paper.txt:L1179-1181`), as the disjoint
-union over the size `n`. -/
 def MLR (ℓ r : ℕ) : Type := Σ n : ℕ, Mnlr n ℓ r
 
 end BipolarBusemann

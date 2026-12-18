@@ -5,17 +5,6 @@ public import BipolarBusemann.Internal.Boundary.StraddleBeta
 public import BipolarBusemann.Internal.Infinite.PlaneConst
 public import BipolarBusemann.Internal.LocalLimit.PropsInOut
 
-/-!
-# Lemma 2.15, right case: existence of the rightmost path (packet IN7, RO and reduction)
-
-On `OscZ ξ ∩ VertexExh ξ`:
-* `rightOutPlane ξ n true = some t'` with `n < t'` (from `betaR_ur` and `betaR_gt`);
-* `rightOutPlane ξ j false = rightOutPlane ξ i true` for an `i` (the tail of `λ_j` is the head of
-  some `λ_i`, by `exists_in`, and the plane selector only depends on the vertex id);
-* hence `rightPathPlane ξ n p` is `some` for all `n`, `p`, and for `p = (j, false)` the path is
-  `rightPathPlane ξ (n+1) p = rightPathPlane ξ n (t₀, true)`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

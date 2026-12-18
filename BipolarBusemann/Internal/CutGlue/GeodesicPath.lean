@@ -8,17 +8,6 @@ public import BipolarBusemann.Frozen.Geodesic.IsDartPathFromTo
 public import BipolarBusemann.Frozen.Geodesic.XDPKind_dist
 public import DirectedDistances.PlanarMap.GeneralEndpointGeodesic
 
-/-!
-# Dart paths and quiver paths (packet CG1, part 1)
-
-Dictionary between the frozen dart-list paths `IsDartPathFromTo` and quiver paths in the vertex
-quiver `mapQuiver M`:
-
-* `CutGlue.isDartPathFromTo_append_iff`: concatenation and splitting of dart paths;
-* `CutGlue.exists_path_of_dartPath`: a dart path gives a quiver path of the same length;
-* `CutGlue.exists_dartPath_of_path`: a quiver path gives a dart path of the same length.
--/
-
 @[expose] public section
 
 noncomputable section

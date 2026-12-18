@@ -7,14 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37SideDet
 public import BipolarBusemann.Internal.Quadrant.Prop37BallStab6
 
-/-!
-# Prop 3.7, the side piece of a bead (packet G6b; G1)
-
-`BeadPiece ζ X q side m`: the finite data of a cut stage `m` of a good sample path: a bipolar map `M`
-with `KIso (stageN ζ m) M`, the finite geodesic `g` of the `q`-most geodesic `p`, and the piece `Ml`
-(restriction to the closed `side` of `g`).  `BeadPiece.exists` constructs it.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Transport.SelBridge
 
-/-!
-# The four stage selector bridges (packet LL-T4b)
-
-`KState.leftOut_iff_isSel` and its three siblings: at a vertex off the outer cycle, the selector
-`s.leftOut v` is `some e` exactly when the rotation orbit of any dart `d0` at `v` contains a unique
-dart selected by `RFMapOn.isLeftOut` (in `kRF s hs r0`), lying on the edge `e`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

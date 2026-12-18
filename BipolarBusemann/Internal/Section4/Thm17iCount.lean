@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Thm17iLen
 public import BipolarBusemann.Internal.Section4.SliceClassCond
 
-/-!
-# Boundary lengths of the slice class from its outer-face darts (packet B10a-pre, deterministic counting)
-
-`sliceMap_lens_of_outer` is a conditional helper (hypothesis `hout`: the outer-face description of the
-restriction): if, at all large stages, the present darts of the external face of every `KSubDM` model of the
-slice are exactly `2 p t` (`t < θ^-`), `2 q t + 1` (`t < θ`) and `2 b + 1` (`b` the boundary edge, if any), then
-the class `c = sliceMap …` has `leftLen c = θ^-` and `rightLen c = θ + [b exists]`.  The remaining planar content
-of `ae_sliceG_lengths` is the verification of `hout`.
--/
-
 @[expose] public section
 
 noncomputable section

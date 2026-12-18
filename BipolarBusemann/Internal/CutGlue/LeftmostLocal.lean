@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.LeftmostScan
 public import BipolarBusemann.Internal.CutGlue.LeftmostVertices
 
-/-!
-# The local colour lemma at the vertices of a path (packet CG6, part 3)
-
-At a vertex `v = tail p` of a simple source-sink path `P` (`p ∈ P`), scan the darts of `v` with
-`rot⁻¹`, starting after a reference dart `ref`: the reverse `α p'` of the previous dart `p'` of `P`,
-or, at the source, a fixed dart `a₀` (`SrcRef`) just before the outer corner.  A forward dart `x ≠ p`
-at `v` has side colour `true` exactly when it is scanned before `p` (`local_colour`).
--/
-
 @[expose] public section
 
 noncomputable section

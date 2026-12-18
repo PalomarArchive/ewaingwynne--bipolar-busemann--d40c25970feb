@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidHdetSetBeta
 
-/-!
-# `BallDet` set identifications, part 9: `M̂'` faces and the dictionary at `β_n` (packet BD-S)
-
-Setting of `CompareBase`: `ζ' = shiftSeq ξ n`, `ẑ = Zhat ζ'`, `ζ₀ = shiftSeq ξ 0`, `ι = hatEdgeId ξ n`, `CmpCtx ξ n`.
-
-* `PrimeFace ξ n f`: the face `f` of `M_{0,∞}` is the shift of a face on the left of `β_n` in `M_{n,∞}`
-  (a face of `M̂'_{n,∞}`).
-* `faceSide_half0_to_prime_of_new`: a face of `M_{0,∞}` on a side of `λ_{n+j}` created at time `≥ n` is the shift of
-  the face of `M_{n,∞}` on the same side of `λ_j`.
-* `beta_edge_hat`: an edge of `β_n` is `λ_{jdict i'}` for an edge `λ̂_{i'}` of `M(ẑ)` which has no left face.
-* `S1c_edge_cases`: an `S_1` edge `e` of `M_{n,∞}` with left face `x`: `e ∈ β_n` or `x` is on the right of `β_n`.
--/
-
 @[expose] public section
 
 noncomputable section

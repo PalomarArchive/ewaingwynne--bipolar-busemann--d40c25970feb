@@ -4,19 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceTransportColour
 public import BipolarBusemann.Internal.Section4.SliceSFMInside
 
-/-!
-# Slice transport (packet TR), part 2: the region follows from the segments and the outer arc
-
-Step (ii) of the rigidity route.  `RegionFinal ζ p q K` is the (unproved) statement that the stage-`K`
-faces of the region are final: a dart of the stage lying on a face of the region has that face as its limit
-face.  It always holds (`regionFinal_all`).
-
-* `regionPart_iff_colour`: an edge bounds a face of the region iff one of its darts has colour `1`;
-* `sliceDSet_transport`: if `f` is a radius-`R` `RestrPartIso` of two side restrictions which corresponds the
-  segment edges `p[0, θ^-)`, `q[0, θ)` and the outer arc `B` (and their reverses) on the reach `R`, and maps the
-  dart `2 p 0` to `2 p' 0`, then it corresponds the full slice edge sets on the reach `R`.
--/
-
 @[expose] public section
 
 noncomputable section

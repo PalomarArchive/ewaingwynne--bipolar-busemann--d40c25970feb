@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.ConsumeUR
 
-/-!
-# Lemma 2.15, right case: the list identity for `UR` (packet IN7, MG-a)
-
-`UR (stageN ζ (N+m)) = X ++ D` with `D` a suffix of `UR (stageN ζ N)` and `|X|` bounded by the total
-face yield of the steps `ζ N, …, ζ (N+m-1)`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

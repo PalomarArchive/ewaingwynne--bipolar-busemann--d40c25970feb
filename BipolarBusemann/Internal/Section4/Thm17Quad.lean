@@ -9,20 +9,6 @@ public import BipolarBusemann.Internal.Quadrant.StructureMap
 public import BipolarBusemann.Internal.Quadrant.Persist
 public import BipolarBusemann.Frozen.Geodesic.XDPKind_dist
 
-/-!
-# `thm_1_7_iv`: distances in the single-face bead of the quadrant map (packet B10b, S17.5)
-
-For a quadrant walk `ζ` in the cylinder of `u_{a,b}` with `B_{a+b}` (the single-face bead `(a, b)`, `a, b ≥ 1`), in the
-quiver `HalfPlane ζ` of the quadrant map, with the cut vertex `z = λ̂_{a+b}^- = b`:
-
-* `T17St.dist_one`: every directed path `1 → z` has length `b - 1` (the interior right-boundary vertices have a single
-  out-edge, `t17Ends_out`, and no path leaves `z` and returns, by acyclicity), so `XDP(1, z) = b - 1`;
-* `T17St.ldp_zero`, `T17St.sdp_zero`: the left boundary path `0 → b+1 → ⋯ → z` of length `a` gives
-  `LDP(0, z) ≥ a` and `SDP(0, z) ≤ a`.
-
-Every distance statement names the carrier `V := HalfPlane ζ` (ERRATA R6).
--/
-
 @[expose] public section
 
 noncomputable section
@@ -149,7 +135,6 @@ theorem T17St.zid (h : T17St a b m ζ) : endId ζ (m + 1) false = b := by
   simp [h2]
   omega
 
-
 theorem T17St.hom (h : T17St a b m ζ) {e : ℕ} {p : ℕ × ℕ} (hp : (t17Ends a b)[e]? = some p) :
     Nonempty (hpOf ζ p.1 ⟶ hpOf ζ p.2) := by
   obtain ⟨he, h1, h2⟩ := t17_edge_ends h.hends hp
@@ -188,7 +173,7 @@ theorem t17_no_cycle {ζ : ℕ → Step} {x y c' c : HalfPlane ζ} (hxy : x = y)
 
 theorem T17St.hreach (h : T17St a b m ζ) {v : ℕ} (hv : v < a + b) :
     Quiver.Reachable (hpOf ζ v) (hpOf ζ b) := by
-  have := ((bead_vertex_iff h.hL h.hA h.hB v).2 ·) 
+  have := ((bead_vertex_iff h.hL h.hA h.hB v).2 ·)
   have h2 := (bead_vertex_iff h.hL h.hA h.hB v).1 (by rw [h.hnv]; exact hv)
   rw [h.zid] at h2
   exact h2.2

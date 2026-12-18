@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Infinite.LocalPhi
 
-/-!
-# Interior vertices (packet LL-B1)
-
-Facts about vertices that are not on the outer cycle, and the orbit argument: the darts at the image of an
-interior vertex are exactly the images of the darts at the vertex.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

@@ -11,13 +11,6 @@ public import BipolarBusemann.Internal.KMSW.QAcyc
 public import BipolarBusemann.Internal.KMSW.QExtraFace
 public import BipolarBusemann.Internal.KMSW.Props
 
-/-!
-# No directed cycle in the whole-plane map (packet LL-Q1, part 3)
-
-A closed quiver path of `Vtx ξ` lies in one finite stage `stage ξ a k` (the `Glue` identifications persist
-for smaller `a`, `glue_mono`), where the completed map has no directed cycle (`acycAll`).
--/
-
 @[expose] public section
 
 noncomputable section

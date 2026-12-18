@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma413Beta
 
-/-!
-# Lemma 4.13 (packet B3F): colouring the edges by their creation time
-
-`Cr ζ t e`: the edge id `e` is created by the step leading to stage `t` (or is `λ_0`, `t = 0`).  `T1 ζ t`,
-`T2 ζ t`: the time `t` lies in an `S_1`-block `[N^R_k, N^L_k)`, resp. an `S_2`-block `[N^L_k, N^R_{k+1})`.
-`S1c ζ e`: the edge `e` is created at an `S_1` time.
-
-`col_run` is the generic colour propagation along a run of steps.  `blockH_all` (with `s1_part`,
-`s2_part`): during an `S_1`-block the block `Z` of the upper-left list and the whole upper-right list consist
-of `S_1`-created edges and the prefix `P` of the upper-left list contains none; during an `S_2`-block the
-upper-left list contains no `S_1`-created edge.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

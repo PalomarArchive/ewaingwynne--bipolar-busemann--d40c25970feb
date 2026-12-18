@@ -10,27 +10,6 @@ public import BipolarBusemann.Frozen.Maps.DIso
 public import BipolarBusemann.Internal.Maps.FaceShape
 public import BipolarBusemann.Internal.CutGlue.SeamIter
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 2): the dart type and the face permutation
-
-Let `A` and `B` be maps without missing edges, whose external faces have the following shape: the
-`faceSucc`-cycle of the marked dart `yA` of `A` is a forward run of length `ℓ` (the upper-left run
-`UL`) followed by a backward run of length `h` (the lower-right run `LR`, the right boundary of `A`);
-the cycle of `yB` in `B` is a forward run of length `h` (the left boundary of `B`) followed by a
-backward run of length `r`.  The glue of `A` (on the left) and `B` (on the right) along the seam of
-length `h` has the darts of `A` which are not on its right boundary (`LR`) together with the darts of
-`B` which are not on its left boundary: the seam edge `i` has the forward dart of `A` and the
-backward dart of `B`.
-
-All structure is defined on the total type `X = Fin NA ⊕ Fin NB` through the canonicalization
-`canon`, which sends the right-boundary darts of `A` to the corresponding (backward) seam darts of `B`
-and the left-boundary darts of `B` to the corresponding (forward) seam darts of `A`.  The glue
-darts are the fixed points of `canon`.  The face permutation of the glue is the face permutation of
-`A` and `B` on the inner darts, and a single outer cycle `UL(A) ++ LR(B)`; the rotation is
-`edgeInv * faceSucc⁻¹`.  (The idea follows DLQG1 `PlanarPathGlue`, with a closed formula for the
-face permutation instead of `List.formPerm`.)
--/
-
 @[expose] public section
 
 noncomputable section
@@ -125,7 +104,6 @@ def canon : Fin NA ⊕ Fin NB → Fin NA ⊕ Fin NB
 
 /-- The glue darts: the canonical darts. -/
 abbrev Dart : Type := {x : Fin NA ⊕ Fin NB // C.canon x = x}
-
 
 /-! ### Runs -/
 

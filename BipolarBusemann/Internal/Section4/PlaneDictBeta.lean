@@ -8,17 +8,6 @@ public import BipolarBusemann.Internal.Section4.Lemma413Beta
 public import BipolarBusemann.Internal.Section4.BetaMain
 public import BipolarBusemann.Internal.Section4.HalfPlaneEdge
 
-/-!
-# The leftmost out-edge at a vertex of `M_{n,∞}` is the plane leftmost out-edge (packet BH3)
-
-`leftOut_half_plane`: let `v = endId ζ i σ` be a vertex of the half-plane map `M_{n,∞}` (`ζ = shiftSeq ξ n`) at which
-`leftOutHalf` is defined, and suppose the plane leftmost out-edge at the point `(n + i, σ)` has time `t ≥ n`.
-Then the half-plane leftmost edge is `λ_{t-n}`.  The proof uses a large plane stage in which the vertex is
-interior (`VertexExh`) and the embedding of the half-plane stage: the plane leftmost dart is the image of a dart
-of `s`, which is `isLeftOut` in `s` (at an outer-cycle dart by definition, otherwise by transport of the
-rotation), and the half-plane leftmost dart is unique.
--/
-
 @[expose] public section
 
 noncomputable section

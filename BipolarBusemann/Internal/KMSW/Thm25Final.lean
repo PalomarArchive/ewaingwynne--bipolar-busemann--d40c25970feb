@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.QIso
 public import BipolarBusemann.Internal.KMSW.GlueFinal
 
-/-!
-# Rigidity of final marked maps (packet K67)
-
-A final marked map (`IsFinal`: bipolar, `UR = LL = []`) is determined by its completed map: the external
-`faceSucc`-cycle is `UL ++ (reverse LR).map edgeInv`, a forward run followed by a backward run, so `UL` and
-`LR` are recovered from the unique external dart `y` with `tail y ∧ ¬ tail (φ⁻¹ y)` and the two run
-lengths (`IsFinal.shape`).  Consequently a bijection of darts commuting with `edgeInv`, `faceSucc`, `tail`
-and the external face is a `QIso` of final marked maps (`qiso_of_final`).  This is the point `(G2)` of the
-design: `DIso` compares faces, `QIso` compares lists.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 
@@ -48,8 +37,6 @@ theorem IsCycleList.symm_head {φ : Equiv.Perm D} {l : List D} (h : IsCycleList 
   have : (l.length - 1 + 1) % l.length = 0 := by
     rw [Nat.sub_add_cancel h0]; exact Nat.mod_self _
   simpa [this] using h1.symm
-
-
 
 theorem IsFinal.outerList_eq' {M : QMap D} (h : M.IsFinal) :
     M.outerList = M.UL ++ M.LR.reverse.map M.B.edgeInv := by

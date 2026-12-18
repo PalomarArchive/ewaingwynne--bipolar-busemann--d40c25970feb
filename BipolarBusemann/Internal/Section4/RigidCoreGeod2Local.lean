@@ -4,25 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreGeod2Run
 public import BipolarBusemann.Internal.Infinite.LocalOut
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 3, part 3: the local rule of the q-most geodesics
-
-`NoSec s A T E`: every rotation chain of the stage from the dart `A` to the dart `E` passes through `T` (the
-dart `E` is not strictly inside the sector from `A` to `T`).
-
-* `local_rule_true`: let `P` be the **leftmost** geodesic from `x` (frozen definition) and `π` an infinite
-  geodesic from `x` that agrees with `P` on the first `t` edges and differs at the `t`-th.  Then, at a late
-  stage, the dart `2 * π t` is not strictly inside the sector on the left of `P` at the tail `u` of `P t`:
-  the sector from `2 * P t` to the reverse of `2 * P (t - 1)` (to the forward dart of the outer edge at `x` if
-  `t = 0`).
-* `local_rule_false`: the mirror statement for the **rightmost** geodesic.
-
-Proof: the faces next to the darts strictly inside the sector are left faces of `P` (`sector_free`); the edge
-`π t` lies in the closed region between `P` and the barrier; it is not an edge of `P`; a face between `P` and
-the barrier is a right face of `P` (J1 excludes it); and if `π t` is an edge of the barrier, it is the
-rightmost outgoing edge at `u`, which is not inside the sector (`rightRun_not_sector`).
--/
-
 @[expose] public section
 
 noncomputable section

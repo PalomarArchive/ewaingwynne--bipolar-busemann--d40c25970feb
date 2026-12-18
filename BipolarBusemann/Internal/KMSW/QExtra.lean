@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.KMSW.KMap
 public import BipolarBusemann.Internal.KMSW.InvFace
 public import BipolarBusemann.Internal.KMSW.GeoAcyc
 
-/-!
-# Extra list-level invariants for the marked-map class `Q` (packet K4a)
-
-`QExtra s` records, for a reachable state, what the invariant `Inv` lacks for the completed map to have a
-*unique* source and sink: the lower-left vertex chain `ssV` is `Nodup`, and every vertex other than the
-initial vertex `a0` of the boundary (resp. the terminal vertex `tz`) has an incoming (resp. outgoing)
-edge, counting missing edges.  Proved by induction along `KState.step`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

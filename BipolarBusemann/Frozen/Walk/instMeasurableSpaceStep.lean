@@ -24,7 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The discrete σ-algebra on the countable type of steps.  Source: `paper.txt:L233-234`. -/
 instance instMeasurableSpaceStep : MeasurableSpace Step := ⊤
 
 end BipolarBusemann

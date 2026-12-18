@@ -4,19 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetGlueSpec
 public import BipolarBusemann.Internal.Section4.BallDetGlueStage
 
-/-!
-# `h2`: identification of two piece isomorphisms along a shared chain (packet H2-rest, gap 3, abstract form)
-
-* `FRet.pred_unique`, `StageNext.pred_unique`: the first return map of a restriction is injective (the predecessor of
-  a dart is unique).
-* `chain_ident`: let `fC`, `fA` be the dart maps of two partial isomorphisms of the pieces `C`, `A` (`RestrSpec`)
-  from a stage `S` to a stage `S'`.  If `e 0, e 1, …, e I` (resp. `e'`) are edges such that in `C` the first return from
-  the reverse dart of `e i` is the forward dart of `e (i+1)`, in `A` the first return from the forward dart of
-  `e (i+1)` is the reverse dart of `e i`, the first return in `A` from the forward dart of `e 0` is the root dart of
-  `A`, and the root dart of `C` is the forward dart of `e 0`, the same for `S'`, then both `fC` and `fA` map the
-  darts of `e i` to those of `e' i`.  (The chain rules are `chain_C`, `chain_A` of `BallDetH2Chain` and `ChainA`.)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann
@@ -27,7 +14,7 @@ theorem FRet.pred_unique {β : Type*} {σ : Perm β} {Q : β → Prop} {x x' y :
     (h' : FRet σ Q x' y) (hx : Q x) (hx' : Q x') : x = x' := by
   obtain ⟨m, hm, hmy, hQ, hmin⟩ := h
   obtain ⟨m', hm', hmy', hQ', hmin'⟩ := h'
-  have key : ∀ {a b : β} {m m' : ℕ}, (σ ^ m) a = (σ ^ m') b → 0 < m → m ≤ m' → Q a → 
+  have key : ∀ {a b : β} {m m' : ℕ}, (σ ^ m) a = (σ ^ m') b → 0 < m → m ≤ m' → Q a →
       (∀ j, 0 < j → j < m' → ¬ Q ((σ ^ j) b)) → a = b ∨ False := by
     intro a b m m' hab hm0 hle hQa hminb
     obtain ⟨d, rfl⟩ : ∃ d, m' = m + d := ⟨m' - m, by omega⟩

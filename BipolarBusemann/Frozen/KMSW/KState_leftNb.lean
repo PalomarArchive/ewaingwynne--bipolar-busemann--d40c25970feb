@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The dart immediately to the left of `d` at its vertex, i.e. `rot d` (the next dart counter-clockwise;
-`rot = edgeInv ∘ phi⁻¹`, the carrier convention `faceSucc = rot⁻¹ ∘ edgeInv`).  Source: `paper.txt:L316-333`. -/
 def KState.leftNb (s : KState) (d : ℕ) : Option ℕ := (s.phiInv? d).map (· ^^^ 1)
 
 end BipolarBusemann

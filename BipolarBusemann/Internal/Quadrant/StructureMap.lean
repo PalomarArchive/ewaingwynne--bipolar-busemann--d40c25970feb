@@ -9,13 +9,6 @@ public import BipolarBusemann.Frozen.Infinite.HasOut
 public import BipolarBusemann.Frozen.Infinite.IsActiveEdge
 public import BipolarBusemann.Frozen.Infinite.instQuiverHalfPlane
 
-/-!
-# Quadrant map: no missing edges, a unique source and no sink (packet G0, map part)
-
-Deterministic consequences of `L̂ ≥ 0` and of infinitely many weak running minima of `R̂`
-(or of infinitely many times of `A_n`), via the invariants `KState.Inv`, `QInv`, `QInv2`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Quadrant

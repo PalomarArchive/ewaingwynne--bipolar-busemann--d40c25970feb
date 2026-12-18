@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BR2QDict
 
-/-!
-# BR2 at the quiver level (packet BR2+), part 2: consequences of the canonical dictionary
-
-For `ζ` with `L`, `R` unbounded below (the hypotheses of `lemma413_BR2`), the `i`-th active edge `λ̂_i` of `Ẑ`
-corresponds to `λ_{jdict ζ i}`, and the endpoints correspond:
-
-* `canon_lam_S1c`: `λ_{jdict ζ i}` is an `S_1`-created edge;
-* `canon_endId_iff`: `endId ζ (jdict ζ i) σ = endId ζ (jdict ζ i') σ'` iff `endId (Zhat ζ) i σ = endId (Zhat ζ) i' σ'`;
-* `canon_surj`: every `S_1`-created active edge of `ζ` is some `λ_{jdict ζ i}`;
-* `canon_jdict_inj`: `jdict ζ` is injective.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

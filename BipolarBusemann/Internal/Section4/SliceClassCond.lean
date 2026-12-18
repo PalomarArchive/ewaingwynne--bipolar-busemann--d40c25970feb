@@ -6,18 +6,6 @@ public import BipolarBusemann.Internal.Section4.SliceClassPlanar
 public import BipolarBusemann.Frozen.Quadrant.sliceG
 public import BipolarBusemann.Internal.Section4.CoalMainX
 
-/-!
-# Class existence for `sliceMap` and `sliceG`, conditional on the planarity of one restriction (packet B8b)
-
-`sliceMap_isSome_of_planar_restriction` is a conditional helper (name distinct from the source-facing
-`ae_sliceG_isSome`): if at some stage `k₀` the edge set `D` of the slice is old (`< E`), its flags are stable
-afterwards, the marked dart is a dart of `D`, the missing edges of `D` lie on the external face of the
-restriction (`MissingOuterS`), and the restriction `restrictCM` of the stage map to `D` is planar, then
-`sliceMap` is `some`.  The remaining content of `ae_sliceG_isSome` is the verification of these hypotheses
-for the slice between two coalescing q-most geodesics (finiteness of the region and connectedness of `D`,
-which give planarity through the Euler characteristic of the restriction).
--/
-
 @[expose] public section
 
 noncomputable section

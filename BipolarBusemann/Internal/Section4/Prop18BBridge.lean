@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Thm17Bridge
 
-/-!
-# `prop_1_8_iv`: from `M_{0,∞}` to the quadrant map along `y_0 → y_1` (packet B12b)
-
-`p18b_dist_finite_succ`: finiteness of distances passes along an edge.  `p18b_bridge` is the analogue of `t17_bridge`
-for the family `y_k` (`K = Ici 0`) and an arbitrary hat vertex `a1` representing `y_1` (so `u 1 = hatToHalf0 a1`).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -7,17 +7,6 @@ public import BipolarBusemann.Frozen.Local.instMeasurableSpaceOptionLocalMap
 public import BipolarBusemann.Frozen.Local.instCountableBallClass
 public import BipolarBusemann.Frozen.Local.instMeasurableSpaceBallClass
 
-/-!
-# The eventually-constant (EC) measurability lemma (packet LL-D1)
-
-* `measurableSet_eventually`: `{ω | ∀ᶠ k, ω ∈ S k}` is measurable if every `S k` is;
-* `measurableSet_ecLim_eq`, `measurable_ecLim`: the eventually-constant limit `ecLim f` of measurable maps
-  into a countable discrete type, with value `none` where `f k ω` is not eventually constant;
-* `measurable_localOfRel_eventually`: for a family of measurable sets `P k r c` of "the radius-`r` ball at
-  time `k` is `c`", functional in `c`, the map `ω ↦ localOfRel fun r c => ∀ᶠ k, ω ∈ P k r c` into
-  `Option LocalMap` is measurable.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.LocalLimit.BallExhaust
 
-/-!
-# Interior balls around an arbitrary plane root (packet BH2)
-
-`VertexExh ξ` implies that, around any edge `λ_root`, the radius-`r` ball of the stage `m_{a,a+k}` has all its
-vertices off the outer cycle, for suitable `a`, `k` (`exists_gsat`), and then for every larger stage
-(`gsat_mono`).  This is `exists_GEv_of_vertexExh` for a root other than `λ_0` and without the symmetric window.
--/
-
 @[expose] public section
 
 noncomputable section

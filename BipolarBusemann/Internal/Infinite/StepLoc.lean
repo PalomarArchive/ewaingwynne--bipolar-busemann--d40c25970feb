@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Infinite.LocalOut
 
-/-!
-# One step preserves the structure at interior vertices (packet LL-B1, (M1) core)
-
-A step is a `Loc` embedding with the identity edge and vertex maps, the new faces being appended after the
-old ones.  Hence a vertex that is not on the outer cycle stays off the outer cycle, and its leftmost and
-rightmost outgoing edges do not change.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

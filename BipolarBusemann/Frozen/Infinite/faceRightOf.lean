@@ -25,7 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The face on the right of the edge `λ_t` of `M_{-∞,∞}`.  Source: `paper.txt:L176-181`, `paper.txt:L661-678`. -/
 def faceRightOf (ξ : ℤ → Step) (t : ℤ) : Option ℤ := faceSidePlane ξ t true
 
 end BipolarBusemann

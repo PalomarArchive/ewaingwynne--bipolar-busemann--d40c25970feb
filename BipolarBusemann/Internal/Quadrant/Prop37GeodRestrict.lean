@@ -12,19 +12,6 @@ public import BipolarBusemann.Frozen.Quadrant.qGeod
 public import BipolarBusemann.Frozen.Quadrant.qGeodFrom
 public import BipolarBusemann.Frozen.Infinite.xk
 
-/-!
-# Prop 3.7, geometry, step 2: restriction of `P̂` to the finite map `M̂(T_{m_k})` (packet G5b; S37.5)
-
-* `clsAll_eq_of_kiso`: the class `clsAll u` of a past word `u` of length `m + 1` is the class of any
-  representative `M'` that is `KIso` to the stage `m` (uniqueness of the class, `kreps_unique`);
-* `qGeod_restrict_bead`: for a good sample path, a cut stage `m` and a representative `M'` of the bead
-  `M̂(T)`, `T = m + 1`, the q-most geodesic `qGeod left X ζ 0 = some p` is such that its first
-  `h = geodLen? X [M'] = |g|` edges are the edges of the leftmost (`left`) or rightmost XDP geodesic `g`
-  of `M'`, and these are all the edges of `p` with id `< T`;
-* `qGeod_restrict_past`: the same statement for the past map `M̂(T_{m_k}) = KMSW(Ẑ|[0, T_{m_k} - 1])`
-  of `F_k`: with `T_{m_k} = m + 1`, `clsAll (qPast ζ k) = some ⟨T, ℓ, r, [M']⟩`.
--/
-
 @[expose] public section
 
 noncomputable section

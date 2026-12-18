@@ -26,9 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `x` and `y` are the radius-`r` and radius-`(r+1)` ball classes of one finite rooted flagged rotation system:
-the compatibility of two consecutive balls of the Benjamini-Schramm topology (relational: no `Quotient.lift`,
-hence no proof obligation inside a definition).  Source: `paper.txt:L927` ([BG25, Def. 3.8]). -/
 def RestrictRel (r : ℕ) (x y : BallClass) : Prop :=
   ∃ (D : Type) (_ : Fintype D) (_ : DecidableEq D) (A : RFMapOn D), ballCls A r = x ∧ ballCls A (r + 1) = y
 

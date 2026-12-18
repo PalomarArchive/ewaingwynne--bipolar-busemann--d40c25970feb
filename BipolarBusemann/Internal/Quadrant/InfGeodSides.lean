@@ -5,18 +5,6 @@ public import BipolarBusemann.Internal.Quadrant.InfGeodRegion
 public import BipolarBusemann.Internal.Quadrant.InfGeodRegionLeft
 public import BipolarBusemann.Internal.Quadrant.InfGeodBetween
 
-/-!
-# `sides_localise` (packet G4b, part 4)
-
-For a cut stage `m`, a bipolar map `M` with `K : KIso (stageN ζ m) M`, a source-sink extension `Lx` of the start
-vertex and darts `g`, `R` from the start vertex to the sink with `Lx ++ g`, `Lx ++ R` simple source-sink
-paths, and `g` in the closed `c`-side of `Lx ++ R`: if the old edges (`< m + 1`) of the edge-id sets `P`,
-`Bs` are those of `g`, `R`, then away from `Lx` an edge of the bead lies in the frozen
-`BetweenEdgesHalf ζ P Bs c` iff its dart lies in G3's `BarrierRegion M (Lx ++ g) (Lx ++ R) c`.
-The hypotheses on `P`, `Bs` are discharged for `P = range p` and `Bs = rightPathEdgesHalf ζ x` in the
-later parts.
--/
-
 @[expose] public section
 
 noncomputable section

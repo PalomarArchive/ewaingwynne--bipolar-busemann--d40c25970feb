@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.HatPrimeBall
 public import BipolarBusemann.Internal.Section4.HalfPlane
 
-/-!
-# `bh_hatMap'`, stubs, part 1: faces of lower-left stubs (packet BH4)
-
-* `faceIdx_mono`: a recorded face index persists in later stages.
-* `faceSidePlane_of_stage`: a face index at one stage of the run from `a` fixes the plane face of that edge.
-* `face_dart_fwd`: a dart of the face recorded by a face step of the smaller stage is, under the embedding,
-  a dart of the same face of the larger stage.
-* `stub_data`: an edge of a stage which is missing and not an active edge is a lower-left stub created by a
-  face step.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -9,33 +9,6 @@ public import BipolarBusemann.Internal.Section4.GeoMeasRegionCert
 public import BipolarBusemann.Internal.Section4.GeoMeasRegionSoundMain
 public import BipolarBusemann.Internal.Section4.GeoMeasSameBall
 
-/-!
-# HREG-S2, assembly: `hreg` from the same-start ball engine (S1) and the local stage agreement (conditional)
-
-`planeSubBall_reading`: the classes of an existing plane sub-map ball are the eventual stage readings.
-
-`ballPastSub_eq_some_of_eventually`: a class sequence read eventually on the past stages is the past ball.
-
-`planeSubBall_eq_ballPastSub_of_local` (conditional helper): for one sequence `η`, the plane sub-map ball on
-`(E, X)` rooted at `λ_{τ̄}` (`τ̄` the rightmost out-edge of `x̄₁`) is the past ball of the stage-level data
-`(stD, stX, stρ)`, given
-* `hS1`: the same-start ball engine of packet S1 (`ballCls_ksub_eq_of_sameStart`, specialised to two stages
-  `stageN ζ K`, `stageN ζ (K + j)` of the same run), and
-* `hloc`: the local stage agreement (S2f and S2g): for every radius `r`, for all sufficiently negative `a` and all
-  sufficiently large `k`, a vertex predicate `V` that holds on the radius-`r` reach of every restriction of
-  `m_{a,0}` to `stD`, at whose vertices `stD (m_{a,0})` and the `E`-edges of `m_{a,a+k}` agree, carry the same
-  flags, and no `E`-edge of `m_{a,a+k}` is new.
-
-`ae_hreg_of_region` (conditional helper): the almost sure form, with `hloc` discharged by
-`stage_local_of_region` (S2g) from the region certificates `hRD`, `hRP` (S2f).
-
-`ae_hreg_of_sound`, `geo_functional_of_sound` (conditional helpers): the same with `hRP` proved
-(`ae_stage_path`) and `hRD` reduced to its soundness half (`ae_stage_region_complete` is proved).
-
-`ae_hreg`, `geo_functional` (GEO-5, statement of the design §3.4): unconditional, with S1
-(`ballCls_ksub_eq_of_sameStart`, `sameStart_stageN`, `firstRet_stageN`) and `ae_stage_region_sound`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -141,9 +114,6 @@ theorem planeSubBall_eq_ballPastSub_of_local {η : ℤ → Step} (hO : OscZ η) 
   rw [← hρ] at KA'
   exact (hS1 (shiftSeq η a) (-a).toNat j KA KA' r V (hV1 N A KA) hV2 hV3 hV4).symm
 
-/-- **`hreg`, almost surely, from S1 and the region certificates** (conditional helper): `hS1` is the
-same-start ball engine of packet S1 for two stages of one run; `hRD` is the region certificate S2f
-(`ae_stage_region` of the interface) and `hRP` its analogue for the flagged path. -/
 theorem ae_hreg_of_region (W : Weights)
     (hS1 : ∀ (ζ : ℕ → Step) (K j : ℕ) {D X D' X' : Set ℕ} {r0 N N' : ℕ} {A : RFMap N} {A' : RFMap N'}
       (KA : KSub (stageN ζ K) D X r0 A) (KA' : KSub (stageN ζ (K + j)) D' X' r0 A') (r : ℕ)
@@ -199,10 +169,6 @@ theorem ae_hreg_of_region (W : Weights)
   exact planeSubBall_eq_ballPastSub_of_local hR'.osc hR'.exh hr (hBE _ ⟨1, hr⟩) hS1
     (stage_local_of_region hR'.osc hR'.exh hr hBE hBX hEpos (hD I ⟨F⟩) (hP I ⟨F⟩))
 
-/-- **`hreg`, almost surely, from S1 and the soundness half of the region certificate** (conditional
-helper): `hS1` is the same-start ball engine of packet S1 for two stages of one run; `hsound` says that a past
-edge outside `ι(M̂'_{τ₁,∞})` is eventually outside `stD (m_{a,0})`.  The completeness half
-(`ae_stage_region_complete`) and the flagged path certificate (`ae_stage_path`) are proved. -/
 theorem ae_hreg_of_sound (W : Weights)
     (hS1 : ∀ (ζ : ℕ → Step) (K j : ℕ) {D X D' X' : Set ℕ} {r0 N N' : ℕ} {A : RFMap N} {A' : RFMap N'}
       (KA : KSub (stageN ζ K) D X r0 A) (KA' : KSub (stageN ζ (K + j)) D' X' r0 A') (r : ℕ)
@@ -255,7 +221,6 @@ theorem geo_functional_of_sound (W : Weights)
         hatMap (shiftSeq ξ (tau1Z ξ)) = G₂ (fun j : Set.Ici (1 : ℤ) => Transport.Psi ξ j) :=
   geo_functional_of_stage W stD stX stρ (ae_hreg_of_sound W hS1 hsound)
 
-/-- The same-start ball engine of packet S1, for two stages of one run. -/
 theorem ballCls_ksub_eq_stageN (ζ : ℕ → Step) (K j : ℕ) {D X D' X' : Set ℕ} {r0 N N' : ℕ}
     {A : RFMap N} {A' : RFMap N'}
     (KA : KSub (stageN ζ K) D X r0 A) (KA' : KSub (stageN ζ (K + j)) D' X' r0 A') (r : ℕ)

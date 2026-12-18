@@ -6,13 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamPerm
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 4): the glued directed map
-
-The directed map `SeamCfg.glueMap` on the glue darts `SeamCfg.Dart`: edge involution `alphaP`, rotation
-`alphaP * phiP⁻¹`, forward darts as in `A` and `B`, no missing edges, and the outer dart `inl yA`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -101,7 +101,7 @@ theorem lemma_2_7_lengths (ξ : ℤ → Step) (a : ℤ) (k : ℕ) :
   have mL : walkMin (Lw ((List.range k).map (shiftSeq ξ a))) k =
       (Finset.Icc a (a + k)).inf' (Finset.nonempty_Icc.mpr (by omega)) (fun j => (Zwalk ξ j).1) -
         (Zwalk ξ a).1 := by
-    rw [walkMin_congr hLw, walkMin_sub_const (fun j => (Zwalk ξ (a + j)).1), 
+    rw [walkMin_congr hLw, walkMin_sub_const (fun j => (Zwalk ξ (a + j)).1),
       walkMin_eq_inf (fun j => (Zwalk ξ j).1)]
   have mR : walkMin (Rw ((List.range k).map (shiftSeq ξ a))) k =
       (Finset.Icc a (a + k)).inf' (Finset.nonempty_Icc.mpr (by omega)) (fun j => (Zwalk ξ j).2) -

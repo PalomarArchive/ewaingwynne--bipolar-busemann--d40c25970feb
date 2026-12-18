@@ -4,13 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelQOrbit
 public import BipolarBusemann.Internal.KMSW.PeelQMiss
 
-/-!
-# The case `face` of `peel` (packet K5b, part 6): the runs of the face cycle of `α l`
-
-For `IsQ M` and `l` forward with `φ (α l)` forward, the cycle of `α l` is `fwd ++ bwd ++ [α l]` with `fwd` a nonempty
-run of forward darts and `bwd` a run of backward darts (the face-shape lemma), and `faceRuns M l = (fwd, bwd)`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

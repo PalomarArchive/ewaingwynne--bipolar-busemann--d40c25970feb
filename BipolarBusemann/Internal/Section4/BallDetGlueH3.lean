@@ -5,20 +5,6 @@ public import BipolarBusemann.Internal.Section4.BallDetGlueShared
 public import BipolarBusemann.Internal.Section4.BallDetReduce
 public import BipolarBusemann.Internal.Section4.Prop41LawFreezeAE
 
-/-!
-# `BallDet`, clause 3: the gluing determination for two walks (packet BALLDET-F)
-
-Setting of `CompareBase` for two walks `ξ`, `ξ'` with the same old stage `T = stageN ζ₀ n = stageN ζ₀' n` at a west
-time `n` (`T.UL = [T.active]`): `D = ι '' (closed right side of q in M(ẑ))`.
-
-* `restrPartIso_of_ksub_ballCls`: two restrictions with the same radius-`R` class are related by a `RestrPartIso`.
-* `glue3_late`: the per-walk facts in late stages: the class of the piece, `GlueNext`, the first return from the
-  root (`star_next`), the chain of stubs (`stage_chain_next`), the flags (`flags_late`) and the presence of the
-  piece (`present_late`), and the shared edges (`shared_iff`).
-* `ballEq_glue3`: **clause 3 for a pair of walks.**  If the radius-`R` classes of the two pieces agree,
-  `R ≥ r + |T.UR| + 2`, the radius-`r` classes of the restrictions to `Old ∪ D` agree.
--/
-
 @[expose] public section
 
 noncomputable section

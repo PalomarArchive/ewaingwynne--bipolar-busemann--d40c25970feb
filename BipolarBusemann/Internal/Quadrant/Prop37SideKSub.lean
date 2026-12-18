@@ -9,16 +9,6 @@ public import BipolarBusemann.Internal.Quadrant.BeadRestrictUnique
 public import BipolarBusemann.Internal.Quadrant.BeadRestrictFR
 public import BipolarBusemann.Internal.CutGlue.Restrict
 
-/-!
-# Prop 3.7, geometry, step 5: restrictions of a restriction of the stage (packet G5b; S37.6)
-
-* `stage_iter_return`: the `j`-fold first return of a restriction `M'` of a state `s` is a first return
-  of `s` to the darts of the intermediate restrictions, with the intermediate darts being iterates;
-* `ksubDM_comp`: a restriction `M` of a map `M'` which is itself a restriction of the state `s`
-  (`KSubDM s Dbead ∅ o₁ M'`), to the darts with edge id in `D ⊆ Dbead`, is a restriction
-  of `s` (`KSubDM s D ∅ o M`).
--/
-
 @[expose] public section
 
 noncomputable section

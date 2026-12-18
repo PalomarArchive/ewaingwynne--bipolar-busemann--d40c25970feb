@@ -12,15 +12,6 @@ public import BipolarBusemann.Frozen.KMSW.KSubDM
 public import BipolarBusemann.Frozen.KMSW.KIso
 public import BipolarBusemann.Internal.KMSW.Thm25Iso
 
-/-!
-# Restriction of the later stages to the stage at a cut time (packet G78b, deliverable 3, part 3)
-
-`stage_firstRet`: for `k ≥ m` the first return of the rotation of `stageN ζ k` to the darts of `stageN ζ m`
-is the rotation of `stageN ζ m` (iteration of the one-step lemma).  `ksubDM_of_kiso`: a map `KIso` to the stage
-`m` at a cut time, with the marked dart on the prescribed dart `o`, is a `KSubDM` of every later stage for the
-edges `< m + 1`.
--/
-
 @[expose] public section
 
 noncomputable section

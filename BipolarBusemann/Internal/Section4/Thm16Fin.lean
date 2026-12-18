@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.CommonCut
 public import BipolarBusemann.Internal.Section4.QBusFin
 
-/-!
-# Finite distances in `M_{0,∞}` from `x_l` (packet B7, S16.3 ingredient)
-
-* `dist_finite_hat`: for `n = τ_l` (`HatCtx ξ n`), every vertex `w` of `M_{0,∞}` reachable from `x_l = hatSrc ξ n`
-  has a finite distance `XDP(x_l, w) ∈ ℕ`, in the carrier `HalfPlane (shiftSeq ξ 0)` (the finite bead chain of
-  `M̂_{τ_l,∞}`, QB1 `qb_dist_finite`, transferred by `hat_dist_half0`);
-* `exists_nat_of_add`: a finite sum `a + y = n` in `WithBot ℕ∞` forces `y` to be a natural number.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.QMap
 
-/-!
-# The boundary paths of a `Q`-map are directed paths from the source to the sink (packet K4a)
-
-In `IsQ` the two boundary paths are not separate hypotheses: they are read off the external `faceSucc`-cycle
-`UL ++ UR ++ (reverse LR)⁻¹ ++ (reverse LL)⁻¹`.  We record the consequences: `UL ++ UR` and `LL ++ LR`
-are chains of darts (the head vertex of each is the tail vertex of the next), the two paths start at
-the same vertex (the source `u`, by `IsQ.source`) and end at the same vertex (the sink, by `IsQ.sink`).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

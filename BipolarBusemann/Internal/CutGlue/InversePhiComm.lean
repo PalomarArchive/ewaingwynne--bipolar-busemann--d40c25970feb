@@ -10,21 +10,6 @@ public import BipolarBusemann.Internal.CutGlue.PiecesVmap
 public import BipolarBusemann.Internal.CutGlue.SeamOuter
 public import BipolarBusemann.Internal.CutGlue.SeamGeodSide
 
-/-!
-# The face permutation of `glue ∘ cut` (packet CG9b, part 4)
-
-Under the hypotheses of the cut (`M` bipolar, `P` its leftmost geodesic, `M'`/`M''` the two cut
-pieces with embeddings `ι₁`/`ι₂`, and a seam configuration `C` for `M'` and `M''`), the dart map
-`C.phiMap ι₁ ι₂` of the glue commutes with the face permutations:
-
-* on the inner darts of a piece, the face permutation of the piece is that of `M`
-  (`Din`, `CutSetup.restr_faceSucc_din`);
-* along a run of the external cycle that does not turn a corner, the face permutation of the piece
-  is that of `M`, since the next dart still lies on the side (`ul_faceSucc`, `lr_faceSucc`);
-* the two corners of the external cycle are pinned down by the uniqueness of the external dart with
-  tail at the source, resp. the sink (`InverseOuter`).
--/
-
 @[expose] public section
 
 noncomputable section
@@ -138,8 +123,6 @@ variable (hB : IsBipolar M) (hL : IsLeftmostGeodesic M X P)
   (hm₂ : ∀ d ∈ P, ∃ d', ι₂ d' = d ∧ M''.IsOuter d')
 
 include hB hL hR₂ hr₂ hm₂
-
-
 
 theorem outerR_lr {b : Fin N''} (ho : M''.IsOuter b) (ht : ¬ M''.tail b) : ι₂ b ∈ M.lrDarts := by
   obtain ⟨side, s, t, hC⟩ := exists_cutSetup_of_leftmost hB hL

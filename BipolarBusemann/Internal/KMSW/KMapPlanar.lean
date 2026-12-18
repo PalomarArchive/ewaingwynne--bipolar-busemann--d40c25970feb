@@ -4,14 +4,6 @@ public import Mathlib
 public import DirectedDistances.PlanarMap.CombinatorialMapEulerBound
 public import BipolarBusemann.Internal.KMSW.KMap
 
-/-!
-# KMSW procedure: planarity and acyclicity of the map of every stage (packet K3, invariant I11)
-
-For a reachable state `s`, `kmap s` is connected with Euler characteristic `2` (the upper bound is the DLQG1
-bound `eulerChar_le_two_of_isConnected`; the lower bound is `V ≥ nv` from the rotation invariance of vertex ids,
-`F = 1 + |faces|`, `E = |E|` and the count invariant `Geo.count`), and its present edges are acyclic.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

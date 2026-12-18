@@ -7,15 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37XdpAdd
 public import BipolarBusemann.Internal.Quadrant.Prop37Filt
 
-/-!
-# Prop 3.7, XDP monotonicity, step 3: `F_K ≤ F_k` (packet G5c)
-
-* `qPsi2 X K`: the measurable function with `hfun X (qPast ζ K) = qPsi2 X K (qPhi (hfun X) k ζ)` a.s.
-  (`ae_hfun_qPsi2`): `hfun_add` (XDP additivity over the cut vertex of `T_{m_k}`, via the shift-bead
-  lemma) with `N' = T_{m_K} - T_{m_k}` read off the shifted walk.
-* `qPhi2 X K`: the measurable map `qPhi (hfun X) k ↦ qPhi (hfun X) K`; `ae_qPhi_eq`: the a.s. identity.
--/
-
 @[expose] public section
 
 noncomputable section

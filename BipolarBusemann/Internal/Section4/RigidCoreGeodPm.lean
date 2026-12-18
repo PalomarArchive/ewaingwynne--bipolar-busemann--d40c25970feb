@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreGeodSector
 public import BipolarBusemann.Internal.Section4.RigidCoreArcAeMain
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 2, geodesic part 2: the geodesic `P_m` is transported
-
-* `PmFacts left X ζ`: at late stages, `P_m` is an arc of the outer face of each of its closed sides
-  (`pm_sector_right`, `pm_sector_left`); `ae_pmFacts`: it holds almost surely.
-* `sideReachId_of_next`: the reach of a restriction is closed under inverse first returns.
-* `pm_prefix_transport`: **a partial isomorphism of a closed side of `P_m` maps the darts `2 * pm t` onto the
-  darts `2 * pm' t`**, `t ≤ n`, for radius `≥ n + 1`.  This is the clause of the geodesic core for the geodesic
-  bounding the side (`p = P_m` for the slice `m + 1`, `q = P_m` for the slice `m`).
--/
-
 @[expose] public section
 
 noncomputable section

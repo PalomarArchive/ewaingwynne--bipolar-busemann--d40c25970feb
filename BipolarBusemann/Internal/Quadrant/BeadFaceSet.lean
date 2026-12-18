@@ -8,19 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.BeadFacePersist
 public import BipolarBusemann.Internal.Quadrant.BeadLinkIdx
 public import BipolarBusemann.Frozen.Infinite.SideEdgesHalf
 
-/-!
-# The face set of the first bead (packet G78c, deliverable 4)
-
-Let `m + 1` be an `A ∩ B` time and `P = UL_m ∪ LR_m` (the edges of the two boundary paths of the bead).  Then
-`SideEdgesHalf ζ P true = {e | e < m + 1}`: the closed left side of the boundary path consists of exactly the
-edges of the stage `m`.
-
-The inclusion `⊆` uses that dual adjacency from an inner face of the stage `m` never leaves the faces of the
-stage `m` (face persistence).  For `⊇`, every inner face of the stage `m` is reached by induction on its id: the
-face created at a step glues along an edge `a` (of its right boundary); either `a ∈ LR_m` (the face is a seed),
-or the other side of `a` is an inner face with a smaller id.
--/
-
 @[expose] public section
 
 noncomputable section

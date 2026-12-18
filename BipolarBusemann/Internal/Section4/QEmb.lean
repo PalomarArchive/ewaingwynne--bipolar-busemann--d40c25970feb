@@ -5,16 +5,6 @@ public import BipolarBusemann.Frozen.Busemann.IsBusemann
 public import BipolarBusemann.Frozen.Busemann.XDPKind_fin_opt
 public import BipolarBusemann.Frozen.Busemann.BusemannExists
 
-/-!
-# Quiver embeddings and invariance of distances and Busemann functions (packet QI)
-
-`QEmb V W` is a fully faithful, injective quiver embedding `V → W` whose image contains every
-vertex of `W` incident to an arrow.  Paths from `f a` only visit incident vertices, so
-`XDPKind.dist`, `XDPKind.fin?`, `IsBusemann`, `Admissible` and `BusemannExists` are invariant.
-
-All statements are generic in `{V W : Type*} [Quiver V] [Quiver W]`.
--/
-
 @[expose] public section
 
 noncomputable section

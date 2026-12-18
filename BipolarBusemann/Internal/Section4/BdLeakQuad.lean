@@ -5,21 +5,6 @@ public import BipolarBusemann.Internal.Section4.BdLeakFin
 public import BipolarBusemann.Internal.Quadrant.InfGeodLocalLeftMain
 public import BipolarBusemann.Internal.Section4.Lemma413Side
 
-/-!
-# No leak (packet BD-G2), part 2: the closure lemmas inside a quadrant map
-
-For a good quadrant walk `ζ` (`BeadGood ζ`), a vertex `x`, an infinite geodesic `q` from `x` and the barrier
-`barrierEdges ζ left x` (the rightmost directed path from `x` for `left`, the leftmost otherwise):
-
-* `bdLeak_quad_active`: an edge id with a non-external face on one side is an active edge;
-* `bdLeak_quad_seed` (**CL-seed**): an edge of `q` off the barrier has a non-external face on its seed side
-  (the right side for `left`);
-* `bdLeak_quad_closed` (**CL**): an edge off `q ∪ barrier` on the boundary of a face of the region
-  `BetweenFacesHalf ζ (range q) barrier (!left)` has a non-external face on its other side.
-
-All three are read off in a bead frame (`bdLeak_frame`) from the finite lemmas of part 1.
--/
-
 @[expose] public section
 
 noncomputable section

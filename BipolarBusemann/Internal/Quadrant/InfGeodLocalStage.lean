@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.InfGeodLocal
 public import BipolarBusemann.Internal.Quadrant.InfGeodStable
 
-/-!
-# The rightmost directed path of a bead follows the rightmost out-edge of the stage (packet G4c, part 10)
-
-`rightOut_of_rightmost`: for a map `M` that is `KIso` to the stage `m` at a cut time, every dart `r` of a
-rightmost directed path is the rightmost outgoing dart of the stage `m` at its tail
-(`isRightOut_kiso` translates the stage rule `isRightOut` into the rule of `rightmost_local`).
--/
-
 @[expose] public section
 
 noncomputable section

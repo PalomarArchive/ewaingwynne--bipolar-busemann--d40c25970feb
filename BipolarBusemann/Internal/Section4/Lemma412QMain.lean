@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Section4.Lemma412QSlice
 public import BipolarBusemann.Internal.Section4.Lemma412Main
 public import BipolarBusemann.Internal.Section4.Lemma412Prod
 
-/-!
-# `HQuadCompare` (packet T6bF-2), part 5: the almost sure statement
-
-`sliceH_hat_eq_of_data`: deterministic assembly from the data of `ae_qGeodY_hat` at `k - 1` and `k`.
-`ae_sliceH_hat_eq`: almost surely under `W.lawZ`, for every `k ≥ 1`,
-`sliceH left X (shiftSeq ξ 0) k = sliceH left X (Zhat (shiftSeq ξ 0)) k`.
-`hQuadCompare`: the statement `HQuadCompare W xdp left` of `Lemma412Main` (under the one-sided law).
--/
-
 @[expose] public section
 
 noncomputable section

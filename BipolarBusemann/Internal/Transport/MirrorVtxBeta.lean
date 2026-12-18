@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Transport.MirrorVtx
 public import BipolarBusemann.Internal.Infinite.PlaneConst
 public import BipolarBusemann.Internal.Infinite.GlueMono
 
-/-!
-# Selectors are functions of the vertex; the `beta` relation (packet LL-T4d2, part 3)
-
-* `planeLim_glue`: `planeLim f ξ j σ` depends only on the vertex class `[(j, σ)]`;
-* `leftPathPlane_glue`, `rightPathPlane_glue`: so do the forward paths;
-* `MirrorPlaneIso.betaR_betaV`, `betaV_betaR`: the true form of the design's `beta` relation (see AUTO-28),
-  for any `m` whose edge starts (respectively ends) at the image vertex.
--/
-
 @[expose] public section
 
 noncomputable section

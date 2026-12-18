@@ -28,11 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The upper-right boundary `∂^R M_{a,a+k}` (missing edges) as a set of times of edges: a missing edge of the stage map
-is identified, within the map `m_{a,∞}` (Definition 2.9: a missing edge identified with a non-missing edge becomes
-non-missing), with the edge `λ_t` that has its id; `t` is the time at which the id becomes an active edge (the limit
-`k' → ∞` of `planeEdgeTime`); a missing edge that never becomes active has no time and is not counted (the anchor
-`lemma_2_13_boundaries` asserts that there is none).  Source: `paper.txt:L970-985`. -/
 def urTimes (ξ : ℤ → Step) (a : ℤ) (k : ℕ) : Set ℤ :=
   {t | ∃ e ∈ (stage ξ a k).UR, evLim (fun k' => planeEdgeTime ξ a k' e) = some t}
 

@@ -2,13 +2,6 @@ module
 
 public import BipolarBusemann.Internal.Section4.RestS1Glue
 
-/-!
-# Packet S-1, S4: the plane-time dictionaries of the quadrant geodesic
-
-Verbatim from `review/plans/rest-interface.md` (section 0): `quadTime`, `sideTimes`, `sideRoot`, with the
-evaluation lemma `quadTime_lamId`.
--/
-
 @[expose] public section
 
 noncomputable section

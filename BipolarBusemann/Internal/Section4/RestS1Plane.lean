@@ -4,15 +4,6 @@ public import BipolarBusemann.Internal.Section4.RestS1Glue
 public import BipolarBusemann.Internal.Section4.Lemma45BallShift
 public import BipolarBusemann.Internal.Section4.PlaneSubDef
 
-/-!
-# Packet S-1, S4 (plane step): a half-plane restriction at shift `0` is a plane sub-ball
-
-`ballOfSub_zero_eq_planeSubBall`: for a set `D` of active edges of `M_{0,∞}(ξ)` containing the root
-`λ_{i0}`, the class of the restriction of `M_{0,∞}` to `D` rooted at `λ_{i0}` is
-`planeSubBall ξ (times of D) ∅ i0` (the general-`D` version of `hatMapL_eq_planeSubBall_of_link`; same proof as
-`ballOfSub_shift`, with the stage comparison `shift_isBall_pair`).
--/
-
 @[expose] public section
 
 noncomputable section

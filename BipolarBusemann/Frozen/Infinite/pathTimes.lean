@@ -26,7 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The edge times of the bi-infinite simple path `β_n^L ∪ {λ_n} ∪ β_n^R` of `M_{-∞,∞}` (`paper.txt:L957-969`). -/
 def pathTimes (ξ : ℤ → Step) (n : ℤ) : Set ℤ :=
   {t | t = n ∨ (∃ k : ℕ+, betaL ξ n k = some t) ∨ (∃ k : ℕ+, betaR ξ n k = some t)}
 

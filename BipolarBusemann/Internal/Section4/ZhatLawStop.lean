@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Section4.ZhatLawRec
 public import BipolarBusemann.Internal.Walk.Renewal
 public import BipolarBusemann.Infrastructure.Walk.StrongMarkov
 
-/-!
-# The law of `Ẑ` (packet B4): `N^R_1` as a coordinate stopping time
-
-`ZlNR1Pred ζ n` says `n = N^R_1`, written with the first descent time `t = N^L_0` of `L` and the first hitting time of
-`R(t - 1) - 1` after `t`; it only reads `ζ|[0,n)`.  `zl_tauR1` is the resulting `ℕ∞`-valued coordinate stopping time
-(`zl_isCoordStoppingTime_tauR1`), equal to `NRk ζ 1` on good sequences (`zl_tauR1_of_good`).  Also: the set of good
-sequences is measurable and of full measure (`zl_ae_goodSeq`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

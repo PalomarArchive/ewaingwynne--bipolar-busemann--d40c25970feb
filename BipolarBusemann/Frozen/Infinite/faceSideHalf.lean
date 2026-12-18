@@ -27,9 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The face on the right (`right = true`) or left (`right = false`) of the edge with id `e` in the half-plane
-map `M_{0,∞}` built from `ζ`, identified with the id of the edge `λ_j` created with it; `none` if that side
-of `e` is the external face.  Eventual value in `k`.  Source: `paper.txt:L661-678`, `paper.txt:L847-876`. -/
 def faceSideHalf (ζ : ℕ → Step) (e : ℕ) (right : Bool) : Option ℕ :=
   evLim fun k => faceIdOfDart (stageN ζ k) (2 * e + if right then 1 else 0)
 

@@ -97,7 +97,6 @@ theorem lintegral_stopShift (ν : Measure ℤ) [IsProbabilityMeasure ν] {τ : (
     (hF : Measurable F) : ∫⁻ ω, F (stopShift τ ω) ∂(iidLaw ν) = ∫⁻ ω, F ω ∂(iidLaw ν) := by
   rw [← lintegral_map hF (measurable_stopShift hτ), map_stopShift ν hτ hfin]
 
-
 /-! ### The first time the walk reaches a level -/
 
 /-- The first time `S_i ≥ e` (`⊤` if there is none). -/
@@ -213,7 +212,6 @@ theorem ae_exists_le_walkSum [SkipFreeStepLaw p] (e : ℕ) :
 theorem ae_hitGe_ne_top [SkipFreeStepLaw p] (e : ℕ) : ∀ᵐ ω ∂(iidLaw p), hitGe e ω ≠ ⊤ := by
   filter_upwards [ae_exists_le_walkSum (p := p) e] with ω ⟨n, hn⟩
   exact ne_top_of_le_ne_top (ENat.natCast_ne_top n) (hitGe_le_of_le_walkSum hn)
-
 
 /-! ### The Green function -/
 
@@ -356,7 +354,6 @@ theorem visitFun_const [SkipFreeStepLaw p] (e : ℕ) : visitFun p e = visitFun p
 theorem greenFun_const [SkipFreeStepLaw p] (e : ℕ) : greenFun p e = greenFun p 0 := by
   rw [greenFun_eq_visitFun, greenFun_eq_visitFun, visitFun_const]
 
-
 /-! ### The law of `H_1` in terms of the Green function -/
 
 theorem measure_coord_eq [IsProbabilityMeasure p] (a : ℤ) (t : ℕ) : iidLaw p {ω | ω t = a} = p {a} := by
@@ -470,7 +467,6 @@ theorem measure_ladderHeight_one_eq [SkipFreeStepLaw p] {j : ℕ} (hj : 1 ≤ j)
     omega
   · exact hmeas
 
-
 /-! ### Moments of the step law -/
 
 /-- `a⁻ = max (-a) 0` as a natural number. -/
@@ -563,7 +559,6 @@ theorem integral_stepNegPart_sq : ∫ a : ℤ, ((stepNegPart a : ℕ) : ℝ) ^ 2
 
 end StepMoments
 
-
 /-! ### The tail sums of the step law -/
 
 /-- `r(j) = p{a ≤ -j}`. -/
@@ -630,7 +625,6 @@ theorem tsum_weighted_stepTail [SkipFreeStepLaw p] :
     integral_stepNegPart_sq]
   ring
 
-
 theorem measurable_ladderHeight (k : ℕ) : Measurable (ladderHeight k) := by
   have hg := measurable_toNat_stopping (isCoordStoppingTime_ladderTime k)
   have : (ladderHeight k) = (fun q : ℕ × (ℕ → ℤ) => -walkSum q.1 q.2) ∘
@@ -674,7 +668,6 @@ theorem tsum_measure_ladderHeight_one [SkipFreeStepLaw p] :
     refine (prob_compl_eq_zero_iff (μ := iidLaw p) hm).1 ?_
     rw [← this]; congr 1
   exact h2
-
 
 theorem greenFun_zero_mul [SkipFreeStepLaw p] : greenFun p 0 * p {1} = 1 := by
   rw [← tsum_measure_ladderHeight_one (p := p), ← tsum_stepTail (p := p), ← ENNReal.tsum_mul_left]
@@ -724,7 +717,6 @@ theorem hasSum_ladderLaw [SkipFreeStepLaw p] : HasSum (ladderLaw p) 1 := by
     simp
   rw [h2] at this
   simpa [ladderLaw, Measure.real] using this
-
 
 theorem greenFun_toReal [SkipFreeStepLaw p] (e : ℕ) : (greenFun p e).toReal = 1 / upProb p := by
   rw [greenFun_eq_inv, ENNReal.toReal_inv]

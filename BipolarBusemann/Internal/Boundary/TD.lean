@@ -6,12 +6,6 @@ public import BipolarBusemann.Frozen.Infinite.faceSidePlane
 public import BipolarBusemann.Frozen.Infinite.faceLeftOf
 public import BipolarBusemann.Frozen.Infinite.faceRightOf
 
-/-!
-# Lemma 2.13, submap: the time dictionary (packet IN5, deliverable TD)
-
-If the face on the left (right) of the edge `λ_t` exists, it is a face step `j` with `t < j` (`j ≤ t`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The first strict descending ladder time after `t` of the first coordinate `L` of the walk with increments
-`ζ`: the least `j > t` with `L(j) < L(t)`, if any (`paper.txt:L1401-1407`, (3.1)). -/
 def descTime (ζ : ℕ → Step) (t : ℕ) : Option ℕ := by
   classical
   exact if h : ∃ j, t < j ∧ (ZwalkN ζ j).1 < (ZwalkN ζ t).1 then some (Nat.find h) else none

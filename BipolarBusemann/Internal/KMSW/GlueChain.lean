@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.QMap
 public import BipolarBusemann.Internal.KMSW.GlueCyc
 
-/-!
-# Chain form of a cycle list, and cycles from `List.formPerm` (packet K4b)
-
-`CycChain π l`: the permutation `π` sends each entry of `l` to the next one, and the last to the first.
-For a nodup list this is `IsCycleList π l` (`isCycleList_iff`).  `formPerm_cycChain`: the permutation
-`List.formPerm ℓ` of a nodup list is a cycle along `ℓ`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -20,17 +20,6 @@ public import BipolarBusemann.Frozen.Geodesic.leftPartOfRightmost_opt
 public import BipolarBusemann.Frozen.Geodesic.rightPartOfRightmost_opt
 public import BipolarBusemann.Frozen.Geodesic.geodLen_opt
 
-/-!
-# Lemma 2.19, rightmost case (packet CG12, part 4)
-
-`lemma219_rightmost` follows from `lemma219_leftmost` for `W.dual` and the mirror bijection
-`mirrorMLR : MLR ℓ r ≃ MLR r ℓ`: by `leftPartOfRightmost?_mirrorClass`, `rightPartOfRightmost?_mirrorClass`
-and `geodLen?_mirrorClass` the three functions of the statement are the leftmost ones for the mirror
-(composed with `mirrorAll` and a swap of the two sets), and by `lawMLR_dual` the law of the mirror is the
-pushforward of the law; `cond_preimage_equiv` transports conditional measures along a measurable
-equivalence.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -6,18 +6,6 @@ public import BipolarBusemann.Internal.Section4.RigidHdetSetRightAe
 public import BipolarBusemann.Internal.Section4.Lemma45BallHat
 public import BipolarBusemann.Internal.Boundary.TDStage
 
-/-!
-# `BallDet`, clause 3: the old edges of the piece (packet BALLDET-F)
-
-Setting of `CompareBase`: `ẑ = Zhat (shiftSeq ξ n)`, `ζ₀ = shiftSeq ξ 0`, `ι = hatEdgeId ξ n`, `T = stageN ζ₀ n`,
-`q` an infinite geodesic of `M(ẑ)` from the source, `D = ι '' (closed right side of q)`.
-
-* `ur_to_ul`: a stub that has left the upper-right list was put on the upper-left list (activated).
-* `lam0_mem_side_false`: the first edge of `M(ẑ)` is in the closed right side of `q`.
-* `shared_iff`: **the old edges of `D` are the old active edge and the stubs of `T`** (the hypothesis `hSh` of
-  `restrPartIso_glue_chain`), for a walk whose second coordinate is unbounded below.
--/
-
 @[expose] public section
 
 noncomputable section

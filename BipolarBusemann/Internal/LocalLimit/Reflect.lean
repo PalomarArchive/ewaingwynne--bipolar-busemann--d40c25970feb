@@ -11,16 +11,6 @@ public import BipolarBusemann.Internal.Mirror.Rooted
 public import BipolarBusemann.Frozen.Anchors.prop_2_11_limit
 public import BipolarBusemann.Frozen.Local.LocalMap_mirror
 
-/-!
-# Reflection of the plane law (packet LL-C3, provider of `lemma_2_14`)
-
-* `Reflect.planeLaw_univ_eq`: two measures satisfying `W.IsPlaneLaw` have the same total mass
-  (the cylinders of radius `0` partition `LocalMap`).
-* `Reflect.isPlaneLaw_mirror`: the mirror image of the limit plane law of `W` is a plane law for
-  `W.dual` (finite mirror identity, sealed local limit, continuity of the mirror).
-* `Reflect.lemma_2_14`: the anchor statement.
--/
-
 @[expose] public section
 
 noncomputable section

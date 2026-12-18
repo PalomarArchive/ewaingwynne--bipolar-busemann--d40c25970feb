@@ -5,13 +5,6 @@ public import BipolarBusemann.Internal.Section4.Lemma413Times
 public import BipolarBusemann.Internal.KMSW.Props
 public import BipolarBusemann.Internal.LocalLimit.ExhaustRun
 
-/-!
-# Lemma 4.13 (packet B3), stage level: the upper-right stack during an `S_2` excursion
-
-While `R` stays weakly above its value at time `i`, the upper-right list of the stage map only grows on top
-of its value at `i` (a stack discipline), and the lower-right list does not change (`ur_stack`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

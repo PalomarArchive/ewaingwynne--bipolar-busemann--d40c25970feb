@@ -4,13 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Frozen.Geodesic.XDPKind
 public import BipolarBusemann.Frozen.Geodesic.XDPKind_dist
 
-/-!
-# `thm_1_7_iii`: the distance step along one edge (packet III, S17.4)
-
-For an edge `a ⟶ b` of a quiver and a vertex `w` with finite distances `XDP(b, w) = m` and `XDP(a, w) = n`:
-in the LDP case `m + 1 ≤ n`, in the SDP case `n ≤ m + 1`.
--/
-
 @[expose] public section
 
 noncomputable section

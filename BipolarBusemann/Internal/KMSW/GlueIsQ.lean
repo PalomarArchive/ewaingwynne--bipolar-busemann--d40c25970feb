@@ -5,20 +5,6 @@ public import BipolarBusemann.Internal.KMSW.GlueCong
 public import BipolarBusemann.Internal.KMSW.GlueStep
 public import BipolarBusemann.Internal.KMSW.QCone
 
-/-!
-# `glue` preserves `IsQ`, for marked maps isomorphic to stages of the procedure (packet K4b, deliverable 5)
-
-* `glue_isStd`: `glue M hM t` is a standard marked map (`B.missing = ∅`, the marked dart on the external cycle);
-* `glue_congr`: `glue` is compatible with `QIso`;
-* `isQ_glue_of_stage`: if `M` is isomorphic to `kmapQ (runSteps w)` then `glue M hM t` is in `Q`
-  (immediate from the step relation `kmapQ_step`, invariant I9 and the transport `QIso.isQ`);
-* `present_glue`: `present (glue M t) = present M + 1` for `M ∈ Q`.
-
-Deviation: the *abstract* statement `IsQ M → Adm M t → IsQ (glue M t)` is not proved here (planarity,
-acyclicity and the poles of the glued map are not derived from `M` alone); it is proved for all `M`
-isomorphic to a stage of the procedure, which is what the bijection needs.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

@@ -29,8 +29,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `M^L` for the rightmost XDP geodesic as a function of the class `c`: `some x` when `x` is uniquely determined, `none`
-otherwise (no default value; as `leftPart?`).  Source: `paper.txt:L1272-1285`. -/
 def leftPartOfRightmost? (X : XDPKind) {n ℓ r : ℕ} (c : Mnlr n ℓ r) : Option MAll := by
   classical
   exact if h : ∃! x : MAll, ∃ M : Rep n ℓ r, Quotient.mk (isoSetoid n ℓ r) M = c ∧ IsLeftPartOfRightmost X M x

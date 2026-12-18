@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreGeod2Pref
 public import BipolarBusemann.Internal.Section4.RigidCoreFinal
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 3, part 8: the geodesic core and `slices_determined`
-
-* `arc_claim_side`: the outer arcs of a slice on a side correspond (`arcR_claim`, `arcL_claim`);
-* `geod_transport`: **the q-most geodesic from a boundary vertex of a side is transported by every
-  `RestrPartIso` of the side**, up to the index at which it has merged with `P_m` (reusable form);
-* `segGeodCoreOn_good5`: the geodesic core on `SliceGood5`;
-* `slices_determined`: **the slices are determined by the sides** (uniform form, chain47-interface §4).
--/
-
 @[expose] public section
 
 noncomputable section

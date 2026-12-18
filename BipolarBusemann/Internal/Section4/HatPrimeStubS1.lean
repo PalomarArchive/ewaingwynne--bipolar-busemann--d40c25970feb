@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.HatPrimeStubFace
 
-/-!
-# `bh_hatMap'`, stubs, part 2: membership and flags of a stub whose image is present (packet BH4)
-
-A lower-left stub `e` of `M_{n,∞}` (an edge missing at a frozen vertex, hence not an active edge) borders the face
-`λ_{t+1}` of the face step `t` that created it, on its left, and no face on its right.  If its image under the stage
-embedding is a present edge `λ_{a+i'}` of the plane stage, the plane face on its left is `n + t + 1 > n`; hence
-`a + i' < n` straddles and is an edge of `β_n^L`, so that both `e` and its image belong to the left sets.
--/
-
 @[expose] public section
 
 noncomputable section

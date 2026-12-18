@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreArcAeBasic
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 2, part 3: the vertices of the outer arc of a slice
-
-* `walk_head_vt`, `walk_last_en`: the ends of a walk;
-* `east_arc_length`: for `k ≥ 1` the arc of a frame is a single dart;
-* `west_arc_verts`: for `k ≤ 0` the `i`-th dart of the arc of a frame starts at the western vertex `a + i`
-  (the western-arc induction: `west_outer_unique`, `llEntry_eq`, `edgeEnd_tail_eq`);
-* `eventually_arc_outerOne`: at all late stages, every vertex at which a dart of the arc of a frame starts
-  is frozen and carries a unique outer dart.
--/
-
 @[expose] public section
 
 noncomputable section

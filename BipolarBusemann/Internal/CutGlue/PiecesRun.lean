@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.PiecesSide
 
-/-!
-# The external face as a run of face successors (packet CG5, part 5a)
-
-For a bipolar map the external face is `y, φ y, …, φ^(a+c-1) y` with the first `a` darts forward (the
-upper-left arc, from the source to the sink) and the last `c` darts backward.
--/
-
 @[expose] public section
 
 noncomputable section

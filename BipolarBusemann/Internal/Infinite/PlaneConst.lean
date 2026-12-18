@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Infinite.StageSel
 
-/-!
-# The double limits `leftOutPlane`, `rightOutPlane` are eventually constant on the interiority event
-(packet LL-B1, deliverable 5)
-
-Interiority of the vertex is an explicit hypothesis here (`planeLim_eq_of_interior`); deriving it from the
-oscillation of the walk is the separate packet LL-B3.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

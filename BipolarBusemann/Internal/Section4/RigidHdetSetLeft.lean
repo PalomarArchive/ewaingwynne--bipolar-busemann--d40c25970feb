@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidHdetSetLeftAux
 
-/-!
-# `BallDet` set identifications, part 10: the left side at `τ_k`, `k ≤ 0` (packet BD-S, clause 2)
-
-Setting of `CompareBase`: `ζ' = shiftSeq ξ n`, `ẑ = Zhat ζ'`, `ζ₀ = shiftSeq ξ 0`, `ι = hatEdgeId ξ n`, `n = τ_k`, `k ≤ 0`.
-
-* `prime_mem_leftFaces`: every face of `M̂'_{n,∞}` (shifted) is a left face of `ι ∘ q`.
-* `leftFaces_prime_or_hat`: every left face of `ι ∘ q` is a face of `M̂'` or the image of a left face of `q`
-  in `M(ẑ)` (it uses `hW` and the Jordan fact `hJ` of `ι ∘ q`, to exclude the old block).
--/
-
 @[expose] public section
 
 noncomputable section

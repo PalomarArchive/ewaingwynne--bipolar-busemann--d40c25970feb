@@ -11,19 +11,6 @@ public import BipolarBusemann.Frozen.Infinite.betaR
 public import BipolarBusemann.Frozen.Infinite.betaV
 public import BipolarBusemann.Frozen.Infinite.betaL
 
-/-!
-# The mirror selector isomorphism and its path corollaries (packet LL-T4d1)
-
-* `rightInPathPlane`: the mirror of the frozen `leftInPathPlane`;
-* `MirrorSel ξ η`: a time bijection `tm` with `tm 0 = 0` exchanging the leftmost and rightmost outgoing
-  and incoming selectors (the `glue_iff` field of the design's `MirrorPlaneIso` is left to packet T4d2,
-  which will define `MirrorPlaneIso` as an extension of `MirrorSel`);
-* `mirrorSel_of_ballOfPlane_eq`: the deterministic core of II-1;
-* `MirrorSel.leftPath`, `rightPath`, `leftInPath`, `rightInPath`: paths are exchanged;
-* `MirrorSel.betaV_rightPath`, `betaR_leftPath`, `betaL_rightInPath`: the `beta` corollaries;
-* `ae_mirrorSel`: almost surely `ξ` and `Ψ ξ` are related by a `MirrorSel`.
--/
-
 @[expose] public section
 
 noncomputable section

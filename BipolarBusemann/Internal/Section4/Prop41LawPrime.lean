@@ -8,14 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.InfGeodLink
 public import BipolarBusemann.Internal.Quadrant.Forward
 public import BipolarBusemann.Frozen.Quadrant.hatMap_prime
 
-/-!
-# Prop 4.1 (packet B5a), conjunct (b): `hatMap'` is almost surely defined
-
-If `L` and `R` are unbounded below, the first edge `β_0(1)` of the frozen leftmost path exists
-(`leftPathHalf_bedge`), and the radius-`r` balls of the restricted maps `M̂'` stabilise since every vertex is
-eventually frozen (`p41_ballOfSub_exists`).  `prop41_b` transfers this to every `shiftSeq ξ n`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

@@ -6,14 +6,6 @@ public import BipolarBusemann.Internal.Section4.Lemma413Main
 public import BipolarBusemann.Internal.Section4.BdLeakMain
 public import BipolarBusemann.Internal.Section4.RigidHdetSetRight
 
-/-!
-# `BallDet` set identifications, part 7: left faces and the `S_1` dictionary (packet BD-S)
-
-* `leftFaces_image`: the image of a left face of `q` in `M(ẑ)` is a left face of `ι ∘ q`.
-* `F1_of_hat_face`: a face of `M(ẑ)` is an `S_1` face of `M_{n,∞}` (`F1`).
-* `faceSide_left_prime_to_hat`: an `S_1` face on the left of `λ_{jdict i}` is a face of `M(ẑ)` on the left of `λ̂_i`.
--/
-
 @[expose] public section
 
 noncomputable section

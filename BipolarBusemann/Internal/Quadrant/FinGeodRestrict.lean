@@ -4,19 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.FinGeodGreedy
 public import BipolarBusemann.Internal.CutGlue.PiecesVmap
 
-/-!
-# Dart paths and geodesics under a restriction (packet G3, part 5a)
-
-For `IsRestriction M M' ι`:
-
-* `isDartGeodesic_iff`: a dart path is an XDP geodesic iff it is extremal among the dart paths with
-  the same endpoints (a combinatorial form of `XDPKind.dist`);
-* `lift_dartPath`, `dartPath_of_map`: dart paths of `M'` and the paths `P.map ι` of `M`;
-* `isDartGeodesic_map_iff`: when every dart path of `M` between the images of `u` and `v` lies in
-  the range of `ι`, the geodesics of `M'` from `u` to `v` are exactly the preimages of the
-  geodesics of `M` between the images.
--/
-
 @[expose] public section
 
 noncomputable section

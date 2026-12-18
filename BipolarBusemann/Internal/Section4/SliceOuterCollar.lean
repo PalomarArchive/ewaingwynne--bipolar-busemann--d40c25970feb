@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceOuterInst
 
-/-!
-# Slice structure (packet SS), round 3: the collar of the slice is in the region
-
-* `sliceFaceSide_of_stage`, `faceId_of_not_outer`, `phi_xor_eq_rot_inv`, `faceId_rot_xor`: stage faces and the
-  rotation.
-* `WalkCol.deg_all`: a closed boundary walk containing a dart and its reverse consists of these two darts.
-* `sliceWalk_end`, `sliceWalk_tail_dart`: the vertices of the boundary walk of the slice; the only dart of an
-  edge of the common tail at such a vertex is the forward dart of its first edge.
-* `slice_collar`: in a late stage with a frame, the face on the right of every dart of a non-degenerate
-  boundary walk is a face of the region `Right(p) ∩ Left(q)` (the `⊇` half of the finite model, for the faces
-  along the boundary).
--/
-
 @[expose] public section
 
 noncomputable section

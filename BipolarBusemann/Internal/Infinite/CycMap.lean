@@ -4,13 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Infinite.OrbitVtx
 public import BipolarBusemann.Internal.Infinite.EmbDef
 
-/-!
-# Transport of the face permutation along an embedding (packet LL-B1)
-
-If a face cycle `l` of `s` is mapped by `pD π` onto a face cycle of `S`, then `phi?` and `phiInv?` commute with
-`pD π` on the darts of `l`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

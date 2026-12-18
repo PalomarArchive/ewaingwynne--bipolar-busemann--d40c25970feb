@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.Section4.Thm17iCount
 public import BipolarBusemann.Internal.Section4.Thm17iMain
 public import BipolarBusemann.Internal.Section4.CoalMainX
 
-/-!
-# The slice lengths of S17.1 and the assembly of Theorem 1.7 (i), (ii) (packet B10a-pre, conditional)
-
-* `ae_sliceG_lengths_of_outer` (conditional helper, distinct name from `ae_sliceG_lengths`): almost surely
-  `leftLen G_k = θ_k^-` and `rightLen G_k = θ_k + [k ≥ 1]`, given (a) almost sure existence of the slices and (b) the
-  description of the external face of the slice restriction (`sliceOutDarts`), which is the planar content;
-* `thm_1_7_i_of_lemma47`, `thm_1_7_ii_of_lemma47`: the conclusions of `thm_1_7_i`, `thm_1_7_ii` from the statement of
-  `lemma_4_7` (for the given `xdp` and a fixed `left`) and the outer-face description.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -81,7 +71,6 @@ theorem ae_sliceG_lengths_of_outer (W : Weights) (X : XDPKind) (left : Bool)
       by_contra hne
       exact h1 (hbk.1 (Option.isSome_iff_ne_none.2 hne))
     simp [this, h1]
-
 
 theorem ae_increment_eq_slice_of_outer (W : Weights) (X : XDPKind) (left : Bool)
     (hsome : ∀ᵐ ξ ∂W.lawZ, ∀ k : ℤ, (sliceG left X (shiftSeq ξ 0) k).isSome)

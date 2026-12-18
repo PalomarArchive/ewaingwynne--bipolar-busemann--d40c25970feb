@@ -5,21 +5,6 @@ public import BipolarBusemann.Internal.Section4.CompareStart
 public import BipolarBusemann.Internal.Section4.Thm16Core
 public import BipolarBusemann.Internal.Section4.QBusAe
 
-/-!
-# Proposition 1.8, existence along `y_k`, `z_k` (packet B12a), part 1: the deterministic transfer
-
-Setting: `ξ : ℤ → Step`, `n : ℕ`, `HatCtx ξ n` (the deterministic hypotheses of the BR2+ transfer, and `QbGood` of the
-walk `Ẑ` of `M̂_{n,∞}`).  Every directed path of `M_{0,∞}` from a vertex of `M̂_{n,∞}` stays in `M̂_{n,∞}`, so a
-family `u` of vertices of `M_{0,∞}` that are vertices of `M̂_{n,∞}` reachable from its root has a Busemann function
-in `M_{0,∞}` exactly when the same family has one in the quadrant map of `Ẑ` (QB1).
-
-* `busemannExists_congr`: `BusemannExists` only depends on `u` on `K`;
-* `busemannExists_of_hatVtx`: **existence and uniqueness** of the Busemann function of `M_{0,∞}` along a family of
-  vertices of `M̂_{n,∞}` (QB1 for the quadrant map, transported by BR2+);
-* `eastAdmissible_of_tails`: the right boundary `eastVtx` is an admissible sequence for a family of tails of active
-  edges of `M_{0,∞}` (S16.5: every `λ_m^-` reaches all but finitely many right-boundary vertices).
--/
-
 @[expose] public section
 
 noncomputable section

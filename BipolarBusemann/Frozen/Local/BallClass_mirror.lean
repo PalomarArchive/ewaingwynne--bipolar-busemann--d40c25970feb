@@ -29,7 +29,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The mirror image of a ball class (well defined on isomorphism classes).  Source: `paper.txt:L1066-1075`. -/
 def BallClass.mirror : BallClass → BallClass :=
   Quotient.map (sa := rfSetoid) (sb := rfSetoid) (fun A => ⟨A.1, A.2.mirror⟩) (fun _ _ ⟨h⟩ => ⟨h.mirror⟩)
 

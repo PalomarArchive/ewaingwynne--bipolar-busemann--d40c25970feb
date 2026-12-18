@@ -6,15 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37Filt
 
-/-!
-# Prop 3.7, step 3: the product formula for the past word at `T_{m_k}` (packet G5; S37.4)
-
-For a word `w` (`n = |w|`), `k ≥ 1` and measurable `H` (a future event),
-`μ({T_{m_k} = n} ∩ cyl w ∩ θ_n⁻¹ H) = 1[PastOKw k w ∧ L̂-ok] · ν(w) · μ(FutSet' c ∩ H)`,
-`c = -k - R̂(w)` (`qT_regen`): kernel-free form of [BG25, Lemma 4.13] (the past is the free walk
-restricted to the first-passage words, independent of the future).
--/
-
 @[expose] public section
 
 noncomputable section

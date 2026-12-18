@@ -14,18 +14,6 @@ public import BipolarBusemann.Frozen.Local.rfRootedAt
 public import BipolarBusemann.Frozen.Maps.DIso
 public import BipolarBusemann.Frozen.KMSW.KIso
 
-/-!
-# Rooted points of a stage and of a representative (packet LL-B5, deliverable 2, part 1)
-
-* `locOf ζ m j`: the point of `LocalMap` given by the stage `stageN ζ m` rooted at the tail dart of
-  the edge `λ_j`;
-* `rfIso_of_diso`, `rfIso_of_kiso`: the rooted systems of a representative `M` are isomorphic to
-  those of an isomorphic representative, resp. of the state `s` of a `KIso s M`;
-* `tails_sum`: if `K : KIso (stageN ζ m) M` and `M` has no missing edges, the sum over the
-  non-missing tail darts `d` of `M` of `f (ofRooted (rfRootedAt M d))` is the sum over `j ≤ m` of
-  `f (locOf ζ m j)`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

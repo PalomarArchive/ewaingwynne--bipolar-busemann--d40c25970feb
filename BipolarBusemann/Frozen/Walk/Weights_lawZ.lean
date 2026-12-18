@@ -27,9 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The law of the two-sided walk increments: `ξ j = Z(j) - Z(j-1)` for `j ∈ ℤ`, i.i.d. with
-distribution `ν`; the KMSW procedure depends only on the increments (`paper.txt:L697-698`,
-`paper.txt:L711-712`). -/
 def Weights.lawZ (W : Weights) : Measure (ℤ → Step) := Measure.infinitePi fun _ => W.nu
 
 end BipolarBusemann

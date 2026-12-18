@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.LocalLimit.ExhaustPlane
 public import BipolarBusemann.Internal.LocalLimit.LimitCompat
 public import BipolarBusemann.Frozen.Local.Weights_IsPlaneLaw
 
-/-!
-# A measurable version of the plane map (packet LL-T3, coupling)
-
-* `ballOfPlane_eq_of_cylF`: if every radius-`r` ball of `m` is the eventual window ball of `ξ`, then
-  `ballOfPlane ξ 0 = some m`;
-* `exists_measurable_plane`: there is a measurable `g : (ℤ → Step) → LocalMap` with
-  `ballOfPlane ξ 0 = some (g ξ)` almost surely;
-* `isPlaneLaw_map`: the image of `W.lawZ` under such a `g` is a plane law of `W`.
--/
-
 @[expose] public section
 
 noncomputable section

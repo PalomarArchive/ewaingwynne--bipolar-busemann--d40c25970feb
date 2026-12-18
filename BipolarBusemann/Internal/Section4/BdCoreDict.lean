@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BdCoreRight
 public import BipolarBusemann.Internal.Section4.Lemma413Rot
 
-/-!
-# N2, stage level (packet BD-CORE): selectors of a restriction
-
-For a dictionary `DictB s ŝ D ι ν` (`ŝ` is the restriction of `s` to the edges in `D`), the leftmost
-out-dart of a vertex `vh` of `ŝ` is the preimage of the leftmost out-dart of `ν vh` in `s`, provided every
-present out-dart of `s` at `ν vh` has its edge in `D` (`bd_dict_leftOut`).  The proof compares `isLeftOut` on the
-two sides: from `s` to `ŝ` through the recorded faces (`bd_dict_isLeftOut_of`), and from `ŝ` to `s` through the
-first return of the rotation (`StageMatch.rot`) and the lower-right list (`bd_dict_isLeftOut_to`).
--/
-
 @[expose] public section
 
 noncomputable section

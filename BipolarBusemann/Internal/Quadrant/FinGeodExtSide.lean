@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.FinGeodExtMap
 public import BipolarBusemann.Internal.Quadrant.FinGeodSym
 
-/-!
-# The sides in `M_x⁺` (packet G3, Claim C)
-
-For a source-sink path `G` of `M_x⁺` whose image `PG` in `M` lies between `PL` and `PR` (so that, by
-`sym_sideDarts`, `PL` lies in the closed left side and `PR` in the closed right side of `PG`), the
-side colouring of `PG` pulled back along `ι1 ∘ ι2` is the side colouring of `G` in `M_x⁺`.
-Consequently `SideDarts M_x⁺ G c` is the preimage of `SideDarts M PG c`
-(`extMap_sideDarts`), and the leftmost geodesic of `M_x⁺` (CG6) is the lift of the barrier-leftmost
-geodesic from `x` (`isLeftmostGeodesic_iff_barrierLeftmost`).
--/
-
 @[expose] public section
 
 noncomputable section

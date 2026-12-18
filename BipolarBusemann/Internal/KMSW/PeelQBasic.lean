@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.KMSW.PeelGlue
 public import BipolarBusemann.Internal.KMSW.QPaths
 public import BipolarBusemann.Internal.Maps.FaceShapeCor
 
-/-!
-# Local structure of a `Q`-map at the active edge (packet K5b, part 1)
-
-Generic facts for `M.IsQ` with `UL = U ++ [l]` (the active edge `l`): the cycle `formPerm` of the external list
-agrees with `faceSucc`, the lists `UL`, `UR`, `LR` are `Nodup`, the dart after `l` on the external cycle, the
-rotation `rot l = α a` for the dart `a` before `l`, and the structural facts of the case `missingize`:
-`|UL| ≥ 2` and `l ∉ LR`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

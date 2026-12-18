@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.KMSW.QMap
 public import BipolarBusemann.Internal.KMSW.Glue
 public import BipolarBusemann.Internal.KMSW.GlueSplice
 
-/-!
-# The face permutation of `glue` along the new lists (packet K4b, deliverable 2)
-
-For a marked map `M` satisfying `IsQ`, the face permutation of `glue M hM t` moves along the new external
-cycle and the new face cycle, and along every old face cycle disjoint from the external cycle of `M`
-(`glue_outer_cycChain`, `glue_face_cycChain`, `glue_other_cycChain`).  This is the splice lemma
-`splice_face` / `splice_pendant` applied to the cycle `ρ` of `glue`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

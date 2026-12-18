@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.QBusFin
 
-/-!
-# QB1: almost sure existence and uniqueness of Busemann functions along a boundary (packet QB1)
-
-For a quadrant walk `ζ` with law `IsQuadrantLaw W 0 μ`, almost surely, for both XDP kinds, every index
-set `K ∋ 0` and every family `u` of vertices on the right boundary (`eastVtx`) or on the left boundary
-(`leftBdyVtx`) of the quadrant map, in the quiver `HalfPlane ζ`:
-
-* an admissible sequence exists (the cut vertices `qbSeq ζ`; `IsBusemann` is not vacuous);
-* a unique Busemann function exists.
--/
-
 @[expose] public section
 
 noncomputable section

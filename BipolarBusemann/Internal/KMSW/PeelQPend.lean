@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelQGen
 
-/-!
-# The case `pendant` of `peel` (packet K5b, part 4): shape and well-formedness of the plan
-
-If `φ l = α l`, the head of the active edge `l` has degree one.  For `IsQ M` with `LL = []` and `2 ≤ present M`
-we show `UR = []`, `UL = U'' ++ [a, l]`, `LR = L'' ++ [b, l]` and that the plan deletes exactly the darts `l`,
-`α l` from the external cycle (`Plan.OK`).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

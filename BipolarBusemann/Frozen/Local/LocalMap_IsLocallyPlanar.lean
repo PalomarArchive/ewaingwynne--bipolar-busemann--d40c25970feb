@@ -29,9 +29,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- A point of `LocalMap` is locally planar: every radius-`r` stub ball is (the class of) a connected rotation system of
-Euler characteristic `2`.  This is the planarity of a locally finite infinite map in the local topology (AU-carriers-2 F3:
-planarity of a limit is a separate statement; `paper.txt:L927`). -/
 def LocalMap.IsLocallyPlanar (x : LocalMap) : Prop :=
   ∀ r : ℕ, ∃ (N : ℕ) (A : RFMap N), A.cls = x.ball r ∧ A.toCombinatorialMap.IsPlanar
 

@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR12
 
-/-!
-# The face case of `peel_isQ1`: the plan and junction-regularity (packet K5c, part 13)
-
-`facePlan`, the hypotheses `FaceHyp` (the data of `IsQ.face_data`), the external lists, and
-junction-regularity (`FaceHyp.junc`), from the list-level splice lemma `junc_of_splice3`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

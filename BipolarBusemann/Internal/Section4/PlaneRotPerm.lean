@@ -2,19 +2,6 @@ module
 
 public import Mathlib
 
-/-!
-# First-return rotation clause, the permutation core (packet BH3)
-
-`arrange_firstRet`: let `σ` be a permutation of a finite set `α`, `τ` a permutation of a finite set `β`, and
-`ι : β → α` an injection with `σ (ι b) = ι (τ b)` except on a set `Out` of "outer corner" elements, such that
-`ι` identifies the cycles (`σ.SameCycle (ι b) (ι b') ↔ τ.SameCycle b b'`).  If every cycle of `τ` meets `Out`
-in at most two elements, then the first return of `σ` to the range of `ι`, started at `ι b`, is `ι (τ b)`.
-
-The elements of `Out` are the darts of the outer cycle of a half-plane stage; the corners of the outer face at
-a vertex are at most two (one on each boundary path), and a cycle with at most two defects cannot be
-re-arranged: the swap of two successors splits the cycle.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

@@ -9,16 +9,6 @@ public import BipolarBusemann.Internal.Quadrant.BeadWeight
 public import BipolarBusemann.Frozen.Infinite.firstBead
 public import BipolarBusemann.Frozen.Maps.MAll
 
-/-!
-# Lemma 3.14, assembly from the bead criterion (packet G8)
-
-`BeadCriterion` is the geometric statement of packet G7 (`{firstBead = d}` is, almost surely, the
-cylinder of the walk of `d` followed by an east step, intersected with `B_n`).
-`lemma_3_14_of_beadCriterion` derives the frozen conclusion of `lemma_3_14` from it (the probability
-identity of `BeadLaw` and the face weights of `BeadWeight`).  This is a conditional helper: it is NOT the
-anchor; the hypothesis is discharged by G7.
--/
-
 @[expose] public section
 
 noncomputable section

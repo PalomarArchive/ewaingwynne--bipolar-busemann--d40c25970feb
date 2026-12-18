@@ -33,10 +33,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `x ∈ MAll` is (the class of) `M^L` for the leftmost XDP geodesic `P` of the representative `M`
-(Lemma 2.19, `paper.txt:L1274-1279`): the restriction `M'` of `M` to the closed left side of `P`, whose
-external face is the face containing the reversed darts of `P` (the face to the right of `P` becomes
-external), is isomorphic to a representative of `x`. -/
 def IsLeftPart (X : XDPKind) {n ℓ r : ℕ} (M : Rep n ℓ r) (x : MAll) : Prop :=
   ∃ P, IsLeftmostGeodesic M.1 X P ∧
     ∃ (N' : ℕ) (M' : DirectedMapWithMissing (Fin N')) (ι : Fin N' ↪ Fin (2 * n)),

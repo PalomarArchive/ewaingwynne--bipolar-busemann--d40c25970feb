@@ -7,14 +7,6 @@ public import BipolarBusemann.Internal.Quadrant.Forward
 public import BipolarBusemann.Frozen.Local.ballOfHalf
 public import BipolarBusemann.Frozen.Quadrant.IsQuadrantLaw
 
-/-!
-# Prop 4.1 (packet B5a): `ballOfHalf` is almost surely defined under a quadrant law
-
-`ae_ballOfHalf_isSome`: if `μ` is a quadrant law started at `0`, then `μ`-almost surely `ballOfHalf ζ` is
-`some _`.  This is `ballOfSub_spec` (local finiteness of the quadrant map from its cut vertices) applied
-to `D = univ`, `e0 = 0`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

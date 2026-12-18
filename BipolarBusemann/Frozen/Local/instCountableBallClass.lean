@@ -27,8 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- There are countably many ball classes (finitely many rooted flagged rotation systems on each `Fin N`).
-Source: `paper.txt:L927`. -/
 instance instCountableBallClass : Countable BallClass := by
   have : Countable (Σ N, RFMap N) := by
     refine @instCountableSigma _ _ _ fun N => ?_

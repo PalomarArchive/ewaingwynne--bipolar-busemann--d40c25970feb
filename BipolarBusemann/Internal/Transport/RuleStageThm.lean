@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Transport.RuleR2
 public import BipolarBusemann.Frozen.Infinite.stage
 
-/-!
-# `rules_stage`: the rules R1, R2, R3 recover the walk from the flag-free stage map (packet LL-T1)
-
-For the stage `stage ξ a k` (the first `k` steps `ξ (a+1), …, ξ (a+k)` applied to `λ_a`), the edge `λ_{a+j}` is
-the active edge `lamId (shiftSeq ξ a) j` of the `j`-th stage.  `stageFF ξ a k j` is the flag-free rooted map of
-the stage `stage ξ a k` rooted at the forward dart of `λ_{a+j}`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

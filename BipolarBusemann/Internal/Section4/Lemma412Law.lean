@@ -2,20 +2,6 @@ module
 
 public import Mathlib
 
-/-!
-# `lemma_4_12` (packet T6bF-pre), part 2: laws along a factor map
-
-Generic transfer lemmas.  For `T : Ω → Ω'` a.e.-measurable for `P` and functions `f i : Ω' → β` a.e.-measurable
-for `P.map T`:
-
-* `iIndepFun_comp_iff`: `iIndepFun (f i ∘ T) P ↔ iIndepFun f (P.map T)`;
-* `identDistrib_comp_iff`: `IdentDistrib (f ∘ T) (g ∘ T) P P ↔ IdentDistrib f g (P.map T) (P.map T)`;
-* `ae_comp_iff_of_aemeasurable`: for an a.e.-measurable `f`, an a.s. property of `f ∘ T` is an a.s. property
-  of `f` under `P.map T` (and conversely).
-
-They avoid measurability of the sets involved: only null-measurability (through `Measure.map_apply₀`).
--/
-
 @[expose] public section
 
 noncomputable section

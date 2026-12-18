@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The edges of the first `j` edges of the right boundary `{λ̂_0} ∪ β̂^R` of the quadrant map built from `ζ`
-(the entries `lrEntry ζ 0, …, lrEntry ζ (j-1)`).  Source: `paper.txt:L1479-1485, L1536-1540`. -/
 def rightBdyEdges (ζ : ℕ → Step) (j : ℕ) : Set ℕ := {e | ∃ j' < j, lrEntry ζ j' = some e}
 
 end BipolarBusemann

@@ -5,20 +5,6 @@ public import BipolarBusemann.Internal.Boundary.Times
 public import BipolarBusemann.Internal.Quadrant.BeadFaceId
 public import BipolarBusemann.Frozen.Infinite.faceIdOfDart
 
-/-!
-# Lemma 2.13, submap: time dictionary at the level of one stage sequence (packet IN5)
-
-For a one-sided step sequence `ζ` we prove, for the stages `stageN ζ k`:
-
-* `ll_not_lam`: a lower-left edge is never an active edge `λ_m`;
-* `ur_not_lam_le`, `ul_is_lam`: an upper-right edge is not active yet, an upper-left edge is active;
-* `urEdge_face`: every upper-right edge lies on the left boundary of a recorded face;
-* `faces_time`: every recorded face `(r, l)` has `l = λ_i :: …`, with `i` the time of the face step,
-  all active edges of `r` have times `< i` and all active edges of `l` have times `≥ i`;
-* `faces_extend`: the faces of a later stage are those of an earlier stage followed by faces with times
-  after the earlier stage.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

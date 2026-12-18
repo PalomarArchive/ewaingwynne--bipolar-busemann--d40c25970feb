@@ -7,14 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.PiecesSide
 public import BipolarBusemann.Internal.Maps.FaceShape
 
-/-!
-# Outer darts at the poles are unique (packet CG9b, part 1)
-
-In a bipolar map, the external face has exactly one dart whose tail is the source and exactly one
-dart whose tail is the sink (the corners of the forward and backward runs).  These two uniqueness
-statements pin down the two corner values of the face permutation of the cut-and-glued map.
--/
-
 @[expose] public section
 
 noncomputable section

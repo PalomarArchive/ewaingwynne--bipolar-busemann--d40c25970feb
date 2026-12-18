@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceTransportGreedy
 
-/-!
-# Slice transport (packet TR2), part 3: `slices_determined` from the prefix core
-
-`slices_determined_of_prefixCore` (conditional helper, distinct name): the uniform determination of the slices
-by the sides, from `SegPrefixCore` alone (the transport of the geodesic prefixes and of the outer arc).
--/
-
 @[expose] public section
 
 noncomputable section

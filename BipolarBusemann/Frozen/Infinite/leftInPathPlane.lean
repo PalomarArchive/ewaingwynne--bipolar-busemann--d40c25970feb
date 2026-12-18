@@ -26,9 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The times of the edges of the leftmost directed path in `M_{-∞,∞}` from `-∞` to the vertex `p`, listed
-backwards from `p`: the `(n+1)`-st edge from the end, whose initial vertex is `(t, false)`
-(`paper.txt:L324-333`). -/
 def leftInPathPlane (ξ : ℤ → Step) : ℕ → ℤ × Bool → Option ℤ
   | 0, p => leftInPlane ξ p.1 p.2
   | n + 1, p => (leftInPlane ξ p.1 p.2).bind fun t => leftInPathPlane ξ n (t, false)

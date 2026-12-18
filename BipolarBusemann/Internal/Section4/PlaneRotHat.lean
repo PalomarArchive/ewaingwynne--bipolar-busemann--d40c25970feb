@@ -10,20 +10,6 @@ public import BipolarBusemann.Internal.Section4.HalfPlaneVertex
 public import BipolarBusemann.Internal.Section4.Prop41LawBall
 public import BipolarBusemann.Internal.Section4.ZhatLawShift
 
-/-!
-# `hatMap` is the plane sub-map class, given the side-edge dictionary (packet BH3)
-
-`hatMap_eq_planeSubBall_of_link`: for `ζ = shiftSeq ξ n` with `ZlGoodSeq ζ`, if the `S_1`-created edges of
-`M_{n,∞}` are the edges `λ_{n+k}` with `n + k ∈ hatEdges ξ n` (the dictionary `hlink`, the content of the BH2
-side-edge identification), then the frozen `hatMap ζ` equals `planeSubBall ξ (hatEdges ξ n) ∅ n`.
-
-The proof compares, for every radius `r`, the restriction of the half-plane stage `stageN ζ K` to the edges of
-`hatMap` with the restriction of the plane stage `stage ξ a (K + δ)` to the edges of times in `hatEdges ξ n`
-(`ballCls_ksub_eq_of_embV`, valid at boundary vertices by the first-return rotation clause).  The comparison
-is local: only the edges at vertices frozen at a fixed stage `k₀` enter (`p41_bv_frozen`), and an edge at a
-frozen vertex that is missing at stage `K` never becomes an edge of `hatMap`.
--/
-
 @[expose] public section
 
 noncomputable section

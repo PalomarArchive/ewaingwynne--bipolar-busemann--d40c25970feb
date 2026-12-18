@@ -4,20 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidTkSliceMap
 public import BipolarBusemann.Internal.Section4.SliceOuterWalk
 
-/-!
-# Slice transport (packet TR), part 1: transport of a face colouring along a partial isomorphism of the side
-
-The region of a slice is the set of faces of colour `1` of a colouring `hc` of the darts of a late stage
-(`ae_slice_region_colour`), where `hc` obeys the stage-level rules `WalkCol.rotRule`/`flipRule` with a weight `cW`
-supported on the darts of the slice (all of which lie in the side `D`).
-
-* `colour_rot_ksub`, `colour_flip_ksub`: the same rules hold for the rotation of the *restriction* `A` to `D`
-  (the intermediate stage darts are off `D`, so carry no weight).
-* `colour_transport`: if `ι` is a radius-`R` partial isomorphism of two such restrictions, the weights correspond
-  on the reach `R` and the colourings agree at one dart `y0` of the reach, then the colourings agree on the reach `R`
-  (`hc (K.e x) = hc' (K'.e (ι x))`).
--/
-
 @[expose] public section
 
 noncomputable section

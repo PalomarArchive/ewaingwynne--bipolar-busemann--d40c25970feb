@@ -6,21 +6,6 @@ public import BipolarBusemann.Internal.Transport.TimeMap
 public import BipolarBusemann.Frozen.Infinite.faceLeftOf
 public import BipolarBusemann.Frozen.Infinite.faceRightOf
 
-/-!
-# The mirror correspondence of plane faces (packet LL-T4e1, part 3)
-
-Let `ξ` have the ball `x` and `η` the ball `x.mirror`, and let `tm` be a time map in the sense of
-`TmData` (for instance the one of `exists_tm`).  The face on the left of the dart `(t, σ)` of `ξ` is the face
-on the left of the dart `(tm t, !σ)` of `η` (the mirror exchanges the two sides of an edge, and the dart `d` of
-`ξ` corresponds to the reverse of its image).  The main statement is `faceSide_mirror`:
-
-* a plane face of `(t, σ)` in `ξ` gives a plane face of `(tm t, !σ)` in `η`, and
-* two sides of `ξ` have the same face iff the corresponding sides of `η` have the same face.
-
-Here `faceSidePlane ξ t false = faceLeftOf ξ t` and `faceSidePlane ξ t true = faceRightOf ξ t`, so this swaps
-left and right faces.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH2Stub
 
-/-!
-# `h2`: the half-plane stage of a west time inside `M_{0,∞}` (packet H2-rest, gap 1 tools)
-
-Setting: `Z = shiftSeq ξ 0`, `ζ' = shiftSeq ξ n` (so `Z (n + i) = ζ' i`), and `(stageN Z n).UL.length = 1` (a west
-time).
-
-* `ul_len_west`: the upper-left lists of `stageN Z (n + m)` and `stageN ζ' m` have the same length.
-* `embV_run_coh`: the run of stage embeddings with the coherence of the embeddings of earlier stages.
-* `emb_UL_west`: hence the upper-left list of the large stage is the image of that of the small one.
-* `stub_image`: a lower-left stub of the face step `t` of `ζ'` is sent to a lower-left stub of the face step
-  `n + t` of `Z`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -52,10 +39,6 @@ theorem ul_len_west {Z ζ' : ℕ → Step} {n : ℕ} (hζ : ∀ i, Z (n + i) = �
   | succ m ih =>
     rw [← add_assoc, stageN_succ413, stageN_succ413, hζ]
     exact ul_len_step_eq ih _
-
-
-
-
 
 theorem embV_run_coh {Z ζ' : ℕ → Step} {n : ℕ} (hζ : ∀ i, Z (n + i) = ζ' i) :
     ∀ K, ∃ π ψ, EmbV (stageN ζ' K) (stageN Z (n + K)) π ψ ∧
@@ -111,10 +94,6 @@ theorem emb_UL_west {Z ζ' : ℕ → Step} {n : ℕ} (hζ : ∀ i, Z (n + i) = �
     omega
   rw [hP, List.length_eq_zero_iff.1 h2]
   simp
-
-
-
-
 
 /-- the image of a stub of the small stage is a stub of the same face step of the large stage -/
 theorem stub_image {Z ζ' : ℕ → Step} {n : ℕ} (hζ : ∀ i, Z (n + i) = ζ' i)
@@ -184,7 +163,6 @@ theorem stub_image {Z ζ' : ℕ → Step} {n : ℕ} (hζ : ∀ i, Z (n + i) = ζ
       exact lt_of_lt_of_le hlt'' (stageN_E_mono ζ' (by omega))) hlt this
     omega
   · exact h
-
 
 end BipolarBusemann.Internal.Section4
 

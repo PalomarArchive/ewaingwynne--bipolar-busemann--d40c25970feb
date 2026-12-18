@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BdDictG1
 
-/-!
-# LB (packet BD-CORE): the left boundary of the quadrant is the leftmost path of `M_{0,∞}`
-
-`ae_lb_y` / `ae_lb_z`: the vertices `y_k` (resp. `z_k`) of `M_{0,∞}` are the images of the vertices `y_k` of the
-quadrant map `ẑ` of `M̂_{0,∞}` (resp. `M̂_{τ_{-1},∞}`), and these are reachable.
--/
-
 @[expose] public section
 
 noncomputable section

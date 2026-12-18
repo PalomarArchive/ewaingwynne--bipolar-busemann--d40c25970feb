@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.Section4.PlaneSubDef
 public import BipolarBusemann.Internal.Section4.PlaneSubEngine
 public import BipolarBusemann.Internal.Section4.PlaneSubInterior
 
-/-!
-# Plane sub-maps: existence of the ball limit (packet BH2)
-
-`planeSubBall_exists`: if `VertexExh ξ` (almost sure) and the root edge `λ_root` belongs to the edge set `E`,
-then `planeSubBall ξ E X root` is `some _`, for every `E` and `X`.  Proof: around `λ_root` the radius-`r`
-ball of a sufficiently large stage has only interior vertices (`exists_gsat`); the restriction of the stage
-to the edges with times in `E` is compared, for all larger stages, by `ballCls_ksub_eq_of_loc`, the edge
-times of present edges being preserved by the embeddings (`planeEdgeTime_embed`).
--/
-
 @[expose] public section
 
 noncomputable section

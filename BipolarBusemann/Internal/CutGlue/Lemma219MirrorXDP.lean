@@ -11,14 +11,6 @@ public import BipolarBusemann.Frozen.Geodesic.XDPKind_dist
 public import BipolarBusemann.Frozen.Maps.IsSourceV
 public import BipolarBusemann.Frozen.Maps.IsSinkV
 
-/-!
-# The mirror preserves XDP geodesics (packet CG12, part 1)
-
-The vertex bijection `Mirror.vEquiv M : MapVertex M ≃ MapVertex M.mirror` is an isomorphism of
-the dart quivers; hence `XDPKind.dist` is invariant (`dist_mirror`), and a dart list is an XDP
-geodesic of `M.mirror` iff it is one of `M` (`isXDPGeodesic_mirror`).
--/
-
 @[expose] public section
 
 noncomputable section

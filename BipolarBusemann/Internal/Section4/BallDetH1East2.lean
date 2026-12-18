@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH1East1
 
-/-!
-# `h1`, step 1: `hatMap'` as a flagged restriction of `M_{0,∞}` at an east time (packet H1)
-
-East version of `BallDetH2RHat`.  At an east time the stubs of `M_{n,∞}` are sent to old upper-left edges of `T`
-(`stub_image_dich`), which are present in `M_{0,∞}`; they are flagged in the restriction.
-
-* `consumedUL ξ n`: the old edges of `T` (other than the old active edge) bordering a face of `M̂'`.
-* `betaFlagsE ξ n = betaFlags ξ n ∪ consumedUL ξ n`.
-* `stage_ball_primeE`, `isBall_primeE`: the radius-`r` balls agree at every late stage.
-* `hatMap'_eq_ballOfSub_primeE`: **east gap 1**:
-  `hatMap' ζ' = ballOfSub ζ₀ (PrimeEdges ξ n) (betaFlagsE ξ n) e₀`.
--/
-
 @[expose] public section
 
 noncomputable section

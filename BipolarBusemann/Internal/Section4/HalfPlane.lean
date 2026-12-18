@@ -5,22 +5,6 @@ public import BipolarBusemann.Internal.Section4.HalfPlaneEdge
 public import BipolarBusemann.Internal.Section4.HalfPlaneFace
 public import BipolarBusemann.Frozen.Walk.Weights_lawZ
 
-/-!
-# Half-plane dictionary (packet BH1)
-
-The half-plane map `M_{n,∞}` (the stages `stage (shiftSeq ξ n)`) is the plane map `M_{-∞,∞}` restricted to
-the times `≥ n`.  Everything here is deterministic: the almost sure statements hold for every `ξ`.
-
-* `bh_endId`: the vertex ids of `M_{n,∞}` are the `Glue`-classes of the plane.  The hard direction
-  (vertices of `M_{n,∞}` are not identified further in the plane) is the injectivity of the vertex map of the
-  stage embeddings, `endId_eq_of_embed` (invariant `KState.EmbV`).
-* `halfToPlaneAt`: the edges.  The arrows of `HalfPlane (shiftSeq ξ n)` between used ids correspond to the arrows of
-  `PlaneSubV ξ {t | n ≤ t}` (`λ_k ↔ λ_{n+k}`), and the vertex map is injective on used ids.
-* `faceSideHalf_eq_plane`: the faces.  The face on a side of `λ_k` in `M_{n,∞}` is the plane face on the same side
-  of `λ_{n+k}` if it is created at a time `> n`, and `none` (external in `M_{n,∞}`) otherwise.
-* `HalfToPlane W` packages edges and faces, and `halfToPlane` proves it.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

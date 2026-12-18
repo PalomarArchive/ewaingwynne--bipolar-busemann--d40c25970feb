@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH2Chain
 
-/-!
-# `h2`: the shared chain `β_n` inside the piece `A` (packet BALLDET-F, round 4)
-
-* `stageNext_exists`: a dart of `Q` has a first return to `Q`.
-* `ll_rev_succ`: the rotation successor of the reverse dart of a lower-left stub at a frozen vertex is an old dart
-  or the forward dart of a new lower-left stub.
-* `wrap_vertex`: a new dart at a vertex of the lower-left boundary with an old rotation successor is at the root
-  vertex.
-* `chain_A`: at a frozen vertex, the first return of the stage to `A` from the forward dart of a shared edge is the
-  reverse dart of a shared edge (the previous edge of `β_n`), or the root dart `2 * ι (q 0)` of `A` (at the root
-  vertex): the chain rule that identifies `β_n` inside `A`.
--/
-
 @[expose] public section
 
 noncomputable section

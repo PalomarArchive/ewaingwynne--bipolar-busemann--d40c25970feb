@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreGeod2Facts
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 3, part 5: two-walk tools
-
-* `restrPartIso_symm`: the inverse of a `RestrPartIso`; `restrPartIso_maps_reach`;
-* `rtg_transport`, `restrSpec_vt`, `sideReachId_same_vertex`: darts of the restriction at the same vertex of the
-  stage, and their images;
-* `SecD s D A T E`: the dart `E` is reached from `A` by first returns to `D` without meeting `T` (it is strictly
-  inside the sector from `A` to `T` of the restriction); `secD_transport`; `noSec_not_secD`: the stage
-  statement `NoSec` excludes it;
-* `perm_cyc1`, `perm_cyc2`, `secD_cyc1`, `secD_cyc2`: the two cyclic-order dichotomies for three darts at a
-  vertex (the antisymmetry of "weakly on the q-side").
--/
-
 @[expose] public section
 
 noncomputable section

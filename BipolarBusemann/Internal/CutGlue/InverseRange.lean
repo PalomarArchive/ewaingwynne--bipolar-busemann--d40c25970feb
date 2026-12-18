@@ -6,15 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamGeodLeft
 
-/-!
-# The two sides of the glue seam (packet CG9, part 1)
-
-For the seam `seamG e` of the relabelled glue the closed left side `SideDarts _ _ true` is the image
-of the darts of `A` (`SeamCfg.range_embA_eq`), and the closed right side `SideDarts _ _ false` is the
-image of the darts of `B` (`SeamCfg.range_embB_eq`).  The reversed seam darts are the marked
-outer darts of the two pieces (`SeamCfg.mark_A`, `SeamCfg.mark_B`).
--/
-
 @[expose] public section
 
 noncomputable section

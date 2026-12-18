@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.Section4.Thm16Core
 public import BipolarBusemann.Internal.Section4.Thm16Fin
 public import BipolarBusemann.Internal.Section4.Thm17Quad
 
-/-!
-# `thm_1_7_iv`: from `M_{0,∞}` to the quadrant map `M̂_{0,∞}` (packet B10b, S17.5)
-
-Let `ζ̂ = Zhat (shiftSeq ξ 0)` and let `z = λ̂_{T_{j+1}}^- = b` be a cut vertex of the quadrant map.  If `X(k) = U(k)` is a
-Busemann function of `{x_k}` and `x_0 → x_1` is an edge, then `U(1) - U(0) = XDP(1, z) - XDP(0, z)`, where the two distances
-are computed in the quiver `HalfPlane ζ̂` of the quadrant map: the separation of `x_0, x_1` from all but finitely many
-vertices by `z` (`path_avoiding_finite`, `t17_avoid_succ`) and the transfer of distances `hat_dist_half0` give
-`eventually_diff_const`.  All distances name their carrier (ERRATA R6).
--/
-
 @[expose] public section
 
 noncomputable section

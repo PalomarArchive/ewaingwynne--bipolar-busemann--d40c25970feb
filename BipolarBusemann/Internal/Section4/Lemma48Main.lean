@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma48Det
 public import BipolarBusemann.Internal.Section4.CoalMainY
 
-/-!
-# Lemma 4.8 (packet B8b)
-
-Almost surely, every Busemann function `U` along `{x_k}` (resp. `Y` along `{y_k}`) has
-`U(k) - U(k-1) = θ_k - θ_k^-` (resp. `Y(k) - Y(k-1) = θ - θ^-`), where `(θ_k^-, θ_k)` is the pair of
-coalescence numbers of the q-most geodesics from the two vertices.
--/
-
 @[expose] public section
 
 noncomputable section

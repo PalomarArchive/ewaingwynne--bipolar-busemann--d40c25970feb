@@ -5,20 +5,6 @@ public import BipolarBusemann.Internal.Quadrant.StructureCutBack
 public import BipolarBusemann.Frozen.Geodesic.XDPKind_dist
 public import DirectedDistances.DirectedPath.Separator
 
-/-!
-# Cut property and XDP additivity at a cut vertex (packet G1)
-
-Let `m` be a stage with empty upper-right boundary followed by an east step (`n = m + 1`, the situation
-of `A_n`), such that `B_n` holds.  Put `N = (stageN ζ m).nv` (the vertices of `M̂_{0,n-1}` are the ids
-`< N`) and `c = λ̂_n^-`.
-
-* `edge_split`: an active edge from a vertex `< N` to a vertex `≥ N` starts at `c`;
-* `path_visits_cut`: every directed path in the quiver of the quadrant map from a vertex `< N` to a
-  vertex `≥ N` passes through `c`;
-* `inf_path_visits_cut`: every infinite directed path from a vertex `< N` visits `c`;
-* `xdp_dist_add_cut`: `XDP(x, y) = XDP(x, c) + XDP(c, y)` for `x < N ≤ y` (both `XDPKind`s).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Quadrant

@@ -23,7 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- A vertex with no outgoing present edge: a sink (`paper.txt:L102-108`, `paper.txt:L558-559`). -/
 def IsSinkV {N : ℕ} (M : DirectedMapWithMissing (Fin N)) (v : MapVertex M) : Prop :=
   ¬ ∃ u, M.directedStep v u
 

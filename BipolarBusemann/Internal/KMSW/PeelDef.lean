@@ -5,25 +5,6 @@ public import BipolarBusemann.Frozen.Walk.Step
 public import BipolarBusemann.Internal.KMSW.QMap
 public import BipolarBusemann.Internal.KMSW.QIso
 
-/-!
-# `peel` on marked maps (packet K5a, deliverables 1-2)
-
-`QMap.peel M` is the inverse step of the KMSW procedure (the oracle `peel` of `tools/ref/kmsw_inverse.py`, with
-`LL` carried along unchanged, i.e. the oracle restricted to `LL = []` on `Q1`-maps).  It is a *total* function of
-the rotation data `φ = faceSucc`, `α = edgeInv`, `B.tail`, `miss` and the four lists, in three layers:
-
-* `peelCaseAt` / `planAt M l` (`l := UL.getLast`): the case (pendant / face / missingize) decided by the dart
-  tests `φ l = α l` and `tail (φ (α l))`, and the *plan* (step, list `remE` of deleted edges, new `miss`, new
-  lists), with the face case reading the runs of the face cycle of `α l` (`faceTail`, `faceRuns`);
-* `Plan.psi`: the new face permutation, `formPerm` of the new external list on that list and `φ` elsewhere;
-* `PeelOK M P`: the plan is well formed (some dart survives, `psi` maps surviving darts to surviving darts
-  injectively, `B` has no missing edge).  Under `PeelOK` the output is `mkMap M P` on the subtype of surviving
-  darts; otherwise `peel M` returns `M` itself with step `east` (a junk value, never used: `PeelOK` is proved for
-  glued maps in `PeelGlue*` and, in packet K5b, for all `Q1`-maps with `present ≥ 2`).
-
-The output dart type is the subtype of surviving darts (no re-indexing); `QIso` absorbs the re-indexing.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

@@ -3,22 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.StructureBdy
 
-/-!
-# Quadrant map: almost-sure structure (packet G0)
-
-Under a quadrant law `IsQuadrantLaw W 0 μ`, almost surely:
-
-* `ae_no_missing_edges`: the quadrant map has no missing edges;
-* `ae_unique_source`: `0 = λ̂_0^-` is a source (no active edge ends there, one starts there) and every
-  other vertex is the terminal vertex of an active edge; `ae_no_sink`: every vertex has an
-  outgoing edge;
-* `ae_leftBdy`, `ae_rightBdy`: the left and right boundaries are infinite simple paths of active
-  edges from the source, and `λ̂_0` is the first edge of the right boundary.
-
-The walk statements (`L̂ → ∞`, `inf R̂ = -∞`, `τ_k^R < ∞`, infinitely many weak running minima) are in
-`StructureWalk`.
--/
-
 @[expose] public section
 
 noncomputable section

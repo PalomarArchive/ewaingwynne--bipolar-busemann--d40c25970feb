@@ -25,9 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The class of finite maps with missing edges singled out by a relation on representatives: `some c` if
-exactly one class `c ∈ MapWM` has a planar acyclic representative `M` with `R N M`, `none` otherwise (no
-choice, no default).  Source: `paper.txt:L547-556`. -/
 def MapWM.ofRel (R : (N : ℕ) → DirectedMapWithMissing (Fin N) → Prop) : Option MapWM := by
   classical
   exact if h : ∃! c : MapWM, ∃ (N : ℕ) (M : DirectedMapWithMissing (Fin N))

@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.FinGeodMain
 
-/-!
-# The greedy characterisation of the barrier-extreme geodesics (packet G3, part 4)
-
-The barrier-leftmost XDP geodesic from `x` is the greedy path: at every vertex it takes, among the
-out-edges that start an XDP geodesic from `x` to the sink, the first one in the scan of the
-rotation system that starts at the reverse of the previous dart (`IsGreedy`, `c = false`).  The
-barrier-rightmost geodesic takes the last one (`c = true`).  The scan is the one used by
-`CutGlue.keyAux`; the scan reference at `x` is the reverse of the last dart of the extension
-`Lx` (at the source, the dart `a₀` of `SrcRef`).
-
-* `isBarrierLeftmost_iff_greedy`, `isBarrierRightmost_iff_greedy`: the equivalence;
-* `isGreedy_unique`: there is at most one greedy path.
--/
-
 @[expose] public section
 
 noncomputable section

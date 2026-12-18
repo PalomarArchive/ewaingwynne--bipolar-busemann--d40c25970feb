@@ -25,10 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The face permutation `phi` of the map of the state (`phi d` is the next dart on the boundary of
-the face on the left of `d`; vertices are the cycles of `alpha ∘ phi⁻¹`, `alpha d = d xor 1`), as a
-partial function on darts (`none` on darts in no cycle; on well-formed states `phi?` is total on
-`{d < 2|E|}` and is a permutation).  Source: `paper.txt:L573-587, L604-679`. -/
 def KState.phi? (s : KState) (d : ℕ) : Option ℕ :=
   (s.cycles.find? (fun c => d ∈ c)).bind (fun c => (c.drop ((c.idxOf d + 1) % c.length)).head?)
 

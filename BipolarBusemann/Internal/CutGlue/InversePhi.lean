@@ -9,16 +9,6 @@ public import BipolarBusemann.Internal.CutGlue.InverseRange
 public import BipolarBusemann.Internal.CutGlue.PartsMembership
 public import BipolarBusemann.Internal.CutGlue.PiecesMain
 
-/-!
-# The dart map of `glue ∘ cut` (packet CG9b, part 2)
-
-Let `M` be bipolar with leftmost geodesic `P`, `M'` and `M''` its left and right cut pieces
-(restrictions to `SideDarts M P true/false`, with the marked outer darts), and `C` a `SeamCfg` for
-`M'` and `M''`.  The map `phiMap C : C.Dart → Fin N` sends the glue dart `iA a` to `ι₁ a` and the glue
-dart `iB b` to `ι₂ b`.  It is well defined (the two embeddings agree on the seam, `phiE_canon`),
-bijective, and commutes with the edge involution and the orientation.
--/
-
 @[expose] public section
 
 noncomputable section

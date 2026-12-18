@@ -5,16 +5,6 @@ public import BipolarBusemann.Frozen.Busemann.IsBusemann
 public import BipolarBusemann.Frozen.Busemann.XDPKind_fin_opt
 public import BipolarBusemann.Frozen.Busemann.BusemannExists
 
-/-!
-# Restricting a quiver to an out-closed set of arrows (packet BR2+)
-
-`RestrQ V P` is the quiver on the vertex type `V` keeping only the arrows satisfying `P` (a type synonym of
-`V`, so no second quiver instance on `V` is created).  If `S ⊆ V` is *out-closed* (every arrow leaving `S`
-satisfies `P` and ends in `S`), then directed paths starting in `S` are the same in `V` and in `RestrQ V P`.
-Hence `XDPKind.dist`, `XDPKind.fin?`, `Admissible`, `IsBusemann` and `BusemannExists` agree, for families
-starting in `S`.  This is the containment principle of BG25 Lemma 5.2 in a generic form.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BetaLOut
 public import BipolarBusemann.Frozen.Infinite.leftPathPlane
 
-/-!
-# Lemma 4.2 helpers (packet B2-pre): existence of the forward leftmost path
-
-On `VertexExh ξ` every vertex of the whole-plane map is interior in some stage, so `leftOutPlane` is
-defined everywhere (`leftOutPlane_isSome`), hence the forward leftmost path `leftPathPlane` exists
-(`leftPathPlane_isSome`).  Purely deterministic; no oscillation hypothesis is needed.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -26,10 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The faces of the half-plane map `M_{0,∞}` strictly on the left of the infinite path from the boundary
-with edge ids `P`: reachable by dual adjacency from a face on the left of an edge of `P`, never crossing
-`P` and never entering the external face (the analogue of `LeftFaces` for infinite paths).  Source:
-`paper.txt:L1586-1593`, `paper.txt:L2105-2118`. -/
 def LeftFacesHalf (ζ : ℕ → Step) (P : Set ℕ) : Set ℕ :=
   {f | ∃ e ∈ P, ∃ f₀, faceSideHalf ζ e false = some f₀ ∧
     Relation.ReflTransGen (fun x y => FaceAdjHalf ζ P x y ∨ FaceAdjHalf ζ P y x) f₀ f}

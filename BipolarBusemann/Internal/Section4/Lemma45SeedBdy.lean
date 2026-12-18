@@ -4,22 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma45SeedReduce
 public import BipolarBusemann.Internal.Section4.Lemma43EastMain
 
-/-!
-# Lemma 4.5, the boundary fact (R) of the side identification (packet B9A-REST, (S))
-
-Setting of `CompareBase`: `ẑ = Zhat ζ'`, `ζ' = shiftSeq ξ n`, `ζ₀ = shiftSeq ξ 0`.
-
-An edge has a face on its right exactly when it is created by the face step of that face (`newFace_cr`).
-
-* `ur_new_after`: after a time `N` with an empty upper-right list, every edge that becomes active is new.
-* `face_time_ge_eta`: at `n = η_k` (the first time `R ≤ -k`, i.e. `τ_k` for `k ≥ 0`), the face on the right
-  of an edge `λ_{n+j}` is created at a time `≥ n`.
-* `faceSide_right_half0_to_prime` (R1): hence it is a face of `M_{n,∞}`.
-* `faceSide_right_prime_to_hat` (R2): a face of `M_{n,∞}` on the right of an edge `λ_{jdict i}` of `M̂_{n,∞}`
-  is created at an `S_1` time, so it is a face of `M(ẑ)` on the right of `λ̂_i`.
-* `faceSide_right_half0_to_hat` (R): the combination.
--/
-
 @[expose] public section
 
 noncomputable section

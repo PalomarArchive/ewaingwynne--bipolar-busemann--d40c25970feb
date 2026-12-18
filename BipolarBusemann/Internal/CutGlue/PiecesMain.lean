@@ -5,25 +5,6 @@ public import BipolarBusemann.Internal.CutGlue.Pieces
 public import BipolarBusemann.Frozen.Geodesic.LeftFaces
 public import BipolarBusemann.Frozen.Geodesic.RightFaces
 
-/-!
-# The cut pieces of a bipolar map (packets CG4 and CG5, statements)
-
-Let `M` be bipolar and `P` a simple source-sink dart path (`IsSSPath`).  The restrictions of `M`
-to the closed sides `SideDarts M P true` and `SideDarts M P false` (frozen `IsRestriction` with
-`range ι = SideDarts`, and the marked face containing the reversed darts of `P`, resp. the darts of
-`P`, exactly the data of the frozen `IsLeftPart`, `IsRightPart`) satisfy:
-
-* existence (`exists_cutLeft`, `exists_cutRight`) and uniqueness up to `DIso`
-  (`cutLeft_diso`, `cutRight_diso`);
-* the inner faces keep their cycles (`faceSucc_cutLeft_leftFace`, `faceSucc_cutRight_rightFace`);
-* the external darts of the left piece are the forward darts `ulDarts` of the upper-left arc and
-  the reversed darts of `P`; for the right piece they are the darts of `P` and the backward darts
-  `lrDarts` of the lower-right arc (`isOuter_cutLeft_iff`, `isOuter_cutRight_iff`); they form one
-  `φ'`-cycle;
-* the pieces are bipolar and `leftLen`, `rightLen` are `(ℓ, |P|)` resp. `(|P|, r)`
-  (`cutLeft_spec`, `cutRight_spec`).
--/
-
 @[expose] public section
 
 noncomputable section

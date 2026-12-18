@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BdDictLB
 public import BipolarBusemann.Internal.Section4.Prop18YMain
 
-/-!
-# Busemann functions along the left boundary of the quadrant (packet BD-CORE)
-
-`bd_busemann_quadrant_eq`: a Busemann function of `M_{0,∞}` along a family of vertices of `M̂_{n,∞}` is the
-quadrant functional `qbBus` of the quadrant map `ẑ` along the corresponding family of vertices of `ẑ`.  The
-quadrant has a Busemann function along every family of created vertices (`qb_isBusemann`); it transports to
-`M_{0,∞}` by BR2+ (`hat_isBusemann_half0`) and Busemann functions are unique given an admissible sequence.
--/
-
 @[expose] public section
 
 noncomputable section

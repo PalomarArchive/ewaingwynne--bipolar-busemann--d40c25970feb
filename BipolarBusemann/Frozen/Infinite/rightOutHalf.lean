@@ -27,8 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The id of the rightmost outgoing edge at the vertex `v` of the half-plane map `M_{0,∞}` built from
-`ζ` (eventual value of `KState.rightOut`).  Source: `paper.txt:L316-333`. -/
 def rightOutHalf (ζ : ℕ → Step) (v : ℕ) : Option ℕ := evLim fun k => (stageN ζ k).rightOut v
 
 end BipolarBusemann

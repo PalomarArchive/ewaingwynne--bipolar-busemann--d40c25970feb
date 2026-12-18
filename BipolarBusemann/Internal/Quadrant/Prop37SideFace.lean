@@ -6,19 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37GeodRestrict
 
-/-!
-# Prop 3.7, geometry, step 3: the closed sides of `P̂` on a bead (packet G5b; S37.6)
-
-For a bead `M` of a cut stage `m` (`K : KIso (stageN ζ m) M`) and a dart path `g` of `M` whose
-edge ids are the old edges of an infinite path `P`, the frozen closed side
-`SideEdgesHalf ζ P side` of the infinite map restricted to the bead is the closed side
-`SideDarts M g side` of the finite map:
-
-* `regionFacesC_nil`: `RegionFacesC M side g []` is `LeftFaces M g` (resp. `RightFaces M g`);
-* `sideEdgesHalf_eq_between`: `SideEdgesHalf ζ P side = BetweenEdgesHalf ζ P ∅ side`;
-* `eid_mem_sideEdges_iff`: `eid K d ∈ SideEdgesHalf ζ P side ↔ d ∈ SideDarts M g side`.
--/
-
 @[expose] public section
 
 noncomputable section

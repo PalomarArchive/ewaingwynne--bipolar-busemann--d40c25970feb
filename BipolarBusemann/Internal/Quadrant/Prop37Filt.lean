@@ -6,16 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37Cut
 
-/-!
-# Prop 3.7, step 2: measurability and the σ-algebras `F_k` (packet G5; S37.3)
-
-* `measurable_qT`: `T_{m_k}` is a measurable `ℕ`-valued function of the walk.
-* `qPast ζ k = ζ|[0, T_{m_k})`, `qFut ζ k = θ_{T_{m_k}} ζ`, and
-  `qPhi hf k ζ = (θ_{T_{m_k}} ζ, Ẑ(T_{m_k}), hf (qPast ζ k))`: the future walk, its starting point and an
-  `ℕ`-valued function of the past word (the XDP length `XDP_M̂(λ̂_0^-, λ̂_{T_{m_k}}^-)` once `hf` is chosen).
-* `qFilt hf k = σ(qPhi hf k)` is `F_k` of `bg25:eq4.9`; `qFilt_le`: it is a sub-σ-algebra.
--/
-
 @[expose] public section
 
 noncomputable section

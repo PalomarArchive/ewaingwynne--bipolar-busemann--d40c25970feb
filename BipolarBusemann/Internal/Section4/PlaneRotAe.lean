@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.PlaneRotHat
 public import BipolarBusemann.Internal.Section4.BR2QAe
 
-/-!
-# `bh_hatMap` modulo the side-edge dictionary (packet BH3)
-
-`bh_hatMap_of_link`: almost surely, if the side-edge dictionary `hlink` holds for every `n`, then the frozen
-`hatMap (shiftSeq ξ n)` equals `planeSubBall ξ (hatEdges ξ n) ∅ n` for every `n`.  (A conditional helper: the
-dictionary `hlink` is the BH2 identification of the `S_1`-created edges of `M_{n,∞}` with `hatEdges ξ n`.)
-
-`embV_run_rot_firstRet`: the first-return rotation clause for the stage embeddings of whole runs.
--/
-
 @[expose] public section
 
 noncomputable section

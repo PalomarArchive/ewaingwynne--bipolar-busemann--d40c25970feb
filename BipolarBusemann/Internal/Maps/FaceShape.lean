@@ -9,26 +9,6 @@ public import BipolarBusemann.Frozen.Maps.leftLen
 public import BipolarBusemann.Frozen.Maps.rightLen
 public import BipolarBusemann.Internal.Maps.CycleChanges
 
-/-!
-# The face-shape lemma FS for bipolar maps (packet K2)
-
-For `M : DirectedMapWithMissing D` with `FSHyp M` (no missing edges, planar, acyclic, one
-source, one sink, both on the external face) we prove, by the double count over corners of design
-section 5 (`Σ_f ext(f) = N - Σ_v sw(v)`, `χ = 2`):
-
-* every `faceSucc`-cycle has exactly two extremal corners (changes of `tail` along `faceSucc`), so it is
-  one forward run followed by one backward run (`face_shape`);
-* every non-pole vertex has exactly two switch corners (changes of `tail` along `rot⁻¹`), so around it
-  the darts form one out-block and one in-block (`vertex_shape`); poles have none;
-* for the external face the forward run starts at the source and ends at the sink
-  (`outer_shape`), its length is `leftLen M` and the backward run has length `rightLen M`.
-
-A *corner* is a dart `d`, sitting at the vertex `dartHeadVertex M d`, between `d` and `faceSucc d`.
-It is *extremal* when `tail d ↔ ¬ tail (faceSucc d)` and a *switch* otherwise; the switches at a vertex
-are the changes of `tail` along `rot⁻¹` on its rotation cycle (a dart `x` at the vertex is the opposite
-of the corner dart `edgeInv x`).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

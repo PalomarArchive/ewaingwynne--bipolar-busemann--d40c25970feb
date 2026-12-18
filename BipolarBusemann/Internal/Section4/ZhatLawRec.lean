@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.ZhatLawShift
 
-/-!
-# The law of `Ẑ` (packet B4): the recursion of `Ẑ`
-
-For a good sequence `ζ` (`L` and `R` unbounded below), with `a = NL_0 - 1` and `s = NR_1`,
-`Ẑ ζ = ζ|[0,a) ++ [east] ++ Ẑ (shiftN s ζ)`: the first piece of `Ẑ` is the walk up to the first jump below `0`,
-that jump is replaced by the east step at time `s - 1` (the step reaching the new minimum of `R`), and the
-discarded excursion `[a + 1, s - 1)` does not enter.  This is `zl_zhat_lt`, `zl_zhat_eq`, `zl_zhat_add`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

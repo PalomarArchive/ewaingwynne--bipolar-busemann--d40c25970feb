@@ -7,14 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37BallStab4
 public import BipolarBusemann.Frozen.Local.ballOfSub
 
-/-!
-# Prop 3.7, existence of the ball limits `ballOfSub` (packet G6b; G3)
-
-`ballOfSub_spec`: for a good sample path `ζ`, an edge set `D` and an edge `e0 ∈ D` starting at the source
-`0`, `ballOfSub ζ D ∅ e0` is `some x`, and the radius-`r` ball class of `x` is the class of the radius-`r`
-ball of any restriction of any sufficiently late cut stage to `D`, rooted at the tail dart of `e0`.
--/
-
 @[expose] public section
 
 noncomputable section

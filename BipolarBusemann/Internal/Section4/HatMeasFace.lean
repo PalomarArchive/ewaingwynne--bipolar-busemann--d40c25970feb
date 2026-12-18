@@ -10,20 +10,6 @@ public import BipolarBusemann.Frozen.Infinite.FaceAdjHalf
 public import BipolarBusemann.Frozen.Infinite.SideEdgesHalf
 public import BipolarBusemann.Frozen.Quadrant.betaEdgesHalf
 
-/-!
-# Measurability of the side-edge sets of `hatMap` and `hatMap'` (packet D2)
-
-Every ingredient of `SideEdgesHalf ζ (betaEdgesHalf ζ) b` is a measurable function of the walk `ζ`:
-
-* `faceSideHalf ζ e b` and `leftPathHalf ζ i v` have measurable level sets (`QbMeasOpt`): they are eventual values
-  of stage readings (`qbMeasOpt_evLim`);
-* `{ζ | e ∈ betaEdgesHalf ζ}` is a countable union of such level sets;
-* reachability in a countable graph whose edge relation is a measurable event is a measurable event
-  (`hm_measurableSet_rtg`): it is the countable union over path lengths of finite compositions;
-* hence `{ζ | e ∈ LeftFacesHalf ζ (betaEdgesHalf ζ)}`, the right version, and `{ζ | e ∈ SideEdgesHalf ζ (betaEdgesHalf ζ) b}`
-  are measurable, for every `e` and with no almost-sure input.
--/
-
 @[expose] public section
 
 noncomputable section

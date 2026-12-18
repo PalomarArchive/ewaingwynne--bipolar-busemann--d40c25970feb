@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.LocalLimit.MeasBall
 
-/-!
-# A.e. measurability of `ballOfSub` restrictions with stabilising traces (packet LL-D1)
-
-`TraceStab μ D Dk`: the edge set `D ζ` is `μ`-a.e. the eventual value of finite-stage edge sets `Dk k ζ`
-with measurable traces.  `RootStab μ ρ ρk` is the same for an optional root.  `BallSubStab` bundles
-two trace families and a root.
-
-* `exists_measurable_ballOfSub`: under `BallSubStab μ D Xm ρ ρk` there is a measurable `g` with
-  `(ρ ζ).bind (ballOfSub ζ (D ζ) (Xm ζ)) = g ζ` a.e.;
-* non-vacuity: `TraceStab.of_measurable` (constant families), `TraceStab.of_iUnion_mono` (increasing
-  finite-stage sets, the `Reach_k` pattern), `ballSubStab_half` (the case of `ballOfHalf`).
--/
-
 @[expose] public section
 
 noncomputable section

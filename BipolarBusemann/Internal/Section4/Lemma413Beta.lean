@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.Section4.Lemma413Out
 public import BipolarBusemann.Internal.Quadrant.Persist
 public import BipolarBusemann.Frozen.Quadrant.betaEdgesHalf
 
-/-!
-# Lemma 4.13 (packet B3F), Property 2: the blocks `Z_k` are consecutive pieces of `β_0`
-
-`Zblk ζ k` is the upper-left boundary `∂^L M_{N^R_k, N^L_k - 1}` (the last block of the upper-left list of the
-stage at time `N^L_k - 1`).  `Zblk_spec`: it is non-empty, its first edge starts at `λ^-_{N^R_k}`, and it is a
-proper suffix of the right boundary of the face `F_k` created at time `N^L_k`.  Hence every edge of `Z_k` is
-the leftmost outgoing edge of its tail in `M_{0,∞}` (`leftOutHalf_Zblk`), and the frozen leftmost path from
-`λ_0^-` is the concatenation `Z_0 Z_1 Z_2 ⋯` (`leftPathHalf_bedge`, `betaEdgesHalf_eq`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

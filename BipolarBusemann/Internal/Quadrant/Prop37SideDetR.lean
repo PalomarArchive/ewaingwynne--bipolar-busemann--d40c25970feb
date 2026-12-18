@@ -8,13 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37SideDet
 public import BipolarBusemann.Internal.CutGlue.Lemma219MirrorParts
 public import BipolarBusemann.Internal.CutGlue.Lemma219Rightmost
 
-/-!
-# Prop 3.7, geometry, step 18: determinacy of the finite sides for `q = R` (packet G5b; S37.6)
-
-The mirror of `Prop37SideDet` for the rightmost XDP geodesic: `sideMapZ_eq_bead_R`, `ae_sideMapZ_eq_R`,
-`determined_left_R`, `determined_right_R`, `product_formula_sides_R`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -110,7 +103,6 @@ theorem sideMapZ_eq_bead_R (hg : BeadGood ζ) (hRinf : ∀ c : ℤ, ∃ n, (Zwal
     exact side_eval hg hc hb K hgt hP true hR hr s _ hvz
       (fun u => hvz' u) he0 hyl (by simpa using hylK) hbl hM'' φ
 
-
 open scoped ENNReal NNReal
 open MeasureTheory
 
@@ -157,7 +149,6 @@ theorem ae_sideMapZ_eq_R (W : Weights) {μ : Measure (ℕ → Step)} (hμ : IsQu
   have hcls := (qGeod_restrict_past hg X false hm hcm M' K).1
   rw [hcls]
   exact sideMapZ_eq_bead_R hg hRinf X hcm M' K s hsL hsR side
-
 
 theorem determined_left_R (W : Weights) {μ : Measure (ℕ → Step)} (hμ : IsQuadrantLaw W 0 μ) {k : ℕ}
     (hk : 1 ≤ k) (X : XDPKind) (s : ℕ) (S : Set (Option MapWM)) :

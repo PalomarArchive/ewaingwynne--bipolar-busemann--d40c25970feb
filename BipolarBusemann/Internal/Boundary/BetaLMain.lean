@@ -3,10 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.BetaLBase
 
-/-!
-# Lemma 2.13, boundaries: `β^L` along `UL`, and (E3), (B4), (L3) (packet IN4)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

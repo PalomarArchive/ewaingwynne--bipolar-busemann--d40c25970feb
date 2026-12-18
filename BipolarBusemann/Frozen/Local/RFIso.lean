@@ -24,9 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- An isomorphism of rooted flagged rotation systems: a bijection of darts commuting with `edgeInv` and `rot`,
-preserving both flags and the root.  Source: `paper.txt:L927` ([BG25, Def. 3.8], balls compared as rooted
-directed planar maps). -/
 structure RFIso {D D' : Type} [Fintype D] [DecidableEq D] [Fintype D'] [DecidableEq D']
     (A : RFMapOn D) (B : RFMapOn D') where
   e : D ≃ D'

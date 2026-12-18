@@ -13,15 +13,6 @@ public import BipolarBusemann.Frozen.Infinite.zVtx
 public import BipolarBusemann.Frozen.Infinite.leftVtxHalf
 public import BipolarBusemann.Frozen.Infinite.eastVtx
 
-/-!
-# QB2: measurability of the boundary vertices as functions of the walk (packet QB2)
-
-The vertex ids `eastVtx`, `westVtx`, `xk`, `yVtx`, `zVtx` (all `Option ℕ`-valued) are measurable
-functions of the walk in the sense of `QbMeasOpt`, and so are the `ℕ`-valued versions
-`(xk ζ k).getD 0` etc.  The cut vertex ids `qbCutId ζ j = endId ζ (qCutTime ζ (j+1)) false` (equal to
-`qbCutVtx ζ j` on `QbGood ζ`) are measurable too.
--/
-
 @[expose] public section
 
 noncomputable section

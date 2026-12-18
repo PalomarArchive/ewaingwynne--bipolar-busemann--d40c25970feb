@@ -1,0 +1,24 @@
+{
+  "challenge_module": "BusemannEntry.Challenge",
+  "solution_module": "BusemannEntry.Solution",
+  "theorem_names": [
+    "BipolarBusemann.Palomar.thm_1_6",
+    "BipolarBusemann.Palomar.thm_1_7_i",
+    "BipolarBusemann.Palomar.thm_1_7_ii",
+    "BipolarBusemann.Palomar.thm_1_7_iii",
+    "BipolarBusemann.Palomar.thm_1_7_iv",
+    "BipolarBusemann.Palomar.prop_1_8_exists_y",
+    "BipolarBusemann.Palomar.prop_1_8_i",
+    "BipolarBusemann.Palomar.prop_1_8_ii",
+    "BipolarBusemann.Palomar.prop_1_8_iii",
+    "BipolarBusemann.Palomar.prop_1_8_iv",
+    "BipolarBusemann.Palomar.prop_1_8_v",
+    "BipolarBusemann.Palomar.prop_1_8_exists_z",
+    "BipolarBusemann.Palomar.prop_1_8_law_z"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

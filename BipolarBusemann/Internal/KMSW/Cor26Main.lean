@@ -6,16 +6,6 @@ public import BipolarBusemann.Frozen.Maps.Weights_lawMn
 public import BipolarBusemann.Frozen.Maps.instMeasurableSpaceMnlr
 public import BipolarBusemann.Frozen.Walk.Weights_lawZ
 
-/-!
-# Corollary 2.6 from the sealed Theorem 2.5 (packet K8, deliverables 3 and 4)
-
-* `Cor26.lawZ_coneEvent_eq`: `P[E(n,ℓ,r)] = c^{n-1} C_{n,ℓ,r}`;
-* `Cor26.inter_coneEvent_eq_cyl`: `E(n,ℓ,r) ∩ {KReps (runSteps (walkPrefix ξ (n-1))) c}` is the cylinder of
-  the unique cone walk of `c`;
-* `Cor26.lawMn_singleton`: `lawMn {c} = C⁻¹ · weight c`;
-* `Cor26.cor26_main`: the statement of `cor_2_6`.
--/
-
 open scoped ENNReal NNReal
 open MeasureTheory ProbabilityTheory
 

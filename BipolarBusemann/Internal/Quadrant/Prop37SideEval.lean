@@ -8,14 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37SideIso
 public import BipolarBusemann.Internal.Quadrant.Prop37SideKSub2
 public import BipolarBusemann.Internal.CutGlue.Restrict
 
-/-!
-# Prop 3.7, geometry, step 16: evaluation of the side map on a bead (packet G5b; S37.6)
-
-`side_eval`: for a good sample path, a cut stage `m`, the bead `M`, and the side piece `Ml` of the
-q-most geodesic with `Ml ≅ A` for a representative `A` of the class `x`, the infinite-side class
-`sideMapZ` (as the `MapWM.ofRel` of the stage restrictions) is the finite-side class `sideMapF side s (some x)`.
--/
-
 @[expose] public section
 
 noncomputable section

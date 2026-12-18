@@ -6,17 +6,6 @@ public import BipolarBusemann.Frozen.Local.RFMapOn_mirror
 public import BipolarBusemann.Frozen.Local.RFIso
 public import BipolarBusemann.Frozen.Local.RFIso_symm
 
-/-!
-# Rotation-system selectors and their mirror equivariance (packet LL-T4a)
-
-* `RFMapOn.isLeftOut`, `isRightOut`, `isLeftIn`, `isRightIn`: the four dart predicates of the
-  leftmost / rightmost out- and in-edge selectors, read in the rotation system;
-* `RFMapOn.IsSel`: `d` is the unique dart of the vertex (rotation orbit) of `d0` satisfying a predicate;
-* `RFMapOn.isLeftOut_mirror` etc.: the mirror exchanges left and right;
-* `RFMapOn.isSel_mirror`: the same for `IsSel` (four forms);
-* `RFIso.isSel_iff`: `IsSel` is invariant under isomorphisms.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The edge record of the edge `e`.  The value `⟨0, 0, false⟩` for `e ≥ |E|` is a total-function
-convention that is never reached on well-formed states (`KState.wf`).  Source: `paper.txt:L604-679`. -/
 def KState.edge (s : KState) (e : ℕ) : ERec := s.E.getD e ⟨0, 0, false⟩
 
 end BipolarBusemann

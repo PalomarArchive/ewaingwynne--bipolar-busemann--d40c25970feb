@@ -4,13 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BdDictG1
 public import BipolarBusemann.Internal.Section4.BdCoreRootCore
 
-/-!
-# G1 (packet BD-CORE, root closure): the barrier equality for both `left` values
-
-`barrier_hat_eq_right` is the case `left = true` (rightmost paths); with `barrier_hat_eq_left` it gives
-`barrier_hat_eq` for every `a` with `HatReach ξ n a`.
--/
-
 @[expose] public section
 
 noncomputable section

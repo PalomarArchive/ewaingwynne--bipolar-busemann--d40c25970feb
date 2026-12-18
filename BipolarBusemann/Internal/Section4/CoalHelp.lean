@@ -7,20 +7,6 @@ public import BipolarBusemann.Frozen.Quadrant.coalescence_opt
 public import BipolarBusemann.Internal.Quadrant.InfGeodBridge
 public import BipolarBusemann.Internal.Section4.CompareStart
 
-/-!
-# Deterministic helpers for coalescence (packet B8a-1), part 1
-
-Elementary facts about the frozen `IsInfGeodesic`, `qGeodFrom` and `coalescence?`:
-
-* `isInfGeodesic_shift`: a suffix of an infinite geodesic is an infinite geodesic from its start vertex;
-* `isInfGeodesic_head_injective`, `isInfGeodesic_injective`: the edges and heads of an infinite geodesic
-  are pairwise distinct (the clause for `(i, i)` and `(i, j)` give two distances between the same pair);
-* `reach_of_isInfGeodesic`: the heads are reachable from the start;
-* `qGeodFrom_eq_some`, `qGeodFrom_spec`: unfolding of `qGeodFrom`;
-* `coalescence_isSome_of_injective`, `coalescence_spec`: unfolding of `coalescence?`;
-* `hatVtx_of_path`: `HatVtx` is closed under paths of `M_{0,∞}`.
--/
-
 @[expose] public section
 
 noncomputable section

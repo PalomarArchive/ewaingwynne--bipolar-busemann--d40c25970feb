@@ -4,18 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH2SPair
 public import BipolarBusemann.Internal.Section4.Lemma45FinalGlue
 
-/-!
-# `h2`: the pointwise determination for clause 2 (packet H2-rest, round 2)
-
-* `H2Good left X ξ`: the almost sure regularity used for clause 2 (`h2good_ae`).
-* `h2walk_of_good`: it gives the pointwise data `H2Walk` at every west time and every most-left geodesic;
-  `h2walk_nonvacuous`: non-vacuity of `H2Walk` for the real objects.
-* `h2_of_good`: **the hypothesis `h2` of `hdet_of_glue_loc` / `lemma45_of_glue_loc`**, for the event `H2Good left X`:
-  for walks of the event with the same `hatMap'` and the same `qSideMap` of `M(ẑ)`, the restrictions of `M_{0,∞}` to
-  `PrimeEdges ∪ ι '' (closed left side of q)` have equal limits.
-* `lemma45_of_glue_h1`: **Lemma 4.5 from `h1` alone** (conditional helper).
--/
-
 @[expose] public section
 
 noncomputable section

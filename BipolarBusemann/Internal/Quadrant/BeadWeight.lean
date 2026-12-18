@@ -16,15 +16,6 @@ public import BipolarBusemann.Frozen.Maps.IsBipolar
 public import BipolarBusemann.Frozen.Maps.DIso
 public import BipolarBusemann.Frozen.Maps.Mnlr
 
-/-!
-# Lemma 3.14, the face weights (packet G8, step S314.5)
-
-For the walk `w` of a bead `M` (`KIso (runSteps w) M.1`, `|w| = n - 1`) followed by the closing east step,
-the free-walk weight is `ν(east)^(n - ∑ f) ∏ ν(face (b-1) (a-1))^{f_{a,b}}`, the right-hand side of the
-frozen `lemma_3_14` (`paper.txt:L1932-1938`). In [arXiv:2612.18914v1](https://arxiv.org/pdf/2612.18914v1#page=32)
-the law is (3.10) and the weight calculation is (3.13), numbered (3.11) and (3.14) in the draft.
--/
-
 @[expose] public section
 
 noncomputable section

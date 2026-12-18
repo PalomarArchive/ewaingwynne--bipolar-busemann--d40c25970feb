@@ -24,8 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The list of the increments `ξ 1, …, ξ k` of the walk, i.e. the restriction `Z|[0,k]` as a list of
-steps (the argument of the KMSW procedure in Corollary 2.6 and Lemma 2.18; `paper.txt:L722-724`). -/
 def walkPrefix (ξ : ℤ → Step) (k : ℕ) : List Step := (List.range k).map fun j => ξ ((j : ℤ) + 1)
 
 end BipolarBusemann

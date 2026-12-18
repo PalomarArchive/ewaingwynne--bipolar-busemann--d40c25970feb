@@ -6,13 +6,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37BallStab5
 public import BipolarBusemann.Internal.Section4.Prop41LawFreezeAE
 public import BipolarBusemann.Internal.Section4.BetaVtx
 
-/-!
-# Prop 4.1 (packet B5a): ball limits of restrictions with flagged edges
-
-`p41_exists_ksub` and `p41_ksub_ball_eq` are the versions of `exists_ksub` and `ksub_ball_eq` with a set
-`Xm` of edges flagged missing.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -125,7 +118,6 @@ theorem p41_exists_ksub {s : KState} (hs : KState.Good s) (D Xm : Set ℕ) {r0 :
     simp [hgv]
     rfl
 
-
 section Compare
 
 variable {s1 s2 : KState} {N1 N2 : ℕ} {D1 D2 Xm : Set ℕ} {r0 : ℕ} {A1 : RFMap N1} {A2 : RFMap N2}
@@ -235,7 +227,6 @@ theorem p41_ksub_ball_eq (hs1 : KState.Good s1) (hs2 : KState.Good s2)
   rw [hιv, K1.root, K2.root]
 
 end Compare
-
 
 section Frozen
 

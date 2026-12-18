@@ -6,16 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamRot
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 6): the rotation cycles at the seam vertices
-
-The seam vertices of `B` are the tail vertices of `bU 0, …, bU h` (with `bU h = bL 0`), those of `A`
-the tail vertices of `aL h, …, aL 0` (with `aL h = yA`); they are pairwise distinct because the
-runs are directed paths in an acyclic map.  Consequently the rotation cycle of `B` through
-`sB (bU j)` ends with `bU j`, contains no other dart of `{bU t}` and at most one dart of
-`{gB (bU t)}` (namely `sB (bU j) = gB (bU (j-1))` itself), and the same for `A`.
--/
-
 @[expose] public section
 
 noncomputable section

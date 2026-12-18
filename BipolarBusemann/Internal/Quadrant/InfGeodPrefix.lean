@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.InfGeodGlue
 public import BipolarBusemann.Frozen.Quadrant.IsInfGeodesic
 
-/-!
-# The glued geodesic with the prefix property (packet G4c, part 1)
-
-`exists_infGeodesicHP_prefix`: for every vertex `x` of a good sample path there are a base bead `b`
-(a cut time `m0` with `x < (stageN ζ m0).nv`) and an infinite XDP geodesic `p` from `x` such that for
-every later cut time `m` and **every** frame `F` of the base at `m`, `p i = F.eids[i]` for all
-`i < F.eids.length`.  (`exists_infGeodesicHP` only produces `p` from a particular choice of frames.)
--/
-
 @[expose] public section
 
 noncomputable section

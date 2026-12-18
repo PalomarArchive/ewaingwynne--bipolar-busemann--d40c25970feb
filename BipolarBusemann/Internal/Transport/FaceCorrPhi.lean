@@ -4,20 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Transport.WindowLabel
 public import BipolarBusemann.Internal.Quadrant.BeadFaceId
 
-/-!
-# Faces of stage maps under partial isomorphisms (packet LL-T4e1, part 1)
-
-The face permutation of a flagged rotation system is `φ = rot⁻¹ ∘ edgeInv`.
-
-* `RFMapOn.phi`, `kRF_phi`: it is the face permutation `phiOf` of a stage;
-* `partIso_phi`: for a mirror partial isomorphism `ι : PartIso A.mirror B r`,
-  `ι ∘ edgeInv` intertwines `φ_A` and `φ_B⁻¹` on darts whose reverse lies in `Reach r`;
-* `partIso_phi_sameCycle`: the `φ`-cycle of a dart whose reverse cycle lies in `Reach r` is transported;
-* `faceIdOfDart_iff_sameCycle`: two darts off the outer cycle have the same recorded face id iff they lie on
-  one `φ`-cycle;
-* `face_mem_Reach`: the face of a dart lies in `Reach r` for `r` large.
--/
-
 @[expose] public section
 
 noncomputable section

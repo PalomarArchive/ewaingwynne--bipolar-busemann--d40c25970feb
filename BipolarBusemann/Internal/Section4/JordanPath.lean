@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Section4.JordanParity
 public import BipolarBusemann.Internal.Section4.BetaMain
 public import BipolarBusemann.Internal.Section4.Lemma42Ring
 
-/-!
-# `β_n^L ∪ β_n` as a bi-infinite indexed path (packet B2b, Jordan fact, part 3)
-
-`jEdge ξ n m` (`m ∈ ℤ`) is the edge of `β_n^L ∪ β_n` from `jVtx ξ n m` to `jVtx ξ n (m + 1)`:
-`β_n(m + 1)` for `m ≥ 0` and `β_n^L(-m)` for `m < 0`.  The vertices are pairwise distinct
-(`jVtx_inj`), the edge set is `betaLSet ∪ betaVSet`.  `jordan_left_link`: the left faces of two
-consecutive edges of the path are joined by a chain of face adjacencies crossing edges off the path.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

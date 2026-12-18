@@ -3,10 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.SelLKeep
 
-/-!
-# Lemma 2.13, boundaries: the left selector (KL), the invariant `LQ` and its persistence (packet IN3)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

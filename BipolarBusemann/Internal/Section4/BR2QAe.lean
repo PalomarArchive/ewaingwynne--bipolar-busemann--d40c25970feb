@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BR2QFinal
 
-/-!
-# BR2 at the quiver level (packet BR2+), part 7: almost sure statements
-
-* `br2Quiver_ae`: almost surely, for every `n : ℤ`, `M(Ẑ)` (as `UsedHP (Zhat (shiftSeq ξ n))`) embeds in
-  `HatSubV (shiftSeq ξ n)`, the quiver of `M̂_{n,∞}` (`M_{n,∞}` restricted to the edges of `M̂_{n,∞}`), and the
-  image is the vertex set of `M̂_{n,∞}`, the endpoints of the edges of the frozen `hatMap`
-  (`IsActiveEdge ∧ SideEdgesHalf … false`).
-* `br2Quiver_plane_ae`: the same in the plane quiver `PlaneSubV ξ (hatEdges ξ n)`, under the explicit link
-  `hlink` between `S_1`-created edges and `hatEdges ξ n` (BH2 content).
-* `hat_ctx_ae`: almost surely, for every `k` and `n = τ_k`, the hypotheses of the transfer theorems of `BR2QFinal`
-  (plane containment) hold.
-* `hat_dist_half0_ae`: the transferred distances, almost surely.
--/
-
 @[expose] public section
 
 noncomputable section

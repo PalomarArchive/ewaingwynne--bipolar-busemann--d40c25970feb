@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelQGen
 
-/-!
-# Orbit lists of a permutation (packet K5b, part 5)
-
-`orbitList π y = [y, π y, …, π^(p-1) y]` for the minimal period `p` of `y`: an `IsCycleList` whose members are the
-points of the cycle of `y`.  Used to read the face cycle of `α l` as a list.
--/
-
 @[expose] public section
 
 universe u

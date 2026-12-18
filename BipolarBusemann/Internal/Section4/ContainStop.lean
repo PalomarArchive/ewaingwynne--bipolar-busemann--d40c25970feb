@@ -6,20 +6,6 @@ public import BipolarBusemann.Frozen.Walk.Weights_lawN
 public import BipolarBusemann.Internal.Walk.StepBasic
 public import BipolarBusemann.Frozen.Walk.instIsProbabilityMeasureNu
 
-/-!
-# Strong Markov at a coordinate stopping time (packet B6a)
-
-For a coordinate stopping time `τ` of the i.i.d. step sequence, finite almost surely:
-
-* `measurable_shiftTau`: `ζ ↦ shiftN (τ ζ).toNat ζ` is measurable;
-* `map_shiftN_tau`: it preserves `W.lawN` (`strongMarkov_inter` with `A = univ`);
-* `ae_zero_of_ae_tau`: an almost sure property of `shiftN τ ζ` is an almost sure property of `ζ`,
-  for an **arbitrary** (not necessarily measurable) property `P`.  The direction
-  `(μ.map f) E ≤ μ (f⁻¹ E)` that one might hope for is false for non-measurable `E`; the proof uses
-  the product structure: the prefix `ζ|[0,τ)` ranges over a countable set of cylinders of positive
-  measure, and on each of them `ζ` is recovered from its shift.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

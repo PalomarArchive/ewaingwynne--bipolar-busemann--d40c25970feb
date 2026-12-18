@@ -8,13 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.BeadLinkChain
 public import BipolarBusemann.Internal.Quadrant.StructureBdy
 public import BipolarBusemann.Frozen.Infinite.firstCutIdx
 
-/-!
-# The cut index of the first bead (packet G78b, deliverable 4)
-
-If `m + 1` is the first `A_n ∩ B_n` time, `firstCutIdx ζ = some (|UL_m|, |LR_m|)`, and the first
-`|UL_m|` (resp. `|LR_m|`) entries `ulEntry`, `lrEntry` are the lists `UL_m`, `LR_m` of the stage `m`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -6,19 +6,6 @@ public import BipolarBusemann.Internal.Infinite.PlaneConst
 public import BipolarBusemann.Frozen.Infinite.leftInPlane
 public import BipolarBusemann.Frozen.Infinite.rightInPlane
 
-/-!
-# Incoming selectors are constant on the interiority event (packet LL-T4d1, part 1)
-
-The committed `planeLim_eq_of_interior` covers the outgoing selectors only (`SelFn`).  Here the same
-statements are proved for the incoming selectors `KState.leftIn`, `KState.rightIn`:
-
-* `Loc.isLeftIn_eq`, `Loc.isRightIn_eq`, `Loc.leftIn_eq`, `Loc.rightIn_eq`: an embedding of stages preserves
-  the incoming selectors at interior vertices;
-* `SelOK f`: the two properties of a stage selector that the stability arguments use;
-* `selOK_planeLim_eq_of_interior`: for `SelOK f`, `planeLim f` is the selected time in any interior stage;
-* `leftInPlane_eq_of_interior`, `rightInPlane_eq_of_interior`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

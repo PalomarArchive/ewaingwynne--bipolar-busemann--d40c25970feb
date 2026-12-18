@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidTkSlice
 public import BipolarBusemann.Internal.Section4.SliceClassCond
 
-/-!
-# Rigidity toolkit (packet RigidTk), part 4: invariance of `sliceMap`
-
-`sliceMap_congr_of_restrPartIso`: the `MapWM` class of `sliceMap` is invariant under a restricted partial
-isomorphism of the side map onto the corresponding finite edge set (`RigidTkSlice.ofRel_ksubDM_congr`
-with `E = sliceDSet ζ p q θ R`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

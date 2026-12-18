@@ -23,9 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The number of edges on the left boundary of the external face: the present forward (tail) darts
-on the external face, i.e. the edges oriented with the external face on their left
-(Definition 2.2, S1 convention 2; `paper.txt:L573-587`). -/
 def leftLen {N : ℕ} (M : DirectedMapWithMissing (Fin N)) : ℕ :=
   Nat.card {e : Fin N // M.IsOuter e ∧ ¬ M.missing e ∧ M.tail e}
 

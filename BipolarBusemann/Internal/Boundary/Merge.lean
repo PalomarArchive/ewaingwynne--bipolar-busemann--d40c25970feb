@@ -5,14 +5,6 @@ public import BipolarBusemann.Internal.Boundary.RightOut
 public import BipolarBusemann.Internal.Boundary.MergeUR
 public import BipolarBusemann.Internal.Boundary.MergeSeq
 
-/-!
-# Lemma 2.15, right case: MG-a and merging of the paths from two heads (packet IN7)
-
-For `i ≤ j`, the time sets `{β^R_i(k)}` and `{β^R_j(k)}` of the rightmost paths from the heads of
-`λ_i`, `λ_j` have finite symmetric difference (`rightTimes_finite_diff`); hence the two paths have a
-common tail up to a shift (`rightPathPlane_merge_true`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

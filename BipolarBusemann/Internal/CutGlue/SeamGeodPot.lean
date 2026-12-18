@@ -6,24 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.GeodesicBasic
 
-/-!
-# Potentials for the glue geodesic (packet CG8, part 1): the abstract comparison
-
-Quiver-level core of Lemma 2.19 (glue geodesic).  Three quivers `VA`, `VB`, `VG` with maps
-`f : VA → VG`, `g : VB → VG` such that every edge of `VG` comes from `VA` or from `VB`, the images
-of `f` and `g` cover `VG` and overlap exactly on the seam vertices `pA i = pB i` (`i ≤ h`).
-Suppose that, for the extremal problem `X` (longest or shortest path), the seam vertices of `A` and
-of `B` are at distance `i` from the source and `h - i` from the sink.  Then the extremal paths of
-`A` (from the source, to the sink) are mapped by `f` to extremal paths of `VG`
-(`AbsGlue.ext_from_source`, `AbsGlue.ext_to_sink`), and every extremal path of `VG` through an
-`A`-edge gives a source-sink path of `A` through this edge of length `h` (`AbsGlue.through_edge`).
-
-The proof uses potentials: `φ` is the extremal length from the source, glued from `A` and `B`
-(well defined because `φ (pA i) = i = φ (pB i)`), and a potential argument compares all paths of
-`VG` with the paths of `A`.  (Replaces the segment decomposition of DLQG1
-`PlanarPathGlueGeodesic.glue_path_length_bound`.)
--/
-
 @[expose] public section
 
 noncomputable section

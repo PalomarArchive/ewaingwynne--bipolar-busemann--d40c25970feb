@@ -25,9 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The event `A_n = {R̂(n) ≤ R̂(j) - 1 for all 0 ≤ j ≤ n - 1}` of (3.5) (`paper.txt:L1666-1669`): `R̂` reaches a
-new strict minimum at time `n` (for `n = 0` the event is the whole space).  Written for the walk with
-increments `ζ`. -/
 def quadA (n : ℕ) : Set (ℕ → Step) := {ζ | ∀ j < n, (ZwalkN ζ n).2 ≤ (ZwalkN ζ j).2 - 1}
 
 end BipolarBusemann

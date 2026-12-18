@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.HalfPlaneEmbEast
 public import BipolarBusemann.Internal.Section4.HalfPlaneEmbFace
 
-/-!
-# Half-plane dictionary: injectivity of the vertex map of the stage embedding (packet BH1)
-
-For the stage `s` of a start `n` and the stage `S` of an earlier start `a < n` run for the same steps
-(`KState.Emb s S π ψ`), the vertex map `ψ` is injective on the vertices of `s`.  This is proved by
-induction along the run with the invariant `EmbV`: besides injectivity, no vertex of `s` is sent
-to the tail of an edge of the part of `UL` of `S` that lies west of the image of `UL s`, nor to the
-head of an edge of the part of `UR` of `S` that lies beyond the image of `UR s`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

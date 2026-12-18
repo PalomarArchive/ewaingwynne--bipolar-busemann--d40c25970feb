@@ -3,22 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreArcAeRoot
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 2, geodesic part 1: sectors along a geodesic
-
-* `outer_unique_of_frozen`: at most one outer dart of a stage starts at a frozen vertex;
-* `sector_free`: **the two-seed sector lemma.**  At a frozen vertex `v`, for a rotation sector from the dart
-  `A` to the dart `T` whose inner darts are off the path `P`, if the faces at the two ends of the sector lie
-  in a set `S` of faces closed under adjacency across the edges off `P`, then every face next to an inner dart
-  of the sector lies in `S` (the external corner, if it is in the sector, splits it into two chains, one from
-  each seed);
-* `geod_dart_at_vertex`: the darts of the edges of an infinite geodesic at the head of its `t`-th edge;
-* `pm_sector_right`, `pm_sector_left`: along a geodesic `pm` without a face on both sides (J1), the first return
-  to the closed right side from `2 * pm (t + 1)` is the reverse of `2 * pm t`, and the first return to the
-  closed left side from the reverse of `2 * pm t` is `2 * pm (t + 1)`: the geodesic is an arc of the outer
-  face of each of its closed sides.
--/
-
 @[expose] public section
 
 noncomputable section

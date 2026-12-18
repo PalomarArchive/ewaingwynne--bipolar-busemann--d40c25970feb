@@ -5,14 +5,6 @@ public import BipolarBusemann.Internal.Section4.Thm17Quad
 public import BipolarBusemann.Internal.Section4.Thm17Bridge
 public import BipolarBusemann.Internal.Section4.HalfPlaneEdge
 
-/-!
-# `thm_1_7_iv`: the single-edge bead (packet B10b, S17.5 (1))
-
-If the first step of the quadrant walk is `east` and `B_1` holds (the first bead is the single edge `λ̂_0`), then in the
-quiver of the quadrant map the cut vertex is `1`, `XDP(0, 1) = 1` and `XDP(1, 1) = 0` (every directed path `0 → 1` is the
-edge `λ̂_0`: no path leaves the cut vertex and returns).  The event has probability `ν(east) = c > 0`.
--/
-
 @[expose] public section
 
 noncomputable section

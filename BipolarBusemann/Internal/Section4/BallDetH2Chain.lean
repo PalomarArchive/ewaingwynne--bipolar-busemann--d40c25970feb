@@ -4,19 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH2Wrap
 public import BipolarBusemann.Internal.Section4.BallDetH2Stab
 
-/-!
-# `h2`: the shared chain `β_n` inside the piece `C` (packet BALLDET-F, round 4)
-
-A *shared edge* is the image `ι λ̂_i` of an edge of `M(ẑ)` that is an edge of `C = PrimeEdges ξ n` (an edge of
-`β_n`: its left face is a face of `M̂'`).
-
-* `shared_mem_beta`: a shared edge is an edge of `β_n` in `M_{n,∞}`.
-* `beta_out_unique`: two shared edges with the same tail are equal (`β_n` follows the leftmost outgoing edge).
-* `chain_C`: at a frozen vertex, the first return of the stage to `C` from the reverse dart of a shared edge is the
-  forward dart of a shared edge (the next edge of `β_n`): the chain rule that identifies `β_n` inside `C` from its
-  root.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -28,10 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The normalizing constant `C_{ℓ,r} = ∑_{m ∈ M_{ℓ,r}} c^{s(m)} ∏_{a,b} ω_{a,b}^{f_{a,b}(m)}` of
-(2.14) (`paper.txt:L1192-1197`), as an element of `ℝ≥0∞`; `s(m) = n` is the size of the class in
-`M_{n,ℓ,r}`.  The paper shows `C_{ℓ,r} < ∞` (Lemma 2.18) and assumes `C_{ℓ,r} > 0` (footnote 11,
-`paper.txt:L1203-1205`; S2-P10, AUTO-12); neither is built in. -/
 def Weights.massMLR (W : Weights) (ℓ r : ℕ) : ℝ≥0∞ :=
   ∑' m : MLR ℓ r, W.c ^ m.1 * (weight W.ω m.2 : ℝ≥0∞)
 

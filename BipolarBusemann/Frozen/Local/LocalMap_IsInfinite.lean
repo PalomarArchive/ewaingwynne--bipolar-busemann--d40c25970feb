@@ -28,7 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- A point of `LocalMap` is an infinite map: the radius-`r` balls have unboundedly many darts.  Source: `paper.txt:L927`. -/
 def LocalMap.IsInfinite (x : LocalMap) : Prop :=
   ∀ m : ℕ, ∃ (r N : ℕ) (A : RFMap N), A.cls = x.ball r ∧ m < N
 

@@ -4,13 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.GeodesicPath
 public import BipolarBusemann.Internal.CutGlue.PiecesSide
 
-/-!
-# Vertices of simple dart paths (packet CG6, part 2)
-
-For a simple dart path `P` the tail vertices of its darts are pairwise distinct (`tail_inj`) and so
-are their head vertices (`head_inj`).
--/
-
 @[expose] public section
 
 noncomputable section

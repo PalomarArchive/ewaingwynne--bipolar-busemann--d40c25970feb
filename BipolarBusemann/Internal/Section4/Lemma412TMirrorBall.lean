@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma412TMirrorClass
 public import BipolarBusemann.Internal.Mirror.Local
 
-/-!
-# `HTransportQuad` (packet T6bF-2), part T3: mirror partial isomorphisms from mirror ball limits
-
-`exists_mirrorRestrPartIso_of_ballOfSub_eq`: the mirror analogue of `exists_restrPartIso_of_ballOfSub_eq`.  If
-the ball limit of the restriction of `ζ'` to `D'` rooted at `e'` is the mirror of the ball limit of the
-restriction of `ζ` to `D` rooted at `e`, there are, for all late stages, mirror partial isomorphisms of every
-radius `r` between the restrictions.  The ball limits are produced by `planeSubBall_mirror` (`MirrorClassMain`) and
-the half-plane/quadrant comparisons (`ballOfSub_hat_half0`, `ballOfSub_shift`).
--/
-
 @[expose] public section
 
 noncomputable section

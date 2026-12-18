@@ -156,7 +156,6 @@ theorem step_in {j : ℤ} {σ : Bool} {a e : ℤ}
       obtain ⟨f', hf', hf'F⟩ := this.2
       exact ⟨f', hf', hf'F⟩
 
-
 include hO hV hA hexR in
 /-- The leftmost in-path starting at the dart `(e, false)` stays in `GeoP` or in the left faces of
 `GeoP` (as seen from the right faces of its edges). -/

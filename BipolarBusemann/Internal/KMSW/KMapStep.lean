@@ -3,23 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.KMapPlanar
 
-/-!
-# KMSW procedure: the local description of one step on the map (packet K1, gluing)
-
-How `kmap (s.step t)` is obtained from `kmap s`: the darts of `s` are the first `2|E|` darts of `s.step t`,
-the edge involution is `d xor 1` throughout, the vertex ids / orientations / missing flags of the old edges are
-unchanged (except that, in case (a) of the east step, the edge `UR[0]` becomes present), and the `phi`-cycles
-of `s.step t` are obtained from those of `s` by the following explicit list surgery, where
-`lam = |E| + m` is the new active edge:
-
-* east, case (a): the cycles are unchanged (the edge moves from `UR` to `UL`);
-* east, case (b): the two new darts `2|E|`, `2|E| + 1` are inserted into the outer cycle after the forward
-  dart of the old active edge;
-* face: the forward darts of the consumed block `UL[j:]` leave the outer cycle for the new face cycle, the outer
-  cycle receives `2 lam` and the forward darts of the `y` new `UR` edges, and the backward darts of the `m` new
-  `LL` edges are appended after those of `LL`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

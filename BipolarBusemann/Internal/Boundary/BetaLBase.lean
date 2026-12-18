@@ -7,12 +7,6 @@ public import BipolarBusemann.Frozen.Infinite.betaL
 public import BipolarBusemann.Frozen.Infinite.leftInPathPlane
 public import BipolarBusemann.Frozen.Infinite.leftInPlane
 
-/-!
-# Lemma 2.13, boundaries: the times of the edges of `UL` (packet IN4, base facts)
-
-`ulT ξ n a k` is the time of the `k`-th edge of `UL (stage ξ a (n-a))` counted from the active edge.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

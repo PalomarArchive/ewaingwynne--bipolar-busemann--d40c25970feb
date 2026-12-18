@@ -27,9 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The darts of the closed left side (`left = true`) or closed right side (`left = false`) of the path
-`P` (`paper.txt:L1276-1279`): the darts of `P` in both orientations, and the darts (in both
-orientations) bounding the faces of that side. -/
 def SideDarts {N : ℕ} (M : DirectedMapWithMissing (Fin N)) (P : List (Fin N)) (left : Bool) : Set (Fin N) :=
   {d | d ∈ P ∨ M.edgeInv d ∈ P ∨
     ∃ q ∈ (if left then LeftFaces M P else RightFaces M P), ∃ d', faceOf M d' = q ∧ (d = d' ∨ d = M.edgeInv d')}

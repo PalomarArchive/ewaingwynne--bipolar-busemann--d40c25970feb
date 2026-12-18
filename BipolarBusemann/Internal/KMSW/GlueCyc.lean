@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.QMap
 
-/-!
-# Cycle lists of a permutation (packet K4b)
-
-Generic facts on `QMap.IsCycleList`: iterating `φ` along the list, membership in the cycle, and the
-equivalence with the chain formulation `IsChain` used when a permutation is spliced.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann
@@ -17,7 +10,6 @@ namespace BipolarBusemann
 namespace QMap
 
 variable {D : Type*}
-
 
 theorem IsCycleList.succ_mem {φ : Equiv.Perm D} {l : List D} (h : IsCycleList φ l) {x : D}
     (hx : x ∈ l) : φ x ∈ l := by

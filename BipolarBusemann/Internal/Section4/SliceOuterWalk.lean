@@ -3,21 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceSFMFrame
 
-/-!
-# Slice structure (packet SS), round 3: the rotation at the vertices of a closed boundary walk
-
-Abstract stage-level analysis.  `WalkCol s hs hc cW l`: `l` is a closed walk of darts of the stage with injective
-ends, `hc` is a dart function with `hc (d xor 1) = hc d + cW d` and `hc (rot D) = hc D + cW (rot D)` (a face
-colouring), and the weight `cW` is the indicator (mod two) of the darts of `l` and their reverses.
-
-* `WalkCol.junction`: at the vertex between two consecutive darts `d`, `d'` of `l`, the rotation started at `d'`
-  first meets a dart of `l ∪ l⁻¹` at the reverse of `d`; the darts strictly in between (the sector on the left
-  of the walk) and their reverses have the colour of `d'`.
-* `WalkCol.junction_inner`: the same started at the reverse of `d` and arriving at `d'` (the sector on the
-  right of the walk): the darts in between and their reverses have the colour of the reverse of `d`.
-* `WalkCol.const`: `hc` is constant on `l`.
--/
-
 @[expose] public section
 
 noncomputable section

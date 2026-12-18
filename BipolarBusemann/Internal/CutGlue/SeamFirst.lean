@@ -6,13 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamReturn
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 8): the first-return theorems
-
-`firstRet_A`: the first return of the rotation of the glue to the darts coming from `A` is the
-rotation of `A`; `firstRet_B`: the same for `B`.
--/
-
 @[expose] public section
 
 noncomputable section

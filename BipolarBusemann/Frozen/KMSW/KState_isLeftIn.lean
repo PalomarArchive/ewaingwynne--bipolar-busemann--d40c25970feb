@@ -29,12 +29,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The present incoming dart `d` (the reverse of a present edge into its vertex) is the leftmost incoming
-edge at its vertex, seen along the direction of travel: the dart immediately to its right at the vertex is
-not a present incoming dart, or the face on the left of the edge (on the right of `d`) is the external
-face.  This is the leftmost-outgoing rule for the reversed orientation (`paper.txt:L324-333`: "performing
-the procedure with the orientations reversed"); the leftmost path from `-∞` to a vertex travels west
-(`paper.txt:L324-333`).  Unreachable value on states violating `KState.wf`: `false`. -/
 def KState.isLeftIn (s : KState) (d : ℕ) : Bool :=
   s.presentBwd d && (decide ((d ^^^ 1) ∈ s.outerCycle) ||
     match s.rightNb d with | some n => n == d || !(s.presentBwd n) | none => false)

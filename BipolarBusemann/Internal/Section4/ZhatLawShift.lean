@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma413Zhat
 public import BipolarBusemann.Infrastructure.Walk.IIDShift
 
-/-!
-# The law of `Ẑ` (packet B4): shift behaviour of the times (4.7)
-
-For a sequence `ζ` with `L` and `R` unbounded below (`ZlGoodSeq ζ`) and a block start `s = NRk ζ j`, the sequence
-`ζ'' = shiftN s ζ` again is good and its times are the shifted times of `ζ`:
-`NRk ζ (j + k) = s + NRk ζ'' k`, `NLk ζ (j + k) = s + NLk ζ'' k` (`ZlNRk_add_shift`, `ZlNLk_add_shift`).
-Consequently (`zl_idxSet_shift`) the index set of `Ẑ` splits as
-`[0, a) ∪ {b} ∪ (b + 1 + IdxSet ζ'')` with `a = NL_0 - 1`, `b = NR_1 - 1`, and the walk `Ẑ` obeys the recursion
-`Ẑ ζ = ζ|[0,a) ++ [east] ++ Ẑ (shiftN (NR_1) ζ)` (`zl_zhat_lt`, `zl_zhat_eq`, `zl_zhat_add`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

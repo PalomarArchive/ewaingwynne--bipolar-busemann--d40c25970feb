@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RecoverChain
 public import BipolarBusemann.Internal.Transport.RecoverReach
 
-/-!
-# Half-plane recovery (packet W1): reach bounds for the one-sided read sets
-
-* `ReadGoodS.mono`, `ReadGoodR.mono`: monotonicity in the radius;
-* `readGoodS_of_orbit`, `readGoodR_of_orbit`: if the root is in `A.Reach t` and the face orbit that is read
-  has length at most `M`, everything read lies in `A.Reach (t + M + 2)`;
-* `ReadGoodS.succ_mem`: the dart produced by R3 at a good root lies in the radius-`ρ` ball.
--/
-
 @[expose] public section
 
 noncomputable section

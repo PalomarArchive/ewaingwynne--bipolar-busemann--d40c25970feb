@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RestS1Quad
 
-/-!
-# `SideMirror`: assembly from the mirror identity of the side edge times
-
-* `tauN ξ`: `τ₁` as a natural number;
-* `SideTimesMirror W xdp left`: the planar core (S2 + S3 of `review/plans/rest-interface.md`): almost surely, every
-  mirror plane isomorphism `I` of `ξ` and `Ψ ξ` with window data carries the plane times of the closed left side
-  of the q-most geodesic `P̂` of the quadrant `M̂_{τ₁,∞}(ξ)` onto those of the closed right side of the q̄-most
-  geodesic of `M̂_{τ̄₁,∞}(Ψ ξ)`, and the first edge to the first edge;
-* `sideMirror_of_sideTimesMirror`: `SideTimesMirror W xdp left → SideMirror W xdp left` (conditional helper):
-  `ae_qSide_right_eq_hat` at `W.dual`, S4 (`ae_qSide_quad_eq_planeSub`) on both sides, `planeSubBall_mirror`.
--/
-
 @[expose] public section
 
 noncomputable section

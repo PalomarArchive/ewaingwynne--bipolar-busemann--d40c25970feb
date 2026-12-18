@@ -3,13 +3,6 @@ module
 public import BipolarBusemann.Internal.CutGlue.SeparationCover
 public import BipolarBusemann.Frozen.Geodesic.SideDarts
 
-/-!
-# Face-level dictionary for `LeftFaces`, `RightFaces` (packet CG3, part 1)
-
-`faceOf_eq_iff`, `isOuterFace_faceOf`, and the closure of `LeftFaces`/`RightFaces` under dual
-adjacency (`FaceAdj` is symmetric).
--/
-
 @[expose] public section
 
 noncomputable section

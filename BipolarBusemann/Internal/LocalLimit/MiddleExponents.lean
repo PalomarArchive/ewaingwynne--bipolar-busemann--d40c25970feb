@@ -5,26 +5,11 @@ module
 
 public import Mathlib
 
-/-!
-# Exponent bookkeeping for the middle phase of Lemma A.1
-
-The window `1/2 + 1/(2+η) < α < 1`, `1/(2+η) < γ < α - 1/2` of the truncation route
-(`review/plans/local-limit-design.md` §1.3) and the elementary asymptotics used by the steps
-(M1)-(M6):
-
-* `MiddleWindow η α γ` and `exists_middleWindow` (a `γ` exists for every `α` of the paper's window,
-  so the package is satisfiable);
-* `MiddleWindow.one_lt_gamma_mul` (`γ(2+η) > 1`), `half_le_gamma_mul` (`γ(1+η) ≥ 1/2`),
-  `delta_pos` (`2α - 1 - 2γ > 0`);
-* `half_le_floor_nat`, `eventually_const_mul_rpow_neg_le`, `eventually_sq_mul_exp_le`.
--/
-
 @[expose] public section
 
 open Filter Topology
 
 namespace BipolarBusemann.Internal.LocalLimit
-
 
 /-- The window. -/
 def MiddleWindow (η α γ : ℝ) : Prop :=

@@ -25,7 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The dart `d` is a present (non-missing) forward dart: `d = 2e` with `e` a non-missing edge.  Source: `paper.txt:L547-556, L604-679`. -/
 def KState.presentFwd (s : KState) (d : ℕ) : Bool :=
   d % 2 == 0 && (s.E[d / 2]?.map ERec.missing == some false)
 

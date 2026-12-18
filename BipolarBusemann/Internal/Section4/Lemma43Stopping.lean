@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma43Final
 public import BipolarBusemann.Infrastructure.Walk.Fluct.Ladder
 
-/-!
-# Lemma 4.3 (packet B1): the times `τ_k` are coordinate stopping times
-
-`westTime k` is the `k`-th strict descending ladder time of the first coordinate `L` and `eastTime k`
-the first time the second coordinate `R` hits `-k` (`⊤` if never); both are `ℕ∞`-valued functions of the
-step sequence `ζ : ℕ → Step`, and both are `IsCoordStoppingTime`.  Almost surely `τ_{-k}` and `τ_k`
-(`tauK`, with `none ↦ ⊤`) coincide with them on `ζ = shiftSeq ξ 0`.  (`tauK` itself depends on the
-infinite future through the existence of `x_k`, so it is only almost surely equal to a stopping time.)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

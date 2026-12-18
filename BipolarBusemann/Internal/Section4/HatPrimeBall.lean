@@ -6,17 +6,6 @@ public import BipolarBusemann.Internal.Section4.HatPrimeRoot
 public import BipolarBusemann.Internal.Section4.PlaneRotHat
 public import BipolarBusemann.Internal.Section4.Prop41LawPrime
 
-/-!
-# `bh_hatMap'`, part 4: the ball comparison, modulo the stub clauses (packet BH4)
-
-`hatP_ball_pair`: for the stage `stageN ζ K` of `M_{n,∞}` and the plane stage `stage ξ a (δ + K)`, `a ≤ n`,
-the balls of the restriction to the closed left side `SideEdgesHalf ζ (betaEdgesHalf ζ) true` with flags
-`betaEdgesHalf ζ`, and of the restriction to the edges of times in `hatEdges' ξ n` with flags `hatMissing' ξ n`,
-agree, **provided** the clauses `hstub` for the edges that are missing in the half-plane stage (lower-left stubs,
-which are the images of the edges of `β_n^L`) hold for the stage embedding.  The clauses for the active
-edges (present in the stage) are proved here from the edge dictionary `lam_mem_side_true_iff`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -182,7 +171,6 @@ theorem hatP_ball_pair {ξ : ℤ → Step} {n a : ℤ} (ha : a ≤ n)
       have h1 := (hs1 e he hmiss ⟨d, hd, hde, hVd⟩).2 hmemD
       have h2 : (stageN ζ K).E[e]?.map ERec.missing = some true := (hmissS' e he).2 hmiss
       exact ⟨fun _ => h1, fun _ => Or.inr h2⟩
-
 
 theorem hatP_isBall_pair {ξ : ℤ → Step} {n a : ℤ} (ha : a ≤ n)
     (hact : ∀ k : ℕ, lamId (shiftSeq ξ n) k ∈

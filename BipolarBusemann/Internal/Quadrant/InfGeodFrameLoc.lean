@@ -9,15 +9,6 @@ public import BipolarBusemann.Frozen.Infinite.leftPathEdgesHalf
 public import BipolarBusemann.Frozen.Infinite.BetweenEdgesHalf
 public import BipolarBusemann.Frozen.Quadrant.IsQMostGeodesic
 
-/-!
-# Frames and the localisation of `BetweenEdgesHalf` (packet G4c, part 4)
-
-For a frame `F` of a base at a cut time `m`, with `Lx' = b.Lx.map F.ι` and `xv' = vmap F.hR b.xv`:
-`frame_between` is `sides_localise` for the dart lists of the frame, `frame_region` restates the barrier
-property of `F.g`, and `range_iff_of_bridge` turns the output of `path_bridge` into the hypothesis
-`hP` of `sides_localise`.
--/
-
 @[expose] public section
 
 noncomputable section

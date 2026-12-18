@@ -4,20 +4,6 @@ public import Mathlib
 public import DirectedDistances.PlanarMap.CombinatorialMapEulerBound
 public import BipolarBusemann.Internal.CutGlue.PiecesVertices
 
-/-!
-# The Euler characteristic of the cut pieces (packet CG5, part 4)
-
-Let `M₁`, `M₂` be the restrictions of the bipolar map `M` to the closed left and right sides of the
-source-sink path `P`.  Counting vertices, edges and faces (parts 2 and 3) gives
-
-`χ(M₁) + χ(M₂) = χ(M) + c₁ + c₂ = 2 + c₁ + c₂`,
-
-where `c_i ≥ 1` is the number of `φ'`-cycles of `M_i` containing no inner dart of the colour of the
-side (the new external face).  If both pieces are connected, `χ(M_i) ≤ 2`
-(`eulerChar_le_two_of_isConnected`), hence `c₁ = c₂ = 1` and `χ(M_i) = 2`.  In particular each piece
-has exactly one new external face.
--/
-
 @[expose] public section
 
 noncomputable section

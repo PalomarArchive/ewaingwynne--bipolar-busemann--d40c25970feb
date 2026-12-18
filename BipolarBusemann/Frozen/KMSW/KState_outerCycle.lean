@@ -24,9 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The `phi`-cycle (face permutation cycle) of the external face as a list of darts:
-`fwd(UL) ++ fwd(UR) ++ bwd(reversed LR) ++ bwd(reversed LL)` (S1 convention 2,
-`paper.txt:L573-586`). -/
 def KState.outerCycle (s : KState) : List ℕ :=
   s.UL.map (2 * ·) ++ s.UR.map (2 * ·) ++ (s.LR.reverse.map (2 * · + 1)) ++ (s.LL.reverse.map (2 * · + 1))
 

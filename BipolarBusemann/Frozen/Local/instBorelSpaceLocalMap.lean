@@ -26,7 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `LocalMap` is a Borel space.  Source: `paper.txt:L927`. -/
 instance instBorelSpaceLocalMap : BorelSpace LocalMap := ⟨rfl⟩
 
 end BipolarBusemann

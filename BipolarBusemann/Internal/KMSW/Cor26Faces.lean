@@ -9,19 +9,6 @@ public import BipolarBusemann.Frozen.KMSW.KState_faceTypes
 public import BipolarBusemann.Frozen.Maps.faceCount
 public import BipolarBusemann.Frozen.Maps.faceType
 
-/-!
-# Face census, state level (packet K8, deliverable I10, first half)
-
-* `Cor26.facePairs w`: the list of face types `(y + 1, x + 1)` of the non-east steps `face x y` of `w`,
-  in order, as pairs in `ℕ+ × ℕ+`;
-* `Cor26.faceTypes_runSteps`: `(runSteps w).faceTypes = (facePairs w).map (↑)`;
-* `Cor26.faceCount_kmap`: for a map without missing edges, `faceCount (kmap s h) a b` is the number of
-  recorded faces of `s` with type `(a, b)`.
-
-Orientation: the `i`-th recorded face of a stage has type `(|left boundary|, |right boundary|) =
-(y + 1, x + 1)` for the `i`-th face step `(-x, y)`, which matches `ν(face x y) = c ω_{y+1, x+1}`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section

@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.QKMap
 
-/-!
-# Invariant I9: `kmapQ s` lies in the class `Q` (packet K4a)
-
-For a reachable state `s` with the extra invariants `QExtra s` (proved along runs in `QExtra.lean`,
-`QExtraFace.lean`) the marked map `kmapQ s` satisfies every clause of `QMap.IsQ`: the clauses are read on the
-vertex ids using `Good.vt_eq_iff` (vertex ids are the rotation cycles).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

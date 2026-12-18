@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Prop41LawBall
 public import BipolarBusemann.Internal.Infinite.LocalOut
 
-/-!
-# Ball from interior for restrictions (packet BH2)
-
-`ballCls_ksub_eq_of_loc`: the sub-map version of `ballCls_kRF_eq_of_loc`.  Let `Loc s S π ψ` be a local
-embedding of stages, and let `A`, `A'` be the restrictions of the maps of `s`, `S` to the edge sets `D`, `D'`
-(with the edges `X`, `X'` flagged missing).  If every dart of `A.Reach r` is at a vertex off the outer cycle
-of `s`, the edge sets correspond under `π` on present edges, and the roots correspond, then the radius-`r`
-ball classes of `A` and `A'` agree.  The first-return rotation of the restriction is computed at an
-interior vertex from the transported rotation (`leftNb_transport`).
--/
-
 @[expose] public section
 
 noncomputable section

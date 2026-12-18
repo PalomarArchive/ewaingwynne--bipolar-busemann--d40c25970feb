@@ -5,24 +5,6 @@ public import DirectedDistances.PlanarMap.CombinatorialMap
 public import DirectedDistances.PlanarMap.BipolarBoundaryData
 public import BipolarBusemann.Internal.Maps.FaceShape
 
-/-!
-# The marked-map class `Q` of the KMSW bijection (packet K4a): `QMap`, `QIso`, `IsQ`
-
-A *marked map* is the **completed** map `B : DirectedMapWithMissing D` without missing edges, whose orientation
-`B.tail` is the reference orientation (west to east) of every edge, missing or not, together with the set `miss`
-of edges that are missing in the KMSW sense and the four boundary lists `UL UR LR LL`, each edge being listed by
-its forward dart.  This is the rotation system with the total orientation `fwd := B.tail` of the oracle
-`tools/ref/kmsw_inverse.py` (class `RS`), and `IsQ` says exactly what the oracle's `q_markings` enumerates:
-a bipolar map `B` whose external face is `UL ++ UR ++ (reverse LR) ++ (reverse LL)` (the left boundary path
-`UL ++ UR` and the right boundary path `LL ++ LR` from the source to the sink), with the (P3) conditions on the
-`UR` and `LL` vertices and the missing edges `UR ∪ LL`.
-
-Deviation from `thm25-design.md` section 2: `QMap` is built on `DirectedMapWithMissing` (with no missing edges)
-instead of a bare structure, so that the face-shape lemma `FaceShape.face_shape` applies verbatim
-(`fsHyp_of_isQ`).  The lists `UL` and `LR` may share edges (they do in the initial state), while `UR ++ LL` is
-`Nodup` and disjoint from `UL` and `LR`, as in the oracle.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

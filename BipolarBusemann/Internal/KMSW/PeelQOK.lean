@@ -5,12 +5,6 @@ public import BipolarBusemann.Internal.KMSW.PeelQPend
 public import BipolarBusemann.Internal.KMSW.PeelQFace
 public import BipolarBusemann.Internal.KMSW.PeelQMiss
 
-/-!
-# `plan_ok` (packet K5b, deliverable 1)
-
-For `M` in `Q1` with `2 ≤ present M`, the plan of `peel` is well formed, so `peel M` is `Plan.mkMap`.
--/
-
 @[expose] public section
 
 universe u

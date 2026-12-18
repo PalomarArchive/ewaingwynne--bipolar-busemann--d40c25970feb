@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The edges of the first `i` edges of the left boundary of the quadrant map built from `ζ` (the entries
-`ulEntry ζ 0, …, ulEntry ζ (i-1)`).  Source: `paper.txt:L1479-1485, L1536-1540`. -/
 def leftBdyEdges (ζ : ℕ → Step) (i : ℕ) : Set ℕ := {e | ∃ i' < i, ulEntry ζ i' = some e}
 
 end BipolarBusemann

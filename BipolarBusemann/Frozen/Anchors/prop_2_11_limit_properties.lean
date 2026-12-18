@@ -1,7 +1,7 @@
 /-
 Busemann functions for directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
--- FROZEN_ANCHOR_PREFIX_BEGIN
+
 module
 
 public import Mathlib
@@ -35,22 +35,15 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- Proposition 2.11, third statement (`paper.txt:L927-929`; S2-Q1): the walk-built map `(M_{-∞,∞}, λ_0)` is almost surely an
-infinite locally planar rooted map (a point of `LocalMap`) with an acyclic orientation, without source and without
-sink (every vertex of `M_{-∞,∞}` has an incoming and an outgoing edge, and there is no directed cycle); in particular it is
-bipolar-oriented with no sink and no source. -/
 theorem prop_2_11_limit_properties (W : Weights) :
     ∀ᵐ ξ ∂W.lawZ, (∃ x : LocalMap, ballOfPlane ξ 0 = some x ∧ x.IsLocallyPlanar ∧ x.IsInfinite) ∧
       (∀ v : Vtx ξ, (∃ w : Vtx ξ, Nonempty (w ⟶ v)) ∧ (∃ w : Vtx ξ, Nonempty (v ⟶ w))) ∧
       (∀ (v : Vtx ξ) (p : Quiver.Path v v), p.length = 0) :=
--- FROZEN_ANCHOR_PROOF_BEGIN
+
   by exact BipolarBusemann.Internal.prop_2_11_limit_properties W
--- FROZEN_ANCHOR_PROOF_END
--- FROZEN_ANCHOR_SUFFIX_BEGIN
 
 end BipolarBusemann
 
 end
 
 end
--- FROZEN_ANCHOR_SUFFIX_END

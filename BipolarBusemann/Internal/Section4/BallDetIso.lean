@@ -4,20 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidTkSlice
 public import BipolarBusemann.Internal.Section4.RigidHdet
 
-/-!
-# `BallDet`, G4 tool: a partial isomorphism of stage restrictions from a dart map (packet BALLDET-F)
-
-`restrPartIso_of_dartMap`: let `K`, `K'` be restrictions (`KSub`) of two states to edge sets `D`, `D'`.  A map `f`
-of dart ids which, on the radius-`r` ball of the first restriction, lands in the darts of `D'`, is injective,
-carries every rotation step of the first restriction to a first return of the rotation of the second state to
-`D'` (`StageNext`), commutes with the edge involution `d ↦ d xor 1`, preserves the parity (forward / backward dart)
-and the flags, and maps the root to the root, is a `RestrPartIso` of radius `r`.  This is the converse of the
-definition of `RestrPartIso`, in the form used for the corner-by-corner assembly: the hypotheses are statements
-about first returns of the stage rotations only.
-
-`ballEq_of_restrPartIso`: consequently the radius-`r` classes of the two restrictions are equal.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

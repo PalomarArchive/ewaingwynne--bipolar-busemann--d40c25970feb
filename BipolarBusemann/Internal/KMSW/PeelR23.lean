@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR22
 public import BipolarBusemann.Internal.KMSW.PeelR12
 
-/-!
-# The face case result, `peel_result` and `surj_Q1` (packet K5c, part 23)
-
-* `face_result` : the analogue of `missingize_result` / `pendant_result` for the face case;
-* `peel_result` : the peeling step on a `Q1`-map with at least two present edges;
-* `surj_Q1` : **surjectivity** of the KMSW procedure on `Q1`: every `Q1`-map is isomorphic to the marked map of
-  the run of an admissible word of length `present - 1`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

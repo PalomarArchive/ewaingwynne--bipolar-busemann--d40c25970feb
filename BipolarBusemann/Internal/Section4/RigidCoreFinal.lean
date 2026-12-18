@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreArc
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 2: the chain to `slices_determined`, relative to a good set
-
-* `SegGeodCoreOn Good left X`: the statement `SegGeodCore left X` with `SliceGood3 left X` replaced by `Good`
-  (`segGeodCore_iff`).
-* `sliceG_eq_of_coresOn`: for a good set `Good ⊆ SliceGood3` on which the two cores hold, two good walks with
-  the same side class have the same slices on that side (the chain `segPrefixCore_of_parts`,
-  `segTransportU_of_prefixCore`, `segTransport_of_univ`, `sideTransport_of_segTransport`,
-  `slices_determined_of_sideTransport`, redone for one pair of good walks).
-* `slices_determined_of_coresOn` (conditional helper, distinct name): the uniform determination of the slices by
-  the sides from the two cores on an almost sure good set.
--/
-
 @[expose] public section
 
 noncomputable section

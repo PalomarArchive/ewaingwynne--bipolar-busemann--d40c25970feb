@@ -10,15 +10,6 @@ public import BipolarBusemann.Frozen.Maps.weight
 public import BipolarBusemann.Frozen.Walk.Weights
 public import BipolarBusemann.Frozen.Walk.Weights_dual
 
-/-!
-# Mirror symmetry: face types, isomorphisms and the class equivalence (packet LL-C1)
-
-* `Mirror.faceType_mirror`: `faceType M.mirror (edgeInv d) = (faceType M d).swap`;
-* `Mirror.faceCount_mirror`: `faceCount M.mirror a b = faceCount M b a`;
-* `Mirror.dIso_mirror`: `DIso M M' → DIso M.mirror M'.mirror`;
-* `Mirror.mirrorRep`, `Mirror.mirrorClass`, `Mirror.mirrorClassEquiv : Mnlr n ℓ r ≃ Mnlr n r ℓ`.
--/
-
 @[expose] public section
 
 noncomputable section

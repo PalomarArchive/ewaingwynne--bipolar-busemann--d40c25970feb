@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceOuterLate
 
-/-!
-# Slice structure (packet SS), round 3: the outer face of the slice (O2, `ae_hout`), and the lengths
-
-* `SliceLate.sliceIsOuter_iff`: in a late stage, for every `KSubDM` model of the slice marked at the root dart, the
-  darts of the external face are exactly the darts of the boundary walk (the rotation of the model is the first
-  return, `SliceLate.walkDart_ret`).
-* `ae_hout` (**O2**): the hypothesis `hout` of `ae_sliceG_lengths_of_outer`, verbatim.
-* `ae_sliceG_lengths`, `ae_increment_eq_slice`: the unconditional forms.
--/
-
 @[expose] public section
 
 noncomputable section

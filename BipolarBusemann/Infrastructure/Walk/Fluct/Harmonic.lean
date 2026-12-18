@@ -57,7 +57,6 @@ theorem sum_Icc_one_eq_sum_range (f : ℕ → ℝ) (x : ℕ) :
   | zero => simp
   | succ x ih => rw [Finset.sum_Icc_succ_top (by omega), ih, Finset.sum_range_succ]
 
-
 section Harmonic
 
 variable [h : SkipFreeStepLaw p]
@@ -91,8 +90,6 @@ theorem upProb_mul_renewalU_succ_sub (x : ℕ) :
   · field_simp
   · refine Finset.sum_congr rfl fun i _ => ?_
     field_simp
-
-
 
 /-- **F5(f)** (harmonicity of `U`): for every `x ≥ 0`, `∑_{a ≥ -x} p{a} U(x + a) = U(x)`.
 Only `a ≤ 1` contributes, since `p{a > 1} = 0`. -/
@@ -152,6 +149,5 @@ theorem tsum_stepLaw_mul_renewalU (x : ℕ) :
     · rw [if_neg h1]
 
 end Harmonic
-
 
 end BipolarBusemann.Infrastructure.Walk.Fluct

@@ -3,22 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetBetaGlue
 
-/-!
-# `h2`: the two-piece gluing constructor with the compatibility hypotheses restricted to the glued ball
-(packet H2-rest, gap 3/4 tool)
-
-`restrPartIso_glue2w` is `restrPartIso_glue2` (`BallDetBetaGlue`) with the three compatibility hypotheses
-`hagree` (the two piece isomorphisms agree on shared darts), `htA` and `htC` (the isomorphisms respect the type of
-a dart) required **only for the darts of the radius-`(r+1)` reach of the glued restriction**, not for all darts of
-the radius-`R` reaches of the pieces.  This is what the proof of `restrPartIso_glue2` uses (the three hypotheses are
-only applied to darts of the glued ball).
-
-Reason for the change: in `M̂'` a face of large left degree puts a far vertex of `β_n` at a bounded distance from the
-root, and the same can happen in `M̂`; the two radius-`R` isomorphisms need not agree on shared darts of large
-`β`-index which are in both radius-`R` reaches.  They do agree on the shared darts of bounded index, which is what
-the glued ball of radius `r` sees (`R = r + I + 3`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann
@@ -244,7 +228,6 @@ theorem restrPartIso_glue2w {S S' : KState} (hS : Good S) (hS' : Good S') {C Xc 
   · -- hroot
     simp only [ite_eq_left hρAl.2]
     exact SpA.root
-
 
 end KState
 

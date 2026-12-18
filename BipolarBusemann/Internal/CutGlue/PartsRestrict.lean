@@ -4,19 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.PiecesMain
 public import BipolarBusemann.Internal.CutGlue.LeftmostGeodesic
 
-/-!
-# Geodesics and restrictions (packet CG6, part 7)
-
-For a restriction `M'` of `M` along `ι` (frozen `IsRestriction`):
-
-* `isDartPathFromTo_map_iff`: a list of darts of `M'` is a dart path iff its image under `ι` is one;
-* `isDartGeodesic_restrict`: a dart path of `M'` whose image is a geodesic of `M` is a geodesic of `M'`
-  (the paths of `M'` map to paths of `M`);
-* `restrict_geodesic`: if the darts of a geodesic `P` of `M` all lie in `range ι`, the corresponding
-  list of `M'` is a geodesic of `M'`;
-* `eq_of_subset_path`: a simple path with the same start and length inside another one is equal.
--/
-
 @[expose] public section
 
 noncomputable section

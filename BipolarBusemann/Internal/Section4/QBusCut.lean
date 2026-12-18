@@ -14,25 +14,6 @@ public import BipolarBusemann.Internal.Quadrant.StructureBeadReach
 public import BipolarBusemann.Internal.Quadrant.Forward
 public import BipolarBusemann.Internal.Quadrant.BeadFacePersist
 
-/-!
-# QB1: cut vertices of one quadrant map, additivity and admissible sequences (packet QB1)
-
-Deterministic and almost sure statements about the quiver `HalfPlane ζ` of the quadrant map built from a
-quadrant walk `ζ` (every distance statement names the carrier `V := HalfPlane ζ`; ERRATA R6, F7).
-
-* `QbGood ζ`: the walk condition `L̂ ≥ 0` and an infinite sequence of cut times `T_1 < T_2 < ⋯`
-  (`ζ ∈ A_n ∩ B_n`); it holds almost surely (`ae_qbGood`).
-* `qbCutVtx ζ j = λ̂_{T_{j+1}}^-` (a cut vertex, `qbCutVtx_cutVertex`) and `qbBead ζ j`, the number of
-  vertices of the bead `M̂_{0,T_{j+1}-1}`; vertices with id `< qbBead ζ j` are exactly those on a
-  directed path from the source to the cut vertex (`qb_lt_bead_iff`).
-* `QbCreated ζ v`: the vertex id `v` is a vertex of some stage.  Vertices of the right boundary
-  (`eastVtx`), the left boundary (`leftBdyVtx`) and the leftmost paths (`leftVtxHalf`) are created.
-* `qb_admissible`: for any family `u` of created vertices, `qbSeq ζ` (the cut vertices) is an
-  admissible sequence in the sense of the pinned draft for every index set `K`. See `QBusFin`
-  for the positive finite distances in [arXiv v1, Definition 1.5(1)](https://arxiv.org/pdf/2612.18914v1#page=7).
-* `qb_xdp_add`: additivity of both extremal distances through a cut vertex.
--/
-
 @[expose] public section
 
 noncomputable section

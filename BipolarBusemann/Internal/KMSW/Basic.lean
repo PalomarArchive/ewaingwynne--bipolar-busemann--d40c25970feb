@@ -11,13 +11,6 @@ public import BipolarBusemann.Frozen.KMSW.KState_cycles
 public import BipolarBusemann.Frozen.Infinite.stage
 public import BipolarBusemann.Frozen.Infinite.stageN
 
-/-!
-# KMSW procedure: basic API for the list-level invariants (packet K0)
-
-`edge`/`active` lookups, the Prop form `WfP` of `KState.wf`, and the vertex lists `ssV`, `urV` used by the
-invariants of `BipolarBusemann.Internal.KMSW.Inv`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

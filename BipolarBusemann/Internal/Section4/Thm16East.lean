@@ -6,20 +6,6 @@ public import BipolarBusemann.Internal.Section4.QBusLim
 public import BipolarBusemann.Internal.Section4.Lemma43Final
 public import BipolarBusemann.Internal.Section4.ContainTau
 
-/-!
-# S16.5: the right boundary is an admissible sequence for `K = ℤ` (packet B7)
-
-Almost surely, the vertices `eastVtx ζ j`, `j ≥ 1` (`ζ = shiftSeq ξ 0`), of the lower-right boundary
-`{λ_0} ∪ β_0^R` are pairwise distinct, and every boundary vertex `x_k`, `k ∈ ℤ`, of `M_{0,∞}` reaches all but
-finitely many of them.  For `k ≥ 1` this is the boundary path; for `x_k = λ_{τ_k}^-` in general it is the merging of
-the rightmost paths from `λ_{τ_k}^+` and `λ_0^+` (`lemma_2_15_right`), transported to `M_{0,∞}` as in
-`ae_common_descendant`, the merged tail being identified with `eastVtx` through `lemma_4_3_right`
-(`β_0^R(k) = λ_{η_k}`).
-
-* `ae_east_reach`: for every `n` there is `m₀` such that `λ_n^-` reaches `eastVtx ζ m` for `m ≥ m₀`;
-* `ae_east_admissible`: `seqOf ζ (eastVtx ζ)` is `Admissible` for every family `u` with `xk ζ k = some (u k)`.
--/
-
 @[expose] public section
 
 noncomputable section

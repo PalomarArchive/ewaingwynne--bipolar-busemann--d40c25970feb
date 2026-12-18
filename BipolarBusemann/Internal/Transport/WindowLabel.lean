@@ -3,19 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Transport.Window
 
-/-!
-# Labels of window darts, compatibility, and windows containing a dart (packet LL-T4c1, part 2)
-
-* `dartLab_eq_some`, `dartLab_inj`, `dartLab_present`: labels of present darts of a stage map; a label
-  determines the dart;
-* `partIso_dartLab`: a window `PartIso` preserves the presence of a label and its parity `σ`;
-* `window_label_agree`: **compatibility in `K` and `r`**: two window partial isomorphisms (for different
-  windows and radii) send darts with the same label to darts with the same label;
-* `exists_reach_of_good`: every dart of a good stage map is at finite distance of the root;
-* `exists_window_for_label`: every label `(j, σ)` is a dart of `Reach r` of `winRF ξ K` for all large
-  `K` and `r`; `exists_admissible_window_for_label`: with admissible windows for `ξ` and `η`.
--/
-
 @[expose] public section
 
 noncomputable section

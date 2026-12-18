@@ -4,25 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH1AGlue
 public import BipolarBusemann.Internal.Section4.BallDetGlueTop
 
-/-!
-# `h1`, Stage A: the upper-left chain of an east time (packet H1-pre)
-
-`T` a reachable state with empty upper-right list (an east time).  The shared old edges of Stage A are the edges of
-`T.UL`, a directed path ending at the active edge.  Along it the rotation of `T` leads from the reverse dart of
-`UL[i]` to the forward dart of `UL[i+1]`.
-
-* `ul_head_inj`: the heads of the edges of `T.UL` are distinct (`UR = []`).
-* `ul_chain_rot`: **the T.UL analogue of `ur_chain_rot`**.
-* `stage_chain_next_ul`: **the T.UL analogue of `stage_chain_next`**.
-* `east_anchor`: **the analogue of `west_anchor` at an east time**: if `T.UL` is shared, every top dart of `T` has a
-  shared dart at its vertex.
-* `StageNext.inj_of_mem`: the first return to a set of darts is injective on that set.
-* `restrPartIso_glue_ulchain_flagged`: the assembly of the glued restrictions when the shared edges are `T.UL`, read
-  *downwards* from the root: the first return from the root dart is the reverse dart of the second to last edge of
-  `T.UL`, and the chain steps (reverse dart of `UL[i]` to forward dart of `UL[i+1]`) are first returns; the
-  fixed darts propagate downwards by injectivity of the first return.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

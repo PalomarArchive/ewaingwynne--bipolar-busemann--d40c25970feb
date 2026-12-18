@@ -5,18 +5,6 @@ public import BipolarBusemann.Internal.KMSW.QMap
 public import BipolarBusemann.Internal.KMSW.QBridge
 public import BipolarBusemann.Internal.KMSW.QAcyc
 
-/-!
-# The marked map `kmapQ s` of a KMSW state (packet K4a)
-
-For a reachable state `s` (`KState.Good s`) the marked map `kmapQ s h : QMap (Fin (2 * |E|))` has the same edge
-involution and face permutation as `kmapCM s h`; it is the completed map: no missing edges, `tail d := d even`
-(the reference orientation of every edge); `miss` is the missing set of `kmap s h`, and the four lists
-are the boundary lists of `s` as forward darts `2 e`.
-
-This file: the definitions, the relation to `kmap`, and the translation of sources, sinks and acyclicity of
-the completed map to the vertex ids.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

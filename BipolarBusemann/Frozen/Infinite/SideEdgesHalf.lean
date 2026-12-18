@@ -27,9 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The edges (ids) of the closed left side (`left = true`) or closed right side (`left = false`) of the
-infinite path `P` in `M_{0,∞}`: the edges of `P` and the edges (present or missing) bounding the faces of
-that side.  Source: `paper.txt:L1586-1593`. -/
 def SideEdgesHalf (ζ : ℕ → Step) (P : Set ℕ) (left : Bool) : Set ℕ :=
   {e | e ∈ P ∨ ∃ f ∈ (if left then LeftFacesHalf ζ P else RightFacesHalf ζ P),
     faceSideHalf ζ e false = some f ∨ faceSideHalf ζ e true = some f}

@@ -2,14 +2,6 @@ module
 
 public import Mathlib
 
-/-!
-# KMSW procedure: a partition of `[0, N)` into cyclically ordered lists is a permutation
-
-For a list of lists `cs` whose concatenation is a permutation of `List.range N`, the "next entry of the list
-containing `d`" (cyclically) is a permutation `phiPerm` of `Fin N`; its cycles are exactly the lists of `cs`.
-This is the combinatorial content of `KState.phi?` (packet K1).  Everything here is generic in `cs`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann
@@ -215,7 +207,6 @@ theorem card_faceQuot {cs : List (List ℕ)} {N : ℕ} (hp : cs.flatten.Perm (Li
   exact (Fintype.card_of_bijective hbij).symm
 
 end CycPart
-
 
 end BipolarBusemann
 

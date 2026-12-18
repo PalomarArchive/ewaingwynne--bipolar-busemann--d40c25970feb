@@ -4,21 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.HalfPlane
 public import BipolarBusemann.Internal.Section4.QEmb
 
-/-!
-# Bridging the half-plane dictionary and `QEmb` (packet B6a)
-
-`HalfToPlaneAt ξ n` (BH1) is injective only on the used vertex ids of `HalfPlane (shiftSeq ξ n)`, whereas
-`QEmb` needs injectivity everywhere.  Unused ids are isolated, so we pass through the subtype `UsedHP ζ`
-of used ids (a quiver with the arrows of `HalfPlane ζ`):
-
-* `usedHPEmbHalf ζ : QEmb (UsedHP ζ) (HalfPlane ζ)`, the inclusion;
-* `halfToPlaneQEmb h : QEmb (UsedHP (shiftSeq ξ n)) (PlaneSubV ξ {t | n ≤ t})`.
-
-Consequently distances, `fin?`, `IsBusemann`, `Admissible` and `BusemannExists` are the same in the
-half-plane quiver `HalfPlane (shiftSeq ξ n)` (for families of used ids) and in the plane quiver
-`PlaneSubV ξ {t | n ≤ t}`.  Every carrier is named explicitly (ERRATA R6).
--/
-
 @[expose] public section
 
 noncomputable section

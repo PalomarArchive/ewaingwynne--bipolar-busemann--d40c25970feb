@@ -7,13 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37SideAnc
 public import BipolarBusemann.Internal.CutGlue.LeftmostLocal
 
-/-!
-# Prop 3.7, geometry, step 10: the boundary dart at the source is unique (packet G5b; S37.6)
-
-In a bipolar map there is exactly one external dart leaving the source and one entering it
-(`SrcRef`); hence `bdyDartF` is unique and `bdyVtxF` is a function.
--/
-
 @[expose] public section
 
 noncomputable section

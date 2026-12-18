@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.Section4.CoalHelp
 public import BipolarBusemann.Internal.Section4.QBusFin
 public import BipolarBusemann.Frozen.Busemann.BusemannAlong
 
-/-!
-# Lemma 4.8, deterministic part (packet B8b)
-
-* `fin_diff_of_coalesce`: if two infinite geodesics from `x_a`, `x_b` coincide from `(θ.1, θ.2)` on, the
-  distances from `x_b` and `x_a` to a vertex on the common tail are finite and differ by `θ.2 - θ.1`;
-* `admissible_of_coalesce`: the heads of an infinite geodesic form an admissible sequence for any family
-  of vertices whose geodesics coalesce with it;
-* `busemann_diff_of_coalesce`: for a Busemann function `U`, `U k' - U k = θ.2 - θ.1`.
--/
-
 @[expose] public section
 
 noncomputable section

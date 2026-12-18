@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.JordanPath
 
-/-!
-# Left connectivity along `β_n^L ∪ β_n` (packet B2b, Jordan fact, part 4)
-
-* `chain_finite`: a chain of face adjacencies avoiding `P` crosses only finitely many edges, and every
-  `ZMod 2`-valued function on faces which is constant across those edges takes equal values at its ends.
-* `jordan_left_link_all`: the left faces of any two edges of `β_n^L ∪ β_n` are joined by such a chain
-  (around each vertex of the path, the faces strictly between the incoming and the outgoing edge on the
-  left are all separated by edges off the path, by simplicity).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

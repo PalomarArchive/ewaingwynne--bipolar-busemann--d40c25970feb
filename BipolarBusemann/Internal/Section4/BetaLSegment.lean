@@ -5,13 +5,6 @@ public import BipolarBusemann.Internal.Section4.BetaLDiff
 public import BipolarBusemann.Internal.Boundary.SubmapFaces
 public import BipolarBusemann.Internal.Boundary.StraddleBeta
 
-/-!
-# Lemma 4.2 helpers (packet B2-pre): `β_m^L \ β_n^L` is an initial segment
-
-`betaL_segment`: for `n ≤ m`, the edges of `β_m^L` not on `β_n^L` form an initial segment
-`β_m^L[1, k]` of `β_m^L`, with times in `[n, m)`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

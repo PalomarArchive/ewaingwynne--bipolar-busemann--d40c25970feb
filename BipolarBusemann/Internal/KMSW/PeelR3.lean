@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR2
 
-/-!
-# Edge deletion for `Plan.mkMap`: connectivity, acyclicity, outer cycle (packet K5c, part 3)
-
-* `Plan.isConnected_keptCM`: the peeled map is connected, if all the junction darts are connected to one dart
-  (a retraction of the deleted darts onto it);
-* `Plan.keptB_isAcyclic`: the peeled map is acyclic (the vertex map `ν` of `M`);
-* `Plan.mkMap_outerList_val`, `Plan.isCycleList_mkMap`: the external list of the peeled map is the new
-  external list, a `φ`-cycle.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

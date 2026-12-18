@@ -7,15 +7,6 @@ public import BipolarBusemann.Internal.LocalLimit.BallWindow
 public import BipolarBusemann.Internal.LocalLimit.BallExhaust
 public import BipolarBusemann.Internal.Quadrant.BeadFaceShape
 
-/-!
-# Lemma 2.13, submap: face ids are transported by local embeddings (packet IN5, FS-ex part 1)
-
-For a local embedding `Loc s S π ψ`, a dart of `s` off the outer cycle lies on a recorded face of `s`,
-and the image dart lies on the image face: `faceIdOfDart S (pD π d) = (faceIdOfDart s d).map π`.
-Consequently, if the dart of `λ_t` is off the outer cycle in a stage `(a, N)`, the double limit
-`faceSidePlane` equals the face seen in that stage (`faceSide_of_stage`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

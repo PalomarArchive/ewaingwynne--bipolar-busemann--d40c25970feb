@@ -5,17 +5,6 @@ public import BipolarBusemann.Internal.KMSW.KMap
 public import BipolarBusemann.Internal.KMSW.GeoAcyc
 public import BipolarBusemann.Internal.KMSW.KMapStep
 
-/-!
-# Stage embedding across starts: the relation `Emb` and its base case (packet LL-B1)
-
-For a reachable state `s` (the stage from the start `a`) and a reachable state `S` (the stage from an
-earlier start `a' ≤ a`, run for the same steps), `Emb s S π ψ` records that `s` embeds into `S`: an edge
-map `π` and a vertex map `ψ` such that the upper-left boundary of `s` is a suffix of that of `S`, the
-upper-right boundary of `s` is a prefix of that of `S`, the faces of `s` are the last faces of `S` (up
-to `π`), and edge records correspond via `ψ`.  The relation is preserved by every step (files
-`EmbEast`, `EmbFace`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

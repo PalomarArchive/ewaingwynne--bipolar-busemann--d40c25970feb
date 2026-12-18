@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma45BallFrozen
 
-/-!
-# Lemma 4.5, restrictions of `M_{a,∞}` to edge sets of `M_{n,∞}`, `a ≤ n` (packet B9A-REST, (B) part 2)
-
-Setting: `ζ = shiftSeq ξ n`, `ζ' = shiftSeq ξ a`, `δ = n - a`.  For a set `D` of active edges of `M_{n,∞}` and a
-root edge `λ_{i0} ∈ D`, the ball limit of the restriction of `M_{a,∞}` to the edges `λ'_{δ+j}`, `λ_j ∈ D`, rooted
-at `λ'_{δ+i0}`, is the ball limit of the restriction of `M_{n,∞}` to `D` rooted at `λ_{i0}`
-(`ballOfSub_shift`).  This is the general-`D`, general-root, half-plane version of
-`hatMap_eq_planeSubBall_of_link` (`PlaneRotHat`): the comparison of the stages is `ballCls_ksub_eq_of_embV`
-at the frozen vertices, and the truncation of the edge set of the larger stage is `isBallAtSub_trunc`.
--/
-
 @[expose] public section
 
 noncomputable section

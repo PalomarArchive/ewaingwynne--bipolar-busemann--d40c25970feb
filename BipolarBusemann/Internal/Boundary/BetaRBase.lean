@@ -7,15 +7,6 @@ public import BipolarBusemann.Internal.Infinite.PlaneConst
 public import BipolarBusemann.Frozen.Infinite.betaR
 public import BipolarBusemann.Frozen.Infinite.rightPathPlane
 
-/-!
-# Lemma 2.13, boundaries: the times of the edges of `UR` (packet IN4, base facts)
-
-`urT ξ n a p` is the activation time of the `p`-th edge of `UR (stage ξ a (n-a))`.  It is
-monotone as `a ↓` (embedding prefix), defined for every `p` below the length, and the length tends to
-`∞` as `a → -∞` (oscillation).  Also: the time `urT` is the limit of the selection time of the
-rightmost outgoing edge at the tail of that edge (KR).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

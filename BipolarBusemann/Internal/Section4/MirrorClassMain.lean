@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.MirrorClassSub
 public import BipolarBusemann.Internal.Transport.MirrorFace
 
-/-!
-# Class transport of plane sub-maps under the mirror (packet T3b)
-
-* `planeSubBall_mirror`: for time maps `tm` given by window data (`TmData`) in both directions,
-  `planeSubBall η (tm '' E) (tm '' X) (tm root) = (planeSubBall ξ E X root).map LocalMap.mirror`;
-* `ae_mirrorWindows`: almost surely, `ξ` and `Psi ξ` have a `MirrorPlaneIso` with a `MirrorFaceMap` whose time
-  bijection has window data in both directions.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Transport.RuleR1
 
-/-!
-# Indexing the cycle of a recorded face (packet LL-T1)
-
-A recorded face `rl` of type `(y+1, x+1)` has cycle `fwd ++ rev` of length `x + y + 2`: the first `x + 1`
-darts are the even darts `2 rl.1[j]`, the last `y + 1` darts are odd.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

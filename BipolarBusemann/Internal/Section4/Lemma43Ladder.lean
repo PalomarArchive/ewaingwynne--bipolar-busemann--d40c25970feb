@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Section4.Lemma43West
 public import BipolarBusemann.Frozen.Infinite.ladderT
 public import BipolarBusemann.Frozen.Infinite.xWest
 
-/-!
-# Lemma 4.3 (packet B1): ladder times and the west boundary dictionary
-
-For `ζ` with `L = (ZwalkN ζ ·).1` unbounded below, all strict descending ladder times `T_k = ladderT ζ k`
-exist, `L(T_k)` is the running minimum, and the values taken by the lower-left length `|LL n|` are exactly
-the heights `H_k = |LL (T_k)|`, enumerated in increasing order (`Nat.count`).  Hence
-`xWest ζ k = westVtx ζ H_k`, which is the tail of `λ_{T_k}`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

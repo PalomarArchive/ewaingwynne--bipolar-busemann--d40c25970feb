@@ -7,23 +7,6 @@ public import BipolarBusemann.Internal.Section4.BallDetH2RGlue
 public import BipolarBusemann.Internal.Section4.BallDetH2RIdent
 public import BipolarBusemann.Internal.Section4.BallDetH2RReach
 
-/-!
-# `h2`: the pair construction (packet H2-rest, round 2, gaps 3, 4 and the iso part of gap 5)
-
-* `H2Walk left X ξ n q`: the pointwise data of one walk at a west time `n`, `q` a most-left geodesic in `M(ẑ)`: the
-  context `CmpCtx`, bead regularity, the geodesic `ι ∘ q`, the west-time structure, the Jordan fact, the identity
-  `SideEdgesHalf = PrimeEdges ∪ ι '' …` of clause 2, long upper-left lists, regularity of `ζ₀`, and the ball
-  identity `qSideMap = ballOfSub ζ₀ (ι '' closed left side of q) ∅ (ι q₀)`.  Non-vacuity: `H2Walk` holds almost
-  surely at all west times (`BallDetH2SFinal.h2walk_of_good`).
-* `h2_pair_iso`: **the pair construction.**  If the pieces `PrimeEdges` (with the flags `betaFlags`) and `ι '' left
-  side` of two walks have equal ball classes, then for every radius `r` the restrictions of the late stages of
-  `M_{0,∞}` to `PrimeEdges ∪ ι '' left side` are related by a partial isomorphism of radius `r`.  The radius `R` of
-  the isomorphisms of the pieces is chosen from the walks: `I` bounds the `β`-index of the shared darts in the glued
-  reach of radius `r + 1` and in the radius-`R₀` reaches of the other walk (`beta_index_bound`), `R = r + I + 3`.
-  The proof is `restrPartIso_glue2w` with `laws_stage`, `chain_at_stage`, `chain_ident`, `chain_reach`,
-  `glued_reach_bound`.
--/
-
 @[expose] public section
 
 noncomputable section

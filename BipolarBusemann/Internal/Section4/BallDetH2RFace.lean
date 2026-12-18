@@ -6,21 +6,6 @@ public import BipolarBusemann.Internal.Section4.BallDetH2RUL
 public import BipolarBusemann.Internal.Section4.SliceRegionFinMain
 public import BipolarBusemann.Internal.Section4.CompareFace
 
-/-!
-# `h2`: faces of `M̂'` and the stage embedding (packet H2-rest, gap 1 tools)
-
-Setting of `CompareBase` at a west time `n` (`(stageN ζ₀ n).UL.length = 1`), `ζ₀ = shiftSeq ξ 0`,
-`ζ' = shiftSeq ξ n`.
-
-* `beta_left_face`: an edge of `β_n` has a left face, which is a left face of `β_n`.
-* `side_iff_prime`: for the edge `λ'_i` of `M_{n,∞}`: it is in the closed left side of `β_n` iff `λ_{n+i}` is an
-  edge of `PrimeEdges ξ n`.
-* `face_cycle_west`, `face_rec_image`: the edges of a face of `M_{0,∞}` created at a step `n + t` before the end of
-  the stage `K` are images by the stage embedding of edges of the stage `K` of `M_{n,∞}`.
-* `prime_edge_image`: an edge of `PrimeEdges ξ n` of the stage `n + K` which is present if active (e.g. at a frozen
-  vertex) is an image of an edge of `M_{n,∞}` of the stage `K`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -75,9 +60,6 @@ theorem side_iff_prime (hc : CmpCtx ξ n) (i : ℕ) :
     subst hJJ
     rw [mem_sideEdgesHalf_true]
     exact Or.inr ⟨_, hJL, by cases σ <;> simp_all⟩
-
-
-
 
 /-- the recorded face of a face step of `ζ'` and of `Z` are the same cycle, up to the embedding -/
 theorem face_cycle_west {Z ζ' : ℕ → Step} {n : ℕ} (hζ : ∀ i, Z (n + i) = ζ' i)
@@ -149,7 +131,6 @@ theorem face_rec_image {Z ζ' : ℕ → Step} {n : ℕ} (hζ : ∀ i, Z (n + i) 
       simp only [newFace, List.mem_cons, List.mem_map, List.mem_range] at he1
       rcases he1 with h1 | ⟨a, ha, h1⟩ <;> omega
 
-
 theorem shiftSeq_west {ξ : ℤ → Step} (n : ℕ) : ∀ i, shiftSeq ξ 0 (n + i) = shiftSeq ξ (n : ℤ) i := fun i => by
   rw [shiftSeq_natCast]; rfl
 
@@ -200,8 +181,6 @@ theorem prime_edge_image {ξ : ℤ → Step} {n : ℕ}
     have := KState.lamId_inj _ hi'e
     have hjK : j ≤ K := by omega
     exact ⟨lamId (shiftSeq ξ (n : ℤ)) j, lamId_lt_ext _ hjK, by rw [hlam j hjK, hee]⟩
-
-
 
 end BipolarBusemann.Internal.Section4
 

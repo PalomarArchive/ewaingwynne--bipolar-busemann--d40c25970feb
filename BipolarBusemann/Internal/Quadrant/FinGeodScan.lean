@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.FinGeodRestrict
 
-/-!
-# The scan order is preserved by a restriction (packet G3, part 5b)
-
-For `IsRestriction M M' ι`, `ρ = M.rot⁻¹` and `ρ' = M'.rot⁻¹`, the scan positions
-`scanIdx ρ (ι a) (ι x)` and `scanIdx ρ' a x` are related by a strictly increasing function, hence
-`scan_lt_iff`: for `x` and `y` in the cycle of `a`, `x` is scanned before `y` in `M'` iff `ι x` is
-scanned before `ι y` in `M`.
--/
-
 @[expose] public section
 
 noncomputable section

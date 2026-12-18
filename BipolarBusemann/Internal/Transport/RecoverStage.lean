@@ -6,20 +6,6 @@ public import BipolarBusemann.Internal.Transport.RuleStageThm
 public import BipolarBusemann.Internal.LocalLimit.BallWindow
 public import BipolarBusemann.Internal.LocalLimit.BallRF
 
-/-!
-# The rules read on the window map of a stage (packet LL-T3)
-
-`planeA ξ K` is the rooted flagged rotation system `kRF` of the window stage `stage ξ (-K) (2K)`, rooted at
-the tail dart of `λ_0`.  It is the representative whose radius-`ρ` ball is the class `BFun K ρ ξ`.  The rules
-of LL-T1 (`rules_stage`) hold for the flag-free map `stageFF`; the two maps have the same `rot`, `edgeInv`
-and `tail` on the darts of present edges.  If the radius-`ρ` ball is interior (`GS`), all darts of `Reach ρ`
-are present, so the rules read on `planeA` are those of `stageFF`.
-
-* `one_step`: at a good root `λ_{j}` the three rules of `planeA` return `ξ`, `λ_{j-1}`, `λ_{j+1}`;
-* `goodRoots_of_goodIter`, `condStep_of_goodRoots`: the chain of `k` moves from `λ_0` is the chain of
-  roots `λ_{±i}`, and the step at its end is `ξ (±k)`.
--/
-
 @[expose] public section
 
 noncomputable section

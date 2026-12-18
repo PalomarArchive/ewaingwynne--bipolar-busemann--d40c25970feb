@@ -12,23 +12,6 @@ public import BipolarBusemann.Frozen.Infinite.lrEntry
 public import BipolarBusemann.Frozen.Maps.MapWM_ofRel
 public import BipolarBusemann.Frozen.KMSW.KSubDM
 
-/-!
-# Prop 3.7, geometry, step 8: the finite sides `M^L_s`, `M^R_s` (packet G5b; S37.6; AUTO-26)
-
-[BG25, §4.3]: `M̂^L_s` is the submap of the left side `M̂^L` of `P̂` consisting of the vertices that can be joined
-to the `s`-th vertex of the left boundary of `M̂^L` by a directed path in `M̂^L`, with the edges (and faces) of
-`M̂^L` all of whose vertices are of this type; the same on the right with the right boundary.  The `s`-th
-vertex of the left (right) boundary is `leftBdyVtx ζ s` (`eastVtx ζ s`), `s = 0` being the source.
-
-* `DsetZ ζ side p s`: the edge ids of that submap, `p` the q-most geodesic;
-* `sideMapZ side q X s ζ : Option MapWM`: its class, as a `MapWM.ofRel` of the stage restrictions `KSubDM`
-  (the pattern of `firstBead`), marked at the first edge of the boundary (`ulEntry ζ 0`, resp. the reverse
-  dart of `lrEntry ζ 0`) so that the external face is the face of the boundary;
-* the finite counterpart on a bipolar map `A` (the left or right part of `M̂(T_{m_k})`):
-  `dslF A side s` (darts of the submap reaching the `s`-th boundary vertex), `sideMapF side s : Option MAll →
-  Option MapWM`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -60,8 +43,6 @@ def DsetZ (ζ : ℕ → Step) (side : Bool) (p : ℕ → ℕ) (s : ℕ) : Set �
 face. -/
 def markEdgeZ (ζ : ℕ → Step) (side : Bool) : Option ℕ := if side then ulEntry ζ 0 else lrEntry ζ 0
 
-/-- **`M̂^L_s` (`side = true`) and `M̂^R_s` (`side = false`)** of the proof of [BG25, Prop. 4.7] (AUTO-26):
-the class in `MapWM` of the restriction of the stage maps to `DsetZ`, rooted at the boundary. -/
 def sideMapZ (side q : Bool) (X : XDPKind) (s : ℕ) (ζ : ℕ → Step) : Option MapWM :=
   (qGeod q X ζ 0).bind fun p =>
     MapWM.ofRel fun _ M => ∃ e0, markEdgeZ ζ side = some e0 ∧

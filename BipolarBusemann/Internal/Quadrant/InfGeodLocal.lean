@@ -5,17 +5,6 @@ public import BipolarBusemann.Internal.Quadrant.FinGeodGreedy
 public import BipolarBusemann.Internal.Quadrant.FinGeodSym
 public import BipolarBusemann.Internal.Quadrant.InfGeodRegion
 
-/-!
-# The rightmost directed path follows the locally rightmost out-dart (packet G4c, part 9)
-
-For a bipolar map `M`, a rightmost directed path `R` from `x` (relative to an extension `Lx`) and a dart
-`r ∈ R` with tail `v`: with `ρ = rot⁻¹`,
-* `r` is *locally rightmost*: the corner to the right of `r` is external, or `ρ r = r`, or `ρ r` is not a
-  forward dart;
-* no other forward dart `q` at `v` is locally rightmost.
-(`rightmost_local`.)  This is the finite-map core of the barrier link.
--/
-
 @[expose] public section
 
 noncomputable section

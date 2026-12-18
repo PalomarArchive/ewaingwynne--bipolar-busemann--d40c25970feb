@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH1BChain
 public import BipolarBusemann.Internal.Section4.BallDetH1AStage
 
-/-!
-# `h1`, Stage A with the root on the shared path (packet H1-B)
-
-The case `β_n(1) = λ'_0`: the root edge of the piece is the old active edge `λ_n`, the last edge of `T.UL`.
-
-* `glueB_late`: per-walk late-stage facts, with no hypothesis on the first return from the root.
-* `ballEq_glueB`: Stage A for a pair of walks, **unconditional** (apart from the data of the setting).
--/
-
 @[expose] public section
 
 noncomputable section

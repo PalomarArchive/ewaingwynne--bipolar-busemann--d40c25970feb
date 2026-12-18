@@ -14,14 +14,6 @@ public import BipolarBusemann.Internal.KMSW.QExtraFace
 public import BipolarBusemann.Internal.KMSW.Props
 public import BipolarBusemann.Internal.LocalLimit.BallExhaust
 
-/-!
-# No sink and no source in the whole-plane map (packet LL-Q1, part 2)
-
-Every vertex of the whole-plane map is, in some stage, off the outer cycle (`VertexExh`).  An interior vertex of
-a stage is neither the source nor the sink of the completed `Q`-map (both are on the outer face), so it has an
-incoming and an outgoing present edge there; present edges are `λ_i`'s.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

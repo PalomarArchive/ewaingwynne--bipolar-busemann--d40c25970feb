@@ -5,20 +5,6 @@ public import BipolarBusemann.Internal.Section4.BallDetH1AChain2
 public import BipolarBusemann.Internal.Section4.BallDetGlueH3
 public import BipolarBusemann.Internal.Section4.BallDetH1East2
 
-/-!
-# `h1`, Stage A: the gluing determination at an east time (packet H1-pre)
-
-Setting: `Z = shiftSeq ξ 0`, `T = stageN Z n` with `T.UR = []` (an east time), `D` the piece (for `h1`:
-`PrimeEdges ξ n`) with flags `X` (`betaFlagsE ξ n`).
-
-* `prime_old_mem_UL`: an old edge of `PrimeEdges ξ n` is on the upper-left list of `T` (so `consumedUL ⊆ T.UL`).
-* `prime_old_iff_UL`: if every edge of `T.UL` is an edge of `PrimeEdges ξ n`, then `PrimeEdges ∩ {e < |T.E|} = T.UL`.
-* `glueA_late`: the per-walk facts in late stages (class of the piece, `GlueNext`, the chain, the flags).
-* `ballEq_glueA_of_root`: **Stage A for a pair of walks**, *conditional helper*: the first return from the root dart
-  of the piece in late stages is the reverse dart of the second to last edge of `T.UL` (`hroot0`).  If the radius-`R`
-  classes of the pieces agree, `R ≥ r + |T.UL| + 1`, the radius-`r` classes of the restrictions to `Old ∪ D` agree.
--/
-
 @[expose] public section
 
 noncomputable section

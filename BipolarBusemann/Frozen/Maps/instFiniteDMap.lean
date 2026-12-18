@@ -23,7 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- There are finitely many directed maps with missing edges on a given dart set `Fin N`.  Source: `paper.txt:L547-556`. -/
 instance instFiniteDMap (N : ℕ) : Finite (DirectedMapWithMissing (Fin N)) := by
   classical
   refine Finite.of_injective

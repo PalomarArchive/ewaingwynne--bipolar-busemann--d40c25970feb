@@ -154,7 +154,7 @@ theorem geod_transfer {X : XDPKind} {ζ ζ' : ℕ → Step} {i i' : ℕ → ℕ}
   refine ⟨?_, fun m => ⟨⟨i' m, rfl⟩, ?_⟩, fun a b hab => ?_⟩
   · simp only [edgeEnd_lamId] at h1 ⊢
     have e := Option.some.inj h1
-    rw [← endId_zero_false ζ'] 
+    rw [← endId_zero_false ζ']
     exact congrArg some (hroot (by rw [e, endId_zero_false]))
   · have e := (h2 m).2
     simp only [edgeEnd_lamId] at e ⊢
@@ -478,8 +478,6 @@ theorem geodMirror (W : Weights) (xdp : XDPKind) (left : Bool) : GeodMirror W xd
   refine ⟨_, by rw [h1]; exact quadTime_lamId ξ n i, ?_⟩
   rw [h2, quadTime_lamId, h3]
 
-/-- **`SideMirror`** (S1 of `review/plans/rest-interface.md`): almost surely, the right side of `P̄^{q̄}_{x_1}` in
-`M_{0,∞}(Ψ ξ)` is the mirror of the left side of the q-most geodesic `P̂` of the quadrant `M̂_{τ₁,∞}(ξ)`. -/
 theorem sideMirror (W : Weights) (xdp : XDPKind) (left : Bool) : SideMirror W xdp left :=
   sideMirror_of_geodMirror W xdp left (geodMirror W xdp left)
 

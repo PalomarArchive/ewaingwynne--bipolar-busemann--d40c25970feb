@@ -25,10 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- A finite bipolar-oriented planar map (Definition 1.1 with the convention of `paper.txt:L108-110`
-and S1-P3): no missing edges, planar (connected, Euler characteristic 2), acyclic orientation,
-exactly one source and exactly one sink, both on the external face (the vertex of some dart of the
-external face).  Source and sink on the external face is a condition on the embedding. -/
 structure IsBipolar {N : ℕ} (M : DirectedMapWithMissing (Fin N)) : Prop where
   noMissing : ∀ d, ¬ M.missing d
   planar : M.toCombinatorialMap.IsPlanar

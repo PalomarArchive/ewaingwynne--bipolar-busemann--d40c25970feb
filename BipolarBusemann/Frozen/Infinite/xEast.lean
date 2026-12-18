@@ -26,10 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `x_{i+1}`, `i ≥ 0`: the `i`-th (from `0`) of the boundary vertices east of `λ_0^-` that have an outgoing
-edge in `M_{0,∞}`, in directed order (`paper.txt:L372-381`); `none` exactly when fewer than `i + 1` exist.
-Almost surely every vertex of the right boundary has an outgoing edge (`paper.txt:L376-381`), so the
-filter does not change the enumeration there, and `x_1 = λ_0^+`. -/
 def xEast (ζ : ℕ → Step) (i : ℕ) : Option ℕ := by
   classical
   exact if h : ∃ t, EastOut ζ t ∧ Nat.count (EastOut ζ) t = i then eastVtx ζ h.choose else none

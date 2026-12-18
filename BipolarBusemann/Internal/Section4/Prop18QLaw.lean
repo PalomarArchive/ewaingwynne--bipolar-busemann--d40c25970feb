@@ -4,21 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Frozen.Walk.Weights
 public import BipolarBusemann.Frozen.Walk.Weights_lawZ
 
-/-!
-# `prop_1_8_i`, `prop_1_8_ii` (packet T6bQ), part 1: from equality of process laws
-
-Generic probability lemmas.  A countable-or-not family of `ℤ`-valued random variables is independent
-iff its joint law is the product of its marginals (`iIndepFun_iff_map_fun_eq_infinitePi_map₀`), and the
-joint law determines every marginal.  Hence an equality of the laws of two processes transfers
-independence (`iIndepFun_iff_of_map_eq`) and identical distribution of coordinates
-(`identDistrib_of_map_eq`) from one probability space to the other.
-
-* `prop18_incr_indep_of_law`: the increments `Y(k) - Y(k-1)`, `k ≥ 1`, are independent as soon as their
-  joint law is that of the increments `X(k+1) - X(k)`, `k ≥ 1`, of a process whose increments indexed by
-  `ℤ` are independent;
-* `prop18_incr_ident_of_law`: the same for identical distribution.
--/
-
 @[expose] public section
 
 noncomputable section

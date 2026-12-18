@@ -29,9 +29,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The present incoming dart `d` is the rightmost incoming edge at its vertex, seen along the direction of
-travel: the dart immediately to its left is not a present incoming dart, or the face on the left of `d` is
-the external face (`paper.txt:L324-333`); unreachable value on states violating `KState.wf`: `false`. -/
 def KState.isRightIn (s : KState) (d : ℕ) : Bool :=
   s.presentBwd d && (decide (d ∈ s.outerCycle) ||
     match s.leftNb d with | some n => n == d || !(s.presentBwd n) | none => false)

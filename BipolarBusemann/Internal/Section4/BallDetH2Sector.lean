@@ -3,22 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH2Stub
 
-/-!
-# `h2`: the rotation at the root vertex `x = λ_n^-` of a west time (packet BALLDET-F, round 4)
-
-`T = stageN ζ n` with `T.UL = [T.active]`, `x` the tail of the old active edge, `S = stageN ζ (n + j)` a later stage
-in which `x` is frozen.
-
-* `ssV_stage`: the lower-left boundary vertices of a later stage are those of `T` and new vertices; those of `T`
-  persist.  Hence `x` stays on the lower-left boundary and no present edge ends at `x` (`no_present_head`).
-* `top_at_ssV`: an old dart at a vertex of the lower-left boundary of `S` whose orbit meets a top dart of `T`: that
-  top dart is the forward dart of the old active edge.
-* `sector_clear`: **the sector between the old active edge and a new dart `ρ` at `x`.**  Let `Q` be a set of edges
-  containing the new lower-left stubs, such that from a dart of `Q` at `x` off the outer cycle the rotation
-  successor is again a dart of `Q` and is not `ρ` (`hQadv`).  Then no dart of `Q` occurs in the rotation orbit of the
-  forward dart of the old active edge before `ρ`.
--/
-
 @[expose] public section
 
 noncomputable section

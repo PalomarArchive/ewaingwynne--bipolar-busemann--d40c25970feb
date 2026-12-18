@@ -7,15 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.WeightCycle
 public import BipolarBusemann.Internal.CutGlue.SeamGlue
 
-/-!
-# Face counts of the glue (packet CG10, part 2)
-
-For a seam configuration `C` of `A` and `B` and a relabelling `e` of the glue darts,
-`faceCount_relabelG_glue`: the number of inner faces of type `(p, q)` of the glued map is the sum of
-those of `A` and `B` (equation (2.20) of the paper).  The inner faces of the glue are the inner
-faces of `A` and of `B`, with the same types.
--/
-
 @[expose] public section
 
 noncomputable section

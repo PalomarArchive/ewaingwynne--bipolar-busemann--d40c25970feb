@@ -24,9 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The universal class type of finite bipolar maps: all triples `(n, ℓ, r)` together with a class in
-`M_{n,ℓ,r}`.  The finite pieces `M^L`, `M^R` of Lemma 2.19 and the beads of Definition 3.13 are
-classes in this type (`paper.txt:L1272-1285`, `paper.txt:L1915-1917`). -/
 def MAll : Type := Σ n ℓ r : ℕ, Mnlr n ℓ r
 
 end BipolarBusemann

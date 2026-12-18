@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.Section4.CoalHelpSuffix
 public import BipolarBusemann.Internal.Section4.BdDictFinal2
 public import BipolarBusemann.Internal.Section4.CommonCut
 
-/-!
-# Coalescence of q-most geodesics (packet B8a-2), part 1: the suffix property in `M_{0,∞}`
-
-* `qmost_suffix_half_of_hat`: the suffix property transferred from `M(ẑ)` to `M_{0,∞}` for a start vertex
-  of `M̂_{n,∞}` (deterministic, conditional on the barrier equalities and on uniqueness, which are
-  hypotheses of this helper);
-* `ae_qmost_suffix_half`: almost surely, at every `τ_k`, the suffix of a q-most geodesic from a vertex of
-  `M̂_{τ_k,∞}` is the q-most geodesic from its starting vertex.
--/
-
 @[expose] public section
 
 noncomputable section

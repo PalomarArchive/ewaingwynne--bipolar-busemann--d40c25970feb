@@ -3,21 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetGlueMain
 
-/-!
-# `BallDet`, G4: gluing along a chain of shared edges (packet BALLDET-F)
-
-`restrPartIso_glue_chain`: the assembly `restrPartIso_glue` when the shared edges form a list `L = [e₀, …, e_y]`
-that is read off the piece from its root, in both stages, by first returns:
-
-* the first return of the piece from the root is the forward dart of `e₀`;
-* the first return of the piece from the reverse dart of `e_i` is the forward dart of `e_{i+1}`.
-
-Then the partial isomorphism of the pieces fixes the shared darts, which lie within distance `|L|` of the root
-(the two hypotheses `hfix` of `restrPartIso_glue`).  For clause 3 of `BallDet`, `L` is the old active edge followed by
-the upper-right stubs of the old stage: the lower-right boundary of the quadrant, i.e. the walk of the outer face of
-the piece backwards from its root.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

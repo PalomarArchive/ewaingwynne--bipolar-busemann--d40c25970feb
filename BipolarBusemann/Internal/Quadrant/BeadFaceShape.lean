@@ -9,14 +9,6 @@ public import BipolarBusemann.Internal.Quadrant.Persist
 public import BipolarBusemann.Internal.Infinite.EmbRun
 public import BipolarBusemann.Frozen.Infinite.faceIdOfDart
 
-/-!
-# Shape of the recorded faces of a stage (packet G78c, deliverable 3, part 1)
-
-Every recorded face `(r, l)` of a reachable state has `l = lam :: T` with `lam < b` for `b ∈ T`, a non-empty
-right boundary `r`, all of whose entries are `< lam`, and `lam` is an edge of the state.  The face list
-grows by appending, and a face step appends exactly one face.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -27,8 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The id of the leftmost incoming edge at the vertex id `v` (`paper.txt:L324-333`); `none` unless
-exactly one incoming dart satisfies `isLeftIn`. -/
 def KState.leftIn (s : KState) (v : ℕ) : Option ℕ :=
   match (s.inDarts v).filter s.isLeftIn with | [d] => some (d / 2) | _ => none
 

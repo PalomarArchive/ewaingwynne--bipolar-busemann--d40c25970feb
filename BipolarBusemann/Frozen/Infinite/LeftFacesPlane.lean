@@ -26,9 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The faces of `M_{-∞,∞}` strictly on the left of the bi-infinite path with edge times `P`: those reachable
-by dual adjacency (`FaceAdjPlane` in either direction) from a face on the left of an edge of `P`.  This is
-the "left part" of the simple path `β_n^L ∪ {λ_n} ∪ β_n^R` in `paper.txt:L957-969` (Lemma 2.13). -/
 def LeftFacesPlane (ξ : ℤ → Step) (P : Set ℤ) : Set ℤ :=
   {j | ∃ t ∈ P, ∃ j₀, faceLeftOf ξ t = some j₀ ∧
     Relation.ReflTransGen (fun x y => FaceAdjPlane ξ P x y ∨ FaceAdjPlane ξ P y x) j₀ j}

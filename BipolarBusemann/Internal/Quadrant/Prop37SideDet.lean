@@ -6,15 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37SideEval
 
-/-!
-# Prop 3.7, geometry, step 17: determinacy of the finite sides on a bead (packet G5b; S37.6)
-
-`sideMapZ_eq_bead`: for a good sample path, a cut stage `m`, a representative `M'` of the bead
-`M̂(T)`, `T = m + 1`, and `s` below both boundary lengths of the bead, the finite side `M̂^side_s` of the
-infinite map (for the leftmost geodesic) is the class `sideMapF side s` of the left (right) part of the
-class of `M'`.
--/
-
 @[expose] public section
 
 noncomputable section

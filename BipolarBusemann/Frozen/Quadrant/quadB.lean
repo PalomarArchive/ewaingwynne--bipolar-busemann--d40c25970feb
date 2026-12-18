@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The event `B_n = {L̂(j) ≥ L̂(n) for all j ≥ n}` of (3.5) (`paper.txt:L1666-1669`), for the walk with
-increments `ζ`. -/
 def quadB (n : ℕ) : Set (ℕ → Step) := {ζ | ∀ j, n ≤ j → (ZwalkN ζ n).1 ≤ (ZwalkN ζ j).1}
 
 end BipolarBusemann

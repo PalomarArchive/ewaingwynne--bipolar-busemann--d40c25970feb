@@ -6,22 +6,6 @@ public import BipolarBusemann.Frozen.KMSW.KSubDM
 public import BipolarBusemann.Frozen.Maps.MapWM_ofRel
 public import BipolarBusemann.Internal.KMSW.GeoConn
 
-/-!
-# Rigidity toolkit (packet RigidTk), part 3: invariance of finite restrictions under a restricted partial iso
-
-`ksubDM_iff_of_restrPartIso` is the finite-stage heart of `sliceMap_congr_of_restrPartIso`: if
-`f` is a radius-`R` `RestrPartIso` between the restrictions of two stages to the side edge sets `D0`, `D0'`,
-`E ⊆ D0`, `E' ⊆ D0'` are edge sets inside the radius-`r` reach (`r + 1 ≤ R`), `f` corresponds `E` with `E'`
-on the radius-`R` reach, and `f` maps the marked dart `o` to `o'`, then for every directed map with missing
-edges `M`, `M` is a `KSubDM` restriction of the first stage to `E` iff it is one of the second stage to `E'`.
-The restriction to the finite `E` is computed inside the side map: the first return of the stage rotation
-to `E` is the first `E`-dart on the orbit of the side rotation (`ksub_orbit`, `stageNext_of_ksub`).
-
-* `SideReachId`: a dart id at distance `≤ j` from the root in the restriction (independent of the witness
-  `KSub`, `sideReachId_iff`).
-* `ofRel_ksubDM_congr`: the eventual form for `MapWM.ofRel`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -5,13 +5,6 @@ public import BipolarBusemann.Internal.Section4.CompareAe
 public import BipolarBusemann.Internal.Section4.BdCoreHat
 public import BipolarBusemann.Internal.Quadrant.StructureG0
 
-/-!
-# Out-edges at the heads of the quadrant map (packet BD-CORE)
-
-`ae_hat_hasOut`: almost surely, for every `k` and `n = τ_k`, every head `endId ẑ i true` of the quadrant map
-`ẑ = Zhat (shiftSeq ξ n)` has an out-edge (`StructureG0.ae_no_sink`, transported along `law_hat_tau`).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -4,21 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Infrastructure.Walk.Fluct.Renewal
 public import BipolarBusemann.Infrastructure.Walk.Fluct.LadderLaw
 
-/-!
-# The B-comb identity (packet B4, BL1)
-
-For an upward skip-free nonnegative path `l` (`l 0 = 0`, `l (j+1) ≤ l j + 1`) of length `n`, the admissible
-up-steps are in bijection with the levels `f ∈ [1, l n]`: the level `f` is reached last, and for the first
-time for good, at the up-step `t(f) = 1 + max {t : l t < f}`.  Together with the renewal equation for the
-renewal function `U` (whose ladder law is the exact `h(j) = P[a ≤ -j] / ν₁` of `ladderLaw_eq`) this gives
-the B-comb identity in first-step form (`bcomb_identity`):
-
-`ν₁ · U(l n) = ν₁ + ∑_{a admissible} P[a ≤ -(l a + 1)] · U(l n - l a - 1)`,
-
-which is the identity `∑_S ∏ h(f_i - f_{i-1}) = U(l n)` (sum over admissible sets `S`) peeled at its first
-element.  The first-step form is what the strong-Markov recursion of `ZhatLaw*` consumes.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

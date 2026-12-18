@@ -151,7 +151,7 @@ theorem negProb_nonneg (k : ℕ) : 0 ≤ negProb p k := measureReal_nonneg
 theorem posProb_anti [IsProbabilityMeasure p] : Antitone (posProb p) := by
   refine antitone_nat_of_succ_le fun k => ?_
   refine measureReal_mono (fun ω hω i h1 h2 => hω i h1 (by omega))
-  
+
 theorem negProb_anti [IsProbabilityMeasure p] : Antitone (negProb p) := by
   refine antitone_nat_of_succ_le fun k => ?_
   refine measureReal_mono (fun ω hω i h1 h2 => hω i h1 (by omega))

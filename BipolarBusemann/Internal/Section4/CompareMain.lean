@@ -5,17 +5,6 @@ public import BipolarBusemann.Internal.Section4.CompareStart
 public import BipolarBusemann.Internal.Section4.CompareFace
 public import BipolarBusemann.Frozen.Quadrant.IsQMostGeodesic
 
-/-!
-# Comparison of `M_{0,∞}` and `M̂_{n,∞}` (packet C3a), part 6: `IsQMostGeodesic`
-
-Unconditional: the regions of `M̂` map into the regions of `M_{0,∞}` (`betweenFaces_map`), and
-`barrier_active` (the barrier paths consist of active edges).
-
-Conditional helpers (distinct names, `_of_barrier`, `_of_noLeak`): the hypothesis `hB` is the equality of the
-barrier of `M_{0,∞}` with the image of the barrier of `M(ẑ)`; `hNL` is the converse inclusion of regions
-(no face of the region leaves `M̂`).  Both are planar facts that are NOT proved in this packet.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -130,7 +119,6 @@ theorem isQMost_hat_to_half_of_barrier (left : Bool) (X : XDPKind)
       rcases hs with hs | hs
       · left; rw [← hk] at hs ⊢; exact faceSide_hat_to_half0 hc hs
       · right; rw [← hk] at hs ⊢; exact faceSide_hat_to_half0 hc hs
-
 
 include hc in
 /-- Uniqueness half of the comparison, conditional on `hNL`: an edge of `M̂`

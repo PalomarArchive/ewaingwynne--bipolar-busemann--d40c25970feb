@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH2Sector
 
-/-!
-# `h2`: the pieces at the root vertex (packet BALLDET-F, round 4)
-
-Setting of `CompareBase` at a west time, `S = stageN ζ₀ (n + j)` with the root vertex `x = λ_n^-` frozen,
-`C = PrimeEdges ξ n`, `A = ι '' (closed left side of q)`.
-
-* `old_dart_at_root`: an old dart at `x` whose edge is an edge of `C` or the image of an edge of `M(ẑ)` is the
-  forward dart of the old active edge.
-* `beta_Cadv`, `beta_Gadv`: the hypotheses `hQadv` of `sector_clear` for `Q = C` (with the root dart of `C`, the
-  forward dart of an edge of `β_n`) and for `Q = C ∪ A` (with the root dart `2 * ι (q 0)` of `A`).
--/
-
 @[expose] public section
 
 noncomputable section

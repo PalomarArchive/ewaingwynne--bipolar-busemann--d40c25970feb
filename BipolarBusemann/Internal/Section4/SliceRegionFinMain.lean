@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceRegionFinOuter
 
-/-!
-# Slice structure (packet SS), finiteness, part 4: `ae_slice_region_finite`
-
-* `stage_new_face_color`: the creation-time induction.  Let `h` be a dart function of the stage `K` that changes
-  only across edges of a stage `K0 ≤ K`, is constant on recorded faces, and such that `h + [· ∈ B]` is constant
-  `= c0` on the outer cycle for a set `B` of darts of edges of the stage `K0`.  Then `h = c0` on every face
-  created after the stage `K0`: the left side of its new active edge is the outer cycle or a face created later.
-* `slice_region_subset_old`: every face of the region `Right(p) ∩ Left(q)` is created before a fixed stage (a
-  face created later has `h = c0` and `h = 1`, while a late edge of the common tail gives `c0 = 0`).
-* `slice_region_finite`, `ae_slice_region_finite`.
--/
-
 @[expose] public section
 
 noncomputable section

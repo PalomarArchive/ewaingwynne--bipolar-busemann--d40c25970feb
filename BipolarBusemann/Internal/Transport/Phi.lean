@@ -8,21 +8,6 @@ public import BipolarBusemann.Frozen.Local.LocalMap_ball
 public import BipolarBusemann.Frozen.Local.instMeasurableSpaceLocalMap
 public import BipolarBusemann.Frozen.Walk.instMeasurableSpaceStep
 
-/-!
-# The recovery map `Phi` on `LocalMap` and its measurability (packet LL-T2)
-
-A point of `LocalMap` is a sequence of ball classes.  The step `Phi(m)_n` is read as follows: take the least
-radius `ρ` such that some representative `B` of the class `m ρ` is read well enough that the chain of `|n|`
-root shifts (R3 for `n ≥ 0`, R2 for `n < 0`) followed by R1 stays inside the radius-`ρ` ball
-(`Rule.CondStep`).  The value does not depend on the representative (`CondC.unique`), and the condition on
-`m ρ` only is a measurable event (LOC-meas).
-
-* `CondC`, `CondZ`: the class-level condition, for the chain of `n ∈ ℤ` moves;
-* `PhiAt n m : Option Step`: the step at time `n` (`none` outside the domain);
-* `PhiT : LocalMap → (ℤ → Step)`, `PhiDom`, `Phi : LocalMap → Option (ℤ → Step)`;
-* `measurable_phiStep`, `measurable_PhiT`, `measurableSet_PhiDom`: measurability.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -107,7 +92,7 @@ theorem PhiAt_eq_some_iff (n : ℤ) (m : LocalMap) (s : Step) :
     refine CondZ.unique ?_ ?_ (ρ := ρ) (n := n) (c := m.1 ρ)
     · rw [← hf]; exact hs
     · exact hρ
-  
+
 /-! ### Measurability (LOC-meas) -/
 
 theorem measurable_ball (ρ : ℕ) : Measurable (fun m : LocalMap => m.ball ρ) := by

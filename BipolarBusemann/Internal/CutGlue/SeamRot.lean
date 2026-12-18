@@ -6,19 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamMap
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 5): the rotation of the glue
-
-The embeddings `iA : Fin NA → Dart` and `iB : Fin NB → Dart` of the darts of `A` and `B` into the
-glue (the seam darts of `A` and `B` are identified), and the four rules describing the rotation of
-the glue on them:
-
-* `rotP (iA a) = iA (rot a)` unless `a` lies on the right boundary of `A` or `a = yA`;
-* `rotP (iB b) = iB (rot b)` unless `b` lies on the left boundary of `B` or `b = bL 0`;
-* `rotP (iA yA) = iB (rot yB)` and `rotP (iB (bL 0)) = iA (rot (aL 0))` (the two corners where the
-  outer cycle changes from `A` to `B`).
--/
-
 @[expose] public section
 
 noncomputable section

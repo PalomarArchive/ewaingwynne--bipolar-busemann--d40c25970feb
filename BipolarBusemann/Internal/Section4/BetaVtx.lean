@@ -7,15 +7,6 @@ public import BipolarBusemann.Internal.Boundary.FaceExTransport
 public import BipolarBusemann.Internal.Boundary.SelLStep
 public import BipolarBusemann.Internal.Infinite.LocalOut
 
-/-!
-# `β_n` and `β_n^L` as paths of `M_{-∞,∞}` (packet B2, S41.2)
-
-The selected edge of a stage selector sits at the selected vertex:
-`leftOutPlane ξ j σ = some t` forces `Quot.mk (t, false) = Quot.mk (j, σ)` (the tail of `λ_t` is the
-vertex `[(j, σ)]`) and `leftInPlane ξ j σ = some t` forces `Quot.mk (t, true) = Quot.mk (j, σ)`.  Hence
-consecutive edges of `β_n^L` and of `β_n` are consecutive edges of the quiver `Vtx ξ`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Transport.PartIso
 public import BipolarBusemann.Internal.Section4.PlaneSubExists
 
-/-!
-# Restricting a mirror partial isomorphism to sub-maps (packet T3b)
-
-* `reach_reroot`: the reach around another root is contained in a larger reach around the original root;
-* `PartIso.restrict`: a partial isomorphism `PartIso (kRF s hs w).mirror (kRF S hS w') R ι` between two stage maps,
-  which corresponds the edge sets `D`, `D'` (and the flag sets `X`, `X'`) on `Reach R`, restricts to a partial
-  isomorphism `PartIso A.mirror A' r ι'` of the first-return restrictions `A`, `A'` (`KSub`) of the two stages:
-  the mirror inverts the rotation, and the first return of the inverse rotation is the inverse of the first
-  return.
--/
-
 @[expose] public section
 
 noncomputable section

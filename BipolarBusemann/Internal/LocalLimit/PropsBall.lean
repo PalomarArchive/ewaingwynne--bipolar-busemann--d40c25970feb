@@ -12,24 +12,6 @@ public import BipolarBusemann.Internal.KMSW.GlueIso
 public import DirectedDistances.PlanarMap.CombinatorialMapEulerBound
 public import DirectedDistances.PlanarMap.PlanarFaceCycleSpace
 
-/-!
-# Local planarity of balls (packet LL-Q1, part 1a)
-
-The radius-`r` stub ball `A.ball r` of a planar finite rooted flagged map `A` is planar
-(`ball_isPlanar`).  The ball keeps the darts at vertices within distance `r` and the stubs (far ends) of
-their edges, with the rotation of `A` on the former and the identity on the stubs.
-
-*Connectedness* of the ball is direct.  For the Euler characteristic we use the cycle-space criterion
-(`eulerChar_eq_two_iff_range_faceBoundary_eq_cycleSpace`): a cycle of the ball vanishes on the stub edges
-(a stub is a vertex of degree one), so it lifts to a cycle of `A` (`zlift`), which is a sum of faces of `A`
-(`planar_cycle_eq_faceBoundary`); that face set is constant along the non-internal edges, hence descends to
-the faces of the ball, which are glued from faces of `A` through the stubs (`Fstep`).
-
-`repOf A r` is the class representative of the ball on `Fin N`, `N = |darts of the ball|`
-(`repOf_cls`, `repOf_planar`); `card_keep`: if some dart lies outside `Reach r` of a connected map, the ball has
-more than `r` darts.
--/
-
 open DirectedDistances.PlanarMap
 
 @[expose] public section

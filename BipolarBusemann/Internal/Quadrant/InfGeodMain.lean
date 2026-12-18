@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.InfGeodLink
 
-/-!
-# Lemma 3.6 for the corrected definitions, reduced to the local selector rule (packet G4c, part 7)
-
-`LocalOut ζ X left`: for every frame of every base, the darts of the extreme directed path `F.R` are the
-darts selected by the half-plane selector (`rightOutHalf` for `left`, `leftOutHalf` otherwise) at their
-tails.  `barrierLink_of_localOut` gives the barrier link, and `lemma_3_6_HP_of_localOut` is Lemma 3.6 for
-`IsQMostGeodesicHP`, conditional on `LocalOut` for the good sample paths.
--/
-
 @[expose] public section
 
 noncomputable section

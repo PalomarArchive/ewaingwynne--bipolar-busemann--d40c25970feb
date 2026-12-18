@@ -6,13 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamDef
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 3): the permutations
-
-The edge involution `alphaP`, the face permutation `phiP` and the rotation `rotP = alphaP * phiP⁻¹`
-of the glue on the dart type `SeamCfg.Dart`.
--/
-
 @[expose] public section
 
 noncomputable section

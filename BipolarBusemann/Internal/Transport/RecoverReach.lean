@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Transport.Shift
 
-/-!
-# Reach bounds for the read sets (packet LL-T3, finite combinatorics)
-
-* `Rule.mvOf_mem`: the dart produced by a move (R2 or R3) lies in the read set, or is the reverse of a
-  dart of the read set;
-* `Rule.readGood_of_orbits`: if the root `d` is in `A.Reach t` and the face orbits of `d` and of its reverse
-  have length at most `M`, then everything read at `d` lies in `A.Reach (t + M + 2)`;
-* `Rule.ReadGood.mono`: monotonicity in the radius.
--/
-
 @[expose] public section
 
 noncomputable section

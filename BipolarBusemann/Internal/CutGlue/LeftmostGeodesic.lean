@@ -4,18 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.GeodesicBasic
 public import BipolarBusemann.Internal.CutGlue.LeftmostVertices
 
-/-!
-# Splitting and splicing XDP geodesics (packet CG6, part 4)
-
-For a bipolar map with source `s` and sink `t`:
-
-* `isXDPGeodesic_iff_dart`: `IsXDPGeodesic M X P` is `IsDartGeodesic M X s t P`;
-* `geod_split`: a geodesic `A ++ C` is a geodesic `A` followed by a geodesic `C`;
-* `geod_pos`: for `A ++ p :: B` geodesic, `X.dist s (tail p) = |A|` and `X.dist s (head p) = |A|+1`;
-* `geod_splice`: two geodesics through the same vertex can be exchanged after it;
-* `geod_isSSPath`: a geodesic is a simple source-sink path.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -8,17 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.StructureBead
 public import BipolarBusemann.Internal.KMSW.Stage
 public import BipolarBusemann.Frozen.KMSW.IsConeWalk
 
-/-!
-# Lemma 3.14, step S314.2: the event `E ∩ step` is the cylinder of a cone walk (packet G7)
-
-Walk-level (deterministic) facts relating `A_n` and the cone walks of Theorem 2.5:
-
-* `isConeWalk_of_quadA`: if `A_{m+1}` holds, `ζ m = east` and `L̂ ≥ 0`, then the first `m` increments of `ζ`
-  form a cone walk `IsConeWalk (m+1) (L̂(m)+1) (1-R̂(m))`;
-* `quadA_of_cone_cyl`: if the first `n` increments of `ζ` are `w ++ [east]` for a cone walk `w` of
-  `M_{n,ℓ,r}`, then `A_n` holds.
--/
-
 @[expose] public section
 
 noncomputable section

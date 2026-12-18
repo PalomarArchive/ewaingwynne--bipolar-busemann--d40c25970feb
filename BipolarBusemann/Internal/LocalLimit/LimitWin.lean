@@ -8,19 +8,6 @@ public import BipolarBusemann.Internal.LocalLimit.LimitCond
 public import BipolarBusemann.Internal.LocalLimit.LimitTV
 public import BipolarBusemann.Internal.LocalLimit.BallPlane
 
-/-!
-# From balls of the finite map to window patterns (packet LL-B5, deliverable 3, part 2)
-
-* `evB r' c0 m j`: the event that the radius-`r'` ball of the finite cone map `stage ζ 0 m` around
-  `λ_j` is `c0`; it is `evT` of the cylinder `{x | x.ball r' = c0}`;
-* `PG K r'`, `PGc K r' c0`: the patterns on which `G_{K,r'}` holds, resp. holds with window ball
-  `c0`;
-* `evB_sub_window`, `window_sub_evB`: by Lemma DC (iii), at an inner position the events `evB` and
-  `window ∈ PGc` differ only inside `window ∉ PG`;
-* `abs_avg_sub_pSet_le`: averaged over `j < n`, the ball probability is within `2K/n +
-  pSet ρ n (2K) (PG)ᶜ` of `pSet ρ n (2K) PGc`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.HatPrimeStubS2
 public import BipolarBusemann.Internal.Section4.HatPrimeMain
 
-/-!
-# `bh_hatMap'`, stubs, part 5: the stub clauses (packet BH4)
-
-`stub_clauses`: for a fixed `ξ` on the almost sure event and `n`, `k0`, there is `a0` such that for `a ≤ a0` and all
-large `K` the clauses `S1` (membership and flags of the lower-left stubs at frozen vertices) and `S2` (completeness of
-the images of the edges of `β_n^L`) hold for every stage embedding of `stageN ζ K` into `stage ξ a (δ + K)`.
--/
-
 @[expose] public section
 
 noncomputable section

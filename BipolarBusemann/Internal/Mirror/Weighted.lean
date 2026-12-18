@@ -18,18 +18,6 @@ public import BipolarBusemann.Frozen.KMSW.coneEvent
 public import BipolarBusemann.Internal.KMSW.Cor26Main
 public import BipolarBusemann.Frozen.Anchors.prop_2_11_exists
 
-/-!
-# Mirror symmetry of the weighted finite laws and of the cone probabilities (packets LL-C1, LL-C2)
-
-* `Mirror.c_dual`: `W.dual.c = W.c`;
-* `Mirror.massMn_dual`: `W.dual.massMn n r ℓ = W.massMn n ℓ r`;
-* `Mirror.lawMn_dual`: `W.dual.lawMn n r ℓ = (W.lawMn n ℓ r).map mirrorClass`;
-* `Mirror.massMLR_dual`, `Mirror.lawMLR_dual`: the same for `M_{ℓ,r}` (Definition 2.17);
-* `Mirror.lawZ_coneEvent_dual`: `P_ν[E(n,ℓ,r)] = P_{ν*}[E(n,r,ℓ)]` (via Cor 2.6);
-* `Mirror.prop_2_11_exists_pair`: the admissible sequence of `prop_2_11_exists` for `(W, ℓ, r)` is admissible
-  for `(W.dual, r, ℓ)` with the same constants.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Transport.RuleBridge
 
-/-!
-# The rules on the darts of a recorded face (packet LL-T1)
-
-Iterates of the face permutation of a stage along the cycle of a recorded face, and the counting of forward and
-reverse darts of a face.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

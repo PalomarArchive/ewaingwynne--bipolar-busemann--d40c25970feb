@@ -4,22 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma413Dict
 public import BipolarBusemann.Internal.Section4.Lemma413Main
 
-/-!
-# Lemma 4.13 (packet B3F): BR2, `M̂_{0,∞}` is the map built from the walk `Ẑ`
-
-`lemma413_BR2`: if `L` and `R` are unbounded below, then `hatMap ζ = ballOfHalf (Zhat ζ)`;
-`lemma413_BR2_ae`: almost surely `hatMap (shiftSeq ξ 0) = ballOfHalf (Zhat (shiftSeq ξ 0))`.
-
-The dictionary `DictB` between `stageN ζ k` and `stageN (Zhat ζ) (nS ζ k)` is carried along the times `k`
-(`match_all`): during an `S_1`-block both walks make the same step (`Match1`, with the corresponding
-upper-right lists and blocks `Z` of the upper-left lists); during an `S_2`-block the stage of `Ẑ` does not
-move and the steps of `ζ` neither create an `S_1` edge nor activate one (`Match2`).  `stageMatch_all` then
-gives the hypothesis of `BR2_of_match`.
-
-`lemma413_beta_ae`, `lemma413_hatEdges_ae`: the almost sure forms of Property 2 (`β_0` is the union of the
-blocks `Z_k`) and of Properties 1 and 3 (the edges of `M̂_{0,∞}` are the `S_1`-created edges).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

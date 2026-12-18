@@ -9,16 +9,6 @@ public import BipolarBusemann.Internal.CutGlue.SeamEuler
 public import BipolarBusemann.Internal.CutGlue.SeamIso
 public import BipolarBusemann.Internal.Maps.FaceShape
 
-/-!
-# The glue of two bipolar maps along a seam (packet CG7, part 18): the glued bipolar map
-
-For bipolar maps `A` and `B` with `rightLen A = leftLen B = h` there is a `SeamCfg A B` with
-`ℓ = leftLen A`, `h`, `r = rightLen B` (`exists_cfg`), and the glue of `A` and `B` is a bipolar map
-with `leftLen = ℓ` and `rightLen = r` (`isBipolar_glueFin`, `leftLen_glueFin`, `rightLen_glueFin`),
-having `numEdges A + numEdges B - h` edges.  `glueRep` is the glue of representatives
-`A : Rep nA ℓ h`, `B : Rep nB h r`, as a representative `Rep (nA + nB - h) ℓ r`.
--/
-
 @[expose] public section
 
 noncomputable section

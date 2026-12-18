@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Infinite.EmbRun
 
-/-!
-# `glue_mono`: vertex coincidence persists for earlier starts (packet LL-B1)
-
-If two edge endpoints coincide as vertices of the stage maps started at `a`, they coincide as vertices
-of the stage maps started at every earlier `a' ≤ a`.  The converse is not claimed here.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

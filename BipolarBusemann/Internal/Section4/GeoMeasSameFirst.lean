@@ -7,15 +7,6 @@ public import BipolarBusemann.Internal.Section4.GeoMeasSameList
 public import BipolarBusemann.Internal.Quadrant.Prop37BallStab
 public import BipolarBusemann.Internal.Quadrant.BeadRestrictFR
 
-/-!
-# First return of the rotation along a same-start extension (packet HREG-S1, part 2)
-
-`SameStart.FirstRet s S`: for every dart `d` of `s`, the first return of the rotation of `S` to the darts of `s`
-is `s.leftNb d`.  `firstRet_of_agree` is the permutation core: if the rotations of `s` and `S` agree on the old
-darts outside a set `Out` of at most two darts, and `S` and `s` have the same vertex ids on the old darts, then
-the first return clause holds.  `FirstRet` is transitive (`firstRet_trans`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann
@@ -108,7 +99,6 @@ theorem firstRet_of_cycles {s S : KState} (hs : Good s) (hS : Good S) (h : SameS
     unfold leftNb
     rw [phiInv?_eq hS ⟨d, hdS⟩, phiInv?_eq hs ⟨d, hd⟩, e5, ← hpdef]
 
-
 theorem firstRet_stepEast {s : KState} (hs : Good s) : SameStart.FirstRet s s.stepEast := by
   have hS : Good s.stepEast := hs.step Step.east
   have hw := hs.inv.wf
@@ -149,7 +139,6 @@ theorem firstRet_stepEast {s : KState} (hs : Good s) : SameStart.FirstRet s s.st
       refine ⟨_, List.mem_cons_self .., this.1, ?_⟩
       rw [hc]; exact this.2
     · exact ⟨l, List.mem_cons_of_mem _ hl, hp, rfl⟩
-
 
 theorem firstRet_stepFace {s : KState} (hs : Good s) (x y : ℕ) :
     SameStart.FirstRet s (s.stepFace x y) := by

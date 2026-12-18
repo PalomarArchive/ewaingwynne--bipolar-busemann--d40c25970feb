@@ -7,14 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SeamGlue
 public import BipolarBusemann.Internal.CutGlue.PartsIso
 
-/-!
-# The glue of two maps along a seam (packet CG7, part 19): transport along isomorphisms
-
-An isomorphism `DIso A A₂`, `DIso B B₂` carries a seam configuration of `(A, B)` to one of
-`(A₂, B₂)`, and induces a bijection of the glue darts compatible with all the structure
-(`SeamCfg.transport`, `SeamCfg.glueIso`).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -5,21 +5,6 @@ public import BipolarBusemann.Internal.Section4.BR2QCanon
 public import BipolarBusemann.Internal.Section4.BR2QRestr
 public import BipolarBusemann.Internal.Section4.ContainQEmb
 
-/-!
-# BR2 at the quiver level (packet BR2+), part 3: the embedding of `M(Ẑ)` into `M_{0,∞}`
-
-Carriers (named explicitly, ERRATA R6):
-
-* `HalfPlane (Zhat ζ)`, the quiver of the walk `Ẑ`, and `UsedHP (Zhat ζ)` its used ids;
-* `HalfPlane ζ`, the quiver of `M_{0,∞}`;
-* `HatSubV ζ := RestrQ (HalfPlane ζ) (HatArrowP ζ)`, the quiver of `M_{0,∞}` restricted to the `S_1`-created
-  edges, i.e. the quiver of `M̂_{0,∞}` (the arrows of `M_{0,∞}` that are edges of `M̂_{0,∞}`; they are
-  `{e | S1c ζ e}` by `hatEdges_eq_S1c`).
-
-`hatQEmb hL hR : QEmb (UsedHP (Zhat ζ)) (HatSubV ζ)` is a quiver embedding (fully faithful, injective, its image
-contains every vertex of `M̂` incident to an arrow), `v ↦ endId ζ (jdict ζ i) σ` on the endpoint `endId (Zhat ζ) i σ`.
--/
-
 @[expose] public section
 
 noncomputable section

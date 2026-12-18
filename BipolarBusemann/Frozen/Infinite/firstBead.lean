@@ -33,12 +33,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The first bead `D` of the quadrant map built from `ζ` (`paper.txt:L1923-1931`, Definition 3.13): the finite
-submap between the source `λ̂_0^-` and the first cut vertex, as a class in `MAll`: the edges of the two
-boundary paths from the source to the first cut vertex and the edges bounding the faces enclosed by them (the
-faces on the left of the right boundary segment reachable by dual adjacency without crossing the two
-segments); the external face contains the left boundary segment on its left.  `none` if there is no cut
-vertex or the class is not determined. -/
 def firstBead (ζ : ℕ → Step) : Option MAll :=
   MAll.ofRel fun _ M => ∃ i j e0, firstCutIdx ζ = some (i, j) ∧ ulEntry ζ 0 = some e0 ∧
     ∀ᶠ k in Filter.atTop, Nonempty (KSubDM (stageN ζ k)

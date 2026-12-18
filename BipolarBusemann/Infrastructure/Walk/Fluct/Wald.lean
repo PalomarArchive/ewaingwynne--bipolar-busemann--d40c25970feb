@@ -269,5 +269,4 @@ theorem wald_sq_integral {τ : (ℕ → ℤ) → ℕ∞} (hτ : IsCoordStoppingT
 
 end Wald
 
-
 end BipolarBusemann.Infrastructure.Walk.Fluct

@@ -145,7 +145,7 @@ theorem Geo.stepFace {s : KState} (hi : Inv s) (hg : Geo s) (x y : ℕ) : Geo (s
       refine ⟨if 0 < fm s x then s.nv else fu s x, ft s, ?_, ?_⟩
       · simp only
         rw [FW_append_iff]; exact ⟨fu s x, hnRsf, hdropFW⟩
-      · simp only [List.map_cons] 
+      · simp only [List.map_cons]
         rw [FW_cons_iff, hlamE]
         refine ⟨rfl, ?_⟩
         simpa using hmRchain

@@ -27,8 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The lower-right boundary `∂^R M_{n,j}` (of the finite map built from `Z|[n,j]`) as a set of times of edges `λ_t`.
-Source: `paper.txt:L970-985`. -/
 def lrTimes (ξ : ℤ → Step) (n : ℤ) (j : ℕ) : Set ℤ :=
   {t | ∃ e ∈ (stage ξ n j).LR, planeEdgeTime ξ n j e = some t}
 

@@ -4,16 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH2SLaws
 public import BipolarBusemann.Internal.Section4.BallDetH2RReach
 
-/-!
-# `h2`: the chain data at late stages (packet H2-rest, round 2)
-
-* `beta_index_bound`: only finitely many vertices of `β_n` lie within distance `j` of the root vertex through the edges
-  of a set `D` (they are frozen at one stage), so the chain edges meeting the radius-`j` reach have bounded index.
-* `chainA_root`: the first return in `A` from the forward dart of the first edge of `β_n` is the root dart of `A`.
-* `chain_at_stage`: for every `I` and all late stages, the first `I + 1` edges of `β_n` are present and in `A`, and
-  `StageNext` chain rules hold in `C` and in `A` (the hypotheses of `chain_ident` and `chain_reach`).
--/
-
 @[expose] public section
 
 noncomputable section

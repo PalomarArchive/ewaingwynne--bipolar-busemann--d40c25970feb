@@ -7,19 +7,6 @@ public import BipolarBusemann.Frozen.Anchors.lemma_2_13_submap
 public import BipolarBusemann.Frozen.Infinite.LeftFacesPlane
 public import BipolarBusemann.Frozen.Infinite.FaceAdjPlane
 
-/-!
-# `β_n` lies in `M_{n,∞}` (packet B2, S41.2)
-
-Following the paper (`paper.txt:L2105-2118`), the leftmost outgoing edge at a vertex which is the head of
-an edge of `M_{n,∞}` (or `λ_n^-`) is again an edge of `M_{n,∞}`, unless it lies on `β_n^L`; the latter is
-excluded by acyclicity.  The planar content is the rotation system at a vertex (`ring_exists`): going
-counterclockwise around the vertex, the face on the left of a dart is the face on the right of its
-successor, so the side (left of `β_n^L ∪ {λ_n} ∪ β_n^R` or not) is transported around the vertex until it
-reaches the leftmost outgoing dart.
-
-`betaV_ge`: `n ≤ β_n(k)` for every `k`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

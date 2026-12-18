@@ -16,18 +16,6 @@ public import BipolarBusemann.Frozen.Geodesic.leftPartOfRightmost_opt
 public import BipolarBusemann.Frozen.Geodesic.rightPartOfRightmost_opt
 public import BipolarBusemann.Frozen.Geodesic.geodLen_opt
 
-/-!
-# `DIso` invariance of restrictions, parts and part functions (packet CG0, part 4)
-
-* `CutGlue.isRestriction_transport`: `IsRestriction` is preserved when the map and the restriction
-  are replaced by isomorphic ones (the dart embedding is conjugated);
-* `CutGlue.isLeftPart_iff`, `isRightPart_iff`, `isLeftPartOfRightmost_iff`,
-  `isRightPartOfRightmost_iff`: the part predicates do not depend on the representative;
-* class-level forms: `leftPart?_eq_some_iff`, `rightPart?_eq_some_iff`,
-  `leftPartOfRightmost?_eq_some_iff`, `rightPartOfRightmost?_eq_some_iff`, `geodLen?_eq_some_iff`
-  and the matching `_eq_none_iff`, each stated for the class `⟦M⟧` of one representative `M`.
--/
-
 @[expose] public section
 
 noncomputable section

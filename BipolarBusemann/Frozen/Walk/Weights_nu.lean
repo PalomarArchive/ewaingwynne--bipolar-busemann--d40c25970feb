@@ -27,8 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The step distribution `ν` on `I` of (1.8) (`paper.txt:L248-251`), as a sum of Dirac masses
-on `Step`. -/
 def Weights.nu (W : Weights) : Measure Step :=
   Measure.sum fun s => W.nuMass s • Measure.dirac s
 

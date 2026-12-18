@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelQBasic
 public import BipolarBusemann.Internal.KMSW.PeelQGen
 
-/-!
-# The case `missingize` of `peel_isQ` (packet K5b, part 2)
-
-If the active edge `l` is neither pendant nor starts a face (`φ l ≠ α l`, `φ (α l)` backward), the peeled map
-has the same completed map `B`: only the lists and the missing set change (`UL := UL.dropLast`,
-`UR := l :: UR`, `miss := miss ∪ {l, α l}`).  `missN M l` is this marked map; `missN_isQ` shows that it is in `Q`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

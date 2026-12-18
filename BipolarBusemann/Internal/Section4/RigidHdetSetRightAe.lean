@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidHdetSetRight
 
-/-!
-# `BallDet` set identifications, part 6: clause 3 almost surely (packet BD-S)
-
-`ae_sideEdges_right_old_hat`: almost surely, for every `k ≤ 0` and `n = τ_k`, the closed right side of the q-most
-geodesic `ι ∘ P̂` of `M_{0,∞}` is the union of the old block `M_{0,n}` (all edges of the stage, including the stubs)
-and the image under `ι = hatEdgeId ξ n` of the closed right side of `P̂` in `M(Ẑ)`.
--/
-
 @[expose] public section
 
 noncomputable section

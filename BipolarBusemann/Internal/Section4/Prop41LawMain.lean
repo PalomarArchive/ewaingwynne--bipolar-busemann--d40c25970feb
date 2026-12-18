@@ -9,18 +9,6 @@ public import BipolarBusemann.Internal.LocalLimit.Reflect
 public import BipolarBusemann.Internal.Quadrant.Law
 public import BipolarBusemann.Frozen.Anchors.exists_unique_quadrantLaw
 
-/-!
-# Prop 4.1 (packet B5a): the walk-level a.s. identification `hatMap = ballOfHalf ∘ Ẑ` and its transfer
-
-Everything is stated at the level of the one-sided walk `ζ ~ W.lawN`; the two-sided statements follow
-since `ξ ↦ shiftSeq ξ n` is measure preserving `W.lawZ → W.lawN` for every `n : ℤ`.
-
-* `measurePreserving_shiftSeq`: `ξ ↦ shiftSeq ξ n` maps `W.lawZ` to `W.lawN`.
-* `ae_lawN_hatMap_eq`: `W.lawN`-a.s. `hatMap ζ = ballOfHalf (ZlZhatT ζ)` (BR2).
-* `map_ZhatT_eq`: `W.lawN.map ZlZhatT` is any quadrant law (BR1 + uniqueness).
-* `prop41_c`, `prop41_d`: conjuncts (c) and (d) of `prop_4_1`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

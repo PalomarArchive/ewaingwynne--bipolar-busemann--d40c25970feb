@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidHdetStructIns
 
-/-!
-# The block of new darts at an old dart (packet G-ST, the cycle equation)
-
-`IsBlock T S d B`: the rotation of `S`, started at the old dart `d` of `T`, passes through the new-only darts
-`B = [b₁, …, b_k]` (indices `≥ 2 |T.E|`) and then returns to the old dart `T.leftNb d`.  So the rotation cycle of
-`S` at a vertex is the rotation cycle of `T` at that vertex in which, after each old dart `d`, the block `B(d)` is
-inserted.
-
-* `isBlock_exists`, `isBlock_unique`: every old dart has exactly one block (`firstRet_stageN`);
-* `insCorner_iff`: `d` is an insertion corner exactly when its block is non-empty;
-* `InsAt`, `insAt_unique`: **(a)** and **(b)**: at most one block per vertex, at a top dart of `T`;
-* `glue_ins_fn`: the vertex function `v ↦ some (corner, block)`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -7,17 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37Exh
 public import BipolarBusemann.Internal.Quadrant.Prop37Dict
 
-/-!
-# Prop 3.7, the root of the side map in the bead (packet G6b; G4)
-
-For a `BeadPiece` `BP` of the side `side`:
-* `exists_root`: the first dart `g0` of the geodesic is a dart of the piece with `Qroot side Ml g0` and
-  stage dart `2 * p 0`;
-* `exists_rot_link`: the rotation of the piece links the boundary dart of the root edge to `g0`:
-  (left) `Ml.rot y = g0`, (right) `Ml.rot g0 = edgeInv z`, with the stage darts `2 * UL[0]`, resp.
-  `2 * LR[0] + 1`.
--/
-
 @[expose] public section
 
 noncomputable section

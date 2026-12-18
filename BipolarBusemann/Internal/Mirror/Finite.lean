@@ -16,23 +16,6 @@ public import BipolarBusemann.Frozen.Maps.Rep
 public import BipolarBusemann.Frozen.Maps.isoSetoid
 public import BipolarBusemann.Frozen.Maps.Mnlr
 
-/-!
-# Mirror symmetry of finite bipolar maps (Lemma 2.14, finite input, packet LL-C1)
-
-Conventions (DLQG1 `DirectedMapWithMissing.mirror`): the mirror keeps `edgeInv`, `missing`, `tail`,
-inverts `rot`, and has marked outer dart `edgeInv outer`.  Hence `faceSucc` becomes
-`edgeInv * faceSucc⁻¹ * edgeInv`, the faces of the mirror are the `edgeInv`-images of the faces, and
-`M.mirror.IsOuter d ↔ M.IsOuter (edgeInv d)`.
-
-Main results:
-
-* `Mirror.leftLen_mirror`, `Mirror.rightLen_mirror`: boundary lengths swap;
-* `Mirror.isBipolar_mirror`: the mirror of a bipolar map is bipolar;
-* `Mirror.faceType_mirror`, `Mirror.faceCount_mirror`: face types swap;
-* `Mirror.dIso_mirror`: isomorphisms are respected;
-* `Mirror.mirrorClass : Mnlr n ℓ r → Mnlr n r ℓ`, an involution (`mirrorClassEquiv`).
--/
-
 @[expose] public section
 
 noncomputable section

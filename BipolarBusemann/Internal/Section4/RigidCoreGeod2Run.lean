@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidCoreGeod2Path
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 3, part 2: the extreme outgoing dart is not in the sector
-
-Stage-level facts about the rotation at one vertex.  For darts `A`, `T` with `rot ^ n A = T` (`n` minimal):
-
-* `rightRun_not_sector`: if `A` is a present forward dart and `T` is not one or is rightmost, then some
-  rightmost present forward dart at the vertex is not strictly inside the sector from `A` to `T` (going to the
-  right from `A` through present forward darts one meets a rightmost one before entering the sector);
-* `leftRun_not_sector`: if `T` is a present forward dart and `A` is not one, then some leftmost present forward
-  dart at the vertex is not strictly inside the sector from `A` to `T`.
-
-These give the barrier case of the local rule for the q-most geodesics.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -1,7 +1,7 @@
 /-
 Busemann functions for directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
--- FROZEN_ANCHOR_PREFIX_BEGIN
+
 module
 
 public import Mathlib
@@ -34,24 +34,17 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- Proposition 1.8, existence for `{z_k}_{k ∈ ℤ≥0}` (`paper.txt:L484-486`): almost surely the vertices `z_k`, `k ≥ 0`, of the
-leftmost directed path `β_{-1}^V` of `M_{0,∞}` from `x_{-1}` to `∞` exist and the Busemann function `Y_{-1}` of `M_{0,∞}` along
-`{z_k}_{k ∈ ℤ≥0}` exists in the sense of Definition 1.5.  The second conjunct STRENGTHENS the printed statement: there is a measurable version `Y_{-1}` of the
-Busemann function (the hypotheses of the other Proposition 1.8 anchors are satisfiable); the paper takes this for granted. -/
 theorem prop_1_8_exists_z (W : Weights) (xdp : XDPKind) :
     (∀ᵐ ξ ∂W.lawZ, BusemannExistsAlong xdp (Set.Ici 0) (Set.mem_Ici.2 le_rfl) (shiftSeq ξ 0)
       (fun k => zVtx (shiftSeq ξ 0) k.toNat)) ∧
     ∃ Y₁ : (ℤ → Step) → ℕ → ℤ, Measurable Y₁ ∧
       ∀ᵐ ξ ∂W.lawZ, BusemannAlong xdp (Set.Ici 0) (Set.mem_Ici.2 le_rfl) (shiftSeq ξ 0)
         (fun k => zVtx (shiftSeq ξ 0) k.toNat) (fun k => Y₁ ξ k.1.toNat) :=
--- FROZEN_ANCHOR_PROOF_BEGIN
+
   by exact BipolarBusemann.Internal.prop_1_8_exists_z W xdp
--- FROZEN_ANCHOR_PROOF_END
--- FROZEN_ANCHOR_SUFFIX_BEGIN
 
 end BipolarBusemann
 
 end
 
 end
--- FROZEN_ANCHOR_SUFFIX_END

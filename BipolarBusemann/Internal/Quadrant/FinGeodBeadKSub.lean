@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.FinGeodBeadRestr
 
-/-!
-# The bead `B_j` as an explicit `KSubDM` of a later stage (packet G3, part 5d)
-
-`ksubDM_of_kiso` (committed) only asserts `Nonempty (KSubDM …)`.  We rebuild the structure with the
-explicit dart correspondence `(e x).1 = (K.e x).1`, so that the embedding `ι` of `B_j` into `B_J`
-agrees with the stage dart ids (`ksubOfKiso`, `ksubOfKiso_val`).
--/
-
 @[expose] public section
 
 noncomputable section

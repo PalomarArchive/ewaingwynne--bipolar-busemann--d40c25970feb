@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RecoverCut
 public import BipolarBusemann.Internal.Section4.RecoverReach
 
-/-!
-# Half-plane recovery (packet W1): completeness on cut stages
-
-`condH_complete`: for `BeadGood ζ` and `n : ℕ` there are a radius `ρ` and a stage `M₀` such that for every cut
-stage `m ≥ M₀` the chain of `n + 1` moves from `λ_0` followed by the step at `λ_{n+1}` is read inside the
-radius-`ρ` ball of `halfA ζ m`, with value `ζ n`.  The radius `ρ` does not depend on `m`: the faces read are
-those of non-external darts of a fixed cut stage `m₀`, which persist (`orbit_bound_half`).
--/
-
 @[expose] public section
 
 noncomputable section

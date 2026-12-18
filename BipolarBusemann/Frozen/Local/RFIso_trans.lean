@@ -25,7 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The composition of isomorphisms of rooted flagged rotation systems.  Source: `paper.txt:L927`. -/
 def RFIso.trans {D D' D'' : Type} [Fintype D] [DecidableEq D] [Fintype D'] [DecidableEq D']
     [Fintype D''] [DecidableEq D''] {A : RFMapOn D} {B : RFMapOn D'} {C : RFMapOn D''}
     (h : RFIso A B) (h' : RFIso B C) : RFIso A C where

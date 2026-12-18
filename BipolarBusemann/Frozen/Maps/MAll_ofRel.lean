@@ -28,9 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The finite bipolar class singled out by a relation on representatives: `some x` if exactly one class
-`x ∈ MAll` has a representative `M` (a bipolar map with `2n` darts, `n` edges, boundary lengths `ℓ`, `r`) with
-`R (2n) M`, `none` otherwise (no choice, no default).  Source: `paper.txt:L1915-1917`. -/
 def MAll.ofRel (R : (N : ℕ) → DirectedMapWithMissing (Fin N) → Prop) : Option MAll := by
   classical
   exact if h : ∃! x : MAll, ∃ M : Rep x.1 x.2.1 x.2.2.1,

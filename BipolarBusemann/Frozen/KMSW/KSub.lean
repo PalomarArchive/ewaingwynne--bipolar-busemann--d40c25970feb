@@ -28,12 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The finite rooted flagged map `A` is the restriction of the map of the state `s` to the edges with ids in
-`D`, with the edges with ids in `Xm` additionally flagged as missing, rooted at the dart `r0`: a bijection of the
-darts of `A` with the darts of `s` of edges in `D`, commuting with the edge involution (`d ↦ d xor 1`), whose
-rotation is the first return of the rotation of `s` to this dart set, with the flags of `s` (and `Xm`), `tail`
-the forward dart of a non-missing edge, and root `r0`.  This is a RELATION to the abstract carrier (no
-proof obligation inside a definition; same pattern as `KIso`).  Source: `paper.txt:L847-876`. -/
 structure KSub {N : ℕ} (s : KState) (D Xm : Set ℕ) (r0 : ℕ) (A : RFMap N) where
   e : Fin N ≃ {d : ℕ // d < 2 * s.E.length ∧ d / 2 ∈ D}
   edgeInv : ∀ x, (e (A.edgeInv x)).1 = (e x).1 ^^^ 1

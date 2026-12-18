@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR3
 
-/-!
-# Adjacent pairs in cyclic lists (packet K5c, part 4)
-
-`Lin l a b` (consecutive entries `a, b` of the list) and `Wrap l a b` (last and first entries).  For a cycle
-list of a permutation, the image of a member is its `Lin` or `Wrap` successor, and `Lin` splits over appends.
-Used to check junction-regularity of a plan from the external lists.
--/
-
 @[expose] public section
 
 universe u

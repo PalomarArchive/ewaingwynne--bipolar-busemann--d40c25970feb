@@ -5,18 +5,6 @@ public import BipolarBusemann.Internal.Section4.RigidCoreGeod2Local
 public import BipolarBusemann.Internal.Section4.RigidCoreGeodPm
 public import BipolarBusemann.Internal.Section4.CoalMainX
 
-/-!
-# Rigidity core (packet RIGID-CORE), round 3, part 4: the single-walk facts of the geodesic core
-
-`GeodFacts left X ζ`: (1) any two of the geodesics `P_j` coalesce; (2) for every `P_j` (from `x_j`) and every
-`t`, at all late stages the local rule holds for every competitor: an infinite geodesic `π` from `x_j` that
-agrees with `P_j` before `t` and differs at `t` does not leave `P_j` into the sector on the q-side
-(`local_rule_true`, `local_rule_false`).  The stage threshold depends on `(j, t)` only, not on `π`.
-
-`ae_geodFacts`: it holds almost surely.  `SliceGood5`, `ae_sliceGood5`: the good set
-`SliceGood4 ∧ PmFacts ∧ GeodFacts`.
--/
-
 @[expose] public section
 
 noncomputable section

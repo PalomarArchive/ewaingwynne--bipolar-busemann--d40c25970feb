@@ -7,16 +7,6 @@ public import BipolarBusemann.Frozen.KMSW.KState_dartVtx
 public import BipolarBusemann.Internal.KMSW.Cycles
 public import BipolarBusemann.Internal.KMSW.GeoConnFace
 
-/-!
-# KMSW procedure: the abstract map `kmap s` of a reachable state, and `KIso s (kmap s)` (packet K1)
-
-For a reachable state `s` (`KState.Good s`: the K0 invariant `Inv` together with the geometric invariants
-`Geo`, `Acyc`, `Conn` of this packet), the dart set is `Fin (2 * |E|)`, the edge involution is `d ↦ d xor 1`,
-the face permutation is the cyclic successor in the lists of `s.cycles` (`CycPart.phiPerm`), the rotation is
-`rot = edgeInv * phi⁻¹`, missing edges and the orientation are read from the edge records, and the marked
-dart is the forward dart of the active edge.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing)
 
 @[expose] public section
@@ -25,7 +15,6 @@ namespace BipolarBusemann
 
 namespace KState
 
-/-- Reachable states: the K0 invariant and the geometric invariants of this packet. -/
 structure Good (s : KState) : Prop where
   inv : Inv s
   geo : Geo s

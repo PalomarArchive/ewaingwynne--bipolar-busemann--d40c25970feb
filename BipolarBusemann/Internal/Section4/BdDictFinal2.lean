@@ -8,14 +8,6 @@ public import BipolarBusemann.Internal.Section4.BdLeakAe
 public import BipolarBusemann.Internal.Section4.BdLeakMain
 public import BipolarBusemann.Internal.Section4.CompareAe
 
-/-!
-# C3a final assembly (packet BD-CORE)
-
-Unconditional `noLeak_hat` and the almost sure versions of the barrier equality and the no-leak property over
-the `τ_k` and at `n = 0`; existence and uniqueness of the q-most geodesic at every vertex of every `M̂_{τ_k}`
-(`ae_existsUnique_reach`), and at the vertices `x_k`, `y_k`, `z_k` (`ae_existsUnique_xk`, `_yk`, `_zk`).
--/
-
 @[expose] public section
 
 noncomputable section

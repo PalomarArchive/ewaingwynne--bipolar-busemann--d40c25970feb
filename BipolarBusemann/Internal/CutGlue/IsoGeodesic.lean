@@ -9,15 +9,6 @@ public import BipolarBusemann.Frozen.Geodesic.IsXDPGeodesic
 public import BipolarBusemann.Frozen.Geodesic.IsLeftmostGeodesic
 public import BipolarBusemann.Frozen.Geodesic.IsRightmostGeodesic
 
-/-!
-# `DIso` transport of distances and geodesics (packet CG0, part 3)
-
-* `CutGlue.vtxPrefunctor h : MapVertex M ⥤q MapVertex M'`, the quiver isomorphism of vertex
-  quivers induced by `h : DIso M M'`;
-* `CutGlue.dist_vtxEquiv`: `X.dist (vtxEquiv h a) (vtxEquiv h b) = X.dist a b`;
-* `CutGlue.isXDPGeodesic_iff`, `isLeftmostGeodesic_iff`, `isRightmostGeodesic_iff`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -24,8 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The transport of a rooted flagged rotation system along a bijection of the dart sets.  Source:
-`paper.txt:L927`. -/
 def RFMapOn.map {D D' : Type} [Fintype D] [DecidableEq D] [Fintype D'] [DecidableEq D']
     (A : RFMapOn D) (e : D ≃ D') : RFMapOn D' where
   edgeInv := Equiv.permCongr e A.edgeInv

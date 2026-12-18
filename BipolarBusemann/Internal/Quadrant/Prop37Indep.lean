@@ -9,15 +9,6 @@ public import BipolarBusemann.Frozen.Anchors.lemma_2_19_leftmost
 public import BipolarBusemann.Frozen.Anchors.lemma_2_19_rightmost
 public import BipolarBusemann.Frozen.Anchors.exists_unique_quadrantLaw
 
-/-!
-# Prop 3.7, step 7: conditional independence of the two sides of the past map (packet G5; S37.5)
-
-* `Msum W s`: the unnormalised Boltzmann mass of a set of classes of `M_{ℓ,r}`; `lawMLR_apply`.
-* `ratio_of_cond`: Lemma 2.19 (a statement about conditional measures) in the product form
-  `M(E ∩ L ∩ R) · M(E) = M(E ∩ L) · M(E ∩ R)`.
-* `massMLR_ne_top`: `C_{ℓ,r} < ∞`, from the disjointness of the past events (`pastN_le_one`).
--/
-
 @[expose] public section
 
 noncomputable section
@@ -90,7 +81,6 @@ theorem ratio_of_cond (W : Weights) {ℓ r : ℕ} (hK0 : W.massMLR ℓ r ≠ 0) 
       _ = D * (D⁻¹ * Msum W (E ∩ LA) * (D⁻¹ * Msum W (E ∩ RB))) * D := by rw [h]
       _ = (D⁻¹ * D) * (D⁻¹ * D) * (Msum W (E ∩ LA) * Msum W (E ∩ RB)) := by ring
       _ = _ := by rw [hDD]; simp
-
 
 theorem massMLR_le_one (W : Weights) {ℓ r : ℕ} (hℓ : 1 ≤ ℓ) (hr : 1 ≤ r) :
     W.massMLR ℓ r ≤ 1 := by

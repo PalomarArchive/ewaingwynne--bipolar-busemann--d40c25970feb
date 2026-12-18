@@ -7,19 +7,6 @@ public import BipolarBusemann.Frozen.Maps.DIso
 public import BipolarBusemann.Internal.CutGlue.IsoBasic
 public import BipolarBusemann.Internal.CutGlue.RestrictFirstReturn
 
-/-!
-# Existence and uniqueness of restrictions (packet CG4, part 2)
-
-For an `edgeInv`-closed dart set `S` of a map `M` without missing edges, the first return of the
-rotation to `S` defines a map `restrictMap M S` on `Nat.card S` darts, and it satisfies the frozen
-`IsRestriction` with `Set.range ι = S`.  Conversely two restrictions with the same range and the
-same marked face (a common dart lying on both external faces) are `DIso`.
-
-* `exists_restriction`: existence, with the marked dart prescribed.
-* `restriction_diso`: uniqueness up to `DIso`; the class of a restriction depends only on `S` and the
-  marked face (the form needed for uniqueness of the parts in CG6).
--/
-
 @[expose] public section
 
 noncomputable section

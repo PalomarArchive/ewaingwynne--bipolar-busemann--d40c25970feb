@@ -8,17 +8,6 @@ public import BipolarBusemann.Frozen.Infinite.xk
 public import BipolarBusemann.Frozen.Infinite.leftVtxHalf
 public import BipolarBusemann.Internal.Quadrant.InfGeodLink
 
-/-!
-# Comparison of `M_{0,∞}` and `M̂_{n,∞}` (packet C3a), part 3: the start vertices
-
-`HatVtx ξ n v`: the vertex id `v` of `M_{0,∞}` is the image under `hatToHalf0` of a vertex of `M(ẑ)` reachable
-from the root of `M̂_{n,∞}`.  It holds for
-
-* `x_k` at `n = τ_k` (`hatVtx_xk`);
-* `y_k`, `k ≥ 0`, at `n = 0` (`hatVtx_yVtx`);
-* `z_k`, `k ≥ 0`, at `n = τ_{-1}` (`hatVtx_zVtx`).
--/
-
 @[expose] public section
 
 noncomputable section

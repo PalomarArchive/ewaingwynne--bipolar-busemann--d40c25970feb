@@ -7,15 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37BallStab
 public import BipolarBusemann.Internal.CutGlue.RestrictFirstReturn
 
-/-!
-# Prop 3.7, restrictions of a stage exist (packet G6b; G3)
-
-`exists_ksub`: for a reachable state `s`, an edge set `D` and a dart `r0` of an edge of `D`, there is a
-finite rooted flagged rotation system which is the restriction of `s` to `D` rooted at `r0` (a
-`KSub` witness).  Construction: the first-return permutation (`CutGlue.retPerm`) of the rotation of
-`kRF s` to the darts of `D`.
--/
-
 @[expose] public section
 
 noncomputable section

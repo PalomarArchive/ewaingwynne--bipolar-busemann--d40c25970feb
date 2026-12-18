@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.SideSets
 public import BipolarBusemann.Internal.Maps.FaceShape
 
-/-!
-# The side colouring along the faces and around the vertices (packet CG5, part 1)
-
-Let `M` be bipolar with source `s` and sink `t`, `P` a simple source-sink path and `side` the planar
-side colouring of `side_coloring` (`IsSideColouring`).  We bundle the data as `CutSetup` and prove:
-
-* `mem_sideDarts_iff`: `SideDarts M P c = {d | side d = c ∨ side (α d) = c}`;
-* `side_faceSucc`: `side (φ d) = side d` unless `d` ends at a pole;
-* `side_rot`, `side_eq_of_not_onPath`: around a vertex that is not on `P`, the colouring is constant.
--/
-
 @[expose] public section
 
 noncomputable section

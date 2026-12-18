@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.QIsQ
 
-/-!
-# Invariant I9, main theorem (packet K4a)
-
-`isQ_kmapQ`: for a good state with `QExtra`, `kmapQ s` satisfies `QMap.IsQ`; `isQ_kmapQ_runSteps` is the
-invariant along runs of the procedure.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

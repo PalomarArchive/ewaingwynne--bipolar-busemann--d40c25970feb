@@ -6,12 +6,6 @@ public import BipolarBusemann.Internal.Quadrant.StructureCutProp
 public import BipolarBusemann.Internal.Quadrant.StructureBeadReach
 public import BipolarBusemann.Internal.Quadrant.BeadAssemble
 
-/-!
-# The bead chain satisfies the `RestrictLink` hypotheses (packet G3, S36.7)
-
-Part 1 of the link: the dart-path form of the cut property (`dartPath_cut`).
--/
-
 @[expose] public section
 
 noncomputable section

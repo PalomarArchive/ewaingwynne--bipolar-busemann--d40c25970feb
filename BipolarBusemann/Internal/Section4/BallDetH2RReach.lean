@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH2RIdent
 
-/-!
-# `h2`: reach of the shared chain inside the pieces (packet H2-rest, gap 4 tools, abstract form)
-
-* `SideReachId.next_rev`: if `y` is in the radius-`j` reach of a restriction and `y` is the first return of the
-  dart `d` of the restriction, then `d` is in the radius-`j` reach (orbits are the finite rotation cycles of the
-  stage).
-* `chain_reach`: along a chain of shared edges (as in `chain_ident`) the forward dart of `e i` is in the radius-`i`
-  reach of both pieces and its reverse dart in the radius-`(i+1)` reach.  Hence the chain `e 0, …, e I` lies in the
-  radius-`(I+1)` reach.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

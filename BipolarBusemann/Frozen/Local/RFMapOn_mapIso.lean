@@ -26,7 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The isomorphism `A ≅ A.map e`.  Source: `paper.txt:L927`. -/
 def RFMapOn.mapIso {D D' : Type} [Fintype D] [DecidableEq D] [Fintype D'] [DecidableEq D']
     (A : RFMapOn D) (e : D ≃ D') : RFIso A (A.map e) where
   e := e

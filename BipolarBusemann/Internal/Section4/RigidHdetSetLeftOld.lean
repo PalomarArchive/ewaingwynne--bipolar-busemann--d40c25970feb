@@ -3,24 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidHdetSetLeft
 
-/-!
-# `BallDet` set identifications, part 12: the left side at `τ_k`, `k ≥ 0` (packet BD-S, clause 1, conditional)
-
-Setting of `CompareBase`: `ζ' = shiftSeq ξ n`, `ẑ = Zhat ζ'`, `ζ₀ = shiftSeq ξ 0`, `ι = hatEdgeId ξ n`, `n = τ_k = η_k`, `k ≥ 0`.
-
-For `k ≥ 0` the left faces of `ι ∘ q` are the old faces, the faces of `M̂'_{n,∞}` and the images of the left faces of
-`q` in `M(ẑ)`.  What is proved here: the inclusions `PrimeFace ⊆ left` and `ι (left faces of q) ⊆ left`
-(`prime_mem_leftFaces`, `leftFaces_image`, valid for every `n`), and the converse inclusion
-`leftFaces_old_prime_hat_of`, **conditional** on the two interface facts
-
-* `hOldNew`: a new face on the left of a left face's neighbour across an edge off `ι ∘ q`, adjacent to an old face,
-  is a face of `M̂'` or the image of a left face of `q`;
-* the old faces are left faces (`hOldL`), used only for the converse inclusion in
-  `sideEdges_left_old_prime_hat_of`.
-
-Both are statements about the interface of `M_{0,n}` and `M_{n,∞}` (the old upper-left list `T.UL`).
--/
-
 @[expose] public section
 
 noncomputable section

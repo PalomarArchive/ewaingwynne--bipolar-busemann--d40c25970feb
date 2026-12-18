@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.InfGeodFrame
 
-/-!
-# Gluing finite geodesics into an infinite geodesic (packet G4, part 4, step S36.8)
-
-`IsBeadGeod ζ X x E`: the edge-id list `E` is that of an XDP geodesic of a bead map from a vertex of id `x`.
-`isInfGeodesicHP_of_beadGeod`: a function `p : ℕ → ℕ` all of whose initial segments are such lists is an
-infinite XDP geodesic of the quadrant map.  `exists_inf_of_frames` builds `p` from the frames of a base.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -24,9 +16,6 @@ open BipolarBusemann BipolarBusemann.FinGeod BipolarBusemann.CutGlue
 
 variable {ζ : ℕ → Step}
 
-/-- The intended reading of the frozen `IsInfGeodesic`: the same clauses, with the XDP distance taken in
-the quiver `HalfPlane ζ` (in the frozen definition the instance resolves to the preorder quiver on `ℕ`, see
-the report of packet G4; `IsInfGeodesic` is unsatisfiable as frozen). -/
 def IsInfGeodesicHP (X : XDPKind) (ζ : ℕ → Step) (x : ℕ) (p : ℕ → ℕ) : Prop :=
   edgeEnd ζ (p 0) false = some x ∧
   (∀ i, IsActiveEdge ζ (p i) ∧ edgeEnd ζ (p i) true = edgeEnd ζ (p (i + 1)) false) ∧

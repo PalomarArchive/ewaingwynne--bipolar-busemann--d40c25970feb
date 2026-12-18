@@ -23,12 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The face type of the face through the dart `d`: the pair (number of backward darts, number of
-forward darts) on its `faceSucc`-cycle, i.e. `(a, b)` = (length of the left boundary path, length of
-the right boundary path) (S1 convention 2; `paper.txt:L176-181`).  CORRECT ONLY on maps without
-missing edges (both darts of a missing edge are non-tail), which is the hypothesis `_hM` (the argument is
-the fence and is not used in the body); it is used only through `faceCount` on bipolar maps.  Faces of stage
-maps of the KMSW procedure use `KState.faceTypes`. -/
 def faceType {N : ℕ} (M : DirectedMapWithMissing (Fin N)) (_hM : ∀ d, ¬ M.missing d) (d : Fin N) : ℕ × ℕ :=
   (Nat.card {e : Fin N // M.toCombinatorialMap.faceSucc.SameCycle d e ∧ ¬ M.tail e},
    Nat.card {e : Fin N // M.toCombinatorialMap.faceSucc.SameCycle d e ∧ M.tail e})

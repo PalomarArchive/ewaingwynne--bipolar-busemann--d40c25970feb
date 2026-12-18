@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.CoalHelpQuad
 
-/-!
-# Deterministic helpers for coalescence (packet B8a-1), part 4: the suffix property
-
-`qmost_suffix_quad`: in a quadrant map with `BeadGood ζ`, a suffix `p (i + ·)` of the q-most geodesic `p`
-from `x` is the q-most geodesic from the vertex `y` at which it starts.
-
-Proof.  The glued geodesic of a base of `x` is q-most (`isQMostHP_of_prefix`), hence equal to `p` (uniqueness,
-Lemma 3.6).  In a frame `F1` of this base at a late cut, the vertex `y` is the tail of the `i`-th dart of
-the geodesic of `F1`; with the extension `Lx ++ (F1.g.take i)` it gives a base `suffixBase` of `y`.  At every
-later cut the frame `Fy` of that base has geodesic the suffix `F2.g.drop i` of the geodesic of the frame
-`F2` of the original base (`barGeod_drop`).  The argument that the glued geodesic of a base is q-most then
-applies verbatim to the suffix, with the frames `Fy`.
--/
-
 @[expose] public section
 
 noncomputable section

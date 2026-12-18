@@ -7,13 +7,6 @@ public import BipolarBusemann.Frozen.Infinite.RightFacesPlane
 public import BipolarBusemann.Frozen.Infinite.FaceAdjPlane
 public import BipolarBusemann.Internal.LocalLimit.ExhaustMain
 
-/-!
-# Lemma 2.13, submap: (F1) and (F2) (packet IN6)
-
-`LeftFacesPlane ξ (pathTimes ξ n) = {j | n < j ∧ ξ j ≠ east}` and
-`RightFacesPlane ξ (pathTimes ξ n) = {j | j ≤ n ∧ ξ j ≠ east}`, on `OscZ ξ`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

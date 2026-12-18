@@ -9,21 +9,6 @@ public import BipolarBusemann.Frozen.Infinite.xk
 public import BipolarBusemann.Frozen.Infinite.shiftSeq
 public import BipolarBusemann.Frozen.Busemann.BusemannAlong
 
-/-!
-# `prop_1_8_i`, `prop_1_8_ii` (packet T6bQ), part 6: the mirror coupling and the conditional conclusions
-
-The coupling is `ξ ↦ (Ẑ(shiftSeq ξ τ₁(ξ)), η = Ψ ξ)` on `(ℤ → Step, W.lawZ)`; `η` has law `W.dual.lawZ`
-(`coup_law`) and `Ẑ(shiftSeq ξ τ₁)` has the law of `Ẑ(shiftSeq ξ 0)` (strong Markov, `law_hat_tau`).
-
-* `qm_bus_ae`: almost surely, the Busemann function along the left boundary of the quadrant map `M̂_{τ₁,∞}(ξ)`
-  is `j ↦ X(j+1) - X(1)` where `X = busLim` is the Busemann function of `M_{0,∞}(Ψ ξ)` along `{x_k}`
-  (`thm_1_6` for `W.dual`).  This is the quiver-level content of the coupling (`qm_bus_det`).
-* `qm_law`: the law of the increments of `Y` under `W.lawZ` is the law of the shifted increments of `X` under
-  `W.dual.lawZ`.
-* `prop_1_8_i_of_thm17`, `prop_1_8_ii_of_thm17`: the conclusions of `prop_1_8_i`, `prop_1_8_ii`, conditional on
-  `thm_1_7_i`, `thm_1_7_ii` at `W.dual` (stated as hypotheses; those anchors are not imported).
--/
-
 @[expose] public section
 
 noncomputable section

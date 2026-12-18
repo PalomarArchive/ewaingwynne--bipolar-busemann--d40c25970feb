@@ -5,20 +5,6 @@ public import BipolarBusemann.Internal.Section4.RigidHdetSetFace
 public import BipolarBusemann.Internal.Section4.RigidHdetSetQuad
 public import BipolarBusemann.Internal.Section4.RigidHdetSetStub
 
-/-!
-# `BallDet` set identifications, part 4: the right side at `τ_k`, `k ≤ 0` (packet BD-S, clause 3)
-
-Setting of `CompareBase`: `ẑ = Zhat (shiftSeq ξ n)`, `ζ₀ = shiftSeq ξ 0`, `ι = hatEdgeId ξ n`, `n = τ_k`, `k ≤ 0`
-(a west time: `UL (M_{0,n}) = [λ_n]`).
-
-* `rightFaces_old_or_hat`: every right face of `ι ∘ q` in `M_{0,∞}` is an old face or the image of a right face
-  of `q` in `M(ẑ)`.
-* `oldFace_mem_rightFaces`: every old face is a right face of `ι ∘ q`.
-* `sideEdges_right_old_hat_of`: **conditional helper** (hypothesis: the west-time structure `hW`, proved in
-  `west_UL`).  The identification (S3)
-  `SideEdgesHalf ζ₀ (ι '' range q) false = {e | e < |E(M_{0,n})|} ∪ ι '' SideEdgesHalf ẑ (range q) false`.
--/
-
 @[expose] public section
 
 noncomputable section

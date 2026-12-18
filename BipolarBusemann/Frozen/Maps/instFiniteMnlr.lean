@@ -28,7 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The class types `M_{n,ℓ,r}` are finite.  Source: `paper.txt:L183-185`. -/
 instance instFiniteMnlr (n ℓ r : ℕ) : Finite (Mnlr n ℓ r) := by
   have : Finite (Rep n ℓ r) := Subtype.finite
   exact Quotient.finite _

@@ -4,20 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.QEmb
 public import BipolarBusemann.Internal.Section4.BR2QRestr
 
-/-!
-# Vertex-preserving path lifting through quiver embeddings (packet B6b)
-
-Generic lemmas for the transfer of "every path from `a` to a far vertex visits `c`" statements:
-
-* `QEmb.mem_mapPath_vertices`: the vertices of the image of a path are the images of its vertices;
-* `QEmb.lift_path_mem`: a path from `e.f a` lifts to a path from `a` whose vertices map into the vertices
-  of the original path;
-* `RestrQ.lift_path_mem`: a path of `V` from a point of an out-closed set lifts to the restriction, with
-  the same vertices.
-
-Every carrier is named explicitly (ERRATA R6).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

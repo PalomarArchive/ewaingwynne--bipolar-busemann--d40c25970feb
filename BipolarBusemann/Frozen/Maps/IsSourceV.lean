@@ -23,7 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- A vertex with no incoming present edge: a source (`paper.txt:L102-108`, `paper.txt:L558-559`). -/
 def IsSourceV {N : ℕ} (M : DirectedMapWithMissing (Fin N)) (v : MapVertex M) : Prop :=
   ¬ ∃ u, M.directedStep u v
 

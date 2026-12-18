@@ -24,7 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The discrete σ-algebra on the finite class type `M_{n,ℓ,r}`.  Source: `paper.txt:L183-185`. -/
 instance instMeasurableSpaceMnlr (n ℓ r : ℕ) : MeasurableSpace (Mnlr n ℓ r) := ⊤
 
 end BipolarBusemann

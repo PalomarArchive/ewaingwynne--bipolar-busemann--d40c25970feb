@@ -3,12 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.Straddle
 
-/-!
-# Lemma 2.13, submap: conjuncts (F5) and (F6) (packet IN6)
-
-`β^L_n` has times `< n` and `β^R_n` times `> n`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

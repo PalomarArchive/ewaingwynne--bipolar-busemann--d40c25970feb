@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BdDictFinal2
 public import BipolarBusemann.Internal.Quadrant.Prop37BallStab6
 
-/-!
-# Lemma 4.5, the q-most geodesic of `M_{0,∞}` from `x_k` is the image of the quadrant one (packet B9a)
-
-* `qGeodFrom_eq_some_of_unique`: `qGeodFrom` is `some p` when `p` is the unique q-most geodesic.
-* `ae_qGeod_hat`: almost surely, for every `k` and `n = τ_k`, `P^q_{x_k} = ι ∘ P̂` where `P̂` is the q-most
-  geodesic of the quadrant map `M(Ẑ)` from its root and `ι = hatEdgeId ξ n`.
--/
-
 @[expose] public section
 
 noncomputable section

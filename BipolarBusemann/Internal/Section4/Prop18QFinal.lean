@@ -5,18 +5,6 @@ public import BipolarBusemann.Internal.Section4.Prop18QMain
 public import BipolarBusemann.Frozen.Walk.Weights_dual
 public import BipolarBusemann.Frozen.Infinite.zVtx
 
-/-!
-# `prop_1_8_i`, `prop_1_8_ii` (packet T6bQ), part 7: equality of laws and the conditional conclusions
-
-`qm_law`: for a measurable-or-not `Y` that is almost surely the Busemann function along `{y_k}`, the law (under
-`W.lawZ`) of the increments `Y(k) - Y(k-1)`, `k ≥ 1`, is the law (under `W.dual.lawZ`) of the increments
-`X(k+1) - X(k)`, `k ≥ 1`, of the Busemann function `X = busLim` of `M_{0,∞}` along `{x_k}`.
-
-`prop_1_8_i_of_thm17`, `prop_1_8_ii_of_thm17`: the conclusions of the frozen anchors `prop_1_8_i`,
-`prop_1_8_ii`, with the statements of `thm_1_7_i`, `thm_1_7_ii` at `W.dual` as hypotheses (conditional
-helpers: the anchors `thm_1_7_i/ii` are not imported).
--/
-
 @[expose] public section
 
 noncomputable section

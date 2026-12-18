@@ -17,16 +17,6 @@ public import BipolarBusemann.Frozen.Geodesic.rightPartOfRightmost_opt
 public import BipolarBusemann.Frozen.Geodesic.geodLen_opt
 public import BipolarBusemann.Frozen.Maps.MAll
 
-/-!
-# The mirror exchanges the parts of the leftmost and rightmost geodesics (packet CG12, part 3)
-
-* `isRestriction_mirror`: the mirror of a restriction is a restriction of the mirror;
-* `mirrorAll : MAll → MAll`, an involution;
-* `PartOf`: the common shape of the four part predicates `IsLeftPart`, `IsRightPart`,
-  `IsLeftPartOfRightmost`, `IsRightPartOfRightmost`; `partOf_mirror_iff`;
-* `leftPartOfRightmost?_mirrorClass`, `rightPartOfRightmost?_mirrorClass`, `geodLen?_mirrorClass`.
--/
-
 @[expose] public section
 
 noncomputable section

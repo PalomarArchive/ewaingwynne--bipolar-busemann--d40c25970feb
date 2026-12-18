@@ -27,9 +27,7 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 namespace BipolarBusemann
 
 open Classical in
-/-- The radius-`r` stub ball of a rooted flagged map (AUTO-6, `paper.txt:L927`, [BG25, Def. 3.8]): the darts
-`A.Keep r`, with the same `edgeInv`, flags and root; the rotation is that of `A` on the darts at vertices within
-distance `r` (this set is invariant under `rot`) and the identity on the stubs (far ends of edges). -/
+
 def RFMapOn.ball {D : Type} [Fintype D] [DecidableEq D] (A : RFMapOn D) (r : ℕ) :
     RFMapOn {d // d ∈ A.Keep r} :=
   have hreach : ∀ (s : ℕ) (d : D), d ∈ A.Reach s ↔ A.rot d ∈ A.Reach s := by

@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RecoverMain
 public import BipolarBusemann.Internal.Section4.Prop41LawMain
 
-/-!
-# Half-plane recovery (packet W1): the almost sure statements
-
-* `ae_phiHalf_ballOfHalf`: for every quadrant law `μ` started at `0`, `μ`-a.s. `Φ̂ (ballOfHalf ζ) = ζ`;
-* `ae_phiHalf_hatMap`: `W.lawZ`-a.s. `Φ̂ (hatMap (shiftSeq ξ 0)) = Ẑ (shiftSeq ξ 0)`, by BR2
-  (`lemma413_BR2_ae_all`).
--/
-
 @[expose] public section
 
 noncomputable section

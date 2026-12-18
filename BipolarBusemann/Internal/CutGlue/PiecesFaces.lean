@@ -4,18 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.PiecesSide
 public import BipolarBusemann.Internal.CutGlue.RestrictLemmas
 
-/-!
-# Counting faces of the cut pieces (packet CG5, part 2)
-
-For a restriction `M'` of `M` to the closed side `SideDarts M P c`:
-
-* the inner darts of colour `c` keep their `φ`-cycle (`restr_faceSucc_din`);
-* `numFaces M = 1 + F_true + F_false`, where `F_c` is the number of `φ`-cycles of inner darts of
-  colour `c` (`numFaces_eq`);
-* `numFaces M' = F_c + c'` where `c'` is the number of `φ'`-cycles that contain no inner dart of
-  colour `c` (`numFaces_restrict`).
--/
-
 @[expose] public section
 
 noncomputable section

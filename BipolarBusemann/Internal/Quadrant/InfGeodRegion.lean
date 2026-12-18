@@ -6,18 +6,6 @@ public import BipolarBusemann.Internal.Quadrant.FinGeodSym
 public import BipolarBusemann.Internal.CutGlue.SideSets
 public import BipolarBusemann.Internal.Maps.FaceShape
 
-/-!
-# The finite region between a geodesic and the barrier, as a face-reachability set (packet G4b, part 1)
-
-For a bipolar map `M`, dart lists `Lx`, `g`, `R` with `Lx ++ g` and `Lx ++ R` simple source-sink paths and
-`g` in the closed left side of `Lx ++ R`, the faces of `M` that lie right of `Lx ++ g` and left of `Lx ++ R`
-(G3's `BarrierRegion`) are exactly the faces `RegionFaces M g R` reachable by dual adjacency from the right
-faces of the darts of `g` that are not darts of `R`, never crossing a dart of `g ∪ R` and never entering
-the external face (the finite shape of the frozen `BetweenFacesHalf`).  `region_iff` is the translation
-of `BarrierRegion` to this form, away from `Lx`.  The hard direction (`strip_connected`) is an application
-of `lconn_core_right`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -5,14 +5,6 @@ public import BipolarBusemann.Internal.KMSW.PeelR8
 public import BipolarBusemann.Internal.KMSW.PeelGlue
 public import BipolarBusemann.Internal.KMSW.GluePresent
 
-/-!
-# `glue ∘ peel`: the dart bijection (packet K5c, part 9)
-
-For a well-formed plan whose deleted edges are `remE` (`n` of them, `n = |remE|`), the glued map
-`glue (mkMap h) _ t` has dart type `Kept ⊕ Fin (2 n)` (when `glueN = n`), and `keptEquiv` is the explicit
-bijection with `D`: the `j`-th new dart is `remE[j/2]` (`j` even) or its reverse (`j` odd).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

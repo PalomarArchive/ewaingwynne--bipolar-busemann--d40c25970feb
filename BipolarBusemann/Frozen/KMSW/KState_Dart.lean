@@ -25,7 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The darts `{d : d < 2|E|}` of the map of a state.  Source: `paper.txt:L604-679`. -/
 def KState.Dart (s : KState) : Type := {d : ℕ // d < 2 * s.E.length}
 
 end BipolarBusemann

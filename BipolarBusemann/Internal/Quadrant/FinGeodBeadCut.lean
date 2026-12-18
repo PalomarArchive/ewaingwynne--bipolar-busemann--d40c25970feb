@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.FinGeodBeadVtx
 public import BipolarBusemann.Internal.Quadrant.BeadLinkChain
 
-/-!
-# The cut property for the dart paths of a bead (packet G3, part 5f)
-
-For a map `M` that is `KIso` to a stage `m2` and a cut time `m1 + 1` (`A ∩ B`) with `m1 ≤ m2`, every
-directed dart path of `M` from a vertex with id `< (stageN ζ m1).nv` either stays among such vertices
-or passes the cut vertex `c = λ̂_{m1+1}^-`: it splits at a vertex with id `c`
-(`dartPath_cut`).  This is the dart-path form of `path_visits_cut`.
--/
-
 @[expose] public section
 
 noncomputable section

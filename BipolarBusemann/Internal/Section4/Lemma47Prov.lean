@@ -6,20 +6,6 @@ public import BipolarBusemann.Internal.Section4.Lemma45Done2
 public import BipolarBusemann.Internal.Section4.RigidCoreDoneMain
 public import BipolarBusemann.Internal.Section4.SliceOuterLate
 
-/-!
-# Lemma 4.7: assembly (packet H1B-F; `review/plans/chain47-interface.md` §6, B9b)
-
-`lemma_4_7_main`: the statement of the frozen anchor `lemma_4_7`, from
-* `ae_sliceG_isSome` (all slices are defined almost surely),
-* `slices_determined` (the slices on the two sides of `P_m` are measurable functions `ΦL d`, `ΦR d` of the two
-  sides `qSideMap … m`),
-* `lemma45` (the two sides are independent; the right sides for `k ≥ 0` and the left sides for `k ≤ 0` are
-  identically distributed).
-
-Independence of the family: `iIndepFun_of_indepFun_int_cuts` (DLQG1): for each cut `m` the slices `G_j`, `j ≤ m`,
-are a function of the left side of `P_m` and the slices `G_j`, `j ≥ m + 1`, of the right side.
--/
-
 @[expose] public section
 
 noncomputable section

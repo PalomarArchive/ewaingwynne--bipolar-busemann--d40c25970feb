@@ -27,8 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The present incoming darts (reverse darts of present edges) at the vertex id `v`.  Source:
-`paper.txt:L316-333`. -/
 def KState.inDarts (s : KState) (v : ℕ) : List ℕ :=
   (List.range (2 * s.E.length)).filter fun d => s.presentBwd d && s.dartVtx d == some v
 

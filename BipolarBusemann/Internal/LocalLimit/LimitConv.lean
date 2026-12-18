@@ -9,16 +9,6 @@ public import BipolarBusemann.Internal.LocalLimit.WindowStep
 public import BipolarBusemann.Internal.LocalLimit.ExhaustMain
 public import BipolarBusemann.Internal.LocalLimit.LimitCompat
 
-/-!
-# Convergence of the cylinder probabilities (packet LL-B5, deliverable 3, part 3)
-
-For fixed `r'` and a ball class `c0`, along an admissible sequence `n k`,
-`lawMnRooted (n k) ℓ r {x | x.ball r' = c0} → μ {x | x.ball r' = c0}`, where `μ` is any measure
-satisfying `W.IsPlaneLaw`.  The proof combines the finite law as a uniform-edge walk law
-(`lawMnRooted_eq_cond`), Lemma DC (iii) (`abs_avg_sub_pSet_le`), LOC-2 in total variation
-(`abs_pSet_sub_le`), and Lemma DC (ii) with `P(G_{K,r'}) → 1`.
--/
-
 @[expose] public section
 
 noncomputable section

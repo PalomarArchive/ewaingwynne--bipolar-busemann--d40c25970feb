@@ -4,21 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Thm16Fin
 public import BipolarBusemann.Internal.Section4.Thm16East
 
-/-!
-# `thm_1_6`: the Busemann increments are independent of the admissible sequence (packet B7, S16.3-S16.4)
-
-Almost surely, for every family `u` of vertices of `H0 = HalfPlane (shiftSeq ξ 0)` with `xk (shiftSeq ξ 0) k = some (u k)`
-and every `k, k' : ℤ`, there is an integer `c` such that, for *every* admissible sequence `w` (`K = ℤ`), for all large `j`
-both distances `XDP(u_{k'}, w_j)` and `XDP(u_k, w_j)` are finite and differ by `c`
-(`ae_busemann_const`).  The constant is `XDP(x_{k'}, z) - XDP(x_k, z)` for a common cut vertex `z = v_0` of
-`common_cuts` (S16.1-S16.2), because every path from `x_l` to `w_j` visits `z` for `j` large (the avoiding set is finite and `w`
-is injective) and the distances are additive at `z`.
-
-Consequences, all distances in the named carrier `HalfPlane (shiftSeq ξ 0)`:
-* `ae_isBusemann_exists`: `IsBusemann` is non-vacuous: there is a Busemann function of `u`;
-* `isBusemann_unique`: it is unique, given one admissible sequence (`ae_east_admissible`, S16.5).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -5,22 +5,6 @@ public import BipolarBusemann.Internal.Section4.RigidTkSliceMap
 public import BipolarBusemann.Internal.Section4.Lemma412Mirror
 public import BipolarBusemann.Internal.Transport.MirrorBall
 
-/-!
-# `HTransportQuad` (packet T6bF-2), part T1: mirror transport of finite stage restrictions
-
-The mirror analogue of `RigidTkSlice.ksubDM_transport` (the `RestrPartIso` of the rigidity toolkit), for the
-class transport of finite slices under an orientation-reversing partial isomorphism (risk R-slice).
-
-* `ksubDM_transport_mirror`: a finite restriction `KSubDM s E ∅ o M` of a stage `s`, with the edge set `E` inside the
-  side `D0`, is carried by a partial isomorphism `PartIso A.mirror A' R ι` of the (witness) side maps to a finite
-  restriction `KSubDM s' E' ∅ (o' ^^^ 1) M.mirror` of the stage `s'` (the mirror inverts the rotation, and keeps
-  `edgeInv`, `missing` and `tail`; the marked outer dart is replaced by its opposite `o' ^^^ 1`, as in
-  `DirectedMapWithMissing.mirror`);
-* `ksubDM_iff_of_mirrorRestrPartIso`: the two-sided form;
-* `ofRel_ksubDM_mirror_congr`: the class form: the class of the eventual finite restrictions of `ζ'` to `E'` rooted
-  at `o' ^^^ 1` is the `MapWM.mirror` of the class for `ζ`, `E`, `o`.
--/
-
 @[expose] public section
 
 noncomputable section

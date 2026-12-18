@@ -23,14 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- An isomorphism of finite directed maps with missing edges (Definitions 2.1 and 2.2 together
-with the conventions of S1-P3): a bijection of darts commuting with the edge involution and the
-rotation (hence orientation preserving), preserving the `missing` flag and the orientation (`tail`
-darts), and mapping the external face onto the external face.  `outer` compares FACES (the marked
-dart of the carrier is irrelevant): `e` maps the `faceSucc`-orbit of the marked dart of `M` onto the
-orbit of the marked dart of `M'`.  Isomorphism classes of maps with `n` edges are the maps of the
-paper up to orientation-preserving homeomorphism of the plane preserving edge orientations
-(`paper.txt:L82`, `paper.txt:L102-110`, `paper.txt:L547-556`). -/
 structure DIso {N N' : ℕ} (M : DirectedMapWithMissing (Fin N)) (M' : DirectedMapWithMissing (Fin N')) where
   e : Fin N ≃ Fin N'
   edgeInv : ∀ d, e (M.edgeInv d) = M'.edgeInv (e d)

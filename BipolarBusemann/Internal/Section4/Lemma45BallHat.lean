@@ -6,19 +6,6 @@ public import BipolarBusemann.Internal.Section4.Lemma45SideMatch
 public import BipolarBusemann.Internal.Section4.Lemma45SideGeod
 public import BipolarBusemann.Internal.Section4.BdLeakMain
 
-/-!
-# Lemma 4.5, restrictions of `M_{0,∞}` to edge sets of the quadrant `M̂_{n,∞}` (packet B9A-REST, (B))
-
-* `ballOfSub_hat_canon` ((B) part 1): for `ζ` with `L`, `R` unbounded below and `Ẑ = Zhat ζ` a good quadrant
-  walk, the ball limit of the restriction of `M(ζ)` to the canonical image `λ̂_i ↦ λ_{jdict ζ i}` of a set `D̂`
-  of edges of `M(Ẑ)`, rooted at the image of an edge of `D̂` starting at the source, is the ball limit of the
-  restriction of `M(Ẑ)` to `D̂`.  The stage match with the canonical identification (`canonQ_all`) is used at
-  the times `k` with `nS ζ k` a cut time of `Ẑ`: at a cut time every edge of the stage of `Ẑ` is active, so
-  the identification is canonical on all of them.
-* `ballOfSub_hat_half0`: the same for `M_{0,∞}` and `hatEdgeId ξ n` (with `ballOfSub_shift`).
-* `ae_ball_hat`: the almost sure statement (B) of `ae_qSide_right_eq_hat_of_sides_ball`, for both sides.
--/
-
 @[expose] public section
 
 noncomputable section

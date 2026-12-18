@@ -15,16 +15,6 @@ public import BipolarBusemann.Internal.Section4.Lemma412TMirrorBall
 public import BipolarBusemann.Frozen.Anchors.lemma_4_7
 public import BipolarBusemann.Frozen.Anchors.prop_3_7
 
-/-!
-# Packet S-1, part 1: generic measure-theoretic glue and the `SideMirror` statement
-
-* `SideMirror W xdp left` (verbatim from `review/plans/rest-interface.md`, S1): the shared planar class identity
-  (to be proved by the `SideMirror*` worker; here it is only a `Prop` used as a hypothesis).
-* `indepFun_of_sides` : independence of two functionals of the left / right sides of the quadrant geodesic.
-* `ae_shift0_of_tau1` : an a.s. identity of `Option MapWM`-valued functionals at the shift `τ₁` holds at the shift `0`;
-  `ae_shift0_of_tau1_int` is the `(ℕ → ℤ)`-valued version.
--/
-
 @[expose] public section
 
 noncomputable section

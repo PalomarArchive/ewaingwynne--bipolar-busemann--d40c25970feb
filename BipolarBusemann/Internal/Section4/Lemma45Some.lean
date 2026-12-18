@@ -6,15 +6,6 @@ public import BipolarBusemann.Internal.Section4.Lemma45SideGeod
 public import BipolarBusemann.Internal.Section4.CoalHelp
 public import BipolarBusemann.Internal.Section4.ContainTau
 
-/-!
-# Lemma 4.5, both sides of the q-most geodesic of `M_{0,∞}` are defined (packet B9A-REST, `hsome`)
-
-`ae_qSide_isSome`: almost surely, for every `k ∈ ℤ` and both sides, `qSideMap left X side (shiftSeq ξ 0) k` is
-`some _`.  The geodesic exists by `ae_qGeod_hat` (the transfer of the quadrant geodesic), and the ball limit of
-the restriction of `M_{0,∞}` to any edge set rooted at an edge of the set exists by `ballOfSub_spec_of_root`
-(every vertex is eventually frozen).
--/
-
 @[expose] public section
 
 noncomputable section

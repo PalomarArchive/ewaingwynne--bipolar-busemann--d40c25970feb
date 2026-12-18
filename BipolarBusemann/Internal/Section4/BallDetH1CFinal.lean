@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH1CMain
 
-/-!
-# `h1`: clause 1 (left side, `k ≥ 0`) of Lemma 4.5, pointwise: the determination (packet H1B-F)
-
-* `h1walk_nonvacuous`: almost surely, at every east time `η_k`, `k ≥ 1`, there is a most-left geodesic and the data
-  `H1Walk` holds.
-* `h1_of_good`: **the hypothesis `h1` of `lemma45_of_glue_h1` / `hdet_of_glue_loc`**, for the almost sure event
-  `H1Good left X`: for walks of the event with the same past up to `n = τ_k`, `k ≥ 0`, the same `hatMap'` and the same
-  `qSideMap` of `M(ẑ)`, the restrictions of `M_{0,∞}` to `OldEdges ∪ PrimeEdges ∪ ι '' closed left side of q` have
-  equal limits.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -5,18 +5,6 @@ public import BipolarBusemann.Internal.Section4.CoalMainX
 public import BipolarBusemann.Internal.Section4.Prop18YVtx
 public import BipolarBusemann.Frozen.Quadrant.qGeodY
 
-/-!
-# Coalescence of q-most geodesics (packet B8a-2), part 3: the vertices `y_k`
-
-All `y_k`, `k ≥ 0`, are vertices of `M̂_{0,∞}` (`hatVtx_yVtx`), reachable from `x_0` along the leftmost path
-`β_0^V`.  The cut vertices `hatCutVtx ξ 0 j` of `M̂_{0,∞}` (`path_visits_hatCut`) play the role of the common
-cut vertices of `ae_infGeodesic_visits_cut`, so two q-most geodesics from `y_k`, `y_{k'}` merge, using the
-suffix property and uniqueness at `n = 0`.
-
-* `ae_qmost_suffix_zero`: the suffix property of `M_{0,∞}` at `n = 0`;
-* `ae_qgeodY_coalesce`, `ae_qGeodY_isSome`, `ae_thetaY_spec`.
--/
-
 @[expose] public section
 
 noncomputable section

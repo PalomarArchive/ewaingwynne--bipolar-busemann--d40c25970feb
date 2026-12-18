@@ -7,20 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.InverseRange
 public import BipolarBusemann.Internal.CutGlue.PartsSome
 
-/-!
-# `cut ∘ glue = id` (packet CG9, part 2)
-
-For `A : Rep nA ℓ h` of class `ML` and `B : Rep nB h r` of class `MR` (for the extremal problem `X`),
-the left and right parts of the class of the glue `glueRep A B` are the classes of `A` and of `B`:
-
-* `leftPart_glueRep`: `leftPart? X ⟦glueRep A B⟧ = some ⟦A⟧`;
-* `rightPart_glueRep`: `rightPart? X ⟦glueRep A B⟧ = some ⟦B⟧`;
-* `geodLen_glueRep`: `geodLen? X ⟦glueRep A B⟧ = some h`.
-
-The leftmost geodesic of the glue is the seam (CG8), the closed left side of the seam is the image
-of the darts of `A` and the first return of the rotation to it is the rotation of `A` (CG7).
--/
-
 @[expose] public section
 
 noncomputable section

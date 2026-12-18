@@ -2,20 +2,6 @@ module
 
 public import BipolarBusemann.Internal.CutGlue.LConn
 
-/-!
-# Identification of the frozen sides with the arc closures (packet CG3, part 3)
-
-For a bipolar map `M` and a simple source-sink dart path `P`:
-
-* `leftFaces_eq`, `rightFaces_eq`: `LeftFaces M P` (resp. `RightFaces M P`) is the set of
-  `faceOf d` for the internal darts `d` of `Lset M P` (resp. `Rset M P`);
-* `sideDarts_true_eq`, `sideDarts_false_eq`: `SideDarts M P true = Lset ∪ α Lset`, and likewise
-  for `false` with `Rset`;
-* `sideDarts_union`: `S_L ∪ S_R` is everything; `sideDarts_inter`: `S_L ∩ S_R` is the seam
-  `P ∪ α P`;
-* `leftFaces_disjoint_rightFaces`: no face lies on both sides.
--/
-
 @[expose] public section
 
 noncomputable section

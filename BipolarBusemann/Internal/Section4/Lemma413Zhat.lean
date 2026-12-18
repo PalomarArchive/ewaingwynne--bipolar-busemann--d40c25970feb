@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma413Times
 
-/-!
-# Lemma 4.13 (packet B3): the concatenated walk `Ẑ` and the edge dictionary
-
-The walk `Ẑ` of (4.9) is the concatenation of the excursions
-`Z|[0, N_1^L - 1]`, `Z(· + N_k^R - 1) - Z(N_k^R - 1)|[0, N_k^L - N_k^R]` (`k ≥ 2`).  In terms of the
-increments `ζ i = Z(i+1) - Z(i)` the excursion `k` (0-indexed) uses the increments `ζ p` with
-`p ∈ [max 0 (N^R_k - 1), N^L_k - 1)`, i.e. the steps at times `N^R_k, …, N^L_k - 1` (the steps at times
-`1, …, N^L_0 - 1` for `k = 0`).  `Zhat ζ n` is the `n`-th increment of `Ẑ`, `ph ζ n` its index in `ζ`, and the
-edge dictionary is `jdict ζ i = ph ζ (i - 1) + 1` for `i ≥ 1` (`jdict ζ 0 = 0`): the `i`-th edge of
-`M(Ẑ)` is `λ_{jdict ζ i}`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

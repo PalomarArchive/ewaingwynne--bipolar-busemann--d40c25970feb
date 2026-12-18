@@ -6,19 +6,6 @@ public import BipolarBusemann.Internal.Section4.BR2QAe
 public import BipolarBusemann.Internal.Section4.QBusCut
 public import BipolarBusemann.Internal.Section4.Lemma42Edge
 
-/-!
-# `hlink`, part 2: reachability from the root (packet HL)
-
-Both sides of the side-edge dictionary characterise the edges reachable from the root `λ_n^-` (`ζ = shiftSeq ξ n`):
-
-* `hl_reach_of_s1c`: an `S_1`-created edge `λ_k` has its tail `λ_{n+k}^-` reachable from `λ_n^-` in the plane
-  (every vertex of the quadrant map `M(Ẑ)` is reachable from the source: `qb_reach_source`; the canonical dictionary
-  `canon_endId_iff` and the BH1 identification `quot_eq_iff_endId` carry the path to the plane);
-* `hl_hat_reach_s1v`: a vertex reachable from `λ_n^-` through edges of `M̂_{n,∞}` (`HatStep`) is the endpoint of an
-  edge `λ_{n+k}` whose endpoint id is `S_1`-created (induction along the path, using the out-closure
-  `s1c_of_tail` of `HLinkVtx`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

@@ -6,20 +6,6 @@ public import BipolarBusemann.Internal.Section4.Lemma412QGeod
 public import BipolarBusemann.Internal.Section4.Lemma412QRegion
 public import BipolarBusemann.Frozen.Quadrant.sliceH
 
-/-!
-# `HQuadCompare` (packet T6bF-2), part 4: the slices `H_k` of `M_{0,∞}` and of `M̂_{0,∞}` agree
-
-Deterministic assembly at `n = 0`.  Given, for `j = k - 1, k`, vertices `a_j` of the quadrant map with their
-q-most geodesics `q_j` (the data of `ae_qGeodY_hat`), the slice `sliceH left X (shiftSeq ξ 0) k` equals
-`sliceH left X (Zhat (shiftSeq ξ 0)) k`:
-
-* the coalescences agree (`coalescence_congr`, `hatEdgeId` is injective on active edges);
-* the face regions correspond (`slice_region_iff`, from `bdLeak_faces_image`, the barrier equality and
-  `bfh_forward`);
-* the edge sets correspond (`sliceDSet_hat_image`) and `canonEdges` is the image under `hatEdgeId ξ 0`;
-* the classes are equal (`ofRel_ksubDM_hat_canon`).
--/
-
 @[expose] public section
 
 noncomputable section

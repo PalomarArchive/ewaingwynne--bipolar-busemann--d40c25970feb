@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.HatPrimeBall
 
-/-!
-# `bh_hatMap'`, part 5: the almost sure statement, modulo the stub clauses (packet BH4)
-
-`bh_hatMap'_of_stub`: almost surely, if the stub clauses `hS` hold for every `n`, then
-`hatMap' (shiftSeq ξ n) = planeSubBall ξ (hatEdges' ξ n) (hatMissing' ξ n) ((betaV ξ n 1).getD n)` for all `n`.
-(A conditional helper: `hS` is the identification of the half-plane lower-left stubs with the edges of `β_n^L`.)
-The path part, the face part, the root and the flags of the active edges are proved unconditionally in
-`HatPrimeFace`, `HatPrimePlane`, `HatPrimeRoot`, `HatPrimeBall`.
--/
-
 @[expose] public section
 
 noncomputable section

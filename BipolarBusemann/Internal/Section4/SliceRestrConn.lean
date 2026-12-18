@@ -3,22 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceRestrBasic
 
-/-!
-# Slice structure (packet SS): clause (d) of `SliceRestrData`, connectedness of the restriction
-
-* `restrictCM_connected`: a restriction `restrictCM M S` is connected as soon as any two darts of `S` are joined
-  by steps "same vertex of `M`" and "reverse dart" (the rotation of the restriction is the first return, whose
-  cycles are the traces of the cycles of `M.rot`, `rcm_sameCycle_iff`).
-* `stage_restrict_connected`: the stage form, from the connectedness of the edge set through shared vertices.
-* `face_edges_adj`: the boundary edges of a face of `M_{0,∞}` are connected through shared vertices (the face
-  cycle of the recorded face is a closed walk).
-* `slice_edges_connected`: the edge set of the slice is connected: the two segments meet at the coalescence
-  vertex (`θ^- ≥ 1`); a face `f` of the region is joined to a seed on the right of `p` by a chain off `p`, and
-  after its last crossing of the second segment the chain stays in the region (the faces are left of `q`
-  because `f` is); if it never crosses the second segment, the seed edge is an edge of the first segment by J1.
-* `slice_restrict_connected`, `ae_slice_restrict_connected`: clause (d), at every stage containing the slice.
--/
-
 @[expose] public section
 
 noncomputable section

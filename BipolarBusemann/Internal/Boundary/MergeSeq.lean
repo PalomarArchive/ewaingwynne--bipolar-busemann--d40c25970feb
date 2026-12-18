@@ -2,13 +2,6 @@ module
 
 public import Mathlib
 
-/-!
-# Lemma 2.15, right case: MG-b (packet IN7)
-
-Two strictly increasing integer sequences whose ranges agree above some level have a common tail up
-to a shift.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

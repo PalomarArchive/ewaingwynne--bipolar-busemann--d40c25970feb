@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.LocalLimit.BallPlane
 
-/-!
-# Interior exhaustion, reduced to single vertices (packet LL-B3, first half)
-
-`VertexExh ξ` says that every endpoint `endId (shiftSeq ξ a₀) (t - a₀) σ` of an edge `λ_t` is off the
-outer cycle of some stage `m_{a₀, a₀+k₀}` containing `λ_t`.  This file proves the deterministic induction on
-the radius:
-
-* `intV_stage_mono`: interiority of an endpoint persists for larger stages;
-* `VertexExh.large`: it then holds for every window `[-K, K]` with `K` large;
-* `exists_GEv_of_vertexExh`: `VertexExh ξ` implies `∀ r, ∃ K₀, ∀ K ≥ K₀, ξ ∈ GEv K r`;
-* `ballOfPlane_eq_some_of_vertexExh`: hence `ballOfPlane ξ 0 ≠ none`;
-* `tendsto_measure_GEv`: if `VertexExh` holds almost surely, `μ (GEv K r) → 1`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -101,7 +87,6 @@ theorem vt_eq_endId (ζ : ℕ → Step) (n : ℕ) {d : ℕ} (hd : d < 2 * (stage
   by_cases h2 : d % 2 = 0
   · simp [h2]
   · simp [h2]
-
 
 theorem root_vt_eq (ξ : ℤ → Step) (K : ℕ) :
     (stage ξ (-(K : ℤ)) (2 * K)).vt (rootFin (shiftSeq ξ (-(K : ℤ))) (2 * K) K (by omega)).1 =

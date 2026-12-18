@@ -29,10 +29,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The present outgoing dart `d` is the rightmost outgoing dart at its vertex: the dart immediately to its
-right is not a present outgoing dart, or the corner immediately to the right of `d` lies on the external
-face (the face on the right of `d`, i.e. on the left of its reverse, is the external face).  Source:
-`paper.txt:L316-333`; unreachable value on states violating `KState.wf`: `false`. -/
 def KState.isRightOut (s : KState) (d : ℕ) : Bool :=
   s.presentFwd d && (decide ((d ^^^ 1) ∈ s.outerCycle) ||
     match s.rightNb d with | some n => n == d || !(s.presentFwd n) | none => false)

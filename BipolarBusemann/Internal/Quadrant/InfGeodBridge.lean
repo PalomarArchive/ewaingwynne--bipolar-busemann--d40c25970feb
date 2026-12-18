@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.InfGeodGlue
 
-/-!
-# The path bridge (packet G4c, part 2)
-
-An infinite XDP geodesic `p` of the quadrant map from a vertex `x` of a bead `B_m` (`x` not the cut
-vertex) restricts to an XDP geodesic `g` of the bead map from `x` to its sink `c_m`
-(`path_bridge`): the edges of `p` that are old (`< m + 1`) are exactly the edges of `g`.
--/
-
 @[expose] public section
 
 noncomputable section

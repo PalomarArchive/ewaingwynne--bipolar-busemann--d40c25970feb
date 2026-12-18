@@ -27,11 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- Step `(-x, y)` of Definition 2.3 (2) (`paper.txt:L661-678`, placement S1-P4): a new face of type
-`(y+1, x+1)` whose right boundary is the active edge, the `s = min(x, |UL| - 1)` edges west of it, and
-`x - s` new missing edges (prepended to `LL`), and whose left boundary is the new active edge `λ_j`
-followed by `y` new missing edges (prepended to `UR`).  The `x - s` and `y` new vertices get the next
-vertex ids. -/
 def KState.stepFace (s : KState) (x y : ℕ) : KState :=
   let k := s.UL.length
   let sU := min (k - 1) x

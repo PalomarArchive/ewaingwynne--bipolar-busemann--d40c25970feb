@@ -28,9 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The ball sequence of a finite rooted flagged rotation system: the rooted map seen as a point of `LocalMap` (a
-finite map is its own balls from some radius on).  Total: the consecutive balls are balls of the same map.
-Source: `paper.txt:L927`. -/
 def LocalMap.ofRooted {D : Type} [Fintype D] [DecidableEq D] (A : RFMapOn D) : LocalMap :=
   ⟨fun r => ballCls A r, fun _ => ⟨D, inferInstance, inferInstance, A, rfl, rfl⟩⟩
 

@@ -27,8 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The state `m_{n}` obtained from the walk with the given list of increments, started at `m_0`
-(Definition 2.3 for `Z|[0,n]`; the map depends only on the increments, `paper.txt:L697-698`). -/
 def runSteps (l : List Step) : KState := l.foldl KState.step KState.init
 
 end BipolarBusemann

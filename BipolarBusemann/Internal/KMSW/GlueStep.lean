@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.GlueStepFace
 
-/-!
-# The step relation `kmapQ (s.step t) ≅ glue (kmapQ s) t` (packet K4b, deliverable 4)
-
-`kmapQ_step`: for a reachable state `s` and an admissible step `t` (every east step, and a face step `(-x, y)`
-with `x + 1 ≤ |UL|`), the marked map of `s.step t` is isomorphic to `glue (kmapQ s) t`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

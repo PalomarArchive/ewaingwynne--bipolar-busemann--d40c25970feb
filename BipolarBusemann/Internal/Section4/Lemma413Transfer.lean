@@ -7,26 +7,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37BallStab2
 public import BipolarBusemann.Internal.Quadrant.BeadRestrictStep
 public import BipolarBusemann.Frozen.Local.ballOfHalf
 
-/-!
-# Lemma 4.13 (packet B3F), BR2: reduction to a stage-level dart dictionary
-
-`StageMatch s ŝ D ι`: the edge map `ι` identifies the map of the state `ŝ` with the restriction of the map
-of the state `s` to the edges with ids in `D` (a bijection of edge ids onto `D`, preserving the flags and
-the root, and such that the rotation of `ŝ` is the first return of the rotation of `s` to the darts of `D`).
-
-* `ksub_transfer`: under `StageMatch`, every `KSub` witness of `ŝ` (all edges) is a `KSub` witness of the
-  restriction of `s` to `D`;
-* `isBallAtSub_iff_of_match`: hence the radius-`r` ball classes agree;
-* `ballOfSub_eq_of_match`: if the stages of `ζ` match the stages of `ζ'` along a monotone, surjective and
-  unbounded time change, then `ballOfSub ζ D ∅ 0 = ballOfSub ζ' univ ∅ 0`;
-* `BR2_of_match` (conditional helper): BR2, `hatMap ζ = ballOfHalf (Zhat ζ)`, follows from `StageMatch`
-  between `stageN ζ k` and `stageN (Zhat ζ) (nS ζ k)` for the `S_1`-created edges, where `nS ζ k` counts
-  the `S_1` steps among the first `k` steps.
-
-`stageMatch_init` is the non-vacuity lemma for `StageMatch` (stage `0`).  The hypothesis of `BR2_of_match`
-for all `k` is proved in `Lemma413BR2` (`stageMatch_all`), not in this file.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

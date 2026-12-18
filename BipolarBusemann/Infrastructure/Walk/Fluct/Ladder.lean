@@ -86,7 +86,6 @@ theorem negTime_le_of_walkSum_lt {ω : ℕ → ℤ} {i : ℕ} (h : walkSum i ω 
 theorem walkSum_ge_of_lt_negTime {ω : ℕ → ℤ} {i : ℕ} (h : (i : ℕ∞) < negTime ω) :
     0 ≤ walkSum i ω := (lt_negTime_iff i ω).1 h i le_rfl
 
-
 /-! ### The ladder process -/
 
 /-- The ladder times `T_0 = 0`, `T_{k+1} = T_k + T ∘ θ_{T_k}`. -/
@@ -145,7 +144,6 @@ theorem ladderHeight_add {m n j : ℕ} {ω : ℕ → ℤ} (h : ladderTime m ω =
   rw [walkSum_add_shift]
   ring
 
-
 theorem ladderTime_ne_top_of_succ {k : ℕ} {ω : ℕ → ℤ} (h : ladderTime (k + 1) ω ≠ ⊤) :
     ladderTime k ω ≠ ⊤ :=
   ne_top_of_le_ne_top h (ladderTime_mono ω (Nat.le_succ k))
@@ -171,7 +169,6 @@ theorem ladderInc_eq_height_one {k n : ℕ} {ω : ℕ → ℤ} (h : ladderTime k
   unfold block
   rw [iterTime_zero, iterTime_one, ladderTime_one, list_sum_map_range]
   simp [walkSum, shiftN]
-
 
 theorem one_le_ladderHeight_one {ω : ℕ → ℤ} (h : negTime ω ≠ ⊤) : 1 ≤ ladderHeight 1 ω := by
   obtain ⟨n, hn⟩ := ENat.ne_top_iff_exists.1 h
@@ -300,7 +297,6 @@ theorem identDistrib_ladderInc [SkipFreeStepLaw p] (k : ℕ) :
 theorem ladderInc_zero (ω : ℕ → ℤ) : ladderInc 0 ω = ladderHeight 1 ω := by
   rw [ladderInc_eq_height_one (n := 0) (by rfl)]
   congr 1; funext i; simp [shiftN]
-
 
 theorem ladderInc_eq_sub {k : ℕ} {ω : ℕ → ℤ} (h : ladderTime (k + 1) ω ≠ ⊤) :
     ladderInc k ω = ladderHeight (k + 1) ω - ladderHeight k ω := by

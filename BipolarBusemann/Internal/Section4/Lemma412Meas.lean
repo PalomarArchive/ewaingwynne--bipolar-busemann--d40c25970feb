@@ -13,19 +13,6 @@ public import BipolarBusemann.Frozen.Quadrant.qGeodY
 public import BipolarBusemann.Frozen.Quadrant.sliceH
 public import BipolarBusemann.Frozen.Infinite.yVtx
 
-/-!
-# `lemma_4_12` (packet T6bF-pre), part 5: measurability of the slices `H^q_k`
-
-The `y`-analogue of `QGeodMeasAE`/`aemeasurable_sliceG_shift`, directly for the one-sided walk law `lawN`:
-
-* `qGeodYMeas_of_locFinOut`: a measurable version of `ζ ↦ qGeodY left X ζ k` from a.s. finite out-degrees and a.s.
-  existence of the geodesic (the Borel graph of the infinite geodesics of `qGeodMeasAE_of_geodEdges`, with the
-  starting vertex `yVtx ζ k`);
-* `sliceOfPathsH`, `measurable_sliceOfPathsH_gen`: the body of `sliceH` is a measurable function of the paths;
-* `aemeasurable_sliceH_lawN`: `ζ ↦ sliceH left X ζ k` is `W.lawN`-a.e. measurable (existence of `qGeodY` and
-  `LocFinOut` are transferred from `lawZ` to `lawN` by `ae_lawN_of_ae_lawZ_shift0`).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -5,15 +5,6 @@ module
 
 public import Mathlib
 
-/-!
-# Choosing the times of the exhaustion argument (packet LL-B3b)
-
-For integer sequences `L`, `R : ℤ → ℤ` with `inf = -∞` along `n → ∞` and `n → -∞` for both, and any time
-`t`, `exists_times` produces `a₀ < t < i < j` satisfying (H1)-(H4) of `vertexExh_of_times`:
-`a₀` is the last argmin of `R` on a long window `[-N, t]`, `i` is the first time after `t` with
-`R i ≤ R a₀`, and `j` is the first time after `i` with `L j < min_{[a₀,i]} L`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

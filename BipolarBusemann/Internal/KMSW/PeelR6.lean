@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR5
 
-/-!
-# The pendant case of `peel_isQ1`: planarity (packet K5c, part 6)
-
-Under `PendHyp`, the peeled map `Plan.mkMap` of `pendPlan` is connected, acyclic and has Euler characteristic
-`2` (generic transfer lemmas of `PeelR1`-`PeelR3`).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

@@ -5,14 +5,6 @@ public import BipolarBusemann.Internal.Section4.BdCoreHat
 public import BipolarBusemann.Internal.Section4.BdCoreAe
 public import BipolarBusemann.Internal.Section4.CompareMain
 
-/-!
-# G1, left selector (packet BD-CORE): the leftmost paths of `M(ẑ)` and `M_{0,∞}` agree
-
-`leftVtx_hat_half`: the vertices of the leftmost directed path of `M(ẑ)` from a reachable vertex are reachable
-and correspond to those of `M_{0,∞}`.  `barrier_hat_eq_left`: the barrier `barEdges false` (the leftmost path
-of Definition 3.5) of `M_{0,∞}` is the image of the one of `M(ẑ)` (the case `left = false` of `barrier_hat_eq`).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -5,20 +5,6 @@ public import BipolarBusemann.Internal.CutGlue.PiecesPlanar
 public import BipolarBusemann.Internal.CutGlue.PiecesConnMain
 public import BipolarBusemann.Internal.CutGlue.Restrict
 
-/-!
-# The new external face of a cut piece (packets CG4 and CG5)
-
-Let `M'` be a restriction of the bipolar map `M` to `SideDarts M P c`, whose marked face contains a
-dart `d₀` with `ι d₀` a seam dart of colour different from `c`.
-
-* `planar_restrict`: `M'` is planar and has exactly one `φ'`-cycle `cOut = 1` without inner dart of
-  colour `c` (the new external face).
-* `isOuter_iff`: the external darts of `M'` are exactly the darts mapped into the *boundary set*
-  `{d ∈ SideDarts M P c | d is external in M or has colour ≠ c}`; for `c = true` this is the forward
-  upper-left run `ulDarts` followed by the reversed darts of `P`; for `c = false` it is `P` followed
-  by the lower-right run `lrDarts` (`boundary_true`, `boundary_false`).
--/
-
 @[expose] public section
 
 noncomputable section

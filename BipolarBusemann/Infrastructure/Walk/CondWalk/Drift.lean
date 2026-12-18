@@ -243,7 +243,6 @@ theorem neg_integral_rstep_qHat_le (hR : RStepData q lstep rstep) (x : ℕ) :
 
 /-! ### The Markov property of `P̂` one step ahead; `L̂` is a submartingale -/
 
-
 /-- One more coordinate of a cylinder: the conditional law of step `n` is `qHat` at the current
 level. -/
 theorem Phat_cyl_inter_coord (x n : ℕ) (u : ℕ → α) (s : α) :

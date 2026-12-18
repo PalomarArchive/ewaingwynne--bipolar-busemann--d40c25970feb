@@ -23,8 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The sequence `w` of Definition 1.5 (1): distinct vertices `w_j`, `j ≥ 1`, such that for each `k ∈ K` the vertex
-`u_k` can be joined to `w_j` by a directed path for all sufficiently large `j`.  Source: `paper.txt:L356-360`. -/
 def Admissible {V : Type*} [Quiver V] (K : Set ℤ) (u : ℤ → V) (w : ℕ+ → V) : Prop :=
   Function.Injective w ∧ ∀ k ∈ K, ∀ᶠ j in Filter.atTop, Nonempty (Quiver.Path (u k) (w j))
 

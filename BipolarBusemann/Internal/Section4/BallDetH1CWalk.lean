@@ -8,27 +8,6 @@ public import BipolarBusemann.Internal.Section4.BallDetH1BHall
 public import BipolarBusemann.Internal.Section4.BallDetOld
 public import BipolarBusemann.Internal.Section4.RigidCoreGeodSector
 
-/-!
-# `h1`: the per-walk data at an east time (packet H1B-F)
-
-Route (decomposition of clause 1 of Lemma 4.5, `k ≥ 1`, `n = τ_k = m + 1`): the step `m` is an east step creating
-the boundary edge `λ_n`; `T⁻ = stageN ζ₀ m` is the map of the past without `λ_n`.
-
-1. `M̂'` and `ι '' (left side of q)` are glued along `β_n` inside `M_{n,∞}` (clause 2 for the shifted walk).
-2. The glued piece is read in `M_{0,∞}` as the flagged restriction to `D = PrimeEdges ξ n ∪ leftA ξ n q`
-   (`piece_shift_eq`).
-3. `D` is glued to `T⁻` along the finite path `T⁻.UL` (`ballEq_glueC`), anchored by `star_prev`.
-
-This file:
-* `edge_ul_or_face`: an edge of a stage is on the upper-left list or borders a recorded face.
-* `oldEdges_lt_east`: the edges bordering an old face are edges of `T⁻`.
-* `east_time_struct`: the step before `η_k`, `k ≥ 1`, is an east step from an empty upper-right list.
-* `outer_at_east_old`: the outer dart at the frozen vertex `x_k` is the reverse dart of `λ_{η_{k-1}}`.
-* `ballEq_glueC`: Stage 3 for a pair of walks.
-
-The per-walk data `H1Walk` and `h1walk_of_good` are in `BallDetH1CMain`.
--/
-
 @[expose] public section
 
 noncomputable section

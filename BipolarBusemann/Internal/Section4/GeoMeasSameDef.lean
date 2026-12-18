@@ -6,16 +6,6 @@ public import BipolarBusemann.Internal.KMSW.KMapStep
 public import BipolarBusemann.Internal.KMSW.FaceFields
 public import BipolarBusemann.Internal.KMSW.InvFace
 
-/-!
-# Same-start extension of stages (packet HREG-S1, part 1)
-
-`SameStart s S`: the state `S` extends the state `s` of the same start by further steps.  The edge list only
-grows, old edges keep their endpoints and never lose their present status, the number of vertices does not
-decrease, and the list of faces is extended on the right.  One east or face step is a same-start extension
-(`SameStart.stepEast`, `SameStart.stepFace`, `SameStart.step`), the relation is transitive, and so
-`stageN ζ K` is extended by `stageN ζ (K + j)` (`sameStart_stageN`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

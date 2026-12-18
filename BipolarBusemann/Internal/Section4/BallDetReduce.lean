@@ -6,19 +6,6 @@ public import BipolarBusemann.Internal.Section4.RigidHdet
 public import BipolarBusemann.Internal.Section4.Lemma45DoneMeas
 public import BipolarBusemann.Internal.Transport.PartIsoBall
 
-/-!
-# `BallDet`, step 5 (top assembly): reduction to three deterministic gluing statements (packet BALLDET-F)
-
-* `BallEq.mono`: equality of the radius-`R` balls of two local maps gives equality of the smaller balls.
-* `ballDet_of_glue`: **conditional helper** (not `BallDet` itself).  `BallDet` from three *gluing determination*
-  statements about explicit restrictions `ballOfSub ζ₀ D ∅ (ι (q 0))` of `M_{0,∞}`, where `D` is the glued edge set
-  given by the set identifications (clauses 1, 2, 3: `ae_sideEdges_left_old_prime_hat`, `ae_sideEdges_left_prime_hat`,
-  `ae_sideEdges_right_old_hat`).  The hypotheses are quantified over an arbitrary almost sure event `G`, so that the
-  gluing statements may use any almost sure regularity.  All the measure theory, the `Option`/`bind` unpacking of
-  `qSideMap`, and the identification `pastOf = l ⇒ τ_k = |l|` are done here.
-  With `lemma45_of_ballDet_only` this gives Lemma 4.5 from the three gluing statements.
--/
-
 @[expose] public section
 
 noncomputable section

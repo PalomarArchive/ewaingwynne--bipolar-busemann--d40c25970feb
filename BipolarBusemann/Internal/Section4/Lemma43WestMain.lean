@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma43Ladder
 public import BipolarBusemann.Frozen.Quadrant.tauK
 
-/-!
-# Lemma 4.3 (packet B1), left half: `τ_{-k} = T_k`
-
-Deterministic statement for a step sequence `ζ` with `L` unbounded below: for every `k ≥ 0`,
-`x_{-k}` exists, equals the tail of the active edge `λ_{T_k}`, is created exactly at the stage `T_k`
-(`τ_{-k} = T_k` is the first time `x_{-k}` is a vertex of the stage map), and `tauK ζ (-k) = some T_k`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

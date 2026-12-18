@@ -7,15 +7,6 @@ public import BipolarBusemann.Internal.Quadrant.Len
 public import BipolarBusemann.Internal.Infinite.LamId
 public import BipolarBusemann.Frozen.Infinite.HasOut
 
-/-!
-# Lemma 4.3 (packet B1): vertices that never become the tail of an active edge
-
-`InV s v` : `v` is the tail of an upper-left edge or lies in `urV s` (the vertices on which
-the next active edge can start).  New vertices created in the middle of a lower-left chain of a face
-step (`Sk`) are never in `InV` again, hence never carry an outgoing edge (`not_hasOut_of_chunk`):
-Remark 2.4 of the paper.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

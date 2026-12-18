@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.Basic
 
-/-!
-# KMSW procedure: dart walks on the vertex ids of a state
-
-`KState.vt s d` / `KState.en s d` are the start and end vertex ids of the dart `d` (total functions through
-`KState.edge`); `KState.Walk` is the inductive predicate "the darts of `l` are consecutive from `a` to `b`";
-`KState.FW` is the forward-dart version for a list of edge ids.  Packet K1.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

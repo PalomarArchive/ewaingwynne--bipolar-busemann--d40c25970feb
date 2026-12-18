@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Transport.WindowLabel
 
-/-!
-# The time map of a mirror isomorphism (packet LL-T4c2)
-
-For plane sequences `ξ`, `η` with balls `x` and `x.mirror` the time map `tm : ℤ ≃ ℤ` sends the time `j` of an
-edge of `ξ` to the time of the image edge under any admissible window partial isomorphism.
-
-* `TmData ξ η j σ t`: some admissible window data sends the dart labelled `(j, σ)` to a dart labelled `(t, σ)`;
-* `TmGood ξ η f`: `f 0 = 0` and `TmData ξ η j σ (f j)` for all labels;
-* `tmData_label_unique`: functionality (from `window_label_agree`);
-* `exists_tmGood`: existence of `f`;
-* `tm_symm`: `g ∘ f = id` for the swapped data;
-* `exists_tm`: the time bijection.
--/
-
 @[expose] public section
 
 noncomputable section

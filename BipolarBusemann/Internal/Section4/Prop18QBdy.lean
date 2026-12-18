@@ -6,18 +6,6 @@ public import BipolarBusemann.Internal.Section4.PlaneDictBeta
 public import BipolarBusemann.Internal.Section4.BetaVtx
 public import BipolarBusemann.Internal.Transport.MirrorVtxBeta
 
-/-!
-# `prop_1_8_i`, `prop_1_8_ii` (packet T6bQ), part 3: the left boundary of `M̂_{n,∞}` in the plane
-
-For `ζ = shiftSeq ξ n` the vertices `y_k` of the left boundary of the quadrant map `M(Ẑ)` (`yVtx Ẑ k`) are
-the tails of the edges `β_n(k+1)` of the plane leftmost path `β_n` from `λ_n^-`:
-
-`leftBdy_plane`: `hatPlaneVtx ξ n a_k = [(β_n(k+1), false)]`.
-
-The proof composes the half-plane/quadrant dictionary of BD-CORE (`bd_left_step`) with the plane selector
-dictionary of BH3 (`leftOut_half_plane`, at the shift `0`).
--/
-
 @[expose] public section
 
 noncomputable section

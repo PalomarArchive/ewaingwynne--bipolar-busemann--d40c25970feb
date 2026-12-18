@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceRestrConn
 
-/-!
-# Slice structure (packet SS): `SliceRestrData`, conditional on clause (c) only
-
-Clauses (a), (b), (d) of `SliceRestrData` are proved (`ae_sliceRestr_stage`, `ae_slice_restrict_connected`).
-The helper below (distinct name) reduces `SliceRestrData` to the remaining clause (c): the missing darts of the
-slice lie on the face of the root dart in the restriction (`MissingOuterS`), at every stage containing the slice
-with stable flags.  With it, `ae_sliceG_isSome` is
-`ae_sliceG_isSome_of_restrData W X left (ae_sliceRestrData_of_missingOuter W X left hmo)`.
--/
-
 @[expose] public section
 
 noncomputable section

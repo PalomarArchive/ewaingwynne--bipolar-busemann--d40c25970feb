@@ -25,11 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The space of rooted locally finite maps of the Benjamini-Schramm topology (AUTO-6, `paper.txt:L927`,
-[BG25, Def. 3.8]): the sequences `(c r)_{r ≥ 0}` of radius-`r` stub-ball classes in which `c r` and `c (r+1)` are the
-radius-`r` and radius-`(r+1)` balls of one finite rooted flagged rotation system.  There is no `none` point:
-every point is the ball sequence of a rooted locally finite flagged rotation system.  It contains
-non-planar points; planarity and acyclicity of a limit are separate statements. -/
 def LocalMap : Type := {c : ℕ → BallClass // ∀ r, RestrictRel r (c r) (c (r + 1))}
 
 end BipolarBusemann

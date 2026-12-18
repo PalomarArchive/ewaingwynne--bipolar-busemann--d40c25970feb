@@ -26,8 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The inverse `phi⁻¹` of the face permutation of the map of the state, as a partial function on darts
-(`none` on darts in no cycle; total on well-formed states).  Source: `paper.txt:L573-587, L604-679`. -/
 def KState.phiInv? (s : KState) (d : ℕ) : Option ℕ :=
   (s.cycles.find? (fun c => d ∈ c)).bind (fun c => (c.drop ((c.idxOf d + c.length - 1) % c.length)).head?)
 

@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.Prop18YMain
 public import BipolarBusemann.Internal.Section4.Thm17Dist
 
-/-!
-# `prop_1_8_iii`: the edge `y_{k-1} → y_k` of `M_{0,∞}` (packet B12b)
-
-For `ζ` with `L`, `R` unbounded below, the `n`-th edge `bedge ζ n` of the leftmost path `β_0` is an active edge from
-`y_n = bvtx ζ n` to `y_{n+1} = bvtx ζ (n+1)` (`yVtx_eq_bvtx`, `bedge_leftOut`, `bedge_end`), hence a quiver edge of
-`HalfPlane ζ` between any two representatives of `y_n`, `y_{n+1}`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -5,14 +5,6 @@ public import BipolarBusemann.Internal.KMSW.GeoFace
 public import BipolarBusemann.Internal.KMSW.Props
 public import BipolarBusemann.Internal.KMSW.NoDefault
 
-/-!
-# KMSW procedure: acyclicity of the present-edge graph of every stage (invariant I6)
-
-`PR s` is the relation "there is a present edge from the vertex id `a` to the vertex id `b`".  Along runs of
-the procedure `PR s` has no directed cycle: each step adds exactly one present edge `(a, b)` and `b` has no
-outgoing present edge, with `b ≠ a`.  Packet K3.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

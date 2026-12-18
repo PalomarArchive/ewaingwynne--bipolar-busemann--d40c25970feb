@@ -5,17 +5,6 @@ public import BipolarBusemann.Internal.Transport.TimeMap
 public import BipolarBusemann.Internal.Transport.SelBridgeSel
 public import BipolarBusemann.Internal.Transport.MirrorSelIn
 
-/-!
-# Selectors are transported by the time bijection (packet LL-T4d1, part 2)
-
-* `PartIso.isLeftOut_eq`, ...: the four dart predicates are invariant under partial isomorphisms;
-* `vt_of_label`: the vertex id of a labelled dart is the `endId` of its label;
-* `planeSel_transport`: generic transport of a plane selector `planeLim f ξ` to `planeLim g η` along a
-  time map `tm` (a `TmData` family), for stage selectors `f`, `g` whose rotation-system forms are mirror
-  partners;
-* `leftOutPlane_transport`, `rightOutPlane_transport`, `leftInPlane_transport`, `rightInPlane_transport`.
--/
-
 @[expose] public section
 
 noncomputable section

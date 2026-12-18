@@ -6,17 +6,6 @@ public import BipolarBusemann.Internal.Section4.PlaneRotCorner
 public import BipolarBusemann.Internal.Infinite.LocalOut
 public import BipolarBusemann.Frozen.KMSW.KState_rotIter_opt
 
-/-!
-# The first-return rotation clause for the stage embedding (packet BH3)
-
-For `EmbV s S π ψ` (the stage `s` of a start `n` embeds in the stage `S` of an earlier start), the first return
-of the rotation of `S`, started at the image `pD π d` of a dart of `s`, to the set of images of darts of `s`, is
-the image of `rot_s d`.  At darts that are not on the outer cycle of `s` this is the transport of the local
-structure (`leftNb_transport`).  At the (at most two per vertex) outer-cycle darts it is the permutation
-argument `arrange_firstRet`: the images of the darts at a vertex form chains in the rotation cycle of `S`,
-joined through the gaps at the outer corners of `s`; the cycle cannot re-order two chains.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

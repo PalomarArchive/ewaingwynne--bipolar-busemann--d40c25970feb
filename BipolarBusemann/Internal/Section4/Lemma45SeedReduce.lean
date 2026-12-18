@@ -3,21 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BdLeakMain
 
-/-!
-# Lemma 4.5, the right side of `ι ∘ P̂` in `M_{0,∞}` is the image of the right side of `P̂` (packet B9A-REST, (S))
-
-Setting of `CompareBase`: `ẑ = Zhat (shiftSeq ξ n)`, `ζ₀ = shiftSeq ξ 0`, `ι = hatEdgeId ξ n`.
-
-* `rightFaces_image`: the image of a right face of `q` in `M(ẑ)` is a right face of `ι ∘ q` in `M_{0,∞}`.
-* `sideEdges_right_hat_of`: **conditional helper.**  The equality (S)
-  `SideEdgesHalf ζ₀ (ι '' range q) false = ι '' SideEdgesHalf ẑ (range q) false`, from the two facts
-  (R) an edge of `M(ẑ)` whose image has a face on its right in `M_{0,∞}` has a face on its right in `M(ẑ)`
-      (the right boundary of `M̂_{n,∞}` lies on the boundary of `M_{0,∞}`; true for `n = τ_k`, `k ≥ 0`), and
-  (P) an edge of `M(ẑ)` off `q` with a right face of `q` on its right has a face on its left (a right face of
-      `q` does not touch the left boundary of the quadrant from the right).
-  The proof is the chain induction of `bdLeak_faces_image` applied to `RightFacesHalf`, with (R) as seed.
--/
-
 @[expose] public section
 
 noncomputable section

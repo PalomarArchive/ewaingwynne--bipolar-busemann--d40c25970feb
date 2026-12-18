@@ -6,15 +6,6 @@ public import BipolarBusemann.Internal.Transport.MirrorPlane
 public import BipolarBusemann.Frozen.Infinite.Vtx
 public import BipolarBusemann.Frozen.Infinite.instQuiverVtx
 
-/-!
-# The mirror plane isomorphism: vertices and quiver (packet LL-T4d2, part 2)
-
-* `MirrorPlaneIso ξ η`: a `MirrorSel` together with `glue_iff`;
-* `MirrorPlaneIso.vtx`, `MirrorPlaneIso.vtx_bijective`: the vertex bijection `Vtx ξ ≃ Vtx η`;
-* `MirrorPlaneIso.vtxHom`, `MirrorPlaneIso.vtxHom_bijective`: the quiver isomorphism;
-* `mirrorPlaneIso_of_ballOfPlane_eq`, `ae_mirrorPlaneIso`: existence.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -6,19 +6,6 @@ public import BipolarBusemann.Internal.Boundary.FaceExTransport
 public import BipolarBusemann.Internal.Boundary.FaceEx
 public import BipolarBusemann.Internal.Boundary.Straddle
 
-/-!
-# Faces in the windows of a plane sequence (packet LL-T4e1, part 2)
-
-For a plane sequence `ξ` and a label `(t, σ)` with `faceSidePlane ξ t σ = some i`, the dart of `λ_t` is off the
-outer cycle of the window `m_{-K,K}` for all large `K`, and its `φ`-cycle, reversed, lies in `Reach r` of the
-window map as soon as `r` and `K` are large.
-
-* `loc_face_cycle`: a local embedding maps the `φ`-cycle of a dart off the outer cycle onto a `φ`-cycle;
-* `exists_face_stage`: the dart is off the outer cycle in all large windows;
-* `exists_loc_window`: windows `K₁ ≤ K` are related by a local embedding compatible with labels and reaches;
-* `exists_face_cyc`: the face windows.
--/
-
 @[expose] public section
 
 noncomputable section

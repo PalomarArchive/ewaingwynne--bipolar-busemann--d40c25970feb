@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceTransportCut
 
-/-!
-# Slice transport (packet TR2), part 2: `hSegU` from the transport of the geodesic prefixes and of the arc
-
-`SegTransportU left X` is the hypothesis `hSegU` of `slices_determined_of_segTransportU`.
-
-`SegPrefixCore left X` is the same statement with clauses (a) (segments) and (b) (root) replaced by the
-residual core of the geodesic transport: the coalescence indices agree and the partial isomorphism maps the
-first darts `2 p t`, `2 q t` of the two geodesics before their coalescence onto the corresponding darts.
-`segTransportU_of_prefixCore` derives (a) and (b) from it (bookkeeping: injectivity of the isomorphism on
-the keep set, reversal of darts); the arc clause (c) is carried along unchanged.
--/
-
 @[expose] public section
 
 noncomputable section

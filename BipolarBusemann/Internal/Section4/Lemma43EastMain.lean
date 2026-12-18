@@ -3,12 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma43East
 
-/-!
-# Lemma 4.3 (packet B1), right half: the dictionary
-
-`lrEntry ζ k = lamId ζ η_k`, `eastVtx ζ k = λ_{η_k}^-`, `x_k = λ_{η_k}^-` and `tauK ζ k = some η_k`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.Boundary.Consume
 public import BipolarBusemann.Frozen.Walk.Weights
 public import BipolarBusemann.Frozen.Walk.Weights_lawZ
 
-/-!
-# Lemma 2.13, boundaries: the conjuncts proved by packets IN1 and IN2, bundled
-
-`lemma_2_13_boundaries_partial` states, almost surely and for every `n`, the conjuncts (B1), (B2),
-(B3), (U1), (U2), (R1), (R2), (L1), (L2), (E1), (E2) of `lemma_2_13_boundaries`, with exactly the
-frozen text of each conjunct.  The remaining conjuncts (B4), (U3), (R3), (L3), (E3), which identify
-the boundaries with the `β` sequences, are packets IN3 and IN4.
--/
-
 @[expose] public section
 
 open MeasureTheory Filter

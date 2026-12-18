@@ -23,7 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The faces of a finite map: the `faceSucc`-orbits of darts.  Source: `paper.txt:L176-181, L1274-1279`. -/
 def MapFace {N : ℕ} (M : DirectedMapWithMissing (Fin N)) : Type :=
   CombinatorialMap.FaceQuotient M.toCombinatorialMap
 

@@ -9,17 +9,6 @@ public import BipolarBusemann.Internal.Quadrant.BeadFaceSet
 public import BipolarBusemann.Internal.Quadrant.BeadAssemble
 public import BipolarBusemann.Internal.Quadrant.RegenAdd
 
-/-!
-# Bead maps and frames for the glued geodesic (packet G4, part 3)
-
-`BeadMap ζ m` is a bipolar map `KIso` to the stage `m` at a cut time (`exists_beadMap`).  A `Frame`
-over a base bead `m0` is a later bead `m > m0` together with the restriction of the base into it,
-the image `xv` of the start vertex, the extension `Lx` (image of the base extension), the extreme directed
-barrier `R` and the barrier-extreme geodesic `g` (`left = true`: barrier-leftmost geodesic with the
-rightmost barrier).  `frame_prefix` states that the edge-id lists of the geodesics of two frames are
-prefixes of each other (consistency, S36.7).
--/
-
 @[expose] public section
 
 noncomputable section

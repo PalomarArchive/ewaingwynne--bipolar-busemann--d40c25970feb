@@ -8,18 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37FinGen
 public import BipolarBusemann.Internal.Quadrant.Prop37SideDet
 public import BipolarBusemann.Internal.Quadrant.Prop37SideDetR
 
-/-!
-# Prop 3.7, finite-`s` independence, step 2: the finite sides (packet G6; S37.7)
-
-* `sideVec side q X I ζ = (M^{side}_i(ζ))_{i ∈ I}` and `sideEv side q X I S` the event that this finite
-  vector lies in `S`.
-* `exists_measurable_modification_Ek`: an event which, a.s. on `E_k(s)` and for all `k ≥ 1`, is the
-  preimage of a set of past words, is a.e. equal to a *measurable* event with the same property
-  (`liminf` over `k`; `E_k(s)` holds eventually a.s.).
-* `sideEv_indep`: `μ(sideEv true I S ∩ sideEv false J S') = μ(sideEv true I S) μ(sideEv false J S')`
-  (outer measure; the events are a.e. equal to measurable events).
--/
-
 @[expose] public section
 
 noncomputable section

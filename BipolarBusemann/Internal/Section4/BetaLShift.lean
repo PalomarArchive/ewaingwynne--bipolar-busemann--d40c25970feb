@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BetaLSplit
 
-/-!
-# Lemma 4.2 helpers (packet B2-pre): the reversed `UL` lists of two stages
-
-For `a ≤ n ≤ m`, the reversed lists `UL (stage ξ a (m-a))` and `UL (stage ξ a (n-a))` agree after
-shifts `x ≤ m - n` and `q ≤ ulW ξ n m`, as lists of times (`ul_shift`).
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

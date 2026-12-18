@@ -26,7 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- All `phi`-cycles of the state: the external face first, then the recorded faces.  Source: `paper.txt:L573-587`. -/
 def KState.cycles (s : KState) : List (List ℕ) := s.outerCycle :: s.faces.map KState.faceCycle
 
 end BipolarBusemann

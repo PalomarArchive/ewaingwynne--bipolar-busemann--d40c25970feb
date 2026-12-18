@@ -8,17 +8,6 @@ public import BipolarBusemann.Internal.Section4.HalfPlane
 public import BipolarBusemann.Internal.Section4.BetaMain
 public import BipolarBusemann.Internal.Section4.BR2QAe
 
-/-!
-# `bh_hatMap'`, part 1: faces across an edge, left faces of `β_n` (packet BH4)
-
-* `active_of_faceSides`: an edge id with an internal face on both sides is an active edge `λ_k`
-  (a missing lower-left stub borders exactly one recorded face).
-* `betaEdgesHalf_lam`: the edges of the half-plane `β_n` are active edges `λ_k` with `n + k ∈ betaVSet ξ n`.
-* `leftFacesHalf_to_plane`: a face of `LeftFacesHalf ζ (betaEdgesHalf ζ)` is a shifted plane face of
-  `LeftFacesPlane ξ (betaLSet ξ n ∪ betaVSet ξ n)` created after time `n`.
-* `lam_mem_side_true_imp`: the active edge `λ_k` of the closed left side of `β_n` has `n + k ∈ hatEdges' ξ n`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -172,7 +161,6 @@ theorem lam_mem_side_true_imp (ξ : ℤ → Step) {n : ℤ} (hO : OscZ ξ) (hV :
       have := lamId_toNat_inj _ hnj hj' h3
       subst this
       exact Or.inr hj'2
-
 
 end BipolarBusemann.Internal.Section4
 

@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.GlueStepEast
 
-/-!
-# The step relation for the face step (packet K4b, deliverable 4): the new-dart lists
-
-Case (2)(a) of Definition 2.3 (`x + 1 ≤ |UL|`, so no new missing lower-left edges): the new edges have the ids
-`|E|, …, |E| + y`; their darts are matched with `newF (y + 1)` and `newB (y + 1)`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

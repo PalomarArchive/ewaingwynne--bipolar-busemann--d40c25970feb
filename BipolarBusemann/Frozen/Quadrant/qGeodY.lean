@@ -27,8 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The q-most XDP geodesic from the vertex `y_k` (`k ≥ 0`) of `β_0^V` to `∞`, `Pyqk` of Lemma 4.10
-(`paper.txt:L2624-2632`): `none` if `y_k` or the geodesic does not exist. -/
 def qGeodY (left : Bool) (X : XDPKind) (ζ : ℕ → Step) (k : ℕ) : Option (ℕ → ℕ) :=
   (yVtx ζ k).bind (qGeodFrom left X ζ)
 

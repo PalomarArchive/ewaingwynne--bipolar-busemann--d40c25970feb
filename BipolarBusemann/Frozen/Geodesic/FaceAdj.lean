@@ -26,9 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- Adjacency of non-external faces across an edge not on the path `P`: the faces on the two sides
-of an edge `{d, edgeInv d}` with neither dart in `P` (combinatorial dual graph avoiding `P` and the
-external face).  Source: `paper.txt:L1274-1279`. -/
 def FaceAdj {N : ℕ} (M : DirectedMapWithMissing (Fin N)) (P : List (Fin N)) (q q' : MapFace M) : Prop :=
   ∃ d, faceOf M d = q ∧ faceOf M (M.edgeInv d) = q' ∧ ¬ IsOuterFace M q ∧ ¬ IsOuterFace M q' ∧
     d ∉ P ∧ M.edgeInv d ∉ P

@@ -6,23 +6,6 @@ public import BipolarBusemann.Internal.Section4.SliceRegionBasic
 public import BipolarBusemann.Internal.Section4.LocFinOut
 public import BipolarBusemann.Internal.Transport.FaceCorrPhi
 
-/-!
-# Slice structure (packet SS), J1: an infinite geodesic from a boundary vertex has no face on both sides
-
-Everything is read in a late stage `stageN ζ K` of `M_{0,∞}` (no quadrant, so all `k ∈ ℤ` are covered).
-
-* `StageCol`, `chain_color`: a dart colouring of a stage relative to an edge set `P`; a chain of face
-  adjacencies of `M_{0,∞}` across edges off `P` preserves the colour, in every late stage.
-* `xk_outer_eventually`: the boundary vertices `x_k` are vertices of the outer cycle of all late stages;
-  `outer_of_new_edge`: a vertex of a stage that gets a new out-edge later is a vertex of the outer cycle (it is
-  not frozen).
-* `geod_stage_coloring_arc`, `geod_stage_coloring`: for an infinite geodesic `q` from `x_k`, the prefix of `q` inside a late stage is a
-  simple path between two vertices of the outer cycle (`x_k` and the vertex where `q` leaves the stage), so
-  `stage_path_coloring` gives a colouring relative to `range q` with one value on the left darts and the other
-  value on the right darts of the first edges of `q`.
-* `rightFaces_inter_leftFaces_empty`, `ae_rightFaces_inter_leftFaces_empty` (**J1**).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -9,15 +9,6 @@ public import BipolarBusemann.Frozen.Maps.weight
 public import BipolarBusemann.Frozen.Walk.Weights_c
 public import BipolarBusemann.Internal.CutGlue.SeamCount
 
-/-!
-# The weight and size identity of the glue (packet CG10, part 3)
-
-* `weightRep_glueRep`: `weightRep ω (glueRep A B) = weightRep ω A * weightRep ω B` (equation (2.20)
-  turned into weights);
-* `weight_glue_identity`: `c ^ h * (c ^ n * weight m) = (c ^ nA * weight a) * (c ^ nB * weight b)`
-  in `ℝ≥0∞` for `n = nA + nB - h` and `m` the class of the glue (equation (2.21)).
--/
-
 @[expose] public section
 
 noncomputable section

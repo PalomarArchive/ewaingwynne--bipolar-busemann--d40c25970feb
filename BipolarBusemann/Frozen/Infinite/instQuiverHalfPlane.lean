@@ -27,9 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The quiver of present directed edges of the half-plane map `M_{0,∞}` built from `ζ`: the edges from
-`v` to `w` are the ids `e` of edges `λ_k` (non-missing) with these initial and terminal vertices.
-Missing edges are not part of the quiver.  Source: `paper.txt:L847-876`, `paper.txt:L112-117`. -/
 instance instQuiverHalfPlane (ζ : ℕ → Step) : Quiver (HalfPlane ζ) where
   Hom v w := {e : ℕ // IsActiveEdge ζ e ∧ edgeEnd ζ e false = some v ∧ edgeEnd ζ e true = some w}
 

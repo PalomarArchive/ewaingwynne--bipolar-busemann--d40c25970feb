@@ -4,21 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH2SFinal
 public import BipolarBusemann.Internal.Section4.BallDetH1CEast
 
-/-!
-# `h1`: the two-sided shift, and the piece `PrimeEdges ∪ ι '' left side` inside `M_{n,∞}` (packet H1B-F)
-
-At an east time `n = τ_k`, `k ≥ 0`, the pieces `M̂'` and `ι '' (left side of q)` are glued along `β_n` *inside*
-`M_{n,∞}`.  The map `M_{n,∞}` is the map `M_{0,∞}` of the shifted two-sided walk `shZ n ξ`, for which the time `0` is
-a west time, so the gluing is clause 2 (`h2_of_good`) for the shifted walks.
-
-* `shZ n ξ`: the two-sided walk shifted by `n`; `shiftSeq_shZ`; `measurePreserving_shZ`; `ae_all_shZ`.
-* `tauK_zero`: `τ_0 = 0`.
-* `side_subset_prime_zero`: at the time `0`, the closed left side of `β_0` consists of edges of `PrimeEdges ξ 0`.
-* `piece_shift_eq`: **the glued piece of `M_{n,∞}` as a flagged restriction of `M_{0,∞}`**:
-  `ballOfSub ζ' (PrimeEdges η 0 ∪ leftA η 0 q) ∅ (ι_η q₀) = ballOfSub ζ₀ (PrimeEdges ξ n ∪ leftA ξ n q)
-  (consumedUL ξ n) (ι_ξ q₀)` for a two-sided walk `η` with `shiftSeq η 0 = shiftSeq ξ n` (`η = shZ n ξ`).
--/
-
 @[expose] public section
 
 noncomputable section

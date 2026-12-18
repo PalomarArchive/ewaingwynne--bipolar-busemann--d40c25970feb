@@ -4,14 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.StructureCutBack
 public import BipolarBusemann.Internal.Quadrant.StructureG0
 
-/-!
-# Lemma 3.8: the equivalence (packet G1)
-
-For every `n`, almost surely: `λ̂_n^-` is a cut vertex different from all `λ̂_j^-` (`j < n`) iff
-`A_n ∩ B_n` occurs.  The forward half is `lemma_3_8_forward` (Proposition 3.3's input); the backward
-half is `lemma_3_8_backward`, proved from the geometry of the upper-left and lower-right boundaries.
--/
-
 @[expose] public section
 
 noncomputable section

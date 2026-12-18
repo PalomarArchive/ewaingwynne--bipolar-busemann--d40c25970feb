@@ -27,7 +27,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The present outgoing darts at the vertex id `v`.  Source: `paper.txt:L316-333`. -/
 def KState.outDarts (s : KState) (v : ℕ) : List ℕ :=
   (List.range (2 * s.E.length)).filter fun d => s.presentFwd d && s.dartVtx d == some v
 

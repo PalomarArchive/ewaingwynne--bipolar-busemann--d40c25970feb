@@ -8,21 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37SideVert
 public import BipolarBusemann.Internal.Quadrant.RegenAdd
 public import BipolarBusemann.Internal.LocalLimit.ExhaustRun
 
-/-!
-# Prop 3.7, local finiteness of the quadrant map (packet G6b; G2)
-
-For a cut stage `m` of a good sample path put `cutInt ζ m v` for "`v` is a vertex of the bead
-`M̂_{0,m}` other than its sink (the cut vertex `λ̂_{m+1}^-`)".  We prove:
-
-* `edge_of_cutInt`: an active edge with an end `v` satisfying `cutInt ζ m v` is an old edge
-  (`e < m + 1`) and both its ends lie in the bead;
-* `lt_cutInt`: a vertex of the bead of a cut stage `m` satisfies `cutInt ζ m'` for every later cut
-  stage `m' ≥ m + 1`;
-* `GBall ζ r`: the vertices at graph distance `≤ r` from the source of the quadrant map;
-* `gball_cutInt`: for every radius `r` the ball `GBall ζ r` lies in `cutInt ζ m'` for all large cut
-  stages `m'` (so every vertex of the ball has finitely many edges, all of them old).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -6,18 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37Sides
 
-/-!
-# Prop 3.7, step 9: `μ(E_k(s)) → 1` and the product formula for G6 (packet G5; S37.6, S37.7)
-
-* `ae_cutTime_growth`: a.s. `L̂(T_m) ≥ m` and `R̂(T_m) ≤ -m`;
-* `tendsto_measure_Ek`: `μ(E_k(s)) → 1` as `k → ∞` (`bg25:prop4.7`, "`P[E_k] → 1`");
-* `product_formula_of_determined`: if the events `A`, `B` agree on `E_k(s)` with the events that the left
-  and right parts of the past map `M̂(T_{m_k})` lie in `SA`, `SB` (the determinacy of the finite sides,
-  S37.6), then for every `C ∈ F_k`
-  `μ(A ∩ B ∩ E_k(s) ∩ C) = ∫_C E[1_A | F_k] E[1_B | F_k] 1_{E_k(s)} dμ`, the formula combined by G6
-  with `tendsto_integral_condExp_mul_condExp_mul_indicator`.
--/
-
 @[expose] public section
 
 noncomputable section

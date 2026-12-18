@@ -6,15 +6,6 @@ public import BipolarBusemann.Frozen.Anchors.lemma_2_13_submap
 public import BipolarBusemann.Internal.Section4.CommonCutBead
 public import BipolarBusemann.Internal.Section4.BetaPn
 
-/-!
-# Merging of the right boundaries: a common descendant of `x_k` and `x_{k'}` (packet B6b, S16.1)
-
-The rightmost paths from `λ_n^+` and `λ_{n'}^+` merge (`lemma_2_15_right`).  Their edges `λ_t` all have times
-`t > n ≥ 0` (`Sub213`), so the merged tail is a path of the plane quiver restricted to the times `≥ 0`, hence
-(BH1) of `M_{0,∞}`.  Consequently, almost surely, for all `n, n' : ℕ` the vertices `λ_n^-` and `λ_{n'}^-` of
-`H0 = HalfPlane (shiftSeq ξ 0)` have a common descendant (`ae_common_descendant`).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -11,19 +11,6 @@ public import BipolarBusemann.Frozen.Maps.IsMnLR
 public import BipolarBusemann.Frozen.Geodesic.IsXDPGeodesic
 public import BipolarBusemann.Frozen.Geodesic.geodLen_opt
 
-/-!
-# Geodesics in bipolar maps (packet CG1)
-
-For `IsBipolar M` and every `XDPKind`:
-
-* `CutGlue.exists_isXDPGeodesic`: an XDP geodesic from the source to the sink exists;
-* `CutGlue.isXDPGeodesic_length_eq`: all XDP geodesics have the same length, and
-  `CutGlue.exists_geodLength` gives it as the natural number `h` with `X.dist s t = h`;
-* `CutGlue.geodesic_prefix_suffix`: the prefix property (a prefix and the matching suffix of a
-  geodesic are geodesics between their endpoints, `IsDartGeodesic`);
-* `CutGlue.geodLen?_eq_some_length`: `geodLen?` of the class of a representative is `some h`.
--/
-
 @[expose] public section
 
 noncomputable section

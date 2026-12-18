@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.InfGeodRegion
 
-/-!
-# The finite region left of the geodesic, right of the barrier (packet G4b, part 1b)
-
-The mirror image of `InfGeodRegion` for `c = true`: `Lx ++ g` and `Lx ++ R` simple source-sink paths with
-`g` in the closed right side of `Lx ++ R` (the barrier `R` is the leftmost directed path).  The faces left of
-`Lx ++ g` and right of `Lx ++ R` are the faces of `RegionFacesC M true g R` (`region_iff_left`).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -4,20 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceOuterCollar
 public import BipolarBusemann.Internal.Quadrant.FinGeodBeadRestr
 
-/-!
-# Slice structure (packet SS), round 3: the first-return rotation along the boundary walk; clause (c)
-
-`SliceLate`: the facts about a late stage `K` used below (a frame, the vertex facts of the two geodesics, the
-recorded faces of the region, present segments, the link to the left of `q` when `θ = 0`).
-
-* `slice_walk_mem_D`: every dart of the boundary walk is a dart of the slice edge set.
-* `slice_first_return`: for consecutive darts `d`, `d'` of the boundary walk, the first return of the rotation
-  from `d'` to the darts of the slice is the reverse of `d` (the sector on the left of the walk has colour `0`,
-  the faces of the region have colour `1`).
-* `slice_missingOuter` (**clause (c) of `SliceRestrData`**): the missing darts of the slice lie on the face of
-  the root dart in the restriction.
--/
-
 @[expose] public section
 
 noncomputable section

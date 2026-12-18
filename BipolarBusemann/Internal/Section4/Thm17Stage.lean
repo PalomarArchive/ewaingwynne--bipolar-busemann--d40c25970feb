@@ -5,14 +5,6 @@ public import BipolarBusemann.Internal.Section4.Thm17Walk
 public import BipolarBusemann.Internal.KMSW.Props
 public import BipolarBusemann.Internal.Quadrant.BeadAssemble
 
-/-!
-# `thm_1_7_iv`: the stage map of the single-face bead (packet B10b, S17.5)
-
-The stage `m_{0,a+b-1} = runSteps (t17W a b)` of the walk `east^{b-1}, face (b-1) (a-1), east^{a-1}` has the `a + b` edges
-`(i, i+1)`, `i < b` (the right boundary `0 → 1 → ⋯ → b`) and the left boundary `0 → b+1 → ⋯ → b+a-1 → b`
-(`t17Ends`), `a + b` vertices, and the left boundary list `UL = [b, ..., b + a - 1]`, `UR = []`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -11,15 +11,6 @@ public import BipolarBusemann.Frozen.Infinite.planeEdgeTime
 public import BipolarBusemann.Frozen.Infinite.ulTimes
 public import BipolarBusemann.Frozen.Infinite.lrTimes
 
-/-!
-# Lemma 2.13, boundaries: deterministic stage facts (packet IN1-a)
-
-The conjuncts (B1), (B2), (R1), (R2), (L2) of `lemma_2_13_boundaries`, each proved for every start,
-with no probability: monotonicity of the lower-left and lower-right boundaries (Lemma 2.7 (2)), the
-initial edge `λ_n` is never lower-left, and the active edge is the last edge of `UL` and (via the
-initial edge) a member of every `LR`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

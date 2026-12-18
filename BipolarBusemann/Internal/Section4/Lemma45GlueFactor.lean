@@ -3,30 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma45FinalCond
 
-/-!
-# Lemma 4.5, the glue functions from a determination statement (packet B9A-REST, Doob–Dynkin alternative)
-
-The brief allows, instead of explicit glue functions `Γ₁, Γ₂, Γ₃`, a determination statement plus a measurable
-factorisation.  This file provides the factorisation and the reduction; the determination statement itself
-(the hypothesis `hdet`) is **not** proved here.
-
-* `exists_measurable_factor_bool`, `exists_measurable_factor_stdBorel`: if `G` is rigid along `q` on a
-  measurable set `T` (two points of `T` with the same `q`-value have the same `G`-value), then `G = Φ ∘ q` on
-  `T` for a Borel map `Φ`; targets `Bool` (Lusin separation of two disjoint analytic sets) and any nonempty
-  standard Borel space (coordinates of an injective measurable map to `ℕ → Bool`).
-* `exists_factor_ae_family`: the almost sure version for a countable family `G k`, `Q k`, `k ∈ K ⊆ ℤ`, with
-  `G k` only a.e. measurable and the rigidity only on a set of full measure.
-* The determination statement (hypothesis `hdet` below, the content of the gluing of Figure 8): on a set of
-  full measure, uniformly in `k`, the left side of `P^q_{x_k}` in `M_{0,∞}` is determined by
-  `(past, M̂^L, M̂')` for `k ≥ 0` and by `(M̂', M̂^L)` for `k ≤ 0`, and the right side by `(past, M̂^R)` for
-  `k ≤ 0`.
-* `qSide_functions_of_determined`: **conditional helper** (not the statement `qSide_functions`): the glue
-  functions exist if `Option LocalMap` is standard Borel, the two sides are a.e. measurable, and
-  the determination statement `hdet` holds.
-* `lemma45_of_determined`: **conditional helper** (not the statement `lemma45`), the conclusion of Lemma 4.5
-  from these three hypotheses.
--/
-
 @[expose] public section
 
 noncomputable section

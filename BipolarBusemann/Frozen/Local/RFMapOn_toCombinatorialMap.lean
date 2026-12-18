@@ -24,8 +24,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The underlying combinatorial map (edge involution and rotation) of a rooted flagged rotation system; planarity of
-`A` means genus zero of this combinatorial map.  Source: `paper.txt:L927`. -/
 def RFMapOn.toCombinatorialMap {D : Type} [Fintype D] [DecidableEq D] (A : RFMapOn D) : CombinatorialMap D where
   edgeInv := A.edgeInv
   edgeInv_invol := A.inv_invol

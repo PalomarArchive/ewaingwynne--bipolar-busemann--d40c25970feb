@@ -3,21 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma43Final
 
-/-!
-# Lemma 4.13 (packet B3), walk level: the times `N_k^R`, `N_k^L`
-
-For a step sequence `ζ` (so `Z = ZwalkN ζ`, the step `Z(n) - Z(n-1)` being `ζ (n-1)`), the stopping times
-(4.7) of the paper are, with the index shifted by one (`NRk ζ k` is the paper's `N_{k+1}^R`):
-
-* `NRk ζ 0 = 0`, `NLk ζ k = min {n ≥ NRk ζ k + 1 : L(n) ≤ L(NRk ζ k) - 1}` (taken literally, with `≤`);
-* `NRk ζ (k+1) = min {n ≥ NLk ζ k + 1 : R(n) = R(NLk ζ k - 1) - 1}`.
-
-On the event that `L` and `R` are unbounded below (`hL`, `hR`, which hold almost surely by `ae_oscZ`) all of
-them are finite, the order `NRk k < NLk k < NRk (k+1)` holds, the step at `NRk (k+1)` is `east`
-(= `(1, -1)`, (4.8), property 4), and the intervals `[NRk k, NLk k)` (set `S_1`) and
-`[NLk k, NRk (k+1))` (set `S_2`) partition `ℕ`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

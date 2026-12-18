@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.ZhatLawProb
 
-/-!
-# The law of `Ẑ` (packet B4): the algebra of the first-piece recursion
-
-The target value is `ZlQL W w = ν(w) · U(l_n) · 1{l ≥ 0}` (`l_j` the first coordinate of the `j`-th partial sum of
-`w`), the right hand side of `IsQuadrantLaw W 0`.  `zl_qsum_eq` is the algebraic heart: if the probabilities of the
-cylinders of `Ẑ` for the shorter words `w.drop (a+1)` equal `ZlQL`, then
-
-`P (ZlD0 w) + ∑_{a < n} P (ZlAev w a) · ZlQL (w.drop (a+1)) = ZlQL w`,
-
-by the B-comb identity (`bcomb_identity`) and the bijection between admissible up-steps and levels.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

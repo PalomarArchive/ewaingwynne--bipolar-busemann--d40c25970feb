@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.PlaneDictBeta
 
-/-!
-# N1 setup (packet BD-CORE): the plane stage in which the vertex is interior
-
-For `v = endId (shiftSeq ξ m) i σ` and a plane selection `planeLim f ξ (m + i) σ = some t` with `m ≤ t`
-(`f` the leftmost or rightmost selector), every large half-plane stage `s = stageN (shiftSeq ξ m) K` embeds
-in a plane stage `S` (of an earlier start) in which the image of `v` is an interior vertex, and the
-selector of `S` at the image of `v` is the image of the edge `λ_{t-m}` of `s`.  Facts about darts at `v`
-which are not on the outer cycle of `s` follow from the interiority in `S` (`bd_even_not_outer`).
--/
-
 @[expose] public section
 
 noncomputable section

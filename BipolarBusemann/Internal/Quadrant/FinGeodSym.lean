@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.FinGeodFamily
 public import BipolarBusemann.Internal.Maps.FaceShape
 
-/-!
-# Independence of the scan order from the reference, and symmetry of the sides (packet G3, part 6)
-
-* `scan_shape`: on a cycle with one `b`-run followed by one `¬b`-run, scanning from a dart of the
-  second run, the darts of the first run are met in the order of the run, whatever the starting dart.
-* `scan_lt_iff_of_ref`: at a non-pole vertex of a bipolar map, the scan order of two out-darts is the
-  same from any two reference darts that are reverses of in-darts (or equal).
-* `sym_sideDarts`: if `Q` lies in the closed side `c` of `P` then `P` lies in the closed side `!c`
-  of `Q` (two simple source-sink paths).
--/
-
 @[expose] public section
 
 noncomputable section

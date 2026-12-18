@@ -3,25 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BR2QTransfer
 
-/-!
-# BR2 at the quiver level (packet BR2+), part 6: transferred distances, Busemann functions, admissibility
-
-Setting: `ξ : ℤ → Step`, `n : ℕ`, `ζ = shiftSeq ξ n`, `ζ₀ = shiftSeq ξ 0`.  Carriers (ERRATA R6):
-
-* `UsedHP (Zhat ζ)`, the quiver of `M̂_{n,∞}` (built from the walk `Ẑ` of `M_{n,∞}`);
-* `PlaneSubV ξ (hatEdges ξ n)`, the plane quiver of `M̂_{n,∞}`, and `PlaneSubV ξ {t | 0 ≤ t}`;
-* `HalfPlane ζ₀`, the quiver of `M_{0,∞}`, with its BH1 dictionary `halfToPlaneAt ξ 0`.
-
-`hatToHalf0 a ∈ UsedHP ζ₀` is the vertex of `M_{0,∞}` that is the vertex `a` of `M̂_{n,∞}`.  Under the link `hlink`
-(see `BR2QPlane`) and the plane containment hypotheses (`hO hV hA h213 hmin`, all provided almost surely by
-`contain_paths`' proof for `n = τ_k`), for starting vertices in `hatReachSet ξ n` (the vertices reachable from
-`λ_n^-` in `M̂_{n,∞}`):
-
-* `hat_dist_half0`, `hat_fin_half0`: `XDP` distances in `M̂_{n,∞}` and in `M_{0,∞}` agree;
-* `hat_isBusemann_half0`, `hat_busemannExists_half0`: `IsBusemann`, `BusemannExists` agree;
-* `hat_admissible_half0`: `Admissible` agrees.
--/
-
 @[expose] public section
 
 noncomputable section

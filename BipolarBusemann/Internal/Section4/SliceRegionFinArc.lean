@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceRegionSep
 
-/-!
-# Slice structure (packet SS), finiteness, part 1: path colourings with a prescribed arc
-
-`stage_path_coloring_of_arc` is `stage_path_coloring_arc` (`SliceRegionColor`) with the arc `A` of the outer
-cycle given: any walk `A` along the outer cycle joining the two ends of the path may be used.  This lets two
-paths ending at the same vertex use arcs that differ by a prescribed piece of the outer cycle
-(`SliceRegionFinMain`).
--/
-
 @[expose] public section
 
 noncomputable section

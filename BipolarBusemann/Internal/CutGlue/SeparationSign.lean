@@ -2,17 +2,6 @@ module
 
 public import BipolarBusemann.Internal.CutGlue.SeparationRun
 
-/-!
-# The sign of a mod-two face colouring along a source-sink path (packet CG2, part 3)
-
-Let `sv` be a `ZMod 2`-valued function on darts which is invariant under the face permutation,
-vanishes on the external face and whose jump across every edge is the mod-two indicator of
-`P + ulDarts` (this is the situation produced by the cycle space `PlanarFaceCycleSpace`).  Then
-`sv = 1` on every internal dart of `P` (`sign_of_edge_eq`): the face on the left of the path is the
-one enclosed with the left outer arc.  The proof is a potential-flow computation via the discrete
-Stokes lemma `stokes_tail`; no sector analysis around vertices is needed.
--/
-
 @[expose] public section
 
 noncomputable section

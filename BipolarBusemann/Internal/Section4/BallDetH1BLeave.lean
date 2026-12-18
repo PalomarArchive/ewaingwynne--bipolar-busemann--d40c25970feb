@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH1AStage
 
-/-!
-# `h1`, Stage A: every old upper-left edge is eventually consumed (packet H1-B)
-
-* `step_UL_leave`: an edge that leaves the upper-left list at step `t` is in the left list of the face of step `t`.
-* `ul_len_one_late`: if the first coordinate is unbounded below, there are arbitrarily late stages with
-  `UL = [active]`.
-* `ul_old_leaves`: hence every old edge of `T.UL` other than a later active edge leaves `UL` at some face step `t ≥ n`.
--/
-
 @[expose] public section
 
 noncomputable section

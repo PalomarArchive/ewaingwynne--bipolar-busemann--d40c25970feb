@@ -4,10 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Transport.RuleR1
 public import BipolarBusemann.Internal.Transport.RuleFaceIdx
 
-/-!
-# Rule R3 (successor recovery) as an invariant of KMSW stages (packet LL-T1)
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

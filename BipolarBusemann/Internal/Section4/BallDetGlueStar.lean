@@ -5,24 +5,6 @@ public import BipolarBusemann.Internal.Section4.BallDetGlueLate
 public import BipolarBusemann.Internal.Section4.SliceOuterCollar
 public import BipolarBusemann.Internal.Section4.RigidHdetSetRight
 
-/-!
-# `BallDet`, clause 3: the first return of the piece from its root (packet BALLDET-F)
-
-`star_next`: let `P` be an infinite geodesic of `M(ζ)` from the tail `x` of the old active edge `λ_n`
-(`T = stageN ζ n`), without a face on both sides (J1), and let `D` be a piece consisting, away from the old edges,
-of the edges of the closed right side of `P`, whose old edges are `λ_n` and the stubs of `T`.  In a later stage `S`
-in which `x` is frozen, the first return of the rotation of `S` to `D` from the root dart `2 * P 0` is the forward
-dart of `λ_n`.
-
-Proof: backwards along the rotation at `x` from a dart `u` of `D` strictly between the root and `λ_n`.  The face on
-the right of `u` is recorded (`x` is frozen, a new lower-right edge cannot start at `x`) and is a right face of `P`;
-it is the face on the left of the previous dart, which is therefore again a new dart of the closed right side; at
-the root dart the face on the left of `P 0` would be a right face of `P`, contradicting J1.
-
-This identifies the lower-right boundary of the quadrant inside the piece (the hypothesis `h0` of
-`restrPartIso_glue_chain`): the outer-face walk of the piece, backwards from the root.
--/
-
 @[expose] public section
 
 noncomputable section

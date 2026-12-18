@@ -26,9 +26,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The id (index in the edge list) of the edge `λ_k`, `k ≥ 0`, in the maps built from `ζ`: the active
-edge of `stageN ζ k`.  Ids are persistent, so this is also its id in every later stage.  Source:
-`paper.txt:L847-856`, `paper.txt:L968-969`. -/
 def lamId (ζ : ℕ → Step) (k : ℕ) : ℕ := (stageN ζ k).active
 
 end BipolarBusemann

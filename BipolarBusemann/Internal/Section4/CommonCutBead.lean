@@ -3,22 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.CommonCutTransfer
 
-/-!
-# The cut vertices of `M̂_{τ_l,∞}` seen in `M_{0,∞}`: finite complements and additivity (packet B6b)
-
-For `n = τ_l` (so `x_l = λ_n^-`, `hatSrc ξ n`), the QB1 cut vertices of `M̂_{n,∞}` become vertices
-`hatCutVtx ξ n j` of `H0 = HalfPlane (shiftSeq ξ 0)`.  This file proves (S16.2, second half), for every `j`:
-
-* `hatCutVtx_reach`: `x_l` reaches `hatCutVtx ξ n j` in `H0`;
-* `path_visits_hatCut`: every directed path of `H0` from `x_l` to a vertex outside the finite set
-  `hatBeadSet ξ n j` visits `hatCutVtx ξ n j`;
-* `path_avoiding_subset`, `path_avoiding_finite`: only finitely many vertices of `H0` are reachable from `x_l`
-  by a path avoiding `hatCutVtx ξ n j`;
-* `hatCut_xdp_add_of_not_mem`: additivity of both extremal distances through `hatCutVtx ξ n j`.
-
-All distances name the carrier `HalfPlane (shiftSeq ξ 0)` (ERRATA R6).
--/
-
 @[expose] public section
 
 noncomputable section

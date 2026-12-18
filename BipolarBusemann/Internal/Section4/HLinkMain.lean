@@ -4,17 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.HLinkReach
 public import BipolarBusemann.Internal.Section4.PlaneRotAe
 
-/-!
-# `hlink` and `bh_hatMap` (packet HL)
-
-* `ae_qbGood_hat`: almost surely, for every `n`, the walk `Ẑ` of `M_{n,∞}` is a good quadrant walk (`QbGood`).
-* `hlink_ae`: **the side-edge dictionary**.  Almost surely, for all `n` and `k`, the edge `λ_k` of `M_{n,∞}` is
-  `S_1`-created iff `n + k ∈ hatEdges ξ n`.  `→`: the tail is reachable from the source of `M(Ẑ)`, hence from
-  `λ_n^-` in the plane (`lemma42_edges`).  `←`: `lemma42_first` gives a path of edges of `M̂_{n,∞}` from `λ_n^-`;
-  the `S_1`-vertices are out-closed (`HLinkVtx`).
-* `bh_hatMap`: almost surely, for all `n`, `hatMap (shiftSeq ξ n) = planeSubBall ξ (hatEdges ξ n) ∅ n`.
--/
-
 @[expose] public section
 
 noncomputable section
@@ -57,7 +46,6 @@ theorem hlink_ae (W : Weights) : ∀ᵐ ξ ∂W.lawZ, ∀ (n : ℤ) (k : ℕ),
 theorem bh_hatMap (W : Weights) : ∀ᵐ ξ ∂W.lawZ,
     ∀ n : ℤ, hatMap (shiftSeq ξ n) = planeSubBall ξ (hatEdges ξ n) ∅ n := by
   filter_upwards [bh_hatMap_of_link W, hlink_ae W] with ξ h1 h2 using h1 h2
-
 
 end BipolarBusemann.Internal.Section4
 

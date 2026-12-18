@@ -28,8 +28,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The radius-`r` ball class of the restriction of the map of the state `s` to the edges with ids in `D`
-(`Xm` flagged missing, rooted at the dart `r0`) is `c`.  Source: `paper.txt:L927`, `paper.txt:L847-876`. -/
 def IsBallAtSub (r : ℕ) (s : KState) (D Xm : Set ℕ) (r0 : ℕ) (c : BallClass) : Prop :=
   ∃ (N : ℕ) (A : RFMap N), Nonempty (KSub s D Xm r0 A) ∧ ballCls A r = c
 

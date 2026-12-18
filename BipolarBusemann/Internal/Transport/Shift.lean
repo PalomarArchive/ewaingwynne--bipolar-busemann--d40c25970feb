@@ -4,25 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Transport.RuleStab
 public import BipolarBusemann.Internal.LocalLimit.BallEmbed
 
-/-!
-# Chains of rules, and their transport along balls and isomorphisms (packet LL-T2)
-
-The rules `Rule.step`, `Rule.pred`, `Rule.succ` of LL-T1 are applied along a chain of re-rootings of one finite
-rooted rotation system `A`: `iter fw A k` is the root dart after `k` moves (`fw = true`: `Rule.succ`, the root
-shift R3; `fw = false`: `Rule.pred`, R2), and `stepOf fw A k` is the step `Rule.step` read at that root.
-
-`ReadGood A ρ d` says that everything the rules read at the root `d` (the rotation orbits and the face orbits of
-`d` and of its reverse) lies in `A.Reach ρ`, with its reverse darts.  `CondStep fw A ρ k s` packages "all `k + 1`
-roots of the chain are good at radius `ρ`, and the step at the last root is `s`".
-
-Main results:
-
-* `CondStep.map`: the condition is transported along a family of `Agree` maps;
-* `condStep_ball_iff`: `CondStep fw (A.ball ρ) ρ k s ↔ CondStep fw A ρ k s`, so the condition is a function of
-  the radius-`ρ` ball;
-* `CondStep.of_iso`: it is invariant under isomorphisms of rooted systems.
--/
-
 @[expose] public section
 
 noncomputable section

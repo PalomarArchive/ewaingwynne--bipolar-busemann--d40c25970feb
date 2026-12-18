@@ -8,13 +8,6 @@ public import BipolarBusemann.Internal.Section4.RigidHdetStructShared
 public import BipolarBusemann.Internal.Section4.RigidHdetStructFinal
 public import BipolarBusemann.Internal.Section4.ContainTau
 
-/-!
-# `BallDet` set identifications, part 5: the lower-right boundary is made of `S_1` edges (packet BD-S)
-
-* `east_b_S1c`: an east step with empty upper-right list creates an edge `λ_{m+1}` of the lower-right boundary,
-  which is created at an `S_1` time (`S1c`); otherwise `R` would reach a new minimum inside an `S_2` block.
--/
-
 @[expose] public section
 
 noncomputable section

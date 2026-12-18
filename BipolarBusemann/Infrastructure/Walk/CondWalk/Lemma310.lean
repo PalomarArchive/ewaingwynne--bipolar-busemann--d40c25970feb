@@ -152,8 +152,6 @@ theorem tendsto_iidLaw_Eset (s : ℕ) :
   rw [h0] at hT
   exact hT
 
-/-- **Lemma 3.10** (paper L1793–1808), generic form: for `0 ≤ s ≤ x`,
-`P̂ₓ[x + L_j ≥ x - s for all j] = U(s)/U(x)`. -/
 theorem Phat_forever_ge {x s : ℕ} (hs : s ≤ x) :
     Phat q lstep x {ω | ∀ j, (x : ℤ) - s ≤ (x : ℤ) + Lsum lstep j ω} =
       ENNReal.ofReal (renewalU (q.map lstep) s / renewalU (q.map lstep) x) := by

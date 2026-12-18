@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.InfGeodFrameLoc
 
-/-!
-# Existence and uniqueness of the `q`-most geodesic, from the barrier link (packet G4c, part 5)
-
-`BarrierLink ζ X left` is the statement of the barrier link: for every frame of every base at a later
-cut time, the old edges (`< m + 1`) of the frozen barrier `barrierEdges ζ left x` are the edges of the
-extreme directed path `F.R` of the frame.  Its proof is a separate packet; the theorem
-`exists_unique_qmost_of_barrierLink` is the rest of Lemma 3.6 for the corrected definition (steps 5-7
-of the design), conditional on it.
--/
-
 @[expose] public section
 
 noncomputable section

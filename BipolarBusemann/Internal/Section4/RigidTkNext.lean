@@ -4,19 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidTkBasic
 public import BipolarBusemann.Internal.Quadrant.BeadRestrictFR
 
-/-!
-# Rigidity toolkit (packet RigidTk), part 2: the stable first return `SideNext`
-
-* `SideNext ζ D d y`: the stable first return to `D`-darts (the rotation of the infinite side map).
-* `StageNext s D d y`: the same at one stage (`SideNext ζ D d y` is `∀ᶠ k, StageNext (stageN ζ k) D d y`).
-* `stageNext_restrict`: at one stage, the first return to `D' ⊆ D` of the chain of first returns to `D`.
-* `sideNext_restrict`: the late-stage version.  **Statement change.**  The probed form asked for a path
-  `path` independent of `k` with `SideNext ζ D (path i) (path (i+1))`; that needs the intermediate first
-  returns to `D` to stabilise, which does not follow from the stabilisation of the first return to `D'`
-  (new `D \ D'` darts may keep being inserted at the same corner).  The provable form has the path chosen
-  after the stage.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

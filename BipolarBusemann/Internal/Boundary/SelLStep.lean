@@ -7,13 +7,6 @@ public import BipolarBusemann.Frozen.KMSW.KState_leftIn
 public import BipolarBusemann.Frozen.KMSW.KState_isLeftIn
 public import BipolarBusemann.Frozen.KMSW.KState_inDarts
 
-/-!
-# Lemma 2.13, boundaries: the left selector at the vertices of `UL` (packet IN3, KL, steps)
-
-`LQ s u g`: `g` is a present edge into `u`, `u` is not on `urV` (so no later present edge enters `u`),
-and every other present in-dart at `u` is not `isLeftIn`.  It persists under every step.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

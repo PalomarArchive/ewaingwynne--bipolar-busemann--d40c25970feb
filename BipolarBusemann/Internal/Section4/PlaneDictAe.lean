@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.PlaneDictBeta
 public import BipolarBusemann.Internal.Section4.BR2QAe
 
-/-!
-# The path part of the side-edge dictionary, almost surely (packet BH3)
-
-`bh_beta_ae`: almost surely, for every `n` and `i`, the edge `λ_i` of `M_{n,∞}` is on the half-plane leftmost path
-`β_n` (the frozen `betaEdgesHalf`) iff the plane edge `λ_{n+i}` is on the plane leftmost path `β_n`
-(`betaVSet ξ n`).  This is item (A) of the dictionary `hlink`; the face part (B) is the identification of
-`RightFacesHalf` with the plane right faces of `β_n^L ∪ β_n`.
--/
-
 @[expose] public section
 
 noncomputable section

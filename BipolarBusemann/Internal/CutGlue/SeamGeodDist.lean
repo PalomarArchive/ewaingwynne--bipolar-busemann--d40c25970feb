@@ -8,18 +8,6 @@ public import BipolarBusemann.Internal.CutGlue.SeamGeodSeam
 public import BipolarBusemann.Internal.CutGlue.SeamGlue
 public import BipolarBusemann.Internal.CutGlue.SeamRestrict
 
-/-!
-# The distance of the glue (packet CG8, part 3)
-
-Let `A` be of class `ML` and `B` of class `MR` for an extremal problem `X`, glued along a seam
-`C : SeamCfg A B` of length `h`, and `e : C.Dart ≃ Fin N` a labelling of the glue darts.  Then
-
-* `SeamCfg.glueAbs`: the glue is an instance of the abstract comparison `AbsGlue`;
-* `SeamCfg.seamG`: the seam as a dart list of the relabelled glue; it is a dart path between the
-  source and the sink (`seamG_path`);
-* `SeamCfg.isXDPGeodesic_seamG`: the seam is an XDP geodesic of the glue, of length `h`.
--/
-
 @[expose] public section
 
 noncomputable section

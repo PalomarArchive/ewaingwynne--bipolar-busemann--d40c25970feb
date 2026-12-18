@@ -2,17 +2,6 @@ module
 
 public import Mathlib
 
-/-!
-# Lemma 4.13 (packet B3F): a rigidity lemma for permutations with the same cycles
-
-`perm_eq_of_agree_off`: two permutations `τ`, `τ'` of a finite type that agree outside a set `O`, have the
-same cycles (as sets), and such that every cycle contains at most two points of `O`, are equal.  (If they
-differed, `τ'` would be `τ` composed with a transposition of two points of one cycle on that cycle, which
-has the opposite sign; but two cycles with the same support have the same sign.)
-
-`sameCycle_permCongr`: cycles of a permutation transported along an equivalence.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

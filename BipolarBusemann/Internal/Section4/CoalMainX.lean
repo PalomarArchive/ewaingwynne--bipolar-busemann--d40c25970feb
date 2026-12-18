@@ -4,15 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.CoalMain
 public import BipolarBusemann.Frozen.Quadrant.thetaX
 
-/-!
-# Coalescence of q-most geodesics (packet B8a-2), part 2: coalescence and `θ_k`
-
-* `ae_qgeod_coalesce`: almost surely any two q-most geodesics from boundary vertices `x_k`, `x_{k'}` coalesce;
-* `ae_qGeod_isSome`: `P^q_{x_k}` exists for every `k`;
-* `ae_thetaX_spec`, `ae_thetaX_isSome`: the coalescence numbers `θ_k = (θ_k^-, θ_k)` exist and are the
-  componentwise smallest pair.
--/
-
 @[expose] public section
 
 noncomputable section

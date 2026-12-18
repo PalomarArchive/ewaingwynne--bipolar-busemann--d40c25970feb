@@ -231,7 +231,6 @@ theorem block_hoeffding (w s L : ℕ) (hL : 0 < L) (δ : ℝ) (hδ : 0 < δ) (a 
 
 section Det
 
-
 theorem sum_range_mul_decomp (g : ℕ → ℝ) (w : ℕ) : ∀ L : ℕ,
     ∑ j ∈ range (L * w), g j = ∑ s ∈ range w, ∑ t ∈ range L, g (s + t * w) := by
   intro L

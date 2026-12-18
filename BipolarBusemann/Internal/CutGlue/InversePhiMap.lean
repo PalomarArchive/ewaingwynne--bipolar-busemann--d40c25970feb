@@ -6,16 +6,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.CutGlue.InversePhi
 
-/-!
-# The dart bijection of `glue ∘ cut` (packet CG9b, part 3)
-
-Abstract form: let `ι₁ : Fin NA ↪ Fin N` and `ι₂ : Fin NB ↪ Fin N` commute with the edge involutions,
-cover `Fin N`, meet exactly in the darts of the seam list `P` and their reverses, and let the forward
-and backward boundary data of a `SeamCfg C` be mapped onto `P` (`C.seamA.map ι₁ = P`,
-`C.seamB.map ι₂ = P`).  Then `phiMap C ι₁ ι₂` (the glue dart `iA a ↦ ι₁ a`, `iB b ↦ ι₂ b`) is a
-well-defined bijection `C.Dart ≃ Fin N` commuting with the edge involution.
--/
-
 @[expose] public section
 
 noncomputable section

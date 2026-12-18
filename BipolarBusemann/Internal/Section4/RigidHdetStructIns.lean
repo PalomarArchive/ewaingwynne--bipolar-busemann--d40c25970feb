@@ -3,17 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.RigidHdetStructTop
 
-/-!
-# Insertion corners: at most one per vertex, on the outer cycle (packet G-ST, parts (a) and (b))
-
-* `IsTop.vt_inj`: the top darts of a reachable state have pairwise distinct vertices.
-* `IsTop.mem_outer`: top darts lie on the outer cycle.
-* `leftNb_stageN_eq_of_not_top`: the rotation of an old dart that is not a top dart of `stageN ζ n` is the same in
-  every later stage `stageN ζ (n + j)`.
-* `ins_isTop`, `ins_mem_outer` (b), `ins_vt_inj` (a): an *insertion corner* (an old dart whose rotation successor
-  changes) is a top dart, hence an outer-cycle corner, and there is at most one per vertex.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

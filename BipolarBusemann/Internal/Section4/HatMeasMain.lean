@@ -7,21 +7,6 @@ public import BipolarBusemann.Internal.LocalLimit.MeasSub
 public import BipolarBusemann.Frozen.Quadrant.hatMap
 public import BipolarBusemann.Frozen.Quadrant.hatMap_prime
 
-/-!
-# Measurability of `hatMap` and `hatMap'` (packet D2)
-
-**`hatMap` and `hatMap'` are measurable maps `(ℕ → Step) → Option LocalMap`, everywhere** (no almost-sure
-input).  The route is stronger than the stabilisation criterion `BallSubStab`: the traces of the edge sets
-`D ζ` and `Xm ζ` of the two maps are themselves measurable events (`HatMeasFace`), so `Meas.measurable_ballOfSub`
-applies directly (this is `TraceStab.of_measurable`, the constant approximating family `Dk k = D`).  For
-`hatMap'` the root `leftOutHalf ζ (endId ζ 0 false)` is an optional measurable root; `measurable_bind_ballOfSub`
-treats the `none` branch (value `none`, a constant).
-
-* `measurable_hatMap`, `measurable_hatMap'`;
-* `measurable_hatMap_shift`, `measurable_hatMap'_shift`: `ξ ↦ hatMap (shiftSeq ξ n)`;
-* `measurable_bind_ballOfSub`: the optional-root version of `Meas.measurable_ballOfSub`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Boundary.SelLKeep2
 
-/-!
-# Lemma 2.13, boundaries: the left selector (KL), creation of `LQ` at a pair of `UL` edges (packet IN3)
-
-If `g, f` are consecutive in `UL (stageN ζ N)` then `leftIn (stageN ζ m) (tail f) = some g` for all
-`m ≥ N`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

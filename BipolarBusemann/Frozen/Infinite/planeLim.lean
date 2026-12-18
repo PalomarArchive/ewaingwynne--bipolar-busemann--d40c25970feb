@@ -31,11 +31,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The time `j ∈ ℤ` of the edge selected by `f` (a function of a stage and a vertex id returning an edge
-id) at the vertex `[(j, σ)]` of the whole-plane map `M_{-∞,∞}`: the edge id `f (m_{a,a+k}) v` is turned into
-the time `a + i` of the edge `λ_{a+i}` having that id (so that different starts `a` are comparable), then
-`k → ∞` (inner limit) and `a → -∞` (outer limit) are taken, in this order, as in Definition 2.9
-(`paper.txt:L868-876`).  `none` if the limit does not exist or `f` selects no edge. -/
 def planeLim (f : KState → ℕ → Option ℕ) (ξ : ℤ → Step) (j : ℤ) (σ : Bool) : Option ℤ :=
   evLimBot fun a => if a ≤ j then evLim (fun k =>
     (f (stage ξ a k) (endId (shiftSeq ξ a) (j - a).toNat σ)).bind fun e =>

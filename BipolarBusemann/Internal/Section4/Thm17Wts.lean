@@ -3,13 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Frozen.Walk.Weights
 
-/-!
-# `thm_1_7_iv`: the weights witness (packet B10b, S17.5 (2))
-
-By (1.3) and (1.4) the weights have positive mass on a pair `(a, b)` with `a > b` and on a pair with `a < b`
-(`Σ (a - 1) ω_{a,b} = Σ (b - 1) ω_{a,b} = 1`, finite, and some `ω_{a,b} ≠ 0` with `a ≠ b`).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -17,14 +17,6 @@ public import BipolarBusemann.Frozen.Geodesic.leftPart_opt
 public import BipolarBusemann.Frozen.Geodesic.rightPart_opt
 public import BipolarBusemann.Frozen.Geodesic.geodLen_opt
 
-/-!
-# Lemma 2.19, leftmost case (packet CG11, part 2)
-
-`lemma219_leftmost`: the conditional independence of `M^L` and `M^R` given `|P|`, from the key lemma
-`key_lemma` by `ProbabilityTheory.cond_apply`.  The a.s. conjunct holds everywhere (`parts_spec`).
-The degenerate masses `0` and `⊤` need no separate treatment (`inv_mul_factor`), and `hC` is not used.
--/
-
 @[expose] public section
 
 noncomputable section

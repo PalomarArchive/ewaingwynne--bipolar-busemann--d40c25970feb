@@ -32,10 +32,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `μ` is the law of the rooted whole-plane map `(M_{-∞,∞}, λ_0)` built from the bi-infinite walk (Definition 2.9,
-`paper.txt:L868-876`; AUTO-9): the probability of every cylinder `{x | x.ball r = c}` under `μ` is the probability
-under the walk law `lawZ` that the walk-built map exists and has this ball.  No mass is placed on "undefined" and no
-`Measure.map` of a possibly non-measurable function is used. -/
 def Weights.IsPlaneLaw (W : Weights) (μ : Measure LocalMap) : Prop :=
   ∀ (r : ℕ) (c : BallClass), μ {x : LocalMap | x.ball r = c} =
     W.lawZ {ξ : ℤ → Step | ∃ x : LocalMap, ballOfPlane ξ 0 = some x ∧ x.ball r = c}

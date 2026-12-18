@@ -5,16 +5,6 @@ public import BipolarBusemann.Internal.CutGlue.PiecesConn
 public import BipolarBusemann.Internal.CutGlue.PiecesRun
 public import BipolarBusemann.Internal.CutGlue.RestrictLemmas
 
-/-!
-# The cut pieces are connected (packet CG5, part 5b)
-
-`isConnected_restrict`: a restriction of the bipolar map `M` to `SideDarts M P c` is connected.
-Every dart is joined to the first dart of `P` (`ConnTo`): the darts of `P`, the reversed darts of `P`
-and the external run of colour `c` are joined by vertex steps and face steps, and the closure
-steps `LStep`/`RStep` of CG23 are face steps of the restriction (inner darts keep their face) or
-edge steps.
--/
-
 @[expose] public section
 
 noncomputable section

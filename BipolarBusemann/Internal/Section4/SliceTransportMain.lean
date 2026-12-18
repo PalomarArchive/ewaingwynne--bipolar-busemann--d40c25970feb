@@ -3,16 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.SliceTransportGood
 
-/-!
-# Slice transport (packet TR), part 4: `slices_determined` from the segment transport
-
-`slices_determined_of_segTransport` (conditional helper, distinct name): `slices_determined` in the uniform form
-from the residual transport
-of the segments and of the outer arc (`hSeg`, the geodesic transport of step 4 (i) of the rigidity route);
-everything else of step 4 (the region, the assembly) is proved in `SliceTransportRegion` and
-`SliceTransportGood`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelGlueEast
 
-/-!
-# The plan of `glue M' (face x y)` (packet K5a): face case
-
-For `x + 1 ≤ |UL|` the glued map `glue M' (face x y)` has the new active edge `inr 0`; the face of its opposite
-dart is the cycle `C ++ newB` of `glue_face_cycChains`, so `peel` is in case (c), reads `x`, `y` and the kept darts
-off this cycle, and its plan has the shape required by `peel_glue_of_shape`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

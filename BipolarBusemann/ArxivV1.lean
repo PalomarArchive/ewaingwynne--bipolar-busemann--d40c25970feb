@@ -4,18 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Frozen.Busemann.BusemannAlong
 public import BipolarBusemann.Frozen.Busemann.BusemannExistsAlong
 
-/-!
-# Definition 1.5 of [arXiv:2612.18914v1](https://arxiv.org/pdf/2612.18914v1#page=7)
-
-The arXiv definition tests sequences with eventually positive finite distances for each fixed
-vertex. The original Lean results test eventual reachability and prove finiteness as part of
-(1.12). The diagonal case of (1.12) and injectivity give the arXiv condition.
-
-`of_existsAlong` transfers existence, uniqueness and the predicate for every candidate function.
-It applies pointwise to the almost sure conclusions for x, y and z in Theorem 1.6 and
-Proposition 1.8. The proof works for both distance choices, with no extra assumption on the map.
--/
-
 @[expose] public section
 
 noncomputable section

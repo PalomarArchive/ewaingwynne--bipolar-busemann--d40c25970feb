@@ -4,13 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelDef
 public import BipolarBusemann.Internal.KMSW.GlueIsQ
 
-/-!
-# Generic cycle facts for `peel_glue` (packet K5a)
-
-Reading `faceTail` off a cycle list, `CycChain` consequences, list helpers for `takeWhile` / `dropWhile`,
-and the shape of the new darts `newF`, `newB` of `glue`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

@@ -25,7 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The Borel σ-algebra of `LocalMap`.  Source: `paper.txt:L927`. -/
 instance instMeasurableSpaceLocalMap : MeasurableSpace LocalMap := borel LocalMap
 
 end BipolarBusemann

@@ -9,20 +9,6 @@ public import BipolarBusemann.Internal.Section4.BdDictBus
 public import BipolarBusemann.Internal.Section4.BR2QFinal
 public import BipolarBusemann.Internal.Section4.Thm16Main
 
-/-!
-# `prop_1_8_i`, `prop_1_8_ii` (packet T6bQ), part 5: the deterministic coupling identity
-
-Let `ξ`, `η` be plane step sequences related by a mirror isomorphism `I`, `n = τ₁(ξ)` and `n' = τ₁(η)`.
-`I` carries the plane quiver of `M̂_{n,∞}(ξ)` onto that of `M̂_{n',∞}(η)` (`geo_quad`).  The left boundary of the
-quadrant `M̂_{n,∞}(ξ)` goes to the right boundary `{x_k}_{k ≥ 1}` of `M_{0,∞}(η)` (`β_n ↦ β_0^R`), and
-Busemann functions are carried by quiver embeddings.  Hence
-
-`qm_bus_det`: `bdPhi X Ẑ_n(ξ) j = busLim X (shiftSeq η 0) (j+1) - busLim X (shiftSeq η 0) 1` for all `j`.
-
-`QmEta` collects the almost sure hypotheses on `η`; `ae_qmEta` is its non-vacuity.
--/
-
-
 @[expose] public section
 
 noncomputable section

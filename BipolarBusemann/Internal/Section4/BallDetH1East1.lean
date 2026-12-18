@@ -4,21 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BallDetH1Stub
 public import BipolarBusemann.Internal.Boundary.TDStage
 
-/-!
-# `h1`, step 1a: new and old edges at an east time (packet H1)
-
-Setting: `ζ₀ = shiftSeq ξ 0`, `ζ' = shiftSeq ξ n`, `T = stageN ζ₀ n` with empty upper-right list (an east time
-`η_k`, `ur_empty_eta`).
-
-* `ur_ge_east`, `lamId_new_east`: all later upper-right stubs and active edges are new edges (`≥ |T.E|`).
-* `ul_old_mono`: an old edge on the upper-left list of a later stage was on the upper-left list of all earlier stages
-  after `n` (old edges only leave the list, by consumption).
-* `stub_image_dich`: the image of a stub of `M_{n,∞}` is an old edge of `T` (not the old active edge) or a
-  lower-left stub of the stage `n + K` of `M_{0,∞}`.
-* `prime_edge_image_east`: east variant of `prime_edge_image`: an edge of `PrimeEdges ξ n` present if active and not
-  on the upper-left list of the stage `n + K` is an image of an edge of the stage `K` of `M_{n,∞}`.
--/
-
 @[expose] public section
 
 noncomputable section

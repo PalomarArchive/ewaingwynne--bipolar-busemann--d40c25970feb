@@ -5,13 +5,6 @@ public import BipolarBusemann.Internal.KMSW.Glue
 public import BipolarBusemann.Internal.KMSW.GlueIsoQ
 public import BipolarBusemann.Internal.KMSW.GluePhi
 
-/-!
-# `glue` is compatible with `QIso` (packet K4b, deliverable 3)
-
-`glue_congr`: a `QIso M N` induces a `QIso (glue M hM t) (glue N hN t)`, and admissibility of a step is
-invariant under `QIso`.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

@@ -8,16 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37Root
 public import BipolarBusemann.Internal.Quadrant.Prop37BallStab5
 public import BipolarBusemann.Internal.Quadrant.BeadRestrictUnique
 
-/-!
-# Prop 3.7, the pinned finite sides have the root in `Qroot` position (packet G6b; G4)
-
-* `rotIter_persist`: the rotation orbit of a dart at a non-sink bead vertex is the same in all later stages;
-* `ksubdm_source`: the vertex `0` is a source of every restriction of a stage;
-* `pinned_root_left`, `pinned_root_right`: for a `KSubDM` restriction `M0` of a late stage to an edge
-  set `D1 ⊆ D` containing the first edge of the geodesic, rooted (marked dart) at the boundary dart of
-  the root edge, the dart of `M0` of the first edge of the geodesic satisfies `Qroot`.
--/
-
 @[expose] public section
 
 noncomputable section

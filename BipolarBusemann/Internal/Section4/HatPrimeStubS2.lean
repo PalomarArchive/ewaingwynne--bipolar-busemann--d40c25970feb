@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.HatPrimeStubUL
 
-/-!
-# `bh_hatMap'`, stubs, part 4: completeness of the images (packet BH4)
-
-`stub_S2`: an edge of the plane stage with time in `β_n^L` whose left face is already created in the stage is the
-image of an edge of the stage of `M_{n,∞}`: its left face is created after time `n`, hence is the image of a face
-of `M_{n,∞}` (`mapped_cycle_eq`), and the edges of the image face are images.
--/
-
 @[expose] public section
 
 noncomputable section

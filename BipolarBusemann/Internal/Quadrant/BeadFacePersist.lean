@@ -8,15 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.BeadFaceExtra
 public import BipolarBusemann.Internal.Quadrant.BeadFaceId
 public import BipolarBusemann.Frozen.Infinite.faceSideHalf
 
-/-!
-# Face persistence at a cut time (packet G78c, deliverable 3, part 4)
-
-Let `m + 1` be an `A ∩ B` time.  For `k ≥ m` and every dart `d < 2 (m + 1)`,
-`faceIdOfDart (stageN ζ k) d = faceIdOfDart (stageN ζ m) d`; darts `≥ 2 (m + 1)` only get face ids `≥ m + 1`.
-Hence `faceSideHalf ζ e σ = faceIdOfDart (stageN ζ m) (2 e + σ)` for `e < m + 1`, and `faceSideHalf ζ e σ ≥ m + 1`
-(when defined) for `e ≥ m + 1`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -5,17 +5,6 @@ public import BipolarBusemann.Internal.Section4.ContainStop
 public import BipolarBusemann.Internal.Section4.Lemma43Stopping
 public import BipolarBusemann.Internal.Section4.Prop41LawMain
 
-/-!
-# The times `τ_k` and the law of the quadrant map at `τ_k` (packet B6a)
-
-* `tauStop k`: `τ_k` as a coordinate stopping time of the walk (`westTime`/`eastTime`); almost surely
-  `optE (tauK (shiftSeq ξ 0) k) = tauStop k (shiftSeq ξ 0)` (`ae_optE_tauK`), and `τ_k` is finite
-  (`ae_tauK_isSome`, `ae_tauStop_ne_top`).  This closes B1: `τ_k` is an a.s. finite stopping time for all `k ∈ ℤ`.
-* `map_shiftSeq_tau`: the two-sided walk shifted by `τ_k` has the law of the one-sided walk.
-* `law_hat_tau` (S41.4, law part): the quadrant walk `Ẑ` of `M_{τ_k,∞}` has the law of the quadrant walk at `0`.
-* `br2_tauK`: BR2 at the random time `τ_k`: `hatMap (shiftSeq ξ τ_k) = ballOfHalf (Ẑ (shiftSeq ξ τ_k))`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

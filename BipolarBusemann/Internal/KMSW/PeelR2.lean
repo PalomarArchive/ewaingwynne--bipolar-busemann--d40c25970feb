@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.PeelR1
 
-/-!
-# Edge deletion for `Plan.mkMap`: counting vertices, faces and edges (packet K5c, part 2)
-
-Under `Plan.Junc`: the number of vertices of the peeled map is at least `V - |W|` when every deleted dart
-whose rotation successor is also deleted lies, or has its successor, in the list `W` (`numVertices_le`);
-the number of faces is at least `F + 1 - k` when the faces through the cut lie in `k` face cycles
-(`numFaces_le`); the number of edges is `E - |remE|` (`two_mul_numEdges_kept`).
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

@@ -20,27 +20,6 @@ public import BipolarBusemann.Internal.Section4.ZhatLawMain
 public import BipolarBusemann.Internal.Section4.SliceOuterLate
 public import BipolarBusemann.Internal.Transport.Coupling
 
-/-!
-# `lemma_4_12` (packet T6bF-pre), part 3: conditional assembly
-
-`Lemma47Stmt W xdp left` is, word for word, the statement of `lemma_4_7` (it is only used as a hypothesis; the
-anchor `lemma_4_7` is not imported).
-
-`lemma_4_12_of_parts` (conditional helper, distinct name) is exactly the frozen conclusion of `lemma_4_12`, from
-
-* `h47 : Lemma47Stmt W xdp left` and `h47' : Lemma47Stmt W.dual xdp (!left)`;
-* `hT`, the pathwise **mirror transport of the H slices**, in its corrected form: along the coupling `ξ ↦ Ψ ξ` the
-  slice `H^q_k` of `M_{τ₁,∞}(ξ)` (shift by the time `τ₁ = tau1Z ξ`, NOT the shift `0`) is the `MapWM.mirror` of the
-  slice `G^{q̄}_{k+1}` of `M_{0,∞}(Ψ ξ)` (the index shift `+1`: the left boundary `y_j` of `M̂_{τ₁,∞}(ξ)` is carried to
-  `x_{j+1}` of `Ψ ξ`, `qm_bus_det`);
-* (no measurability hypothesis: `aemeasurable_sliceH_lawN` proves that `ζ ↦ sliceH left xdp ζ k` is a.e.
-  measurable for the one-sided walk law; it moves a.s. statements and laws from the shift `τ₁` to the shift `0`
-  by the strong Markov property `map_shiftSeq_tau`);
-* `hGH`, the independence conjunct `G ⟂ H` (from the side argument).
-
-`ae_sliceH_isSome_of_transport` is the existence part from `hT` and `ae_sliceG_isSome` at `W.dual`.
--/
-
 @[expose] public section
 
 noncomputable section

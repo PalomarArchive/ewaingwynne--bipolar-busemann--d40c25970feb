@@ -29,13 +29,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- `μ` is the law of the first `n` steps of the walk `Ẑ = (L̂, R̂)` conditioned to keep its first coordinate
-non-negative, started from `(x, y)`, for every `n`, as an h-transform of the free walk with the function `U`
-((3.3)-(3.4), `paper.txt:L1427-1446`): for every word `w = (w_1, …, w_n)` of steps,
-`μ {first n steps = w} = (∏ ν(w_i)) · U(x + L_w(n)) / U(x) · 1{x + L_w(j) ≥ 0 for all j ≤ n}`,
-`L_w(j)` the first coordinate of the sum of the first `j` steps.  (The starting height `y` of `R̂` does not
-affect the law of the steps.)  It is a predicate on measures on `ℕ → Step`; existence and uniqueness of such
-a `μ` is a separate statement. -/
 def IsQuadrantLaw (W : Weights) (x : ℕ) (μ : Measure (ℕ → Step)) : Prop :=
   ∀ w : List Step, μ {ζ | ∀ i (h : i < w.length), ζ i = w[i]} =
     if ∀ j ≤ w.length, 0 ≤ (x : ℤ) + (partSum w j).1 then

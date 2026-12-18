@@ -9,16 +9,6 @@ public import BipolarBusemann.Internal.Mirror.Local
 public import BipolarBusemann.Frozen.Local.Weights_lawMnRooted
 public import BipolarBusemann.Frozen.Local.rfRootedAt
 
-/-!
-# Mirror of the uniform-edge rooted laws (packet LL-C2)
-
-Mirroring keeps `edgeInv`, `tail`, `missing` and the root and inverts `rot`, so
-`rfRootedAt M.mirror d = (rfRootedAt M d).mirror`, and the tail darts of `M` and `M.mirror` coincide.
-
-* `Mirror.rfRootedAt_mirror`;
-* `Mirror.lawMnRooted_dual`: `(W.lawMnRooted n ℓ r).map LocalMap.mirror = W.dual.lawMnRooted n r ℓ`.
--/
-
 @[expose] public section
 
 noncomputable section

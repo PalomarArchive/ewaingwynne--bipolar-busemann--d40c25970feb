@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Infinite.EmbFace
 
-/-!
-# Half-plane dictionary: the face step of the stage embedding, with the vertex map exposed (packet BH1)
-
-A copy of the proof of `KState.Emb.stepFace` whose conclusion also records the vertex map `ψ'`: it is
-unchanged on old vertices, the `m = fm s x` new lower-left chain vertices go to the tails of the
-right-boundary edges `rbd S x i` of the new face of the larger stage, and the `y` new upper-right
-vertices go to the new vertices of the larger stage.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

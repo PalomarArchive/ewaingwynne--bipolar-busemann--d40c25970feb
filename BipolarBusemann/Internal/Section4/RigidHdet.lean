@@ -3,18 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Lemma45GlueFactor
 
-/-!
-# The `hdet` reduction to ball-level determination (packet RigidTk, part B)
-
-* `BallEq R a b`: the radius-`R` classes of two optional local maps agree (vacuous if either is `none`).
-* `localMap_ext_of_ballEq`: two defined local maps with all balls equal are equal.
-* `BallDet W X left`: ball-level determination of the three glue clauses of Lemma 4.5 (the radius `R` of the
-  pieces depends on the target radius `r` and on the past list).
-* `hdet_of_ballDet`: `BallDet` plus almost sure definedness gives the `hdet` hypothesis of
-  `lemma45_of_determined`, verbatim.
-* `lemma45_of_ballDet`: **conditional helper** (not the statement `lemma45`), Lemma 4.5 from `BallDet`.
--/
-
 @[expose] public section
 
 noncomputable section

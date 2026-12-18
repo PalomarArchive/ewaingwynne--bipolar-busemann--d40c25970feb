@@ -8,15 +8,6 @@ public import BipolarBusemann.Frozen.Local.RFIso_symm
 public import BipolarBusemann.Frozen.Local.RFIso_trans
 public import BipolarBusemann.Frozen.Local.RFMapOn_mapIso
 
-/-!
-# Equal ball classes give a partial isomorphism (packet LL-T4a)
-
-`exists_partIso_of_ballCls_eq`: if `ballCls B r = ballCls A r` then there is `ι` with `PartIso A B r ι`
-(the converse of `PartIso.ballCls_eq`).  The proof extracts an isomorphism of the balls from the equality of
-classes and shows that isomorphisms preserve `Reach` and that the `Reach r` of a ball is the set of its
-darts in `A.Reach r`.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -23,9 +23,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- An edge record of the KMSW state: the vertex ids of its tail and head (all edges, also missing
-ones, carry the reference orientation west to east, S1-P4) and the flag `missing`.  Edge `e` has the
-darts `2e` (forward: tail to head) and `2e + 1` (its reverse).  Source: `paper.txt:L604-679`. -/
 structure ERec where
   tail : ℕ
   head : ℕ

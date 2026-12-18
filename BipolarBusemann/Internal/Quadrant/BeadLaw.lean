@@ -7,17 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Walk.Lemmas
 public import BipolarBusemann.Internal.Quadrant.Law
 
-/-!
-# Lemma 3.14, probability identity (packet G8, steps S314.4)
-
-For a word `u` whose first coordinate stays non-negative, the quadrant law of the cylinder of `u`
-intersected with `B_{|u|} = {L̂(j) ≥ L̂(|u|) for all j ≥ |u|}` is the free-walk weight `∏ ν(u_i)`: the
-two `U` factors cancel, `P̂[cyl u] = ν(u) U(L(u))/U(0)` by (3.4) and
-`P̂_{L(u)}[L̂ ≥ L̂(|u|) forever] = U(0)/U(L(u))` by Lemma 3.10, with `U(0) = 1`
-(`paper.txt:L1932-2025`, draft (3.12)–(3.14)). See
-[arXiv:2612.18914v1, (3.11)–(3.13)](https://arxiv.org/pdf/2612.18914v1#page=33).
--/
-
 @[expose] public section
 
 noncomputable section

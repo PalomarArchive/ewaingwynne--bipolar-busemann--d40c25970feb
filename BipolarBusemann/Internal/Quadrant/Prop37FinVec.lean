@@ -8,17 +8,6 @@ public import BipolarBusemann.Internal.Quadrant.Prop37Fin
 public import BipolarBusemann.Frozen.Maps.instMeasurableSpaceOptionMapWM
 public import BipolarBusemann.Frozen.Maps.instCountableMapWM
 
-/-!
-# Prop 3.7, finite-`s` independence, step 3: the sequences of finite sides (packet G6; S37.7)
-
-`sideSeq side q X ζ = (M^{side}_s(ζ))_{s ∈ ℕ} : ℕ → Option MapWM`.
-
-* `nullMeasurableSet_sideEv`: the events `sideEv` are null-measurable.
-* `aemeasurable_sideSeq`: `sideSeq` is a.e.-measurable (product of the discrete σ-algebras).
-* `indepFun_sideSeq`: **the sequences `(M^L_s)_s` and `(M^R_s)_s` are independent** (for either `q`),
-  by the `π`-system of finite cylinders and `sideEv_indep`.
--/
-
 @[expose] public section
 
 noncomputable section

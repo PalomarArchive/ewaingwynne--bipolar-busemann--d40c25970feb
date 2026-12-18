@@ -25,8 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The class in `MapWM` of the planar acyclic directed map with missing edges `M` on `Fin N`.  Source:
-`paper.txt:L547-556`. -/
 def MapWM.mk {N : ℕ} (M : DirectedMapWithMissing (Fin N))
     (h : M.toCombinatorialMap.IsPlanar ∧ M.IsAcyclic) : MapWM :=
   Quotient.mk _ ⟨⟨N, M⟩, h⟩

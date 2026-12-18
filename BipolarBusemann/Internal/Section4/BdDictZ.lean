@@ -4,10 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Section4.BdDictLB
 public import BipolarBusemann.Internal.Section4.Prop18YZ
 
-/-!
-# Z (packet BD-CORE): every `z_k` exists, and Proposition 1.8 along `z_k` unconditionally
--/
-
 @[expose] public section
 
 noncomputable section

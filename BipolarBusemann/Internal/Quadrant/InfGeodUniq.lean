@@ -5,13 +5,6 @@ public import BipolarBusemann.Internal.Quadrant.InfGeodSides
 public import BipolarBusemann.Internal.Quadrant.FinGeodSym
 public import BipolarBusemann.Internal.CutGlue.SideSets
 
-/-!
-# Antisymmetry of the closed sides of simple source-sink paths (packet G4c, part 3)
-
-`ssPath_eq_of_sides`: two simple source-sink paths of a bipolar map, each lying in the closed
-`c`-side of the other, are equal.  It is the finite step of the uniqueness of the `q`-most geodesic.
--/
-
 @[expose] public section
 
 noncomputable section

@@ -5,18 +5,6 @@ public import BipolarBusemann.Internal.Boundary.ConsumeUR
 public import BipolarBusemann.Internal.Boundary.Times
 public import BipolarBusemann.Internal.LocalLimit.ExhaustOsc
 
-/-!
-# Lemma 2.13, boundaries: consumption and lengths (packet IN2)
-
-The conjuncts (E1), (B3), (E2) of `lemma_2_13_boundaries`, on the oscillation event `OscZ ξ`
-(forward minima of `L` and `R` unbounded below):
-
-* (E1): every edge of `UR (stage ξ a (n-a))` is popped at a finite time, so its activation time has a
-  limit (`ur_activated`);
-* (B3): `|LL (stage ξ n j)| = L(n) - min_{[n,n+j]} L → ∞` (`lemma_2_7_lengths`);
-* (E2): hence the `k`-th lower-left edge from the east exists for large `j`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

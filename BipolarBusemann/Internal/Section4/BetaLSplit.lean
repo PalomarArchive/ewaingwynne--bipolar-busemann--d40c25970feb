@@ -4,13 +4,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Boundary.BetaLFinal
 public import BipolarBusemann.Internal.Boundary.MergeUR
 
-/-!
-# Lemma 4.2 helpers (packet B2-pre): the list identity for `UL`
-
-Mirror of `ur_split` (IN7): `UL (stageN ζ (N+m)) = P ++ X`, `UL (stageN ζ N) = P ++ Q`, with
-`|X| ≤ m` and `|Q|` bounded by the total face width `Σ (x_k + 1)` of the steps.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann
@@ -61,7 +54,7 @@ theorem ul_split (ζ : ℕ → Step) (N : ℕ) :
       have hjb : P.length + X.length - j ≤ x + 1 := by omega
       rw [List.take_append]
       by_cases hj : j ≤ P.length
-      · refine ⟨P.take j, [(stageN ζ (N + m)).E.length + fm (stageN ζ (N + m)) x], 
+      · refine ⟨P.take j, [(stageN ζ (N + m)).E.length + fm (stageN ζ (N + m)) x],
           P.drop j ++ Q, ?_, ?_, by simp, ?_⟩
         · rw [show j - P.length = 0 by omega]; simp
         · rw [hUL0, ← List.append_assoc, List.take_append_drop]

@@ -8,15 +8,6 @@ public import BipolarBusemann.Internal.KMSW.QIso
 public import BipolarBusemann.Internal.KMSW.GlueCyc
 public import BipolarBusemann.Internal.Maps.FaceShape
 
-/-!
-# Transport of the marked-map class along `QIso` (packet K4b, deliverable 1), part 1
-
-The combinatorial part: a `QIso` commutes with the rotation, preserves planarity (connectedness and Euler
-characteristic), acyclicity, sources and sinks of the completed maps.  (The completed maps have no missing edges;
-since `QIso` does not carry the data `B.missing` and `B.outer`, the transport theorem in `GlueIsoQ` takes the
-two facts `¬ N.B.missing d` and `N.B.outer ∈ N.outerList` as hypotheses.)
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

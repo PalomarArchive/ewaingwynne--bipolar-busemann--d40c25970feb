@@ -3,15 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.KMSW.GlueIso
 
-/-!
-# Transport of the marked-map class along `QIso` (packet K4b, deliverable 1), part 2
-
-`QIso.isQ`: a `QIso` transports `IsQ`, provided the target `N` is a *completed* marked map in the sense
-of `QMap.IsStd` (no `B.missing` and `B.outer` on the external face); `QIso` carries no data about `B.missing`
-and `B.outer`, so these two facts cannot be derived and every marked map built in this project satisfies
-them by construction (`kmapQ`, `glue`).  Also `IsQ1`, `IsFinal`, `present` and the list lengths.
--/
-
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex
   dartHeadVertex)
 

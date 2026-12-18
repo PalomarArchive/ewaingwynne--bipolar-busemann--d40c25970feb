@@ -3,14 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Maps.FaceShape
 
-/-!
-# Lemma 4.2 helpers (packet B2-pre): the leftmost out-dart around a vertex
-
-For a map satisfying `FSHyp`, a non-pole vertex with an out-dart `x` and an in-dart `z` has, among its
-out-darts, exactly one whose rotation neighbour is not an out-dart (`leftmost_out_unique`): from
-`FaceShape.vertex_shape` (one out-block, one in-block).
--/
-
 @[expose] public section
 
 open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVertex dartTailVertex

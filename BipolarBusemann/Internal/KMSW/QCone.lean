@@ -5,15 +5,6 @@ public import BipolarBusemann.Internal.KMSW.QIsQMain
 public import BipolarBusemann.Frozen.KMSW.ConeWalk
 public import BipolarBusemann.Frozen.KMSW.IsConeWalk
 
-/-!
-# Invariant I9 along runs, and the cone corollary (packet K4a)
-
-* `isQ_kmapQ_runSteps`: `kmapQ (runSteps w) ∈ Q` for every list of steps (invariant I9);
-* `isQ_kmapQ_init`: the satisfiability lemma (the initial marked map is in `Q`);
-* `isFinal_kmapQ_cone`: for a cone walk `w : ConeWalk n ℓ r` the marked map of `runSteps w` is final
-  (`UR = LL = []`, i.e. an honest bipolar map), with `|UL| = ℓ`, `|LR| = r`, `|E| = n`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann

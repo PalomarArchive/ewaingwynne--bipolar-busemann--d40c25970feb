@@ -7,19 +7,6 @@ public import Mathlib
 public import BipolarBusemann.Internal.Quadrant.Prop37SideFace
 public import BipolarBusemann.Internal.Quadrant.StructureBeadReach
 
-/-!
-# Prop 3.7, geometry, step 4: ancestors of a bead vertex lie in the bead (packet G5b; S37.6)
-
-Let `m + 1` be a cut time of a good sample path.
-
-* `EdgeStep ζ S a b`: an active edge with id in `S` from the vertex `a` to the vertex `b`;
-* `exists_reach_zero`: every endpoint of an active edge is reachable from the source `0`;
-* `ancestor_lt`: a vertex joined by a chain of active edges to a vertex of the bead
-  `M̂_{0,m}` (id `< nv`) is itself a vertex of the bead (cut property, acyclicity, and
-  `bead_vertex_iff`);
-* `edge_lt_of_ends_lt`: an active edge with both endpoints in the bead is an old edge, `e < m + 1`.
--/
-
 @[expose] public section
 
 noncomputable section

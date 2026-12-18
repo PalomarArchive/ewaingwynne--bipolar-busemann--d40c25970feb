@@ -5,20 +5,6 @@ public import BipolarBusemann.Internal.Section4.BR2QAe
 public import BipolarBusemann.Internal.Section4.ContainPath
 public import BipolarBusemann.Internal.Section4.HLinkMain
 
-/-!
-# Comparison of `M_{0,∞}` and `M̂_{n,∞}` (packet C3a), part 1: the dictionary of ids
-
-Setting: `ξ : ℤ → Step`, `n : ℕ`, `ζ' = shiftSeq ξ n`, `ẑ = Zhat ζ'` (the quadrant walk of `M̂_{n,∞}`),
-`ζ₀ = shiftSeq ξ 0` (the walk of `M_{0,∞}`).  All carriers are named explicitly (ERRATA R6).
-
-* `CmpCtx ξ n`: the deterministic hypotheses under which the BR2+/B6a transfer theorems hold; `cmpCtx_ae`
-  (for `n = τ_k`) and `cmpCtx_zero_ae` (for `n = 0`) are its non-vacuity statements.
-* `hatEdgeId ξ n`: the edge-id dictionary `λ̂_i ↦ λ_{n + jdict ζ' i}` from the edge ids of `M(ẑ)` to those of
-  `M_{0,∞}`.
-* `hatToHalf0_endId`: the vertex dictionary `hatToHalf0` on endpoints of edges.
-* `HatReach`: a vertex of `M(ẑ)` reachable from the root, and its closure under edges.
--/
-
 @[expose] public section
 
 noncomputable section

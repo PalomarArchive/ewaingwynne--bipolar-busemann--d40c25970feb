@@ -6,15 +6,6 @@ public import BipolarBusemann.Internal.Quadrant.StructureBdy
 public import BipolarBusemann.Frozen.Infinite.xEast
 public import BipolarBusemann.Frozen.Infinite.EastOut
 
-/-!
-# Lemma 4.3 (packet B1), right half: `τ_k = inf {n : R(n) = -k}` and `λ_{τ_k} = LR[k]`
-
-Deterministic statement for `ζ` with `R = (ZwalkN ζ ·).2` unbounded below.  Write `η_k` for the first time
-`R ≤ -k` (equal to the first time `R = -k`, as `R` is downward skip-free).  The `k`-th edge of the
-lower-right boundary is `λ_{η_k}` (`lrEntry_eta`), the `k`-th east vertex is its tail
-(`eastVtx_eta`), every east vertex has an outgoing edge, so `x_k = λ_{η_k}^-` and `τ_k = η_k`.
--/
-
 @[expose] public section
 
 namespace BipolarBusemann.Internal.Section4

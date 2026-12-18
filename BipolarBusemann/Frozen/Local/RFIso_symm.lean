@@ -25,7 +25,6 @@ open DirectedDistances.PlanarMap (CombinatorialMap DirectedMapWithMissing MapVer
 
 namespace BipolarBusemann
 
-/-- The inverse of an isomorphism of rooted flagged rotation systems.  Source: `paper.txt:L927`. -/
 def RFIso.symm {D D' : Type} [Fintype D] [DecidableEq D] [Fintype D'] [DecidableEq D']
     {A : RFMapOn D} {B : RFMapOn D'} (h : RFIso A B) : RFIso B A where
   e := h.e.symm

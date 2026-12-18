@@ -6,16 +6,6 @@ public import BipolarBusemann.Frozen.Geodesic.IsDartPathFromTo
 public import BipolarBusemann.Frozen.Maps.IsSinkV
 public import BipolarBusemann.Internal.CutGlue.SeparationStokes
 
-/-!
-# Source-sink paths and the forward outer run (packet CG2, part 2)
-
-* `IsSSPath M P`: `P` is a simple dart path from the source to the sink of a map (the objects of
-  Lemma 2.19); `isSSPath_one_edge` witnesses non-vacuity in `SeparationExamples`.
-* `sum_path`: telescoping `∑_{p ∈ P} pdiff h p = h t - h s`.
-* `exists_outer_run`, `sum_ulDarts`: the forward darts of the external face form one run of the face
-  permutation from the source to the sink, hence `∑_{u ∈ ulDarts} pdiff h u = h t - h s`.
--/
-
 @[expose] public section
 
 noncomputable section

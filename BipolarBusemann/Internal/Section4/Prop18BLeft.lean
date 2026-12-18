@@ -3,20 +3,6 @@ module
 public import Mathlib
 public import BipolarBusemann.Internal.Section4.Thm17Quad
 
-/-!
-# `prop_1_8_iv`: distances from the left boundary of the single-face bead (packet B12b)
-
-For the stage of the single-face bead `(a, b)` of the quadrant map (`T17St a b m ζ`), with cut vertex `z = b`:
-
-* `T17St.dist_left`: every directed path from the first interior left-boundary vertex `L_1 = lch a b 1` to `z` has length
-  `a - 1`, so `XDP(L_1, z) = a - 1` (the interior left-boundary vertices have a single out-edge, and no path leaves
-  `z` and returns);
-* `T17St.path_zero`: the root edge followed by the right boundary is a path `0 → z` of length `b`, so
-  `LDP(0, z) ≥ b` and `SDP(0, z) ≤ b`.
-
-Every distance statement names the carrier `V := HalfPlane ζ` (ERRATA R6).
--/
-
 @[expose] public section
 
 noncomputable section

@@ -11,14 +11,6 @@ public import BipolarBusemann.Frozen.Quadrant.qSideMap
 public import BipolarBusemann.Frozen.Quadrant.IsQuadrantLaw
 public import BipolarBusemann.Internal.Quadrant.BeadAssemble
 
-/-!
-# Prop 3.7 (a): both infinite sides are defined (packet G6b; `hsome`)
-
-`ae_qSideMap_isSome`: almost surely both `qSideMap left xdp side ζ 0` are `some _`.  The geodesic
-exists by the sealed Lemma 3.6, and the ball limit exists by `ballOfSub_spec` (local finiteness of the
-quadrant map from its cut vertices).
--/
-
 @[expose] public section
 
 noncomputable section

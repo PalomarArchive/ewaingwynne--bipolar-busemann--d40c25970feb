@@ -5,13 +5,6 @@ public import BipolarBusemann.Internal.Quadrant.InfGeodLocalLeft
 public import BipolarBusemann.Internal.Quadrant.InfGeodStableLeft
 public import BipolarBusemann.Internal.Quadrant.InfGeodLocalMain
 
-/-!
-# The local rule for the rightmost geodesic (`left = false`) (packet G4c, part 14)
-
-Mirror of `InfGeodLocalStage` and `InfGeodLocalMain`: `leftOut_of_leftmost`, `localOut_false`, and
-`lemma_3_6_HP` (Lemma 3.6 for `IsQMostGeodesicHP`, both values of `left`).
--/
-
 @[expose] public section
 
 noncomputable section
@@ -103,7 +96,6 @@ theorem leftOut_of_leftmost {s x t : MapVertex M} {Lx R : List (Fin N)}
       rw [this]
   rw [hL1]
   rfl
-
 
 end
 
